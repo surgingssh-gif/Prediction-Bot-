@@ -1238,5 +1238,115 @@
     "outcome": 0,
     "resolved_at": "2026-11-27T03:05:35Z",
     "question": "Will Labour Party win the most seats in the New Zealand House of Representatives in the 2026 New Zealand legislative election?"
+  },
+  "3580933": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T16:54:59Z",
+    "question": "Will Puma Shen win the next Taipei Mayor election?"
+  },
+  "3580932": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T16:54:59Z",
+    "question": "Will Chiang Wan-an win the next Taipei Mayor election?"
+  },
+  "3580995": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T17:04:05Z",
+    "question": "Will Su Chiao-hui win the next New Taipei Mayor election?"
+  },
+  "3581626": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T15:17:39Z",
+    "question": "Will Ann Kao win the next Hsinchu City Mayor election?"
+  },
+  "3580994": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T17:04:05Z",
+    "question": "Will Lee Shu-chuan win the next New Taipei Mayor election?"
+  },
+  "3581102": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T15:23:57Z",
+    "question": "Will Huang Shih-chieh win the next Taoyuan Mayor election?"
+  },
+  "3581101": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T16:23:57Z",
+    "question": "Will Chang San-cheng win the next Taoyuan Mayor election?"
+  },
+  "3581449": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T15:01:33Z",
+    "question": "Will Ko Chih-en win the next Kaohsiung Mayor election?"
+  },
+  "3581450": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T15:01:33Z",
+    "question": "Will Lai Jui-lung win the next Kaohsiung Mayor election?"
+  },
+  "3581388": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T17:03:24Z",
+    "question": "Will Johnny Chiang win the next Taichung Mayor election?"
+  },
+  "6617892": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T18:32:59Z",
+    "question": "Will the KMT win the Taipei and New Taipei mayoral elections?"
+  },
+  "3581389": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T17:02:46Z",
+    "question": "Will Ho Hsin-chun win the next Taichung Mayor election?"
+  },
+  "3581627": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T15:17:34Z",
+    "question": "Will Chuang Ching-cheng win the next Hsinchu City Mayor election?"
+  },
+  "3581573": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T19:08:35Z",
+    "question": "Will Cheng Chao-fang win the next Hsinchu County Magistrate election?"
+  },
+  "3581985": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T17:19:39Z",
+    "question": "Will Chen Ying win the next Taitung County Magistrate election?"
+  },
+  "3581858": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T14:53:59Z",
+    "question": "Will Wang Mei-hui win the next Chiayi City Mayor election?"
+  },
+  "3581418": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T15:15:49Z",
+    "question": "Will Hsieh Lung-chieh win the next Tainan Mayor election?"
+  },
+  "3581419": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T15:15:52Z",
+    "question": "Will Chen Ting-fei win the next Tainan Mayor election?"
+  },
+  "3581482": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T16:54:55Z",
+    "question": "Will Hsieh Kuo-liang win the next Keelung Mayor election?"
+  },
+  "6617895": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T18:32:59Z",
+    "question": "Will the DPP win the Taipei and New Taipei mayoral elections?"
+  },
+  "3581984": {
+    "outcome": 1,
+    "resolved_at": "2026-11-28T17:19:39Z",
+    "question": "Will Wu Hsiu-hua win the next Taitung County Magistrate election?"
+  },
+  "3581572": {
+    "outcome": 0,
+    "resolved_at": "2026-11-28T19:08:35Z",
+    "question": "Will Hsu Hsin-ying win the next Hsinchu County Magistrate election?"
   }
 }
