@@ -1353,5 +1353,15 @@
     "outcome": 0,
     "resolved_at": "2026-11-29T04:17:27Z",
     "question": "Will a balloon be removed from the 2026 Macy’s Thanksgiving Day Parade?"
+  },
+  "5420002": {
+    "outcome": 0,
+    "resolved_at": "2026-11-29T22:41:45Z",
+    "question": "Will Zoran Janković win the 2026 Ljubljana mayoral election?"
+  },
+  "5420004": {
+    "outcome": 1,
+    "resolved_at": "2026-11-29T22:41:45Z",
+    "question": "Will Luka Mesec win the 2026 Ljubljana mayoral election?"
   }
 }
