@@ -1,0 +1,517 @@
+{
+  "run_id": "2026-11-30",
+  "date": "2026-11-30",
+  "created_at": "2026-11-30T01:53:25Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 3,
+      "Entertainment": 3,
+      "Politics": 6
+    },
+    "picked": 6
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (255 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.247 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 6 times out of 28.\n    10-30%: it happened 27 times out of 81.\n    30-70%: it happened 56 times out of 108.\n    70-90%: it happened 20 times out of 35.\n    over 90%: it happened 3 times out of 3.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.\n    \"Will there be between 0 and 5 average daily transits of the Strait of Hormuz on October 31?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "7355221",
+      "event_id": "1459921",
+      "event_title": "# of views of next MrBeast video on week 1?",
+      "option": "110M+",
+      "question": "Will MrBeast's next video get at least 110 million views on week 1?",
+      "rules": "This market will resolve according to the number of views the next YouTube video posted by MrBeast after this market's creation gets in the first 7 days after being posted.\n\nIf MrBeast does not post a YouTube video by December 15, 2026, 11:59 PM ET, this market will resolve to the lowest range bracket.\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nIf the resolution source is not available at the end of the specified duration, this market will resolve according to most recent number of views available before the end of the specified duration.\n\nThe resolution source for this is MrBeast's YouTube channel (https://www.youtube.com/@MrBeast), specifically the 'views' counter for the described video.\n\nNote: This market refers to MrBeast's next video posted. Shorts, previews, or other videos released other than the referenced video will not be considered.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-07T04:59:00Z",
+      "url": "https://polymarket.com/event/of-views-of-next-mrbeast-video-on-week-1-20261125",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.9345,
+        "best_bid": 0.917,
+        "best_ask": 0.952,
+        "volume": 18214,
+        "liquidity": 7433,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Making MrBeast: How Jimmy Donaldson went from shy kid to YouTube's top creator and built a business worth billions",
+          "source": "Business Insider",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83YmhDNWhfa0xscTRqUTdrZjIwVDUyaHZqcERFcmlUUFc3M2V3VWV0aDJHTU4zWVkyRjFTUlhnUDM5Y0x6bFZtUVBaLUtFNnNC?oc=5"
+        },
+        {
+          "title": "Stunning aerial views captured from personal Jetson ONE aircraft featured in MrBeast video",
+          "source": "The Weekly Times",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUm1fcGZVWjhIbHJKMmtmcjA0ejN4S3ZVczRHU1NHX0pJXzJWTEU1TlNVVF8yRHlHVFFRQU9qVXNpd2JQOWt4aV95N0RISkIwdGVvMENyTnFUcm5SSW1RUnRiY2FweC1xdGFyRGZvNGRjWkJ2TFVOYlY1VVFFdDJlOXJyX2F2SmptX1VwaV9lWDBDRFpONHJMSU5HV0w4RnhvVjBoeDBPY25kX0tQck5rbHhTMldrVlNnR19JdlJfWnhwT3hHQ3lsNGdzM1hnZ1hOWGJYb1U4WFRoekd4TjlZQ2hRQkF1NmkwOVEzQ3lHbjFxUzRDd05UeURXZVdNS2tLOVIxeQ?oc=5"
+        },
+        {
+          "title": "Biker Hits MrBeast's Lamborghini During India Leg Of Around-The-World Challenge",
+          "source": "NDTV",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFYtOTU2djJTUGNObW4wVFp2dnpqRHJ4UGFBN2pnWjZJREhxZGRPMUlCTGJuQjIzUW9scjMtcldjQVEwZFJVMDVBNEsyZFlCSS1UR1lmOUpnQmZlc2dUcTRzRGRrVlMzUGNlNTNsMFUtNVp5OUpEY0ZjVnpQdE5wX2didTZyWEd1b0IzcVAtaVRXdDlxREZTbWoyeWlfTjRVMzZWMm1MNGZJT01hUnVOc1FGcEc4dTE2SjQ5dEVJZ9IBxwFBVV95cUxPWjRYdzlZYlY1Qml0bHV0bkpTTW1HM2VJdzlFenhNSGlaQ2k0MjFpRXMyY2VoLVd5WFNsQUd6NHRMMlFYM2s0OXVvNnRoZGtGeGdhbjU5S3dRdENNbnN0ZTlBQmcwblo1MkJTcmp0d3NxUUVPa2xTbDRqa29pMmdNRzFwQTV3YmZLVU02Uk1QazdKR29aSXlNY3BmUjNpenBuc1hvXzdHWHIycXg3Nnd5WjRPQkE0RnhOZmVPM2NJUGpZYTQxakk0?oc=5"
+        },
+        {
+          "title": "What is MrBeast’s new ‘Beast Hunger Games’? YouTube star announces massive competition with 12 teams",
+          "source": "primetimer.com",
+          "published": "2026-11-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlM3aXh3Q1pSYl9XSWd6S2FDYkNySWwyUEo4RWZrTmlnMW5pb0ZEMGp2UkNSR2Q0dnhMeEYxNXdYbGxfbG5GbTY3aUh3M0czZF9BMnhCNUsxdjBWVHVvanhLeExHUTRDME94ZVNXa1RCQXBlbVY1OFZ5WHBBek1aRzE3bFZCbmpPNVY5ODk5TlRXQ2hTMnRhRmtkeHVjN3Vzc1hXeXNlMnRTTk9ZczEwZ2pJWHdRRV9Lb0hjTFFWTWhNYUtSajRPZ0I1VU94UQ?oc=5"
+        },
+        {
+          "title": "MrBeast apologizes for copyright claims on reactions to his videos",
+          "source": "Dexerto",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeldUNVlzNkdIeXlNcDc4d2tmcXBDZVUyWVJnS2dTVkxCWGxrLWUteDMzdWxzMjFLQV95c0RMYUc1Q25XMW1USm9mS0xFY0VBSXNONm03cTlMaHozb3gtTXFYS3lxVm5TMTFGSXZfLTFLN1l5Z0Q5aDJ4QVc2WktfeU4xaFpEdGV3Q1I5YUh3ZzFKeUVzRjNCdFppMEwzZVRHVXZfTDdTQ3JmSTNBV1ZZVTgySQ?oc=5"
+        },
+        {
+          "title": "MrBeast, IShowSpeed Win Grand Awards at First Clio Creator Awards",
+          "source": "UrduPoint",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVJUc1ZMQTJVRk9iLXRMRDRmM3p1eFlQNzRRbHdqZWZ5elNOaXlvT0ktQkdjV3I0NXBnZ2daWF85cGVzOXM4eVQ0UVBpZEpQdjJKdjR5MTdROXRjNjNCUEZOd3ZMb3pEbDQ1SndqeTRQSVJQRjhyQTVldVR4Q3U5WTVTU1cyTmJwc1UyS3dlVmM3WmprZFhHWTZ4RjZsRjBPd3V5RnNIRFRaMTIyY29nLXJFaFUzcHAxWjRUVXRLcm5BWENwOC1aOXZR?oc=5"
+        }
+      ],
+      "news_query": "MrBeast video views",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "MrBeast's recent main videos have often drawn roughly 50–100M views in their first week, and only standout uploads clear 110M. The bracket structure suggests the expected range sits near 100M. Big upcoming projects, an around-the-world challenge and the 'Beast Hunger Games', could push the next upload higher. Still, 110M+ in seven days is a high bar."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.9345,
+        "best_bid": 0.917,
+        "best_ask": 0.952,
+        "volume": 18214,
+        "liquidity": 7297,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 61.7 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7366995",
+      "event_id": "1463102",
+      "event_title": "Will Sheikh Hasina return to Bangladesh by December 17?",
+      "option": "",
+      "question": "Will Sheikh Hasina return to Bangladesh by December 17?",
+      "rules": "This market will resolve to \"Yes\" if Sheikh Hasina returns to Bangladesh between market creation and December 17, 2026, 11:59 PM Dhaka time. Otherwise, this market will resolve to \"No\".\n\nA \"return\" is defined as Sheikh Hasina physically entering the terrestrial territory of Bangladesh. Whether or not Hasina enters Bangladeshi airspace or maritime territory during the timeframe of this market will have no bearing on a positive resolution.\n\nIf it is confirmed that Sheikh Hasina was present in the terrestrial territory of Bangladesh at the time of market creation, this market will resolve to \"Yes\".\n\nThe primary resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-17T17:59:00Z",
+      "url": "https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-17",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.099,
+        "best_bid": 0.091,
+        "best_ask": 0.107,
+        "volume": 20304,
+        "liquidity": 30404,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "EXCLUSIVE: Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
+          "source": "Reuters",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQTZ3QXNQYmJqMENPRDZLVFAyS3JkUmhjaWxHLUF6TkwzejRmTTZHaERqdmd5NkZmMVVOMEZCaW1MWnlIS3hMVE5BUjJiRTNoMy1RdXUtUVpibnhicDgxZ0JHOUNuYmRDVTNrLVpTVUFaUVM5UDVaZExqR3hTSkxrNU9nSG5aMG9sc2hsMmFvTkstR2g4Qk1UZDMzM2JSaE1yTHVtSV9qaTRPbzN1U2F3UWM4S0hyT2FpaWc?oc=5"
+        },
+        {
+          "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
+          "source": "Al Jazeera",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUU3UFR5T1JtS3FMWVV2Z0tkUGRQNEdUaElhcTgzdkRQYTktekFMNGVuQWNuaVRNaTRBMXNMRW9Dd0dtNVNONjRqaDVTWWRTTmN6TTdOUEdiLXlOam9BX1g4N18wR25XN29lSC1NdUJVWjBDWTVNakxTZ001eGxaZmdHMkMyTUltdmVicVVJVlJjRXJuTHpFVjlGdzBOdEN5MVFsTlNOX0hiNGhJQlA1RdIBtgFBVV95cUxNTDR2dVBuTDgtQzRGTXZvUkZtd2h0cDE3c1NiUTlJTDJGZlFOc3M2SjBXZmdGTE9YX2VOMVh3QktjWDhhNWpIZnQ1WHFMR0dIVkJ2ZEFab3JSRjA3MU00Njk4ZHlRaThLNkh4VTZnNklZZXVJQ3VtNkhaSlRkNTJNS3BGbGQ0VFRpWUZ4ZE9PMktNMFl0dlMtalZEY1BWWTBCUkRJYm55Q1RGWUI2Wld1Sm11dEZjdw?oc=5"
+        },
+        {
+          "title": "Bangladesh’s ousted leader Hasina plans to return home from exile on Dec 16",
+          "source": "AP News",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUxMLWY1amxiVVpwSlZwU2N1LXVEdVVMMU5uZXdRMXlLc2dRQ1ItendWLVVqOTVLdzExV1N4RE1ELWNFUG9QU2pLLXJPaUltcmRxbG5qWkVLRGJmSDBCQ0dmNXhjUWtHWEM2RTlacU5SbGZMblJKVWpyZllvanhkci00S0d5eTZGb21Oc013SVBSQjBNVWE5UHdORWQ?oc=5"
+        },
+        {
+          "title": "Ousted leader Sheikh Hasina plans to return to Bangladesh on Dec. 16 after two years in exile",
+          "source": "DW.com",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUhEUnBzN2w5RDV6Q0gwSF84NWFCd2Zndmt0dWFYRUJJQ09fREVnVC1PYzRxcDdLVmw0a1J3SHpDSHNlanZpelp4akNvbS1ZbV9JQ3ZlNmVPYVhlQnRnRUgwZGtEaVhuaF9XRXFLajR0ZHVrUmNlWTNfNGUxamU1cGpSMTZBMEpuVVdkbzNiYV9GS21lNVBGeEJPVjBsRkNBcUHSAaIBQVVfeXFMUHB4TVpaN3QzaWRVZV95MzFqYWpINmFiSWh6YWRhQm9QdkNTUUVsWlB0SloyanNpVk1VZWRoa0ZEaUZuMFpwWi11N2tfSFV3dmRPNDk5QzJWa05McENjZzJjTTBVS2tOZmpIODRYcnM1aHJkOElEa2FrdlhzbEhXU0FMSUJjSHRQOTY1YlFXZFBMR0NCOXhXdmM1clJUc094WVhn?oc=5"
+        },
+        {
+          "title": "Bangladesh rocked by unrest as Sheikh Hasina vows return from exile",
+          "source": "Financial Times",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXA4Tzg3VExYM3kzY0JDYnR2b3hWNFlTNlVDc0IwcVFUcTN2NkpYNHZzY2IzaUFENE53VEd3WVlDX0stcThjbkVsX2NQaTF4d01heThCMWRPRTdyNUlRWnMydlJWQWRvVVNMUTEwMVcybFlDeE5fM2swWVJpb0l1YnR6OHI?oc=5"
+        },
+        {
+          "title": "Violent protests and killings in Bangladesh ahead of exiled Sheikh Hasina’s planned return",
+          "source": "The Guardian",
+          "published": "2026-11-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWx3RUlaUVM5VFBEdXhqd2JaQkhMWnJHREp5V29HRVhnTExMWi1UT3pOM3d3dGwxbUIzY1lodUJxSFdsWGYyY0Z0a2sxdERVc25lcHg5cWFEdW0yOFB6cE1oV2p4YVY0U3V6UGpmNVZYbHZ0S09QaTJsWFlTc3l4V01SenU5bWxjS04zNjNLSHdYekRSd2hZVmNOQzhfbTBxRTRj?oc=5"
+        }
+      ],
+      "news_query": "Sheikh Hasina return Bangladesh",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "Major outlets report Hasina plans to return on December 16, which falls just inside the window. However, she faces a death sentence in absentia and the country is in violent unrest. She has also only 'sought' to fly on the state carrier, which implies she needs cooperation from authorities. Announced exile returns under these conditions are frequently postponed or blocked."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.099,
+        "best_bid": 0.091,
+        "best_ask": 0.107,
+        "volume": 20304,
+        "liquidity": 30493,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 19.3 points; counting only part of it (cautious sizing) leaves 9.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7355220",
+      "event_id": "1459921",
+      "event_title": "# of views of next MrBeast video on week 1?",
+      "option": "100-110M",
+      "question": "Will MrBeast's next video get between 100 and 110 million views on week 1?",
+      "rules": "This market will resolve according to the number of views the next YouTube video posted by MrBeast after this market's creation gets in the first 7 days after being posted.\n\nIf MrBeast does not post a YouTube video by December 15, 2026, 11:59 PM ET, this market will resolve to the lowest range bracket.\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nIf the resolution source is not available at the end of the specified duration, this market will resolve according to most recent number of views available before the end of the specified duration.\n\nThe resolution source for this is MrBeast's YouTube channel (https://www.youtube.com/@MrBeast), specifically the 'views' counter for the described video.\n\nNote: This market refers to MrBeast's next video posted. Shorts, previews, or other videos released other than the referenced video will not be considered.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-07T04:59:00Z",
+      "url": "https://polymarket.com/event/of-views-of-next-mrbeast-video-on-week-1-20261125",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.05,
+        "best_bid": 0.033,
+        "best_ask": 0.067,
+        "volume": 12202,
+        "liquidity": 8453,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Making MrBeast: How Jimmy Donaldson went from shy kid to YouTube's top creator and built a business worth billions",
+          "source": "Business Insider",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83YmhDNWhfa0xscTRqUTdrZjIwVDUyaHZqcERFcmlUUFc3M2V3VWV0aDJHTU4zWVkyRjFTUlhnUDM5Y0x6bFZtUVBaLUtFNnNC?oc=5"
+        },
+        {
+          "title": "Stunning aerial views captured from personal Jetson ONE aircraft featured in MrBeast video",
+          "source": "The Weekly Times",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUm1fcGZVWjhIbHJKMmtmcjA0ejN4S3ZVczRHU1NHX0pJXzJWTEU1TlNVVF8yRHlHVFFRQU9qVXNpd2JQOWt4aV95N0RISkIwdGVvMENyTnFUcm5SSW1RUnRiY2FweC1xdGFyRGZvNGRjWkJ2TFVOYlY1VVFFdDJlOXJyX2F2SmptX1VwaV9lWDBDRFpONHJMSU5HV0w4RnhvVjBoeDBPY25kX0tQck5rbHhTMldrVlNnR19JdlJfWnhwT3hHQ3lsNGdzM1hnZ1hOWGJYb1U4WFRoekd4TjlZQ2hRQkF1NmkwOVEzQ3lHbjFxUzRDd05UeURXZVdNS2tLOVIxeQ?oc=5"
+        },
+        {
+          "title": "Biker Hits MrBeast's Lamborghini During India Leg Of Around-The-World Challenge",
+          "source": "NDTV",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFYtOTU2djJTUGNObW4wVFp2dnpqRHJ4UGFBN2pnWjZJREhxZGRPMUlCTGJuQjIzUW9scjMtcldjQVEwZFJVMDVBNEsyZFlCSS1UR1lmOUpnQmZlc2dUcTRzRGRrVlMzUGNlNTNsMFUtNVp5OUpEY0ZjVnpQdE5wX2didTZyWEd1b0IzcVAtaVRXdDlxREZTbWoyeWlfTjRVMzZWMm1MNGZJT01hUnVOc1FGcEc4dTE2SjQ5dEVJZ9IBxwFBVV95cUxPWjRYdzlZYlY1Qml0bHV0bkpTTW1HM2VJdzlFenhNSGlaQ2k0MjFpRXMyY2VoLVd5WFNsQUd6NHRMMlFYM2s0OXVvNnRoZGtGeGdhbjU5S3dRdENNbnN0ZTlBQmcwblo1MkJTcmp0d3NxUUVPa2xTbDRqa29pMmdNRzFwQTV3YmZLVU02Uk1QazdKR29aSXlNY3BmUjNpenBuc1hvXzdHWHIycXg3Nnd5WjRPQkE0RnhOZmVPM2NJUGpZYTQxakk0?oc=5"
+        },
+        {
+          "title": "What is MrBeast’s new ‘Beast Hunger Games’? YouTube star announces massive competition with 12 teams",
+          "source": "primetimer.com",
+          "published": "2026-11-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlM3aXh3Q1pSYl9XSWd6S2FDYkNySWwyUEo4RWZrTmlnMW5pb0ZEMGp2UkNSR2Q0dnhMeEYxNXdYbGxfbG5GbTY3aUh3M0czZF9BMnhCNUsxdjBWVHVvanhLeExHUTRDME94ZVNXa1RCQXBlbVY1OFZ5WHBBek1aRzE3bFZCbmpPNVY5ODk5TlRXQ2hTMnRhRmtkeHVjN3Vzc1hXeXNlMnRTTk9ZczEwZ2pJWHdRRV9Lb0hjTFFWTWhNYUtSajRPZ0I1VU94UQ?oc=5"
+        },
+        {
+          "title": "MrBeast apologizes for copyright claims on reactions to his videos",
+          "source": "Dexerto",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeldUNVlzNkdIeXlNcDc4d2tmcXBDZVUyWVJnS2dTVkxCWGxrLWUteDMzdWxzMjFLQV95c0RMYUc1Q25XMW1USm9mS0xFY0VBSXNONm03cTlMaHozb3gtTXFYS3lxVm5TMTFGSXZfLTFLN1l5Z0Q5aDJ4QVc2WktfeU4xaFpEdGV3Q1I5YUh3ZzFKeUVzRjNCdFppMEwzZVRHVXZfTDdTQ3JmSTNBV1ZZVTgySQ?oc=5"
+        },
+        {
+          "title": "MrBeast, IShowSpeed Win Grand Awards at First Clio Creator Awards",
+          "source": "UrduPoint",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVJUc1ZMQTJVRk9iLXRMRDRmM3p1eFlQNzRRbHdqZWZ5elNOaXlvT0ktQkdjV3I0NXBnZ2daWF85cGVzOXM4eVQ0UVBpZEpQdjJKdjR5MTdROXRjNjNCUEZOd3ZMb3pEbDQ1SndqeTRQSVJQRjhyQTVldVR4Q3U5WTVTU1cyTmJwc1UyS3dlVmM3WmprZFhHWTZ4RjZsRjBPd3V5RnNIRFRaMTIyY29nLXJFaFUzcHAxWjRUVXRLcm5BWENwOC1aOXZR?oc=5"
+        }
+      ],
+      "news_query": "MrBeast video views",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "A 10M-wide band near the likely median typically captures about one in five outcomes. Possible big upcoming videos keep this band plausible, but either side of it is more likely overall."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.049,
+        "best_bid": 0.031,
+        "best_ask": 0.067,
+        "volume": 12202,
+        "liquidity": 8916,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 13.3 points; counting only part of it (cautious sizing) leaves 5.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "6618794",
+      "event_id": "1305327",
+      "event_title": "Brantford—Brant South By-Election Winner",
+      "option": "Kevin Davis",
+      "question": "Will Kevin Davis win the 2026 Brantford—Brant South by-election?",
+      "rules": "A by-election for the Canadian federal electoral district of Brantford—Brant South is currently scheduled to be held on December 7, 2026.\n\nThis market will resolve according to the candidate who wins the 2026 Brantford—Brant South by-election.\n\nIf the election results are not known definitively by December 31, 2026, 11:59 PM ET, this market will resolve to \"Other\".\n\nThe resolution source for this market will be a consensus of credible reporting. In case of ambiguity, this market will resolve solely based on official election results as published by Elections Canada (https://www.elections.ca/).",
+      "topic": "Politics",
+      "end_date": "2026-12-07T23:59:00Z",
+      "url": "https://polymarket.com/event/brantfordbrant-south-by-election-winner-1793634149133",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.22,
+        "best_bid": 0.21,
+        "best_ask": 0.23,
+        "volume": 11516,
+        "liquidity": 9959,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "And they’re off. Candidates hitting high gear in race for Brantford Brant South",
+          "source": "Brantford Expositor",
+          "published": "2026-11-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlkaVpKYjR2TllZdmp4ZEVZVHNiaUppdlA5MUl3ZC11cnh2bEU3TE1QVWlDaDN3WFpSdGhJMXpWZ3VnU2tHSlVQVU8xdWw0Uk44cnM2YUtpUXI5VThqX2pyRElWa3RwbDlaUVhlOGJXSEpTSWdydDNVUHltNkJnZ0gzaVUwOVFnWllIZWN0dFJzempsMHNFZTZWREstSHpvX3JtUVQwV0laRWhJOFZWZ0hobHJ6LUFr?oc=5"
+        },
+        {
+          "title": "There's a byelection coming for Brantford—Brant South, here who's running",
+          "source": "CBC",
+          "published": "2026-11-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkVGdTVoMmlFLVJSVGM0ZzM1ZjB0TmVuSXBKX1NHTDVMMTA3dnNFSlZEMlFqMmFwZjduQzZvY1MxVl9KaVlZdnpwRXBlczRRMlY4RzltZzdfYlZHNEZVU0JmcWhLMUZsTEQ0bDRWQ1dtQmZWamdrcU80QUtEaV9ENGpkaVpkaEpScEFfY0NPRWx0dWt6OV9nSlQ0Yw?oc=5"
+        },
+        {
+          "title": "From hockey game to eateries to door-knocking, Poilievre makes repeated visits to Brantford-Brant South",
+          "source": "Brantford Expositor",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOXhaNHQxUkRDLU5MWUQtSVRGcGhsQ1pqT1NCVW5Yc2M2TE5KWGVCQmZPQVJsc0lrMWdjT0QwMXBIWG53MGtxMmFjeElieEFvRGZpRVFyaXlHSy13RVAtQ2h5WlU0aXZYOGRCeGJSOXdZN2ZLY2xveVQtN3NrQnJLNkxMWjZUeXFIRXVIaEVZNVZBZjVKM3MyWHZyeHhDdFZJNHBaWWpscGpGTFhPeUZxaUNGUFVxcG0zNVhhdDJsazlCVzRtanB3TUtPZ1gwWGhMMkhseUJEemdKZw?oc=5"
+        }
+      ],
+      "news_query": "Kevin Davis win Brantford Brant South by-election",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Kevin Davis is a well-known local figure, likely the former Brantford mayor, which makes him a strong candidate. The seat was Conservative-held in 2025, and Poilievre's repeated visits signal a hard-fought contest. Without clear information on his party and polling, this is close to a toss-up."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.23,
+        "top_price": 0.23,
+        "shares": 67.23,
+        "stake": 15.46,
+        "fee": 0.6,
+        "cost": 16.06,
+        "gap_pts": 22.0,
+        "edge_pts": 10.5,
+        "sized_on": 0.335,
+        "kelly_full": 0.1263,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.7388
+      },
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.22,
+        "best_bid": 0.21,
+        "best_ask": 0.23,
+        "volume": 11516,
+        "liquidity": 9802,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought YES (AI's gap 22.0 points; 10.5 after cautious sizing). Scaled to 74% to fit the daily budget of $31.45."
+    },
+    {
+      "market_id": "6403111",
+      "event_id": "1280263",
+      "event_title": "Number of North Korea Missile Tests in November 2026?",
+      "option": "2",
+      "question": "Will there be exactly 2 North Korea tests in November 2026?",
+      "rules": "This market will resolve to the number of calendar days on which North Korea (DPRK) conducts a missile launch during November 2026, Pyongyang Time.\n\nIf a single test event spans multiple calendar days, it will count only for the day on which it began.\n\nOnly test launches of ballistic missiles, cruise missiles, and anti-ship missiles will qualify.\n\nTest launches of other systems, including surface-to-air missiles (SAMs), multiple launch rocket systems (MLRS)/rocket artillery, torpedoes, or similar systems, will not qualify.\n\nResolution will be based on publicly available information from reliable sources such as official government statements, reports from international monitoring bodies like the United Nations, or reports from reputable international media.",
+      "topic": "Politics",
+      "end_date": "2026-12-01T04:59:00Z",
+      "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-november-2026",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.9335,
+        "best_bid": 0.933,
+        "best_ask": 0.934,
+        "volume": 22084,
+        "liquidity": 2003,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "North Korea - Nuclear Program, Arms Race, Sanctions",
+          "source": "Britannica",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVpxX00zUndudmpXTkQ0RVhwM19kQlJNQjNkcVFkRU9mVmNhbG5wOV9oTXR4YkgxNnF0cnFYMXphMTRXb2JRSldOTWRuQy05VVFYbEFWd29sS0xUcmZ5d05zalB4QXF2b2pWT0pxb1h4b0xNcUdtRnlLOXZYWmlWbGJoLVQ4eC1aUERPc05Hbk1veVU?oc=5"
+        },
+        {
+          "title": "North Korea appears to have tested ICBM engine as Trump sought Kim meeting",
+          "source": "NK News",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11eFAtdDZhZkJqYXB1QW8xOFFCdFZNTFFGQVp5OTdkTVF4Q0hYTDhVNzlnNmhmbTlPRHFaRDhhb1pSYmFiQ2YtZGNpMzJDUQ?oc=5"
+        },
+        {
+          "title": "North Korea’s naval buildup poses new security challenges for US, South Korea: expert",
+          "source": "Radio Free Asia",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0U0eVBnTVE1NFRZaGlQOHYxbkpoZEotbG9va2VTWDZLZE5fU2t5bHQ5Nk1KcXB6Z1dkTVVndFd0dndUUWVfODFkZG1BT2xnMmkwRVdDQk5YbWhpbk9HY1R0SEZSU1JfNnBjdF95ZzdqQ2ZNTGpUc3dUNDViOFRNQzNKazM?oc=5"
+        },
+        {
+          "title": "Korean Peninsula Update, November 18, 2026",
+          "source": "American Enterprise Institute - AEI",
+          "published": "2026-11-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtOFZadDVBVVd2RDZBMTR6YkJ6SzI0MHFnWE0yZUJ6N2lGUU5tamc4Wm5pTjUwU2Q2ckhDTFZTSjdCejA2ZXZPZzlBN0FvZ3h6bHV4TDhqQW5Ic0ZCa3hnZWtTaHhFdVBFYlEtaXdtaFBlSFdFOVJXMk9LWHo?oc=5"
+        },
+        {
+          "title": "Kim Jong Un Calls For Wider Deployment Of North Korea’s Tactical Nuclear Weapons",
+          "source": "i24NEWS",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa3A5ZVl3aWZyTThpNXY5ZUpMQXlTdnEyU3k3emVzb1hfX2RFNUI0WXY2Mk5MUExYS01WYklwTFByV1c4ZkpUeGhUY3l5SzRLX0tJZ0V2STV6S0o5em5oTTBQUk9zNktZSi1JVHh3NW5FMUttTEp0VFB5R0Q2aTVXZ2ctNk44dVdmcFhIZDVRT21CbHl2aEZRcTNCSUtNWlpwcEVNOHNzX2k5NWVqS1M3YlZUUUhDVkg2TWVhcGFjSm15ZVFRbFdzMlk3dmhLQ0xwd3ZMMG10WE5KNWc?oc=5"
+        },
+        {
+          "title": "North Korea's Kim Urges Wider Tactical Nuclear Weapons Deployment on Facility Tour, KCNA Says",
+          "source": "U.S. News & World Report",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmRSZXNnZU0tc181OE05RXU2b2dROWtUM1p3YUEyZ0VjWUtkWXJDd2V3WW5QamlkUmhvdkdmQURGbExteXh0ekV0RVlsX19NUUJkWWNMTVdzN01DRV91NXMxcmYtOGpwRVU3eXdpSE45U1pqTlpXVkZ6QlAyd2NrRjFkakJtTDRKakh1NDRZRWxXRC1DTEFmTmc1blBPcWJoX1p4d3BIU1lKaW5CcW9zQkpBYVBHYWlWSlVqLXFaVE5yOUtIck0yTTFUYWEyZTd2SVJUdXAwQ19SNVVLR3NJZFJ3?oc=5"
+        }
+      ],
+      "news_query": "exactly North Korea tests",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "North Korea has launched missiles on roughly 0–2 days per month recently. The November headlines mention only an apparent ICBM engine test, which does not qualify, and a facility tour, not missile launches. With Trump seeking a meeting with Kim, a quiet month with zero qualifying launches looks most likely, so exactly two days is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.9335,
+        "best_bid": 0.933,
+        "best_ask": 0.934,
+        "volume": 22084,
+        "liquidity": 2103,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 83.3 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "3215055",
+      "event_id": "770454",
+      "event_title": "How many dissent at the December Fed meeting?",
+      "option": "1",
+      "question": "Will one person dissent the December Fed decision?",
+      "rules": "The December Federal Open Market Committee (FOMC) meeting is scheduled for December 8-9, 2026. The policy decision will be announced at 2:00 PM Eastern Time on December 9, followed by the Fed Chair’s press conference at around 2:30 PM ET.\n\nThis market will resolve according to the number of dissenting votes recorded at the December Federal Open Market Committee monetary policy meeting, specifically those dissenting on the Fed Funds Rate decision.\n\nThe resolution source for this market is the FOMC’s statement after its meeting scheduled for December 8-9, 2026, according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThis market may resolve as soon as the FOMC’s statement for their December meeting with relevant data is issued; however, a consensus of credible reporting will also be used.",
+      "topic": "Economy",
+      "end_date": "2026-12-10T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+      "snapshot": {
+        "time": "2026-11-30T01:53:22Z",
+        "crowd": 0.1415,
+        "best_bid": 0.136,
+        "best_ask": 0.147,
+        "volume": 12973,
+        "liquidity": 2591,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Fed Governor Lisa Cook Says Her October Dissent Reflected Inflation Fight’s Urgency",
+          "source": "WSJ",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnFFaTJhWE1OUWZkZzM5R3cxZmt3WEppdzUtS1JKcHdzUkxKVXZnSVJpT2V5QUREQTZBZ004VUl0QlExbW10VFpCeVpkSVE3UVBablVPbDhKcmFWcWg3V1R5U2pzbVptdHk2MDhFeVg3R1o1WktBWnMwTmotVWwzbkFZem5FakRSY0lvRDZ5TzlXTjJNcGhLaUhzbE1Qdw?oc=5"
+        },
+        {
+          "title": "Fed's Cook says rate hikes needed to lower high inflation",
+          "source": "Reuters",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0pwMURCc1diYXRGTmtCaC0tNnZac3RIMEtTT1BCMGxpZ093OTRFdVJpRGx4TW5YRENNTWxpN0dYLTZpQ0ZXOC1sby1jNUtYbVNseHFWN2J3MGFuQjNwa3lOR2F4S1JicENRMzQ1ZWlDMkRyRzk5eG5IcVFpQXkyS0kzYU15a1RCWXNwWERBVFRmbUFZbE80WHhKUmVoejA?oc=5"
+        },
+        {
+          "title": "‘Unacceptably high’ inflation warrants forceful Fed action, Cook contends",
+          "source": "Scotsman Guide",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzMzQ3d0RzNlTlNYQ2tmbTg2TkpDMUpKMWVNNUFqXzVUdE5wSzE5aWx3WlNERm5JSkpMWURyYXBDUXdzQVJpalQzUHRvd1J6dllKMW5pVGVMakZpUUZGT0hzM2lTS0x6NTEydUppOUNxMlhtMVluZmZkZ2MwNEVUVnZQaWlGQ1p3MFQ4al83b1pNLTV2NG5oOWo3UlE4ekhJdnlJVXhtNFc5UQ?oc=5"
+        },
+        {
+          "title": "[MARKET ANALYSIS] T-note futures are little changed despite hawkish Fed rhetoric over the weekend",
+          "source": "Newsquawk",
+          "published": "2026-11-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVphMXBIbkdDS3FxZnlLeWFrVWh0RFJQdldEVXQyNWZmMFB6eGVodGladlZHVUVnU0V3Z0N5a2VyRTR3ZTlaVjJUTGo4cVdUd3NETWJRbHFmVGVFY3hzQ0JQRU5KVmVqZlV2empxTTMtVndDNWVLX2lFMDZrMmRod0lUcEVhem5zcnZhSmhRdGZzWTVYdDdDbG5nR3RfNlUyMEEwazVZR2E2TXpMdGwzQmVTSzU5UXZ0aUtHVXRDcEpLUDkteDhPUFM0cw?oc=5"
+        },
+        {
+          "title": "How to read a Fed decision: the statement, the dot plot and what moves borrowing costs",
+          "source": "CEO Economy",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZVG1TeVRfNGJBS2stWjRkS1JFSGpOWUZVcGpsM1lHVFJ0WTNQc1VXcUtBNzZFRFdBdFdRREVBRjRYNmFwUVA4WTZSOUFUX1N6a3ZmSTkzTWlGVW8yY2RBdmZTa0ZNS0ZpUzZuYURaLVhxQQ?oc=5"
+        },
+        {
+          "title": "Fed Beige Book November 2026: Release Time and December Interest Rate Outlook",
+          "source": "MEXC",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMEZDRjlER3Q4MnRBTjBlR1hvMkl2T0J1NjhNODhkQVJMN3E3YThjTDlGOUlYX3RUX0JzRUU2SF9sd0xpTTlUdDNPcjNJY1B4ZFpEUzBYOTNVVHhDcFJvRlNyek1sbHhiQS0yNXBnb0liX2Z5OHZJdG93ZUtUQkFvUVNTaw?oc=5"
+        }
+      ],
+      "news_query": "one person dissent Fed decision | one person dissent December Fed decision economists forecast",
+      "forecast": {
+        "probability": 0.36,
+        "reasoning": "The committee is visibly divided: Governor Cook dissented in October and is publicly arguing for rate hikes, so another dissent from her is likely. However, there could be zero dissents if the committee moves toward her view. There could also be two or more if other hawks or doves split off. Exactly one dissent is a plausible single outcome but not a majority one."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.146,
+        "top_price": 0.146,
+        "shares": 104.54,
+        "stake": 15.26,
+        "fee": 0.13,
+        "cost": 15.39,
+        "gap_pts": 21.4,
+        "edge_pts": 10.4,
+        "sized_on": 0.2505,
+        "kelly_full": 0.1211,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.7388
+      },
+      "trade_snapshot": {
+        "time": "2026-11-30T01:55:27Z",
+        "crowd": 0.141,
+        "best_bid": 0.136,
+        "best_ask": 0.146,
+        "volume": 12973,
+        "liquidity": 2952,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought YES (AI's gap 21.4 points; 10.4 after cautious sizing). Scaled to 74% to fit the daily budget of $31.45."
+    }
+  ],
+  "batch_id": "msgbatch_012LabiN8jfSU4ZsJZfxh9TN",
+  "forecast_at": "2026-11-30T01:55:27Z",
+  "usage": {
+    "input_tokens": 5034,
+    "output_tokens": 2325
+  },
+  "cost_usd": 0.0333,
+  "budget": 31.45,
+  "account": "phase-1.2"
+}
