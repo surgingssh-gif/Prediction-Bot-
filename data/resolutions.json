@@ -1523,5 +1523,55 @@
     "outcome": 1,
     "resolved_at": "2026-11-30T17:01:06Z",
     "question": "Will there be exactly 2 North Korea tests in November 2026?"
+  },
+  "5211896": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:02:22Z",
+    "question": "Pete Hegseth out as Secretary of Defense by November 30?"
+  },
+  "6364934": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T07:02:30Z",
+    "question": "Will there be no next Gemini Flash-Lite model (3.6+) release by November 30, 2026?"
+  },
+  "6655565": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T07:02:33Z",
+    "question": "Will there be no next Meta Muse Spark model release by November 30, 2026?"
+  },
+  "3592180": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:02:41Z",
+    "question": "Next Google Gemini Flash-Lite Model (3.6+) released by November 30, 2026?"
+  },
+  "7023859": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:02:22Z",
+    "question": "FAA outage attributed to hack?"
+  },
+  "6364969": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T07:03:34Z",
+    "question": "Will there be no next Grok model (4.8+) release by November 30, 2026?"
+  },
+  "6440113": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:02:22Z",
+    "question": "Will Trump meet with Kim Jong Un by November 30, 2026?"
+  },
+  "7023983": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:02:01Z",
+    "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?"
+  },
+  "6017072": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:24:52Z",
+    "question": "France accuses foreign country of provoking unrest by November 30?"
+  },
+  "6595333": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T07:03:52Z",
+    "question": "Will Elon Musk’s net worth be between $900B and $1.00T on November 30?"
   }
 }
