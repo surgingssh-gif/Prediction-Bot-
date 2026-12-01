@@ -1,0 +1,465 @@
+{
+  "run_id": "2026-12-01",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T03:46:13Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 7,
+      "Politics": 2,
+      "Science": 1
+    },
+    "picked": 6
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (273 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.239 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 6 times out of 32.\n    10-30%: it happened 29 times out of 87.\n    30-70%: it happened 58 times out of 111.\n    70-90%: it happened 25 times out of 40.\n    over 90%: it happened 3 times out of 3.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.\n    \"Will there be between 0 and 5 average daily transits of the Strait of Hormuz on October 31?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "7402469",
+      "event_id": "1469934",
+      "event_title": "How many 5.5 or above earthquakes worldwide November 30 - December 6?",
+      "option": "more than 13",
+      "question": "Will there be more than 13 earthquakes of 5.5 or above magnitude worldwide?",
+      "rules": "This market will resolve according to the total number of earthquakes with a magnitude of 5.5 or higher that occur anywhere on Earth between November 30, 2026, 12:00 AM UTC and December 6, 2026, 11:59 PM UTC.\n\nThe resolution source for this market is the United States Geological Survey (USGS) Earthquake Hazards Program, with the minimum magnitude set to 5.5 and the date parameters set to the relevant dates for this market's timeframe (https://earthquake.usgs.gov/earthquakes/search/).\n\nIf an earthquake of substantial size has occurred within this market's timeframe but not yet appeared on the resolution source, this market may remain open until 48 hours after the market's closing time, or until the earthquake in question otherwise appears on the resolution source. If such an earthquake has not appeared on the resolution source by that time, another credible resolution source will be used.\n\nThis market may not resolve until the timeframe of this market has concluded. If a qualifying earthquake has been recorded on the final day, this market may remain open for 24 hours to allow for revisions to the recorded magnitude. After 24 hours, this market will resolve according to the latest provided data.\n\nIf no earthquake data for this market's timeframe has been published on the resolution source by 48 hours after the market's closing time, this market will resolve to the lowest bracket.",
+      "topic": "Science",
+      "end_date": "2026-12-06T23:59:00Z",
+      "url": "https://polymarket.com/event/how-many-5pt5-or-above-earthquakes-worldwide-november-30-december-6",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.39,
+        "best_bid": 0.37,
+        "best_ask": 0.41,
+        "volume": 10653,
+        "liquidity": 2316,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no immediate damage reported",
+          "source": "Audacy",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2RYVnhXQVVBNVc1eFJIeXQ0c3NIT21mWU9FMnRCOFM4ZHB4X3Rrck84Z2psSllCQVpfMmZjUGhfMTBUeVM1QnFNZ2lvUDgyY0I0NGltTFR4ZHd0MmM2U09pc083REJFV2ZuazFRRkZvZEtPOTVUUWdycFFmdE5hWks5NmhKQTJULUJ1RzFLYV9WVDFCdmh5clFMLTlGN3V1Mlo4Z3NsTjBqVU5WT2c?oc=5"
+        },
+        {
+          "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
+          "source": "CNN",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5"
+        },
+        {
+          "title": "Why are there so many earthquakes lately? USGS counts show November is close to normal",
+          "source": "Nacionale",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVFHQjNfT0plRVIzQ2o3M3dKQm9pdUtvTlY3eG1nRjBLWXd6UGFOVDk3NmVROGRrcG1xdVZST2dIVkVHOGxDSmk3dl9VZ3JaUEJWZm5MNjM1cEFYMGN3TDhvMEJzM3pERkh5TkxDVUN2SGVPQUlqdHhFWUZCSHp2RDlmc0kxcDZhNkNnS1RUVTBucnVQS01YX0ZlOGpZSEZCaDRDdjJHYUJ6TkdPQldmUHJHVmcyVnlqZHNrM3h3c0o?oc=5"
+        },
+        {
+          "title": "Earthquakes in Venezuela: How to Help",
+          "source": "Project HOPE",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUVXTW11OUVDMFlHQXJTbG5BSmtSQXBtX18tSllMeHdzbzdkY1lNTlhYNlNtWF9PSDNKdTdGMXczUG5faXlIQ0hxR2djYkQwYlIxekpacTVSQk5pY2JMWlg0dVZqRXhoVjBMSEVSWF9adm5taGNaUl9jTlhhUGROalZEVVVESHg0eTdvcFNiMnNMdw?oc=5"
+        },
+        {
+          "title": "Alaska earthquake of magnitude 7.4 triggers tsunami alerts across Pacific",
+          "source": "Beinsure",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTU9nMnFLakhKVVNaR1ZBZ1Z3ODZQMzhSRlN2dlBNWGs2Q1prSWo1TmxTeXBmUTdTWXhhVldMc2RxSTlKTm12LW5BSjBoVnRXX1JyZFZ4TmhldGQ0RmlmOWI4Rk9ZaElIcVRBaVBQQTFYc1JnZEtKMUJQNzdXMFRERkIwTi03YnJSOEJETnRIYzZONG1HbW9OeklPb3A4RnhHekE?oc=5"
+        },
+        {
+          "title": "A weekend of earthquakes rattled the Pacific Coast. Does that mean the 'Big One' is closer?",
+          "source": "CBC",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDNmdTBwMVh5SkNjYUhmTUdsT1Z1T1pQbV8temJTYXV4WVg1QjRLNEhCNU83UFlqUUVYNmxUWloteXpDVlc3dWw5cXlZMktiQUFCUFV6d0FURU9pZl9WbUV5ZVkyYThLZndvZkVmS2lPRkJJSERxWWJHbUhabkxSOEt4YktNdy1Jejg4cHRoTm5rQjdTVGE4T1R3?oc=5"
+        }
+      ],
+      "news_query": "earthquakes magnitude worldwide",
+      "forecast": {
+        "probability": 0.38,
+        "reasoning": "Worldwide, about 9 to 10 quakes of magnitude 5.5 or more happen in a typical week, so 14 or more is above normal. The window opened with a 7.4 in Alaska and a 6.8 in Mexico on November 30. The Alaska quake in particular could produce several magnitude 5.5+ aftershocks and push the count up. I estimate an expected total of about 11 to 12, leaving a meaningful but below-even chance of exceeding 13."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:45Z",
+        "crowd": 0.39,
+        "best_bid": 0.37,
+        "best_ask": 0.41,
+        "volume": 10653,
+        "liquidity": 2205,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -1.0 points; counting only part of it (cautious sizing) leaves -1.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "4178748",
+      "event_id": "956931",
+      "event_title": "How high will 5-year Treasury yield go before 2027?",
+      "option": "5.10%",
+      "question": "Will the 5-year Treasury yield hit 5.10% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 5-year yield reaches or is higher than the listed value for any date between September 3, 2026 and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 5-year yield reaches or is higher than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"5 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.086,
+        "best_bid": 0.082,
+        "best_ask": 0.09,
+        "volume": 109707,
+        "liquidity": 9410,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Treasury Yields Snapshot: November 20, 2026",
+          "source": "Advisor Perspectives",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHBXM2RDdGMtVXE4c3gtMkVxTEFWVXN1UHBuQmE4X2M1Skk0ZDJwSVhsWjlHNkJSN1NOUkxNVGs3TlMxZkRSdmFXMTRobklDN1NBYnJnV2VEU3VqekxRcG1UZ0JabmZaN2Y4aHpHVUNCV2hScl9mSThQb09kVXZ5NHNoQ043SGtIVktzeUdzRUFNajJUOTM5UEVuYWtRQkxDeC1sMW1n?oc=5"
+        },
+        {
+          "title": "10-year Treasury yield slides despite sticky inflation data as investors buy bonds for protection",
+          "source": "CNBC",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FRFlwZF9FMHIyY3J2Y25STC10T25DTG9zTWFKcVNYOXdtM21rLVNZTXRoTWVqYUVWUEE5RFpURWVUd1kyanJHNWJzaXRmTkJHMFZGTWV0U3RSdVpyc0h5NGEyQkEtS1RlZ2NUQWtHbFBVTUtucjJJ0gF8QVVfeXFMTThoU0xMTXQ1NFpvaUc1WHhNV3ExRTFFV05BWUUtTzk3SzBtUjZxSXJLeXhOZDB6aDJHMzlDQ0gzT0RETnJDRlpEeW1SNFl1MEk1dXhBYllVdWNTOTVzbF9IaHFGNzhJZ0l6WVVDLWxPQjhSMkozQm1JNWxRbw?oc=5"
+        },
+        {
+          "title": "What is happening to the convenience yield on US Treasuries?",
+          "source": "Brookings",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUXdFRWlJajRBdEdPaEVheWxUZ3lTUE9zcjNsSzREV0k5eDRKUHpfSEphRk1pRkF6a2hIWnVDODU2cWhsQzBaN1c4OUZHZUVKMWloZkpfN1Z0X1MzdnhXZFNhWl9Ocl9nVXFHUGQ4LWlUNVZ1SVMyVC1Tb01BdG1HdEFrbno3WjhZV2VpWDQ1NXRFaFg4aEZiYnV3SQ?oc=5"
+        },
+        {
+          "title": "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade",
+          "source": "WSJ",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTW1zSXpjNUxaVHZQNEZGUnVUWHAzRmlkRzBrd01SbllIUmVUQUVHZFZ5WHlRcmxmd0tWODJwTGRvSGZXRWtIQXd4MEx0LVY5Qi1PazkyX0YyeGZ2TXhlaTNRLVpvUk1rTlB0Qk93bktRRi1UU0R6dU1XOWdjam5MTFByT0h2UG4wMkJTSFhpa0VsRlJlMkVoZUZZcFBfVFUwdzdiSk1LTkM5MC10?oc=5"
+        },
+        {
+          "title": "Treasury yields are steady as investors await more economic data",
+          "source": "CNBC",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVk10NWJKZmMxSHlDRjExaTRUbnMtRmhRTGFta21UaHg4NGNSZndMYTRxczhZSmg5TllvWi1LekdUcGc2c2hfcnVrQnhPR0NTSjI0QU0yZHpFZldCSndPWENKaXNKV0VubXYtTW9ndVllY3hRek1B0gF8QVVfeXFMUGg3N2J0czVpMHZ6dzNPbjdfb2dmYk9NQUw2ZmVQUG00UWlJeDdEaUkzSjJQMU5DOVVXQXg4YzBkYlJldkV0aFRjNXZJM2hKckRRR3lYc2xhemdhMk9rLTk4Q2Uxc3k0Xy1yOE9QZWVpM095amUwdk1BLXlHXw?oc=5"
+        },
+        {
+          "title": "U.S. Treasury yields hold steady as markets await retail sales data",
+          "source": "Traders Union",
+          "published": "2026-11-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1J5SFJiNFNTSHJCWEUtM3NBVml4SnpaMnBqVUwxd0d2QTA3WS1Wa2ZrN2pnNG5YbzFieFAyYmNIakdvM3otOWsxcnBSaXJMaHNBdGNEQnI2X3g3YkFZem5QZGRpbjR3RWdCMmEyT3dld0c1OG1UaGpyLThSZVptc1VKcDh5NHc4Qlo5OWpRNTc0YmtaWTQzdnZ3?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield | Treasury yield economists forecast",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "The 10-year yield was about 4.85% in late November, which puts the 5-year at roughly 4.5–4.7%. Since the question is still open, 5.10% has apparently not been reached since September. Getting there would take a sharp jump of 40–60 basis points within one month, which is rare."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:45Z",
+        "crowd": 0.086,
+        "best_bid": 0.082,
+        "best_ask": 0.09,
+        "volume": 109707,
+        "liquidity": 9700,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.2 points; counting only part of it (cautious sizing) leaves 1.4, under the 10-point minimum."
+    },
+    {
+      "market_id": "4379795",
+      "event_id": "990168",
+      "event_title": "Gambia Presidential Election Winner",
+      "option": "Adama Barrow",
+      "question": "Will Adama Barrow win the 2026 Gambian presidential election?",
+      "rules": "Presidential elections are currently scheduled to be held in The Gambia on December 5, 2026.\n\nThis market will resolve according to the listed candidate who wins the 2026 Gambian presidential election. Any interim or caretaker President will not qualify.\n\nIf the results are not known definitively by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the results of this election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve solely based on official results as reported by the Independent Electoral Commission of The Gambia (https://www.iec.gm/).",
+      "topic": "Politics",
+      "end_date": "2026-12-05T23:59:00Z",
+      "url": "https://polymarket.com/event/gambia-presidential-election-winner",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 16421,
+        "liquidity": 45292,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Gambia election: Can Barrow secure a third term?",
+          "source": "DW.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGdFM0RTV2c1TFZLVldaZENMV3VYd216NVBHbkJrUDVkN0ZadzNwMUhBOGRXR0FvQ2RPa254WjRJWWNGNTBtckp2RU16NkV6MTdnT01aMENpbzgxc21fZU9US1RuaC1TWGpWWjdYMXBHWkUxNW1zRXlvaEF5R3AyQ3ZoelQtdGZrM25hRk94VlNONnJ3dW83ZDJnd9IBmwFBVV95cUxOTEZnSGtsb3ozSC1PQ01JOGlvNnQ0SU1UME0tSXF0ZjdFZURCTjJEemNDMTNBUkJBOTQ0RzJTc3o1dlFSV0J1RURXcG1yZzdiNm9mdkJWSzNoenlHLWJwTFJDOHdROFg1dGp2QjFkVTRydHozdWxjWDF4amhmd3VNbGF1NHZ5S1JmUzhIWVllTFNMOW92VHF5NlNjUQ?oc=5"
+        },
+        {
+          "title": "The Gambia’s presidential election: who’s running and what’s shaping the vote?",
+          "source": "The Conversation",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmlhX3BZVTIyUTFrR0lOZDh3VlV1Qi1XQzQySFlQOG9ZcGpURTZBMzJyT2ZDSmRSeU1Ta2h4M296X1RiMkFKVDBJVlNyTmJBdWdPRXhMWEw3X09nVm9FU0M1Z3d1LTFlOWlTVFVleXFydWFISDFncDNabkJUcmp3Mlp1TGJwTkpBaFVwLTVlYVVQTGo5Sms5Wmg5M3VNVkREN2VIS0VjZHR0STg2?oc=5"
+        },
+        {
+          "title": "The Gambia election: Can the next president deliver on a decade of promise?",
+          "source": "Al Jazeera",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWFDSVlVY2J3Mk9TLUIzRTFXWmdBajlZRDlWdkxtdDB5cTdCSlc3a1gxbjRoY0hzWEJnenFuQk5UZ0lfanNTazFXUzNVUXN3Zl96Wll6dUhmaVdrRkZBcThxb3JOX2xGX0syYlhaZmFrNzZrY3J1ZHNad1NmUFd0Y0UzVXUtX3pwZ3Z6c2Q1UmFpM3BXQU4xdUMzNTFZbFJDbDVXQTdlUGcyXzdNY0RyUGE1aFpSZ9IBuwFBVV95cUxNTVN3ankyQjlsdEl2M1RiejZIQmdjN1RBUnBSOFVhV1FGLTFqQVpiWjhya09QSmcwZDlXcHlrbEFjdEFHck9pRGY2NkpLRTllRFc3cklNaXpnMkxKVFppVFhWLXQ3bzhjbFIzbG9DSUtJNGxHZkFOX2dsME5IaG5jeE8wa1luRlYtWGo5b3pLVDBDSm5rb2hNSmxwWkFkLVJ2U0tBeTNCdEU1ai1ZVjNoeExaQzhVX05oaUVz?oc=5"
+        },
+        {
+          "title": "Darboe vs Barrow vs Bensouda: Gambia’s presidential election becomes a three-way family feud",
+          "source": "The Africa Report",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQakZSMjRGVlhJUWFVdmtfcEgzU011NDVVN1hzOFBuUExMcHBmUk90U2c4OXdTMjB6M1NQNEdTaEhpb0NsU2RXZjc5NVJCd1JndkxLYmdPUk8yNWJIaFprd1Vuc0ZNRHVCNlJOWFdvTWVSZlBYQzZPZnh0Q3lhZGxyY2tTblpHRmstcVpsZjFpaEtOTHZSX216RkRSS194VldtN1A3T0pZVy1KQXFKcENxRUdDdFFaYVdtSWxCSFh6YVlaOEhnRXVpeXRKYnI0ZTg?oc=5"
+        },
+        {
+          "title": "Gambia election explained: 7 candidates fight for power",
+          "source": "DNE Africa",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNFdIM2NybVlESkhmR2N1TGI3OGhCb3RZcE4wNU40M2U0QjFCQkZwOUViSmg1WFdtOHY5OVJKZFdzMl8wMlNSRDluZUxZdS12N1ZvTUxTVE9iekYxUXg2a0ZGUlJIdEhIUm9sTg?oc=5"
+        },
+        {
+          "title": "What’s At Stake In The Gambia’s Presidential Election?",
+          "source": "The Culture Custodian",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEJVQU4tOEhTZUJBV3pnMGFxbGxzcW9JQUxQR2JHRFp3andUR2VnejFPRnFnZGQwQlZZUlBOTWdjZFNrLXZudHpaRkplTnBWU1BNRDNSazRLalhXN1NlcUV5YTZEU3RsM0FIYTR4Zzg1ZjZkRUhZMU0zSkhLdzFzME5jMFVrMmFK?oc=5"
+        }
+      ],
+      "news_query": "Adama Barrow win Gambian presidential election | Gambia Presidential Election Winner Adama Barrow",
+      "forecast": {
+        "probability": 0.72,
+        "reasoning": "Barrow is the incumbent and won 53% in 2021, and the election is decided by a single round of plurality voting. The opposition is split between Darboe and Bensouda, which favors the incumbent. Headlines frame the race as competitive, but incumbency and the fragmented field make Barrow the clear favorite."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:45Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 16421,
+        "liquidity": 45288,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 20.0 points; counting only part of it (cautious sizing) leaves 9.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "6619155",
+      "event_id": "1305426",
+      "event_title": "Swiss Federal Council By-Election Winner",
+      "option": "Thomas Aeschi",
+      "question": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
+      "rules": "Switzerland's Federal Assembly is currently scheduled to elect a successor to Federal Councillor Guy Parmelin on December 9, 2026.\n\nThis market will resolve to the first individual elected by the Federal Assembly to succeed Guy Parmelin as a member of the Swiss Federal Council by June 30, 2027, 11:59 PM ET.\n\nAn individual will be considered elected once the Federal Assembly officially declares them elected. Whether the elected individual accepts the election, is sworn in, or assumes office will not affect the resolution of this market.\n\nIf no such individual is elected by June 30, 2027, 11:59 PM ET, this market will resolve to “Other”.\n\nThe primary resolution source for this market will be official information from the Government of Switzerland and the Swiss Federal Assembly; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2026-12-10T04:59:00Z",
+      "url": "https://polymarket.com/event/swiss-federal-council-by-election-winner",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.755,
+        "best_bid": 0.75,
+        "best_ask": 0.76,
+        "volume": 10311,
+        "liquidity": 10577,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Swiss People’s Party present two candidates to succeed Parmelin",
+          "source": "SWI swissinfo.ch",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU2gzNUVJNDNvXzR5TnBXVVp0TVJGU05xM0FQV0FnZmpCRkxTcU93ckJQMmJOcEltdHk1ckVKSUd6aXY0YXJmN2pqMU83T1dKQWZBaFVoN2VFRm1lTkFGRjlhYTc1WnhIWG40QjY5N0hlYzhaUHBQWVpYUkRNMlVfb1p3dVgzTzFNbk5ROElIZENsbFRZTlIyaU9TdUNGTl9PbmY3U0xHYzVXMHR3SEZPLXNEWW9yY1VrU3d2Unc0c3pKYWFUelBHYWV3R1l3QlI5RDlINE83SXREb2ZOZC1mN1ZIWV9RUDNVUkZsTmVpRkpZZw?oc=5"
+        },
+        {
+          "title": "The Greens put Delphine Klopfenstein Broggini in the race for the Federal Council",
+          "source": "Le Temps",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWlJNZXhjYWhOcWJpdmpYc0ItRWx1Y01fN0kzSHdtQjdPaDBXdlJCMEpXNWdXenRRVWF2Z0dvd1VZTi1lWUVqUGNQc2tKQldVQ2xSUHdkZUxYY2E4cTBhSHU3Nzh0OXhpNFVmVmxhWFN0NmhSRnloOTVUd2NlWXQ4ZlNObWxzNXJ5bjdsd0pxV0FrSmxiQjJKVDZsZjNrZXphVG55VUZ1RWEyQUZuM1FDMGNBd1Ztbk96UTRJ?oc=5"
+        },
+        {
+          "title": "These scenarios pose a threat to Aeschi and Graber in the Federal Council election",
+          "source": "blue News",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWxxMklFYlVuQlh4WUREVExuQUlvU0ZadzNZVC00bkFkLWlabi1sTl9NZjVHVWJWTlZYZHc2eFZEOHdLSDE5ekFDRThrVFF3RThkM3U4U2NBT2sxc3liRW02TEF4VGlhT1FZR3IxT01QOHRHRXR4dVJxUk93MXBJdjFQZS1VWjlnY082VjFJRWcybkVtbi01alQ0b05sZ0EtUHhIUGZmWm5CcHZpYVpkbUpVSGhBd0FLR0hRby02RDJKajkwaG1aTzB6OWtEUUh1c3c?oc=5"
+        },
+        {
+          "title": "Thomas Aeschi, the candidate who won't declare himself",
+          "source": "Le Temps",
+          "published": "2026-11-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlVBak9BemdsdVZOWWZrVUZVSVJRX1YyNTVfakdCVTB0T3BuTS1DbjVBZFhiX3h2UjJtV0hSMnlTNFd6dXBKWEEwLTBTMHJnNUxYSmZWNWswOG5rOHkxRV82WWNWWnQ0ZEwzTktUZ2VVQWw4WXNlRkx6T2EtdFNwVkhRMzAwRUtGZV83d2lXbVdaU0Z3TUE?oc=5"
+        },
+        {
+          "title": "The Greens Are Targeting the SVP's Federal Council Seat—Can Their Challenger Win?",
+          "source": "blue News",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYW1uQnNqQjIxQnU0OVNNalptVzh4STZoOTMzNnlEVEROUU9HejdsSnBkVHZDQU9kVGFmelBrRTFIRzZBc3hwN1VYdk9VOXhSM1VpQmtBenFIOFZiaU1HOVhpcHN3T19XcEh2dWNJdXhkazFjSjRxU3pyODlLQTc0RkRwSDVydVIxQ0Z1akhOQWtMT18xQjZjUmhlV2Rrdk12VWsyVjdEYll3WkVYVGZhSzJaajlwUHBYQURDdnZWUVBpTE9GY1B1MUR3UjZfMkU?oc=5"
+        }
+      ],
+      "news_query": "Thomas Aeschi win Swiss Federal Council by-election",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "The Swiss People's Party put forward two candidates, Aeschi and Graber, and parliament is very likely to pick one of them. Aeschi is a polarizing former group leader whom the Assembly passed over in 2015 in favor of Parmelin, and lawmakers often prefer the less divisive nominee. A Green challenger and strategic voting add further risk, so Aeschi is slightly less likely than not."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.25,
+        "top_price": 0.25,
+        "shares": 129.75,
+        "stake": 32.44,
+        "fee": 0.24,
+        "cost": 32.68,
+        "gap_pts": 35.0,
+        "edge_pts": 17.2,
+        "sized_on": 0.5775,
+        "kelly_full": 0.2281,
+        "fill": "order book",
+        "levels": 1
+      },
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:46Z",
+        "crowd": 0.755,
+        "best_bid": 0.75,
+        "best_ask": 0.76,
+        "volume": 10311,
+        "liquidity": 10608,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought NO (AI's gap 35.0 points; 17.2 after cautious sizing)."
+    },
+    {
+      "market_id": "4178755",
+      "event_id": "956932",
+      "event_title": "How low will 5-year Treasury yield get before 2027?",
+      "option": "Below 4.35%",
+      "question": "Will the 5-year Treasury yield dip below 4.35% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 5-year yield is lower than the listed value for any date between September 3, 2026 and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 5-year yield is lower than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"5 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.145,
+        "best_bid": 0.14,
+        "best_ask": 0.15,
+        "volume": 65166,
+        "liquidity": 3011,
+        "fee_rate": 0.01
+      },
+      "news": [],
+      "news_error": "HTTPError",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "The open market suggests the 5-year has stayed above 4.35% since September. With the 10-year near 4.85% and inflation sticky, the 5-year is probably around 4.5–4.6%. A drop of 20–30 basis points in one month is possible, for example from a flight to safety or weak data, but it is not the base case."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:46Z",
+        "crowd": 0.145,
+        "best_bid": 0.14,
+        "best_ask": 0.15,
+        "volume": 65166,
+        "liquidity": 3024,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "4178752",
+      "event_id": "956932",
+      "event_title": "How low will 5-year Treasury yield get before 2027?",
+      "option": "Below 4.20%",
+      "question": "Will the 5-year Treasury yield dip below 4.20% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 5-year yield is lower than the listed value for any date between September 3, 2026 and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 5-year yield is lower than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"5 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-01T03:46:09Z",
+        "crowd": 0.1035,
+        "best_bid": 0.099,
+        "best_ask": 0.108,
+        "volume": 47751,
+        "liquidity": 2478,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Treasury Yields Dip As The AI Stock Slide Eases",
+          "source": "Finimize",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1JnYmpNS0I4LVBjU3E0OUhoVXl3czhSQVRzWndiU3dJUEJxd3lYNWZYWG9oUEJ2aVZOOFZpWm1hVW1OcHFrVGRBc01TRDgzaFdYVXhhM2VGNUVMSU1Xckptb0hxcVhDbDVTNHJGd2JIUi1uM1dmU3VCNXhFa1hfNDBn?oc=5"
+        },
+        {
+          "title": "Treasuries Dip on Weaker Demand for Havens as Stocks Rebound",
+          "source": "Advisor Perspectives",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWFoS2tBTXFTb0VSY0MxaVJjdUg2LUFTam1wRkt6Sm9EUFVVWV9NV2hjUU5PMlJhN0ZqdUd4N28tX0hxLXF3TTV2WEdlMlVGYjNKSU1IZWIwbTM2aWNZaXJyU1JMdVItQjNuSEpjMGVQSEZPTmpPSVRxZ2NvTEZlNUVhLXNObF9YcFM5Wk1YbkRxeXFWZVpJMWtpMGotUXk4SU9nRlM4OVBDZw?oc=5"
+        },
+        {
+          "title": "Pasadena Rate Watch: 30-Year Mortgage Rate Dips to 7.21% and 10-Year Treasury Yield Falls to 4.85% as Small Business Loan Cap Holds at 11.50%",
+          "source": "Pasadena Now",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMTR3dUVURFQ4X3lzaDlPX2VCYTZYcXI0QzFDQldkNVZ3R1RGMXNHVWFHQ0RwRFEzMlotMmJySXR6aDFZRDl1RmYwR2dFZ2R6dHBsVjBTTU1LSTJnMUFvOV9WQzg5RFNkQVNtUjBWbEF5eV9rbjVsXzJiSDVFSE9LWWdkQ2Nta2VqeFJKTFVLYnliRkZiQ3BGektrVnBjU2NnbGZjYVRFZk9icHhhMEVkV21BMlcya05KeURtWjdYWFlLOGtES3laZFpvRDNBMEFBclNCU2M0R001YWpxcjhVQmJ2bDFCV0dPdnp6blY1QnhPa0ExcGtBM1hfMzV5LTE1ZTVCVTNR?oc=5"
+        },
+        {
+          "title": "Treasuries Retreat as Gains in Equities Sap Demand for Havens",
+          "source": "Bloomberg.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0taN3E4cG1RcDA0QnJMVnZWY3k0cExiNHlSRDJ5YVRZNlN1UlpLczR1Y0xtaFpyZnZwT2NLQlFqQjV0WGNVZ2V2a2ZBWnB1XzRoZm1oQmJ0cEFsRFIwdzdRd1dUdjdRVDlYb1pIaXZ1RmlVNF9DRHJ6OXd5VjNWLS1tRHZ1V19rQWVZWGZ0SDhHQnU3VnhkSDZMcm5mUE5teXktQUU4cHhWX0pTQ2gzdzF3?oc=5"
+        },
+        {
+          "title": "US bond markets: 2-year treasury yield rises, benchmark 10-year drops, 30-year dips. What does this mean f",
+          "source": "The Economic Times",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRUpZMGtZcjhJNnh1YjJDRzJ2MW5WS1c5aE5yclp5b1A5T0xwRHh3OEdUQVZoaUs4d0tVeGc1NnlxZGtzTEtFZENWb1J5aXc0OU83RURiUDRMQ0IwMGNvaGhjQ3JPZE5PWUFkRzJjU0ZjMkc1M1dxU3hhbG5SdVc2OHZTR3pjZEFnWmxWWTlZX0xMajUxRnJZY18xLTFqLV9xNDllNDRfR3Y5Y2s1NklrR3VkcmFST0hsb3VaMXl4cjZxT3lJNWtqamZGR1hXVno2OUpBdU1KQVBwdW1mN1pGZlIzMmZDUUpzQmR6QU9sdGtYTXNaNkJXSkhsRVdJeDBIRlN1YXB6c1VTTUdPcnBZOTNGTXpzR01YWXIzM0tQVXhfUF9CSG1IMFVNT0FBVTdYU041ZdIBugJBVV95cUxNQjNJRi1TckctdGF4Q2ZZcHRBTU15Mk5SYlQtV0VKWWltdW1CM0QySFh5aDVsb29nUnJBZFhjYjZPSGN0ZEI4anNEbkhTLWJwbzZJX1kyaWhzZ0xzeGpVWjhJQ2dZc082SUlja3hXUEY5NTU5QTdqVWowdldYZVExLTNXTWl1UXk3QklZS2d3LW4xbk44M2tvR1hOMERCYk5wT1lRMDF2VjRfVF9IUHJlemFLc3M4bmV0UzJJUFBfZ0RXdEwwVzZMMVprc2tWUlZiRE5uNWhYMVlud19xNHhzM3RFWGJEVXFXa1JNNzJVZG55YTJYRUFaZVptWUhLZHQwTERFYk9ycWJZYjJkZDczMzJ4OVdiUnZ1c2dQUjBBdnFiRWZEN0dVM2U4OTZiZGl3Ujg3c3IzMDdMZw?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield dip | Treasury yield dip economists forecast",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Falling below 4.20% would require roughly a 30–45 basis point rally in the 5-year within a month, starting from elevated levels and with inflation still sticky. Moves that large over a month are uncommon without a shock."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-01T03:48:46Z",
+        "crowd": 0.1035,
+        "best_bid": 0.099,
+        "best_ask": 0.108,
+        "volume": 47751,
+        "liquidity": 2525,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.9 points; counting only part of it (cautious sizing) leaves 1.7, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01SN8ML7W58zCinJh7DPYgP4",
+  "forecast_at": "2026-12-01T03:48:45Z",
+  "usage": {
+    "input_tokens": 4993,
+    "output_tokens": 2284
+  },
+  "cost_usd": 0.0328,
+  "budget": 37.28,
+  "account": "phase-1.2"
+}
