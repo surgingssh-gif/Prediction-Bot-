@@ -1578,5 +1578,25 @@
     "outcome": 0,
     "resolved_at": "2026-12-01T07:44:22Z",
     "question": "Will Labor win the second-most seats in the next Victorian state election?"
+  },
+  "4852059": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T10:14:52Z",
+    "question": "Will the lowest Baton Rouge river level be 6.00 ft or more by November 30?"
+  },
+  "4852058": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T10:14:52Z",
+    "question": "Will the lowest Baton Rouge river level be 5.00 to 5.99 ft by November 30?"
+  },
+  "4852048": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T11:20:22Z",
+    "question": "Will the lowest St. Louis river level be -1.00 to 0.99 ft by November 30?"
+  },
+  "3740666": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T11:04:50Z",
+    "question": "Will Greens win the third-most seats in the next Victorian state election?"
   }
 }
