@@ -173,7 +173,7 @@
     });
   }
 
-  var TABS = ["portfolio", "positions", "closed", "accuracy", "method"];
+  var TABS = ["portfolio", "findings", "positions", "closed", "accuracy", "method"];
   // Old links still land on the right tab.
   var OLD_TABS = { scoreboard: "portfolio", open: "positions", settled: "closed", calibration: "accuracy", analysis: "accuracy" };
   function showTab() {
@@ -790,6 +790,115 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Findings: the experiment's answer so far, from the live numbers
+  // ---------------------------------------------------------------------------
+
+  function renderFindings() {
+    var st = DATA.stats || {};
+    var p = function (text) { return el("p", { text: text }); };
+    var h = function (text) { return el("h3", { text: text }); };
+    var li = function (text) { return el("li", { text: text }); };
+    if (!st.n) {
+      document.getElementById("f-deck").textContent = "No questions have settled yet.";
+      return;
+    }
+    var aiAhead = st.ai_brier < st.crowd_brier;
+    var sure = st.ci_low !== null && st.ci_low !== undefined && (st.ci_low > 0 || st.ci_high < 0);
+    document.getElementById("f-deck").textContent =
+      "Every day since Oct 2, 2026, an AI (" + DATA.model + ") has forecast real-world questions from Polymarket without seeing " +
+      "the market's price, and been scored against the market on exactly the same questions. " + st.n + " questions from " +
+      (st.stories || "?") + " separate stories have now been scored.";
+    function side(name, color, value, sub) {
+      return el("div", { class: "side" }, el("h3", null, keyDot(color), name),
+        el("div", { class: "big", text: brier(value) }), el("div", { class: "sub", text: sub }));
+    }
+    append(clear(document.getElementById("f-duel")), [
+      side("The AI", AI_COLOR, st.ai_brier, "closer on " + st.ai_closer + " of " + st.n),
+      el("div", { class: "vs", text: "vs." }),
+      side("The Market", MARKET_COLOR, st.crowd_brier, "closer on " + st.crowd_closer + " of " + st.n),
+    ]);
+    var verdict = document.getElementById("f-verdict");
+    clear(verdict);
+    var range = st.ci_low !== null && st.ci_low !== undefined
+      ? " The 95% range for the difference is " + (st.ci_low > 0 ? "+" : "") + st.ci_low.toFixed(3) + " to " +
+        (st.ci_high > 0 ? "+" : "") + st.ci_high.toFixed(3) + ", counting each story once." : "";
+    append(verdict, [
+      el("strong", { text: (aiAhead ? "So far, the AI is ahead. " : "So far, the market wins. ") }),
+      "Brier scores, lower is better. " + (sure
+        ? "The gap is big enough, over enough separate stories, that it's very unlikely to be luck (95% confidence)."
+        : "The gap is close to, but not quite, the line where we could call it more than luck with 95% confidence.") + range,
+    ]);
+
+    // Every phase.
+    var phases = DATA.by_phase || [];
+    var names = {};
+    (DATA.phases || []).forEach(function (x) { names[x.phase] = x.name; });
+    append(clear(document.getElementById("f-phases")), el("div", { class: "table-scroll" }, el("table", { class: "data" },
+      el("thead", null, el("tr", null, el("th", { text: "Phase" }), el("th", { class: "hide-sm", text: "What changed" }),
+        el("th", { class: "r", text: "Scored" }), el("th", { class: "r", text: "AI" }), el("th", { class: "r", text: "Market" }))),
+      el("tbody", null, phases.map(function (x) {
+        return el("tr", null, el("td", { text: x.phase }), el("td", { class: "hide-sm", text: names[x.phase] || "" }),
+          el("td", { class: "r", text: x.n + " (" + x.stories + " stories)" }),
+          el("td", { class: "r", text: brier(x.ai_brier) }), el("td", { class: "r", text: brier(x.crowd_brier) }));
+      })))));
+
+    // By size of disagreement.
+    var gaps = DATA.by_gap || [];
+    append(clear(document.getElementById("f-gaps")), [
+      el("div", { class: "table-scroll" }, el("table", { class: "data" },
+        el("thead", null, el("tr", null, el("th", { text: "AI vs. market" }), el("th", { class: "r", text: "Questions" }),
+          el("th", { class: "r", text: "AI on the right side" }), el("th", { class: "r", text: "AI" }), el("th", { class: "r", text: "Market" }))),
+        el("tbody", null, gaps.map(function (g) {
+          return el("tr", null, el("td", { text: g.label + " apart" }), el("td", { class: "r", text: String(g.n) }),
+            el("td", { class: "r", text: Math.round(g.right_side / g.n * 100) + "%" }),
+            el("td", { class: "r", text: brier(g.ai_brier) }), el("td", { class: "r", text: brier(g.crowd_brier) }));
+        })))),
+      el("p", { class: "chart-note", text: "“Right side” means the result went the way the AI leaned compared with the market. " +
+        "50% would be a coin flip." }),
+    ]);
+
+    // The write-up (as of Dec 1, 2026).
+    var accts = DATA.accounts || [];
+    var moneyLine = accts.map(function (a) {
+      return a.name + ": " + money(a.portfolio.marked_equity) + " from $1,000";
+    }).join("; ");
+    append(clear(document.getElementById("f-lessons")), [
+      h("The short answer"),
+      p("No, not this way. Working only from a short news search, the AI forecast worse than the market in every version we tried. " +
+        "That isn't a failure of the experiment: markets are hard to beat, and this is the honest result of testing it."),
+      h("When the AI agrees with the market, it's about as good"),
+      p("On questions where the AI landed within 10 points of the market, the two scored about the same. The AI falls behind " +
+        "as soon as it disagrees, and the bigger the disagreement, the worse it does. With gaps of 35 points or more, the result " +
+        "went the AI's way only about a quarter of the time."),
+      h("Why: an information gap, mostly"),
+      p("The AI saw about six headlines per question. Traders can read everything: live data, polls, full articles, and things " +
+        "that haven't made the news yet. When the AI disagreed, it was usually because the market knew something the headlines " +
+        "didn't show. Its own reasoning often noted missing data (for example, \u201cwithout recent CPI data\u201d)."),
+      h("What we tried, and what didn't fix it"),
+      el("ul", null, [
+        li("Phase 1.1: a stricter filter on odds-related news, better news searches and the full resolution rules."),
+        li("Phase 1.2: more thinking time, a \u201clearning\u201d track record of its own past mistakes in every prompt, new " +
+          "forecasting rules, and economists' forecasts for data questions."),
+        li("Phase 1.3: no bets when it disagreed by more than 35 points (this cut losses, but didn't change accuracy)."),
+        li("None of these closed the gap. Better instructions can't make up for information the AI doesn't have."),
+      ]),
+      h("Paper trading"),
+      p("Bets were made only when the AI disagreed with the market, which is exactly where it was weakest, so the paper accounts " +
+        "lost money (" + moneyLine + "). Every bet used real prices and fees, with fake money."),
+      h("Caveats"),
+      el("ul", null, [
+        li("Questions on the same story move together, so the " + (st.stories || "") + " separate stories matter more than the question count."),
+        li("Only one AI model was tested, at one level of research (headlines only)."),
+        li("The questions came from Polymarket's most-traded markets, which may be the hardest ones to beat."),
+      ]),
+      h("What's next"),
+      p("The bot keeps running every day, so these numbers keep growing. A possible next test is giving the AI real web research " +
+        "instead of headlines, as a clearly separate phase."),
+      p("Research only. Paper trading with fake money: no real bets are placed, ever. Nothing here is financial or betting advice."),
+    ]);
+  }
+
+  // ---------------------------------------------------------------------------
   // Accuracy: the AI's forecasts vs. the market's prices
   // ---------------------------------------------------------------------------
 
@@ -1203,7 +1312,7 @@
   function safely(fn) {
     try { fn(); } catch (e) { if (window.console) console.error(fn.name + " failed:", e); }
   }
-  [setupTheme, setupMasthead, renderAccountPicker, renderPortfolio, renderPhases, renderAccuracy, renderOpen, renderSettled, renderMethod].forEach(safely);
+  [setupTheme, setupMasthead, renderAccountPicker, renderPortfolio, renderPhases, renderFindings, renderAccuracy, renderOpen, renderSettled, renderMethod].forEach(safely);
   document.querySelectorAll("[data-filter]").forEach(function (b) {
     b.addEventListener("click", function () { openFilter = b.getAttribute("data-filter"); renderOpen(); });
   });

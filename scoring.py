@@ -237,6 +237,30 @@ def movement(questions):
     }
 
 
+def by_disagreement(rows):
+    """
+    Accuracy split by how far the AI's forecast was from the market's
+    (in points). "right_side" counts questions where the outcome went the
+    AI's way: it happened when the AI was higher than the market, or didn't
+    when it was lower.
+    """
+    groups = []
+    for label, lo, hi in (("Under 10 points", 0, 10), ("10-20 points", 10, 20),
+                          ("20-35 points", 20, 35), ("35+ points", 35, 101)):
+        items = [r for r in rows if lo <= abs(r["ai"] - r["crowd"]) * 100 < hi]
+        if not items:
+            continue
+        n = len(items)
+        groups.append({
+            "label": label,
+            "n": n,
+            "right_side": sum(1 for r in items if (r["ai"] > r["crowd"]) == (r["outcome"] == 1)),
+            "ai_brier": round(sum(r["ai_brier"] for r in items) / n, 4),
+            "crowd_brier": round(sum(r["crowd_brier"] for r in items) / n, 4),
+        })
+    return groups
+
+
 def _bet_group(label, bets):
     cost = sum(b["cost"] for b in bets)
     pnl = sum(b["pnl"] for b in bets)

@@ -366,6 +366,7 @@ def build_data(days, resolutions, pending=None, prices=None, now=None):
         "unanswered": sum(1 for r in all_rows if r["ai"] is None),
         "calibration": {"ai": scoring.calibration(rows, "ai"), "crowd": scoring.calibration(rows, "crowd")},
         "topics": scoring.by_topic(rows),
+        "by_gap": scoring.by_disagreement(rows),
         "running": scoring.running_scores(rows),
         "portfolio": main["portfolio"],
         "current_account": current,

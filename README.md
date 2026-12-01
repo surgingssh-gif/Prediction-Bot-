@@ -23,6 +23,28 @@ resolves, so the record can't be quietly edited afterwards.
 
 ---
 
+## Findings so far (written Dec 1, 2026)
+
+**The market forecast better than the AI.** Over 309 scored questions from
+69 separate stories, the AI's Brier score was 0.239 and the market's 0.177
+(lower is better), and the market was closer on 198 of them. The 95% range
+for the difference (-0.004 to +0.093, counting each story once) just
+touches zero, so it is close to, but not quite, statistically certain.
+The market was ahead in every phase (1.0 to 1.3).
+
+- When the AI landed within 10 points of the market, both scored about the
+  same (0.153 vs 0.151). The bigger its disagreement, the worse it did: at
+  35+ points apart the result went its way only 27% of the time.
+- The main reason looks like an information gap: the AI saw about six
+  headlines per question, while traders see everything.
+- More thinking time, a track record of its own mistakes, new forecasting
+  rules and economists' forecasts did not close the gap.
+- Paper bets were made only when the AI disagreed, so both paper accounts
+  lost money (about 28-30% each).
+
+The bot keeps running daily, and the website's **Findings** tab shows these
+numbers updated every day.
+
 ## How the scoring works (in plain English)
 
 **Brier score** = (forecast − what happened)², averaged over all questions.

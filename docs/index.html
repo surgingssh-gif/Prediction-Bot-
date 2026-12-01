@@ -393,6 +393,7 @@ ol.calls li a:hover { text-decoration: underline; }
     </div>
     <nav class="sections" aria-label="Sections">
       <a href="#portfolio" data-tab="portfolio">Portfolio</a>
+      <a href="#findings" data-tab="findings">Findings</a>
       <a href="#positions" data-tab="positions">Open Positions</a>
       <a href="#closed" data-tab="closed">Closed</a>
       <a href="#accuracy" data-tab="accuracy">Accuracy</a>
@@ -515,6 +516,23 @@ ol.calls li a:hover { text-decoration: underline; }
       </div>
     </section>
 
+    <!-- ===== Findings: what the experiment has shown ===== -->
+    <section class="tab-panel" id="tab-findings" aria-labelledby="f-h" hidden>
+      <div class="lead">
+        <p class="kicker">Findings</p>
+        <h2 class="headline" id="f-h">Can an AI out-predict the market?</h2>
+        <p class="deck" id="f-deck"></p>
+      </div>
+      <div class="duel" id="f-duel"></div>
+      <p class="verdict" id="f-verdict"></p>
+      <div class="section-head"><h2>Every Phase</h2><p>Each version of the rules, scored on its own questions · lower is better</p></div>
+      <div id="f-phases"></div>
+      <div class="section-head"><h2>When It Disagrees</h2><p>Accuracy by how far the AI's forecast was from the market's</p></div>
+      <div id="f-gaps"></div>
+      <div class="section-head"><h2>What We Learned</h2><p>Written Dec 1, 2026 · the numbers on this page update every day</p></div>
+      <div class="prose" id="f-lessons"></div>
+    </section>
+
     <!-- ===== How it works ===== -->
     <section class="tab-panel" id="tab-method" aria-labelledby="m-h" hidden>
       <div class="section-head"><h2 id="m-h">How It Works</h2><p>Method, rules and limits</p></div>
@@ -529,7 +547,7 @@ ol.calls li a:hover { text-decoration: underline; }
     Nothing here is financial or betting advice.
   </footer>
 </div>
-<script src="data.js?v=08d3d2289e"></script>
-<script src="app.js?v=ef04ac3a5e"></script>
+<script src="data.js?v=db48170e0d"></script>
+<script src="app.js?v=70b1a472b1"></script>
 </body>
 </html>
