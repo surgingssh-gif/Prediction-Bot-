@@ -1598,5 +1598,75 @@
     "outcome": 0,
     "resolved_at": "2026-12-01T11:04:50Z",
     "question": "Will Greens win the third-most seats in the next Victorian state election?"
+  },
+  "5166847": {
+    "outcome": 1,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn H200 Index be at least $6.50 on November 30, 2026?"
+  },
+  "5166856": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T07:18:16Z",
+    "question": "Will the Ornn A100 Index be between $0.75 and $1.00 on November 30, 2026?"
+  },
+  "5166835": {
+    "outcome": 1,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn B200 Index be at least $9.00 on November 30, 2026?"
+  },
+  "5166851": {
+    "outcome": 1,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn RTX 5090 Index be between $0.65 and $0.70 on November 30, 2026?"
+  },
+  "5238402": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T17:48:53Z",
+    "question": "Will there be 3 US aircraft carriers in CENTCOM on November 30, 2026?"
+  },
+  "5162929": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T04:41:25Z",
+    "question": "Will Iran target the United Arab Emirates by November 30, 2026?"
+  },
+  "5166841": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn H100 Index be at least $3.25 on November 30, 2026?"
+  },
+  "5166853": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026?"
+  },
+  "5238401": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T13:00:21Z",
+    "question": "Will there be 2 US aircraft carriers in CENTCOM on November 30, 2026?"
+  },
+  "5166857": {
+    "outcome": 1,
+    "resolved_at": "2026-12-02T07:18:16Z",
+    "question": "Will the Ornn A100 Index be between $1.00 and $1.25 on November 30, 2026?"
+  },
+  "6601259": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T23:09:16Z",
+    "question": "Will Epic Games' valuation hit (HIGH) $8.2B by November 30?"
+  },
+  "6920150": {
+    "outcome": 0,
+    "resolved_at": "2026-12-01T23:28:52Z",
+    "question": "Will the total domestic gross for \"The Cat in the Hat\" be between $45M and $55M by November 30?"
+  },
+  "6920151": {
+    "outcome": 1,
+    "resolved_at": "2026-12-01T23:28:52Z",
+    "question": "Will the total domestic gross for \"The Cat in the Hat\" be between $55M and $65M by November 30?"
+  },
+  "5166834": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T07:17:22Z",
+    "question": "Will the Ornn B200 Index be between $8.50 and $9.00 on November 30, 2026?"
   }
 }

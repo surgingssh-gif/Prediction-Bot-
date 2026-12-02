@@ -1,0 +1,732 @@
+{
+  "run_id": "2026-12-02",
+  "date": "2026-12-02",
+  "created_at": "2026-12-02T11:44:17Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Business": 1,
+      "Economy": 20,
+      "Entertainment": 2,
+      "Politics": 53,
+      "Tech": 77
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (326 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.241 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 34.\n    10-30%: it happened 34 times out of 104.\n    30-70%: it happened 72 times out of 140.\n    70-90%: it happened 27 times out of 44.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "3399468",
+      "event_id": "711714",
+      "event_title": "Israel x Iran ceasefire continues through...?",
+      "option": "December 31",
+      "question": "Israel x Iran ceasefire continues through December 31?",
+      "rules": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”. \n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Israel or Iran do not constitute a military action regardless of any damage incurred.\n\nA military action will be considered to impact Israel or Iran if it directly impacts the terrestrial territory of Israel or Iran, including any internal waters. Maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of the relevant state as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant military action, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the action based on a consensus of information available from the resolution sources or ii) 3 full calendar days (IRST) from the date of the first credibly reported evidence of the action. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. If, at the end of the third calendar day, conflicting reports remain as to the occurrence, attribution, or timing of the action, this market will resolve based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of Israel and Iran and credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-31T20:29:00Z",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.765,
+        "best_bid": 0.76,
+        "best_ask": 0.77,
+        "volume": 4246978,
+        "liquidity": 125394,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "What Trump should do next about Iran",
+          "source": "Atlantic Council",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVW9kOUVYOU9ZUkVFaEM1OTV2WGVfeVhYNTFFOVg4QkJycEZrV0w3VmVHSUNPSW14alU0V3dKVTBUSGdCUEthdmo2MnR4b3ItdW1adUYteTRQQXl5bmZSdFJlUUlrNkxuNHhsdGtaT1hJSHNZTU1VRU9EclZjV2h2bE9GS1NlQXM?oc=5"
+        },
+        {
+          "title": "Iran developing chemical weapons, Israeli defense minister says",
+          "source": "CBS News",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlsRWg2Szd1Z3JjWkRCcFVMdTh1cDhrT0lxUEZ0UXRHVjZ5QWJaSWRFVmxfT2Nlcnp5UjZPOG9MaFE0SmZ5UndIejdacWRYT3hGVHZiNVQ1a1lOa0tUZVdjRm1rVDZkMWRPTWd2R0JLamZfYm1lcEREbE12ajRCNTZSdERlMFpObDVFSkowV2h3THRkdlFoMUxR?oc=5"
+        },
+        {
+          "title": "Israel divided over whether to strike Iran without US backing",
+          "source": "The Arab Weekly",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkZ6LXJGY3AyWnVjbGlBWFFkcElKWVd3d080NncwNEkyWmdkNktybDNTNTVpdG5FZk9qTVBnN1FuOHg4bE4xR3RlMnR4S3ZjY3BBeTdyYXRlTVF1eGRjTm90TnBFeXI5MzlhSGRKMk9yVlc4d2tIMFhuWjViRmplOXRVTEcyV0dqRk16cg?oc=5"
+        },
+        {
+          "title": "JD Vance to head US negotiations with Iran: What comes next?",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXoxbWlQaDdUZmQxWjZaQnFoajJmSmNqZUVUNW5aWGdkSXNueEE0OEZGRzlvTGF4TllZbTZlRDZqRVJSNXF3ZDM4TlVuWkZsZzNzeVUyTkxROGw1X3ZTTFJGUmdIU1NVeDc5WnlhNUx3YUl2cHRmbkdCb2VFbGh0ZGhkNjRwZUE0LVHSAY8BQVVfeXFMTmswcUFIclBxaXVZaWRreU9IcFlDMGtmRkU1LVQ1S1JpMkdMdnQ0NmpoUmMwbDFaWGVwR0JhNGk0QUprQXBPVGVwTXVFNWg5OW1PYThwLXgtc1I1UzFITlViMjdNU1JyREZQUldkb2RsMUlFNjdWVENlcDlMWTV4WXhHWkg1Q0RCQldHMWhyaHc?oc=5"
+        },
+        {
+          "title": "Gaza Health Officials Warn of Spread of Meningitis as Israel Continues to Violate Ceasefire Deal",
+          "source": "Democracy Now!",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2pJNHNnQVdQdm42QURwUldnWXZGRTNEeExHekFNdU9xb3R0TkJGazhlczB0SnNPUXhPc2hiem9McTJLYUtVRloyWDhBTFNCMi05cGswdE9IZWVwOGJfNjRCMWthZWFoWk1ySGRqQ3M3WnI3S2ttSjRRVk8wNS1XVUlKUzJodlpIcUctR1dUS2hqQmV0QXZOWnl5RThTS2hENUgxbmNwMnRaVWNoN3N5dURpR1RyV0pQbExlUzRiREFZeWM0akJPeHdUVm5meGtoS1BfRTFSUWc5amtOVjk0?oc=5"
+        },
+        {
+          "title": "Gaza, Lebanon face new Israeli strikes as Iran-U.S. mediation continues",
+          "source": "ArabAmericanNews",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXBPcXZCMDQ0Qmg1WkQ1b3c2a2g2TVpobVJKcHM5QmttZm90RGlGNWE0bmNJTW9sT1g1WEVYLVM4bmFGUTNSUWQtY2tpTG9XcHlOV2R6aWdpNS1XUVlIVjNINWZMci04WW9KSGJLeHRvNTZIcXF4OExkVnNFWkVGTWFaeS1QdE9FRHhMXzlCVUQ2MlFIeFdsek1uMUktZ242anctVDBIaGpwYVFtcHk1SG9HcS1tRFQyb0dibmpTcUlNR1lONXRlQ3IzZHM5VmJZM1dWd3BFYw?oc=5"
+        }
+      ],
+      "news_query": "Israel Iran ceasefire continues through",
+      "forecast": {
+        "probability": 0.76,
+        "reasoning": "Ceasefires like this one usually hold over a single month. The current news points to diplomacy, with JD Vance leading US-Iran talks and mediation under way. Reports that Israel is debating a strike without US backing, plus chemical-weapons allegations, add real risk over the full month, so I set this below the December 15 version."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.765,
+        "best_bid": 0.76,
+        "best_ask": 0.77,
+        "volume": 4246978,
+        "liquidity": 125179,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "6975336",
+      "event_id": "1367271",
+      "event_title": "NVIDIA VP Kimberly Powell announced resignation or removal by...?",
+      "option": "December 31, 2026",
+      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Kimberly Powell’s departure through resignation or removal as Vice President of Healthcare at NVIDIA is officially announced by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThe departure will be considered to be announced when Kimberly Powell, NVIDIA, or their authorized representatives publicly and definitively announce that Powell has resigned or been removed, or will resign or be removed, as Vice President of Healthcare at NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down from the position, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA. A change in the title of the position, including a promotion, will not be considered a departure if Powell continues to lead NVIDIA’s healthcare business.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other temporary changes to the specified person’s duties in the specified position do not qualify.\n\nThe following do not qualify as public and definitive announcements: statements that the specified person is considering or open to departing; conditional statements that the specified person will depart only if certain conditions are met; the announcement of an offer of resignation that requires acceptance and remains pending or has been refused; media reports that the specified person plans to depart; statements made in sarcasm or jest; and statements by persons other than the specified person, the relevant authority governing the specified position, or their respective authorized representatives.\n\nIf the specified person holds the specified position on a predefined term with a scheduled end date, only announcements that they will depart the position prior to the scheduled end of their term qualify.\n\nIf the specified person formally ceases to hold the specified position before the end of their scheduled term through such a departure without a qualifying announcement, the market will resolve to “Yes” if a qualifying resignation or removal occurs by the specified date, 11:59 PM ET. If the specified person ceases to hold the specified position by any other means, this market will resolve to “No”.\n\nThe primary resolution sources for this market will be official information from Kimberly Powell and NVIDIA; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.255,
+        "best_bid": 0.25,
+        "best_ask": 0.26,
+        "volume": 408918,
+        "liquidity": 10966,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nvidia Updates: Huang’s Resignation Reverberates Through A.I. Industry",
+          "source": "The New York Times",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWxaN0tPUFI1US1TR2ppVnJqdmVuQTJLWmI0LVNDSDc0YkNOdjgxQUQ2elZjQjRQZzlyVlZuTGU4NndKOFJVT3dUeXBFNUhHV2c0d05lVndNVzZoZHZ6YWVqel8zN2l5Wnc0OXg3M3RxVWIxZ0RuMUptWm13YWRTR0dB?oc=5"
+        },
+        {
+          "title": "Kimberly Powell, Nvidia VP, on leave amid reported affair with CEO Jensen Huang",
+          "source": "Crypto Briefing",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWU5XUlZpZzJVc3RBQzNQVFczUGtEbzNvNTN6aTFSS3lMZTZEN1dFM1JhUkxOdzl2QjUyUzN3ZzhmU19kYXZuLUFhTVM0UUx6S1NUT3ZUNEhtMzhWMWFJRTdWT2s5Yjg3YTEwS1puQmlKR19xdjY4VGxkSTBXYVZKU2tzY2R6U2VDdnlZNldVVFhSbUkyeFFrYVFpNDNXWXBQT0x4UEJrdmc?oc=5"
+        },
+        {
+          "title": "Nvidia executive Kimberly Powell takes leave after reports of relationship with Jensen Huang: Report",
+          "source": "Korea JoongAng Daily",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOXJXYkhCSGM0eGlDVDRBNk5ieFRtcjVhdlFRakJWSFVrNkRnRjBNOEJJdldjSzF0RjJSQ1VDMHFJMFBRUGdzRy05ZkM3bE1FTkRkZXBtWE94MnFwQVBWUU1KMVZlN0I5WE1XNHk4X3FNUVh5bDRJUVFrVVRWYWpiNjVoaGpRNlp5alh6XzllU2xvOVBRODFmRGxwSzE5YWtZMUNPbmdwMkhvYmswU2M0N21mQjRBMnRqR0IyM3UxY2Q0TThSa2h6VklNT2RZSWNqRjJDaWdvb3l1bktHa2I3eGgyc2l2ZzA?oc=5"
+        },
+        {
+          "title": "Nvidia VP Kimberly Powell Remains Absent Amid Allegations",
+          "source": "Demokratis.co.id",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpeFgxMVF5eURoUlhhd2FodjhCbGRGalZRRzRsaWZSYXdybWtCdkFJYlRjRkJnTFhYamFvalNBdWptQXgtX0FfaWRQR3h3T1ZZekk1cUlxVnVTWGROOUVXTmZ3WEc1YkNlWG5pdDZB?oc=5"
+        },
+        {
+          "title": "Jensen Huang is back. Is Kimberly Powell still at Nvidia?",
+          "source": "The Economic Times",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVhCU3d3OF8yNGZoclhrRnJGblRQZUdNOTk5cDVxMURNTEJFbWxvWnN0RnJ6R0JBM0xNOE54TElMNXRGdXJqUFBISUlyRzI4WWxyS0stRWFsRmJWQXJvaGRHdGFPSVRQRXNYRUVpSzNseTdDVFpucnEyX0FRUVJhcWNkOVROY3R4akZoNDZ0N2NoUEhRQzBzeGFmdkNjcjVpMDlBOHIzT25TUW9XYmZoWVJ1V21SYURIeTh4S2F0VEJIUElXSDJTM2hWLXJOOEtpMHlULXV30gHbAUFVX3lxTFBTcS1IejNMeUs5bTctbTdyUDhzSFVnUDZOUzRHbWRLNHpLTDctWVJ0TjFrRFVsR0ZqM1h0RWdpZF9sSk9ZVXR0YThHLXhmUFVORk1xdzltblV2Q1FBblhpc0l4eS1XUEs2UTRYR0w5VFdmRUdtRDlBSG92OTE2M25uSHdWa0wzSVc3V2xCVWltV1RqQ19fQ3A3TEVYZWlMLUoydzJsYVBtZUlzckptdjJ5MHdEVzg1R2drcDJIU1k2RVhXRVZnVksyc1V6UE4xMFh5eWhzcTdaMThUUQ?oc=5"
+        }
+      ],
+      "news_query": "Kimberly Powell announced resignation removal",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "Powell is on leave after reports of a relationship with CEO Jensen Huang, and that scandal has already shaken Nvidia's leadership. A leave of absence does not count, so this needs a definitive announcement of departure within about four weeks. Scandals like this often end in exits, but companies frequently take longer than a month or keep the executive on leave."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.255,
+        "best_bid": 0.25,
+        "best_ask": 0.26,
+        "volume": 408918,
+        "liquidity": 10975,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.0 points; counting only part of it (cautious sizing) leaves 4.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7276617",
+      "event_id": "1445599",
+      "event_title": "H100 average rental price in December 2026?",
+      "option": "Above $3.00",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn H100 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn H100 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H100 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the H100 (OCPI-H100), currently displayed at https://data.ornn.com/markets/h100-sxm.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-H100 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-H100 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of H100 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.525,
+        "best_bid": 0.52,
+        "best_ask": 0.53,
+        "volume": 371148,
+        "liquidity": 25792,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.58,
+        "reasoning": "I have no recent data on the index. Question-writers usually set thresholds near the current value, so $3.00 is probably close to where the H100 index sits now. GPU rental prices appear to have been firm this year: an H200 index I earlier rated very unlikely to reach $6.50 did reach it. That tilts me slightly toward above."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.525,
+        "best_bid": 0.52,
+        "best_ask": 0.53,
+        "volume": 371148,
+        "liquidity": 25053,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.0 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7276615",
+      "event_id": "1445599",
+      "event_title": "H100 average rental price in December 2026?",
+      "option": "Above $3.20",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn H100 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn H100 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H100 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the H100 (OCPI-H100), currently displayed at https://data.ornn.com/markets/h100-sxm.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-H100 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-H100 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of H100 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.275,
+        "best_bid": 0.27,
+        "best_ask": 0.28,
+        "volume": 174330,
+        "liquidity": 39092,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "This is the same index with a higher bar. A December average above $3.20 is less likely than above $3.00, and I keep it consistent with the Q3 estimate."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.275,
+        "best_bid": 0.27,
+        "best_ask": 0.28,
+        "volume": 174330,
+        "liquidity": 39092,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 12.0 points; counting only part of it (cautious sizing) leaves 5.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "6367369",
+      "event_id": "711714",
+      "event_title": "Israel x Iran ceasefire continues through...?",
+      "option": "December 15",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "rules": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”. \n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Israel or Iran do not constitute a military action regardless of any damage incurred.\n\nA military action will be considered to impact Israel or Iran if it directly impacts the terrestrial territory of Israel or Iran, including any internal waters. Maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of the relevant state as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant military action, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the action based on a consensus of information available from the resolution sources or ii) 3 full calendar days (IRST) from the date of the first credibly reported evidence of the action. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. If, at the end of the third calendar day, conflicting reports remain as to the occurrence, attribution, or timing of the action, this market will resolve based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of Israel and Iran and credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.865,
+        "best_bid": 0.86,
+        "best_ask": 0.87,
+        "volume": 1972854,
+        "liquidity": 82510,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "What Trump should do next about Iran",
+          "source": "Atlantic Council",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVW9kOUVYOU9ZUkVFaEM1OTV2WGVfeVhYNTFFOVg4QkJycEZrV0w3VmVHSUNPSW14alU0V3dKVTBUSGdCUEthdmo2MnR4b3ItdW1adUYteTRQQXl5bmZSdFJlUUlrNkxuNHhsdGtaT1hJSHNZTU1VRU9EclZjV2h2bE9GS1NlQXM?oc=5"
+        },
+        {
+          "title": "Iran developing chemical weapons, Israeli defense minister says",
+          "source": "CBS News",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlsRWg2Szd1Z3JjWkRCcFVMdTh1cDhrT0lxUEZ0UXRHVjZ5QWJaSWRFVmxfT2Nlcnp5UjZPOG9MaFE0SmZ5UndIejdacWRYT3hGVHZiNVQ1a1lOa0tUZVdjRm1rVDZkMWRPTWd2R0JLamZfYm1lcEREbE12ajRCNTZSdERlMFpObDVFSkowV2h3THRkdlFoMUxR?oc=5"
+        },
+        {
+          "title": "Israel divided over whether to strike Iran without US backing",
+          "source": "The Arab Weekly",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkZ6LXJGY3AyWnVjbGlBWFFkcElKWVd3d080NncwNEkyWmdkNktybDNTNTVpdG5FZk9qTVBnN1FuOHg4bE4xR3RlMnR4S3ZjY3BBeTdyYXRlTVF1eGRjTm90TnBFeXI5MzlhSGRKMk9yVlc4d2tIMFhuWjViRmplOXRVTEcyV0dqRk16cg?oc=5"
+        },
+        {
+          "title": "JD Vance to head US negotiations with Iran: What comes next?",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXoxbWlQaDdUZmQxWjZaQnFoajJmSmNqZUVUNW5aWGdkSXNueEE0OEZGRzlvTGF4TllZbTZlRDZqRVJSNXF3ZDM4TlVuWkZsZzNzeVUyTkxROGw1X3ZTTFJGUmdIU1NVeDc5WnlhNUx3YUl2cHRmbkdCb2VFbGh0ZGhkNjRwZUE0LVHSAY8BQVVfeXFMTmswcUFIclBxaXVZaWRreU9IcFlDMGtmRkU1LVQ1S1JpMkdMdnQ0NmpoUmMwbDFaWGVwR0JhNGk0QUprQXBPVGVwTXVFNWg5OW1PYThwLXgtc1I1UzFITlViMjdNU1JyREZQUldkb2RsMUlFNjdWVENlcDlMWTV4WXhHWkg1Q0RCQldHMWhyaHc?oc=5"
+        },
+        {
+          "title": "Gaza Health Officials Warn of Spread of Meningitis as Israel Continues to Violate Ceasefire Deal",
+          "source": "Democracy Now!",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2pJNHNnQVdQdm42QURwUldnWXZGRTNEeExHekFNdU9xb3R0TkJGazhlczB0SnNPUXhPc2hiem9McTJLYUtVRloyWDhBTFNCMi05cGswdE9IZWVwOGJfNjRCMWthZWFoWk1ySGRqQ3M3WnI3S2ttSjRRVk8wNS1XVUlKUzJodlpIcUctR1dUS2hqQmV0QXZOWnl5RThTS2hENUgxbmNwMnRaVWNoN3N5dURpR1RyV0pQbExlUzRiREFZeWM0akJPeHdUVm5meGtoS1BfRTFSUWc5amtOVjk0?oc=5"
+        },
+        {
+          "title": "Gaza, Lebanon face new Israeli strikes as Iran-U.S. mediation continues",
+          "source": "ArabAmericanNews",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXBPcXZCMDQ0Qmg1WkQ1b3c2a2g2TVpobVJKcHM5QmttZm90RGlGNWE0bmNJTW9sT1g1WEVYLVM4bmFGUTNSUWQtY2tpTG9XcHlOV2R6aWdpNS1XUVlIVjNINWZMci04WW9KSGJLeHRvNTZIcXF4OExkVnNFWkVGTWFaeS1QdE9FRHhMXzlCVUQ2MlFIeFdsek1uMUktZ242anctVDBIaGpwYVFtcHk1SG9HcS1tRFQyb0dibmpTcUlNR1lONXRlQ3IzZHM5VmJZM1dWd3BFYw?oc=5"
+        }
+      ],
+      "news_query": "Israel Iran ceasefire continues through",
+      "forecast": {
+        "probability": 0.87,
+        "reasoning": "Only about two weeks remain, and US-Iran negotiations are active, which makes a near-term Israeli or Iranian strike on the other's territory less likely. The ongoing Israeli debate about acting alone is the main risk. Over short windows like this, the status quo usually holds."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.865,
+        "best_bid": 0.86,
+        "best_ask": 0.87,
+        "volume": 1972854,
+        "liquidity": 82510,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "1105744",
+      "event_id": "143443",
+      "event_title": "Venezuela leader end of 2026?",
+      "option": "Nicolás Maduro",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "rules": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir apparent to the head of state of Venezuela but not yet appointed; or holding a different role with oversight of the head of state of Venezuela but not the specified position itself.\n\nThe primary resolution source will be official information from the UN recognized government of Venezuela. If the Government of Venezuela does not clearly state who is the head of state, information from the UN and a consensus of credible reporting may be used. \n\nNote: this market is mutually exclusive.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.9105,
+        "best_bid": 0.91,
+        "best_ask": 0.911,
+        "volume": 4757428,
+        "liquidity": 69499,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Nicolas Maduro | Biography, Facts, Capture, & Presidency",
+          "source": "Britannica",
+          "published": "2026-11-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4bGNYdl90ZFdVM284d1pZWUswSkZCRGlLbWRBWUxCSmhxUTRHN2QtZnZlbThlNmZJWE13TWhnR0wyVURBYlJPNWZPWnNpQlBXMmdvR3ZUYXN4YmEzWW5HRA?oc=5"
+        },
+        {
+          "title": "Ousted Venezuelan leader Nicolas Maduro will stand trial June 1, 2027",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTW5aZFRfS0ZvRGU3eHRIU1hTNU1iVTFlaXlfSlc0NGM1MmJyTnVsNElpbmFqVm16QV9sbUpmYi1MSnBiTnlSR3oxYlVmZ3ZYYkhKU2dhcmZKVVZzNGxXeFEyUG90WWhiYkNFbzNRZkFLR0o5V2NoZHpQMVN5RmFBUmRzMkNvUF9KRDB0bThacjJlcmFOLWdLYVhxbG50Rl81MUhteVFxT0LSAa4BQVVfeXFMTjFUZHhaQXNLRDg4ZlQtMEw4V2ZlZ1V3djNZUGhHMVNMUWFEcVpBd191ZC04MUUzSmV3Vy1BU2hmRGdfeDZfZDhKT3hzem1LTGRDRldlRXJLeVpSTEtCckwxczh3T3ZOQi1BVE93RmNQYlBFWmVtZzFrMFktd0YyNWJ0Y2VWMlVfTkxPd180dGhxSU9UeGE1ZTY0Y2xYVVRZcWpsdTJtNE1QLVVOYlRR?oc=5"
+        },
+        {
+          "title": "Exclusive | Venezuelans Sour on Trump’s Post-Maduro Strategy",
+          "source": "WSJ",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSy10NkhnWlBVS2U5cE52NDJkTTAyVHNTZHVmbjRFVmZUcHNfTjhjNHVUOFJIODBaRmNOdFBlTkUzbjBFUlpoNzM5QW05NktXbFM5QUgzSGVhaGtsRWNpUkYxQzZ5d1dFZ24yNlFNZnhkXzZESTZOUDlMV0ZneUthN3hmSC1xb0pyZWZjWVJFdHNKdVdZQWc?oc=5"
+        },
+        {
+          "title": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy",
+          "source": "USNI News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBJaTI2Q3kwNDBaNXpSZUJjUGMwVUVnbWdQRmhMM2Rmby1kQXVhZ21za0RadG45UnlHVDBEbmdQX0NsSy1teUt2b3BjNGI1dFZrd09JR0U2dU5DRVQ2aFdrNFhVOEtJNnlrWG9nckZNbHVEMzZ5b1UtMXY2SVBFM3hPcmRQdzJ5Skhkbi1wV1h0UGo3d2VrVEtZM2VrZW5lbTNkWlg2bC1rSTZNaG1EYXI0Yw?oc=5"
+        },
+        {
+          "title": "Three women who don’t speak to each other hold the future of Venezuela in their hands",
+          "source": "EL PAÍS English",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDZ3SUFGdXNESVpfdk91ekxwLWdaZldTNW1ScklYc2FQWDNwUWJUcUhCdDY4dVpXc3FhSGpOVmRsdWFBeVRtTDN5UlpNcm54NE1ZLVVOX3R1NmxWc3RPNXUtaW4yLVRtVHplQzFablBxMlRXNHhsbEp4YVFKaDVYMkhDeldRZXdmY3MyOER1alNiMTV1TXdVeVJTaHNKSTNYOHBHWlVUaEhwdlJOTGMyVEZqd3ZRQnVLX0hqVkVWQUpsVldXdEtueGNXOUx6dk5DdGM3OWlzdm_SAewBQVVfeXFMT0plTVBNNVJ1Sm11QVpJVkplVkFjbjZKdy1JbUN6d3Z4cjh6NGhQbzdvTEo1VjJfcFVUYkNSanlSNVZwUTVnOW9jZG11dllOQ3dKWk1QVEstakJQY0JiRVZxMTJ6aEdzWHQ5bFBJcHpkUERQRGNfVlZXbEJDMEwxd2FDNU14ZUQ1MWg3OG56R2FWRS1hTUZpLUk2eWlMU2hXZ0JxT3BUQnluVThNajd0NlJ1R3BJTmFXdTYzZ3A4cFZZUXRjRXJzS2VnN21mSW8yUTVQQXBSZVBQNFpEc3dKZjM0akJuc044cE0tNjk?oc=5"
+        },
+        {
+          "title": "Venezuela to scrap law that bars opposition from public office",
+          "source": "BBC",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoYWFOYTJqT3prcHJnWmZzelQwb3JQR3FWYl9kc1k2aDI1b1g2OW5fZzJEeFBHaVYzSjdPYkYwZGp4c1VzeTRzUDRaMVFhSzRsMFViYnQ2Ym1LNVU?oc=5"
+        }
+      ],
+      "news_query": "Nicolás Maduro leader Venezuela",
+      "forecast": {
+        "probability": 0.01,
+        "reasoning": "Maduro has been ousted and captured, and his US trial is set for June 1, 2027. He will not officially be Venezuela's head of state on December 31, 2026."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.9105,
+        "best_bid": 0.91,
+        "best_ask": 0.911,
+        "volume": 4757428,
+        "liquidity": 69439,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 90.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1168141",
+      "event_id": "159954",
+      "event_title": "What will the Fed rate be at the end of 2026?",
+      "option": "4.25%",
+      "question": "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?",
+      "rules": "The FED rate is defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve according to the upper bound of the Federal Reserve’s target federal funds range after the December 2026 Federal Open Market Committee (FOMC) meeting, currently scheduled for December 8-9, 2026.\n\nThis market may resolve immediately after the statement for the FOMC’s December meeting, with relevant information about the FOMC’s decision on the target federal funds range, has been issued. If no FOMC decision on the target federal funds range for their December meeting has been issued by December 31, 2026, 11:59 PM ET, this market will resolve according to the upper bound of the target federal funds range at that time.\n\nThe upper bound of the target federal funds range will be rounded to the nearest 25 basis points for resolution of this market. If the upper bound of the target federal funds range falls exactly between two listed options, it will be rounded away from zero (e.g. if the upper bound is 2.875, with listed options of 3.0 & 2.75, this market will resolve to 3.0).\n\nThe primary resolution source for this market will be official information from the Federal Reserve (https://www.federalreserve.gov/monetarypolicy/openmarket.htm).",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.9425,
+        "best_bid": 0.941,
+        "best_ask": 0.944,
+        "volume": 615214,
+        "liquidity": 12524,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Jim Cramer Says the Fed “Doesn’t Need to Do More Than 25”",
+          "source": "24/7 Wall St.",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnRVdWJGajFMTzBtc0Vwd21lempYaWpSczkzeWFhUVVSWUdqMmR2eGgwRUhZeWhnRlhQLUJINm1ESkVJVFhWdjRZLV9HaFJoNW4zaUtUZHZXdGVfcHdwN3p6V0VUNlBtdHJNb1Zmb1gwZE9lT1E0NXl5cjMxQ0g2clUxcnZobHh6UmwwVU5kX1ZoOVRYQlpCTUhBVW9WLWc?oc=5"
+        },
+        {
+          "title": "This Stock Market Selloff Could Block the Fed’s Rate Hikes",
+          "source": "24/7 Wall St.",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1U4dnBGMkhzWi1Rb29JRUtmWWgxYktRY2FsWE1HUzJPZUgzaGlUT0w1YnJQOFlOZjQtZ2FKdTVHTl9oUzJObXJ6NERDbG1mVG10R1JWR1YzdFVOaEt4SXVUU3RFVlcydHFrNVRZVjBKYkFaNWlpWXZHa2FqWnh0Zzlmcy1MRjZGZEtzX2IycC1ZSnJVYVZqYlZYak9xQlNCcW1j?oc=5"
+        },
+        {
+          "title": "US Dollar: Fed seen hiking twice as labor market holds – Commerzbank",
+          "source": "FXStreet",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEV4OTgtZFBNTk1yYTZzQllzUGhuZHpjNTJmc09zelVGZGI5Z1Z6dFBBVE5uQjNSdzFCMGJxcWlXQWxqZmptdy1NUEQ3RUpuQnQ3SnVHUGVhUkV6elppSktzM0tmU0o3czNwM0pWSy1XY1lLTmJLc1lwX2thVTh2NW1GVzM5aVFPNzdFaHcwdFJLcmNEckpQSXdYUEZYN3BFeU1GYVNLdTVYY0FP?oc=5"
+        }
+      ],
+      "news_query": "upper bound target federal funds rate | upper bound target federal funds rate economists forecast",
+      "forecast": {
+        "probability": 0.48,
+        "reasoning": "A December 9 rate hike looks very likely, since headlines call it all but guaranteed. Whether that lands the upper bound at 4.25% depends on the current level, which I can't see. Phrases like the Fed raising rates 'again' suggest one earlier hike, but any 2026 cuts would change the ending level, so this is roughly a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.9465,
+        "best_bid": 0.939,
+        "best_ask": 0.954,
+        "volume": 615214,
+        "liquidity": 11539,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 45.9 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "2657590",
+      "event_id": "626860",
+      "event_title": "How many Fed rate hikes in 2026?",
+      "option": "2 (50 bps)",
+      "question": "Will 2 Fed rate hikes happen in 2026?",
+      "rules": "This market will resolve according to the exact amount of hikes of 25 basis points in 2026 by the Fed (including any hikes made during the December meeting).\n\nEmergency rate hikes outside of scheduled FOMC meetings will also count toward the total number of hikes in 2026. This market will remain open until December 31, 2026, 11:59 PM ET, to account for any such emergency actions.\n\nFor example, if the Fed hikes rates by 50 bps after a meeting, it would be considered 2 hikes (of 25 bps each).\n\nThis market will resolve early to \"No\" if the specified number of hikes becomes impossible — i.e., if more hikes have already occurred than the strike in question.\n\nNote that hikes between 1–24 bps (inclusive) will also be considered 1 rate hike.\n\nThe resolution source for this market will be FOMC statements after meetings scheduled in 2026 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm. The level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2026-20260623190717369",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.9425,
+        "best_bid": 0.941,
+        "best_ask": 0.944,
+        "volume": 321687,
+        "liquidity": 50912,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
+          "source": "Forbes",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5"
+        },
+        {
+          "title": "The Fed Recently Held Rates but a Hike Could Be Coming. Here's What That Means for Your CD",
+          "source": "money.com",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5ZG9xOVducWltTDFGVmtrVzR5eV85NFRwd1BfbDljc1J1TEFXS0EyT0h0YnFmZWh1WXFWRnRJVFZoenpBb2JZWFM3VllwLTdQdmdFWTJROA?oc=5"
+        },
+        {
+          "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
+          "source": "MarketWatch",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5"
+        },
+        {
+          "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors.",
+          "source": "Yahoo Finance",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHBZbzlzaFcyZVVBRVJ1cTB5eVlkbjd5c1l5dE4wZGRIUm5NWkgxdm1obGpRWVdUZzlMVnE2QnA4cDRBWERDQzBvbnVMRFBBZkhxZGxiSlF1OGpfTlh6VmgyQ0o0WE1GTjY1N01LdWkyZGtNd21nSHV2LVN0ZEFSeGVwSDFGSE9rMUFDMlRMU0JXbHpYYkY3NVB1VDlJOG5a?oc=5"
+        },
+        {
+          "title": "Gold and Silver Slide as Fed Eyes Rate Hikes at Dec. 9 Meeting",
+          "source": "JCK",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mNWFoeVE3YlRUWGU3dTFzNzVoYWFJMmRaM0UtVGtoYmtlZGtvUFZ4RXJDU1JDRGNncERzQ25Cc215SXpQVXZsU2x2OE1NQXFIazk0dUZSR3FVUDZmZ1lYSTVwLVhSd3JTYXNaOUJVNmRHekpt?oc=5"
+        },
+        {
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "source": "Bloomberg.com",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+        }
+      ],
+      "news_query": "Fed rate hikes happen | Fed rate hikes happen economists forecast",
+      "forecast": {
+        "probability": 0.62,
+        "reasoning": "Coverage saying a hot inflation reading keeps the Fed on track to raise rates 'again' implies one hike already happened this year. A December hike, which looks very likely, would make two. Uncertainty about whether there were zero or two prior hikes keeps this well below certain."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.061,
+        "top_price": 0.06,
+        "shares": 453.8,
+        "stake": 27.68,
+        "fee": 0.26,
+        "cost": 27.92,
+        "gap_pts": 32.0,
+        "edge_pts": 15.9,
+        "sized_on": 0.781,
+        "kelly_full": 0.1687,
+        "fill": "order book",
+        "levels": 2,
+        "scaled": 0.9417
+      },
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:19Z",
+        "crowd": 0.942,
+        "best_bid": 0.94,
+        "best_ask": 0.944,
+        "volume": 321687,
+        "liquidity": 53609,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought NO (AI's gap 32.0 points; 15.9 after cautious sizing). Scaled to 94% to fit the daily budget of $47.80."
+    },
+    {
+      "market_id": "6991534",
+      "event_id": "1372963",
+      "event_title": "November Inflation China - Monthly",
+      "option": "≤0.0%",
+      "question": "Will China's monthly inflation increase by ≤0.0% in November?",
+      "rules": "This is a market about the monthly variation of consumer prices in China as reported by the National Bureau of Statistics (NBS) of China.\n\nThis market will resolve according to the number the Consumer Price Index (CPI) increased by in November 2026 (% change from the previous month) according to the monthly NBS report.\n\nThe resolution source for this market will be the NBS Consumer Price Index monthly report released for November 2026 (https://www.stats.gov.cn/english/PressRelease/), currently scheduled to be released in December 2026. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for November 2026 on the Press Releases page (see: https://www.stats.gov.cn/english/PressRelease/), locating the table named \"Consumer Price Index in November 2026\", and finding the consumer price index figure in the column labeled \"Growth Rate M/M (%)\".\n\nNote: the resolution source for this market will be the official monthly NBS CPI news release which reports monthly inflation to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+      "topic": "Economy",
+      "end_date": "2026-12-09T01:30:00Z",
+      "url": "https://polymarket.com/event/november-inflation-china-monthly-20261209",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 13667,
+        "liquidity": 5112,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "China Salary Guide: How to Win High-Skilled Talent in a Competitive Market",
+          "source": "China Briefing",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFdLRGRsZ2dYZlhqcHhMTnQ4aHFFN1k1Qnd6RE9UV1hxYTZXX0l6UG1aTkpHRy1xMXI2TzBITmRPWU5IVGNGU21fMmZRTlQtVnliTXZRUTZId21OWTFqT1hQdUM5MjJMaU96MDZrNS1YX3dVX3d0VzNXdVMwd0ZQTjFwQzBzOWF4RFRiR0ZjUE9YMUNoQUY4NlNlVGhhbjQ?oc=5"
+        },
+        {
+          "title": "Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again",
+          "source": "The New York Times",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmt0OG9famdFX2l1SjBPc1A0aWZYc3Aza2tac0ZTYWk0bWplX2xRWVBUdjh3ZEtOQ1RQbFdhaUc0Wl8zZkpKaGV5c3Q1R3AxZHF0VjBqZ0RicnRRNVZ6X2RfYmNQUnBtTXBfbmNQUWRuZXpVcXFGa2pyRXhJZmhIWUxjXzc5cm1RTG1HSm1n?oc=5"
+        },
+        {
+          "title": "The West Faces an Impossible Choice With China’s Cheap Exports",
+          "source": "Bloomberg.com",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzVVcDREMXktRGJVcy1FQ1R3VVRxSVFZX2g5SkdrS0lYNjVRM2FQYmlFbm81c0FMXzRIMEtSNFZzcVRZZHlvT3hBcHBjQ21CM1hYUmJoeGVtYVZ4eFNJSW4temNsdUpzb3k0Q2VPYTdHV2NKZjF1RFV0SnMwNlgydlJrNC1KQndVRFFCN1BTaVI5LUN4RUhMZTZyd0R6a1pHQjBSS3FvTE9SVzJZSXpxa18wTWNNQQ?oc=5"
+        },
+        {
+          "title": "Trump imposes new tariffs as inflation continues to rise",
+          "source": "Deseret News",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0oxRkc1TVd1RFBpdVAxTVY5ZzAwVEs1OWczUTlja1BiTnEzclFBOHM1YVo3azVfUXZmdlZoR1Vfb1hqemNQcUM3cTQ1a3FlZjV3eDdZcTQweVlyT0xLVkFfQ2trRFFIRW1yUVJRLXBFRnVubmMxU2NDcHE0SlBWQ1pjdk92NmFlMGZVX2dDcjIyWFJsaUpJQTlSaFN2RC1ERjVRTjl0azVHbUNUMURMRDMyUnZNdGVtRlBDVWRHZXZZUm0wcURBR1ExOTk3RmlRUm53cmZ2Z2I1UDl2ckE?oc=5"
+        },
+        {
+          "title": "China’s Economic Activity Remained Subdued in November",
+          "source": "WSJ",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1hoYURHU0hCSnNvMXdiUjZlSVFJaEk3dUdnOWUyeFYzdUpTX21ReC1oNEctRFJqUk9YUEt5dWhPQUVOZDktbUREOTV2RHJiajE1YXlobXQ1V1hIT2xjLVNTX19yZTJ6Z1RObG5yeUxaMVlQM0dQS3pWU2VpNGV1RjRQeWVKNWU5Slp3WmotUmk0T0dx?oc=5"
+        },
+        {
+          "title": "South Korea November inflation softens to 7-month low",
+          "source": "Reuters",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5"
+        }
+      ],
+      "news_query": "China monthly inflation increase | China monthly inflation increase November economists forecast",
+      "forecast": {
+        "probability": 0.68,
+        "reasoning": "China's month-on-month CPI for November has been zero or negative in most recent years, including -0.1% in 2025 and -0.6% in 2024, because food prices fall seasonally. Reporting that China's activity stayed subdued in November supports soft prices. Global inflation pressures add some upside risk."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.09,
+        "top_price": 0.09,
+        "shares": 218.91,
+        "stake": 19.7,
+        "fee": 0.18,
+        "cost": 19.88,
+        "gap_pts": 23.0,
+        "edge_pts": 11.0,
+        "sized_on": 0.8,
+        "kelly_full": 0.1201,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.9417
+      },
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:20Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 13667,
+        "liquidity": 5112,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought NO (AI's gap 23.0 points; 11.0 after cautious sizing). Scaled to 94% to fit the daily budget of $47.80."
+    },
+    {
+      "market_id": "1125393",
+      "event_id": "148014",
+      "event_title": "What will S&P 500 (SPX) hit by end of December?",
+      "option": "↓ $6,200",
+      "question": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
+      "rules": "This market will resolve to \"Yes\" if, at any point between market creation and market close on the final day of trading for December 2026, any 1-minute candle for S&P 500 (SPX) shows a final \"Low\" price equal to or below the listed price. Otherwise, this market will resolve to \"No.\"\n\nAll prices recorded during regular trading hours of the primary exchange for the instrument, as reflected in Yahoo Finance's 1-minute interval (\"1m\") data, will be considered.\n\nPeriods when the market is officially closed (e.g., holidays or maintenance breaks) will not be considered.\n\nAll times referenced are local to the primary exchange on which the index trades.\n\nThe resolution source for this market is Yahoo Finance — specifically, the 1-minute interval (\"1m\") chart data for S&P 500 (SPX) available at https://finance.yahoo.com/quote/%5EGSPC/. If, at market close on the final day of trading of December 2026, price data is unavailable from Yahoo Finance for any relevant period, price data from Wall Street Journal Markets, Google Finance, and Market Watch will be used, in that order. If price data is not available for the relevant period from any of these sources by December 31, 2026, 11:59 PM ET, this market will resolve based on the available data at that time.",
+      "topic": "Business",
+      "end_date": "2026-12-31T21:00:00Z",
+      "url": "https://polymarket.com/event/spx-hit-dec-2026",
+      "snapshot": {
+        "time": "2026-12-02T11:44:12Z",
+        "crowd": 0.0995,
+        "best_bid": 0.087,
+        "best_ask": 0.112,
+        "volume": 107368,
+        "liquidity": 13973,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "S&P 500Forecast: SPX rebounds after a volatile week",
+          "source": "FOREX.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlFDUEU1dlNqQTJRMGxuNjJuRTJfQV85Ui1odVhKWWotOXIxZ0JvUk81eVM0YW1ZaXBUYWY1V0lSSW5kenBleGFVeHlGWTlLeHZOWEhONjR0TUtTZmlCOVFNV3dvckJpUHZiNklUckFYOTc1clU1dVFfLVB0NDhFRjJyaW1tUFA3b1ViY1lmNlhFa2NPYWZFdGcyT2LSAagBQVVfeXFMTkJpTnNLLVNkM1dZeHpma09YUXY3UGFNWmJLdFNLVVphZjJUTEZSaXNlcHlmelFTRTMyeUpsN0NCQUt5bXJJMXU1b1R4LUVmTG5YNnRPb1Qwa21HVE9yVURwRDBVT1VpRGFVd2ktdkhkTnBvWU1jUjBXeVJrbkdpTlViVHp5bF9rVzZ0ZWY0WGpDNVRTN1FVTkUzajE5UnZ0X1dHTjBNNTBo?oc=5"
+        },
+        {
+          "title": "S&P 500 forecast: SPX struggles for direction ahead of PPI data",
+          "source": "FOREX.com",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzZlM1lORzR2X09kZlVQc1FZM1JiSmNYLUNGV2pPdFlEdFV1YzV5TUprMURzZXJyYy1mVmFSMmh1YmZ6bVZ4RVJPNUFRRGpnWG85MFJrZ00ycC12QUh5dHNNRV9KVlI2WjZ2clB2QVRKeno4cjJBUzNsUDB6djJwNzdhVTVmY1h2bjZqQ2h4SXhYMHZBVlVOLU1SVnJmdUx2QklwZjl6NEY3VnVMalpQZg?oc=5"
+        },
+        {
+          "title": "Stock Market Today: S&P 500 SPX Targets 7,500 as Nasdaq IXIC Rises 1.5%, Dow DJI Tops 50,600, Micron MU Gains",
+          "source": "TradingNEWS",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjQxdlp5YTZzNjNpakVqN3pEVE1SZ0FvdWVNUUg2RTIySWtreFVmU0VPMXZXOWd4b1FHRTlTajlkOWVDTFdwWWZIa1Bzcmo3WWJtU0VBdnRRMkdQVVE2QkpEVTJPNkc2eWRZMTZjemg4aWlLUVgzNFRIcTN2MnVRTnlwMkluTWFTTGZKa05zenZaZ3FUaGE2Qmt6MmFJbU5ZampDOXlGZl95S1NOQ3ZzWE92UlhTNW5IdjM4bHB2MnBmcHQzOW1lcFlMZnJGanBTd0E?oc=5"
+        },
+        {
+          "title": "Stock Market Today: S&P 500 SPX Eyes 7,500, Nasdaq IXIC +0.8%, Dow DJI Stalls as AVGO Rips 4.5%",
+          "source": "TradingNEWS",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0t3VjBhUVF3cWxKdnFJQXpqZUxOMmRLRm5TdU50bUREcHdFZHZzSlBYY3J2bUNtV1k4emFneFZJZXlvSWZnRTRzWGZ2SXpKWjM4d0lNamlOUm9fWC1QdXNGUGJXVl84MDdxc3gySktHVVNzX1I5ZktJQjdDbk9wS09XTk1lZnBrb0pjQzJUOVl2eWRNb1NFXzBlYWNFaHlCQ25rSjNpRGp3a3hwX19HdWN1TXh5N19j?oc=5"
+        }
+      ],
+      "news_query": "S&P SPX LOW",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "The S&P 500 is around 7,400-7,500, so hitting 6,200 would need a drop of roughly 17% within a month. Declines that large in a few weeks are very rare outside crisis periods."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-02T11:46:20Z",
+        "crowd": 0.0995,
+        "best_bid": 0.087,
+        "best_ask": 0.112,
+        "volume": 107368,
+        "liquidity": 13973,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.7 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_019r4yYp56vAzeNbBhqimpAR",
+  "forecast_at": "2026-12-02T11:46:19Z",
+  "usage": {
+    "input_tokens": 10481,
+    "output_tokens": 2878
+  },
+  "cost_usd": 0.0497,
+  "budget": 47.8,
+  "account": "phase-1.2"
+}
