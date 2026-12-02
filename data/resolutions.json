@@ -1668,5 +1668,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-02T07:17:22Z",
     "question": "Will the Ornn B200 Index be between $8.50 and $9.00 on November 30, 2026?"
+  },
+  "4391801": {
+    "outcome": 1,
+    "resolved_at": "2026-12-02T14:02:16Z",
+    "question": "Will Brazil's Q3 2026 GDP growth rate (QoQ) be less than -0.3%?"
+  },
+  "4391803": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T14:02:16Z",
+    "question": "Will Brazil's Q3 2026 GDP growth rate (QoQ) be between 0.0% and 0.2%?"
   }
 }
