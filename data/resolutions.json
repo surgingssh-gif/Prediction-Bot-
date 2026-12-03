@@ -1678,5 +1678,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-02T14:02:16Z",
     "question": "Will Brazil's Q3 2026 GDP growth rate (QoQ) be between 0.0% and 0.2%?"
+  },
+  "5154696": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T20:01:42Z",
+    "question": "Will OpenAI’s valuation be at least $1.30T at the end of November 2026?"
+  },
+  "5154695": {
+    "outcome": 0,
+    "resolved_at": "2026-12-02T20:01:42Z",
+    "question": "Will OpenAI’s valuation be between $1.20T and $1.30T at the end of November 2026?"
   }
 }

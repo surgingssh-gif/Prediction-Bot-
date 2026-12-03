@@ -1,0 +1,679 @@
+{
+  "run_id": "2026-12-03",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03T15:48:07Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 18,
+      "Entertainment": 3,
+      "Politics": 34,
+      "Tech": 64
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (330 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.242 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 34.\n    10-30%: it happened 35 times out of 106.\n    30-70%: it happened 72 times out of 142.\n    70-90%: it happened 27 times out of 44.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "3128768",
+      "event_id": "634802",
+      "event_title": "Iran full airspace closure by...?",
+      "option": "December 31, 2026",
+      "question": "Iran full airspace closure by December 31?",
+      "rules": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reuters.com/world/middle-east/iranian-airports-cancel-flights-until-monday-morning-2024-04-14/), and the January 25 - April 25, 2026 VFR (Visual Flight Rules) flights suspension which did not broadly close commercial aviation in Iran (https://www.intellinews.com/iran-suspends-general-aviation-and-vfr-flights-in-new-airspace-directive-421997/).\n\nWarnings, No-Fly-Zones, or other flight restrictions imposed by airlines or countries other than Iran will not be sufficient for a “Yes” resolution.\n\nAirspace closures which occur solely due to weather conditions, earthquakes, or volcanic eruptions, will not qualify.\n\nThe primary resolution sources for this market will be official information from Iranian aviation authorities and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.065,
+        "best_bid": 0.06,
+        "best_ask": 0.07,
+        "volume": 1489721,
+        "liquidity": 67404,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "No Gulf Airspace Closure Announced, but Iran-War Strikes and Record El Niño Complicate December Charter Planning",
+          "source": "Avi-Go",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MTlBkbXdTRlQ2UG5aQURzenpxUTBpUFFrZ1ZpbjJtT1A2WllUeDhaUnE1eWZET2llVUR2SjlReFE5Qy1jTldiWE1yT05xbW9NLXhYMHNndkU4bFdHTHZETnQxNG5qNENGZXh1MXZyTy15Ukk?oc=5"
+        },
+        {
+          "title": "Vahidi: Iran’s Airspace Is a Red Line for Armed Forces",
+          "source": "WANA News Agency",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IOUZGb0xSWlk0REdpWWF3ZmRmUW54cjlMbXZTYlJqcDBNd3N2V0NCNEIxS19pYzBPTVhDMTg3Y0wzWnB1d3RwcU1IU2JKb1FZZ3M0VWVVNW1kaHk2N1ZHa19DS2ZJNGVXci15bllHV2d0N19UZDlxLXlXQmk?oc=5"
+        },
+        {
+          "title": "Afghanistan Sees Surge in Overflights After Iran Airspace Shutdown",
+          "source": "TOLOnews",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kU0MyeDV2Y3dncUszOXJfRnJVRTBPLW45a3R2WnV5alVJRWFsZXV1VFZTM1hNUU15UEtjRWFhRHdBeWFjSUFacWtoQVZkUVFoS2hneVVqb1RBNzVoYUhr?oc=5"
+        },
+        {
+          "title": "US warns Americans in Bahrain of Iran, Houthi attack threats",
+          "source": "Iran International",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaXQwbkl0Wmdnek14Zy1TV3MwMHU4SGxUeEFHX21RellxcENmS0tPU1pUaWsxUmVmS1hHUXRieEN1cFRBUFA4Qkw4UkptUFlLX0E?oc=5"
+        },
+        {
+          "title": "Passenger flights diverted as Kuwait intercepts Iranian drone attack",
+          "source": "Euronews.com",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTVRaEJwRjVGNTBMemFRQ0NEYlAyZktOd2lhbV9iV2tNbjFmVVBKR2ViSW51RzBKS003TXFXNl82TVBZYm5zUnJ0UzhOdjVHMXY5cVNjS0FXblVwcGdiMWxHU0taNjFNUi1LcFZKbzRKdVkyOGhSU2dWelpCTWNSZk0zcmI1bWZWWHYtNmlOd3hSbEgtLWJZVjd2b3ViVjlVVWlIR0tRbzdrd093?oc=5"
+        },
+        {
+          "title": "US tells citizens to leave Iran, warns hostilities could escalate fast",
+          "source": "Yahoo News Singapore",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cHROc0ZFRDZQQzBQYk8wMWRtcWlJZzdhck1ORDlyQ19heXB4djNYWGZDNlJPa3RranB2Vl85eHRZZFJ1Z3J6LW42WUxrY2E2OFg0ajBNaTJTcGFpdHUwa2s5QmhhdEstYU9uUDdDcXgxbGZBQ3hEeg?oc=5"
+        }
+      ],
+      "news_query": "Iran full airspace closure",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "Fresh general airspace closures are uncommon outside active fighting. A US-Iran ceasefire took hold in late November, and any shutdown already in place before this market opened likely doesn't count. Still, there was active fighting in November and the US warned that hostilities could escalate fast. Renewed strikes in December would very likely trigger a new full closure."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:09Z",
+        "crowd": 0.065,
+        "best_bid": 0.06,
+        "best_ask": 0.07,
+        "volume": 1489721,
+        "liquidity": 67404,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 20.0 points; counting only part of it (cautious sizing) leaves 9.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "7277634",
+      "event_id": "1445719",
+      "event_title": "B200 average rental price in December 2026?",
+      "option": "Above $9.20",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn B200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the B200 (OCPI-B200), currently displayed at https://data.ornn.com/markets/b200.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-B200 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-B200 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of B200 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.375,
+        "best_bid": 0.37,
+        "best_ask": 0.38,
+        "volume": 455545,
+        "liquidity": 23181,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "I have no current index data, and thresholds like this are usually set near the prevailing price. My track record shows I have underestimated GPU rental prices, since the H200 index exceeded $6.50. That implies B200 prices near $9 are plausible. This is the higher of the two B200 thresholds, so it is slightly below even."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:09Z",
+        "crowd": 0.375,
+        "best_bid": 0.37,
+        "best_ask": 0.38,
+        "volume": 455545,
+        "liquidity": 23469,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 7.0 points; counting only part of it (cautious sizing) leaves 3.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "666659",
+      "event_id": "73897",
+      "event_title": "Who will leave Trump Administration before 2027?",
+      "option": "Pete Hegseth",
+      "question": "Will Pete Hegseth leave the Trump administration before 2027?",
+      "rules": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.125,
+        "best_bid": 0.12,
+        "best_ask": 0.13,
+        "volume": 699479,
+        "liquidity": 33268,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Trump has asked allies about who could replace Hegseth at the Pentagon",
+          "source": "The Washington Post",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5"
+        },
+        {
+          "title": "Exclusive: President Trump has asked aides and allies about potential replacements for Defense Secretary Pete Hegseth, a sign that he realizes his Pentagon chief’s unpopularity on Capitol Hill could be an impediment in his final two years in office. https://wap",
+          "source": "Facebook",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3JqeVJCYU5kb3lMMklwbGd0dHUzR3lXbWNTOTJFZUNwSDhFOVQ0Zi1CQ3I2NFFTNjV6M2c2RzRaNDVubnZMT3JwQVM2dVg1RGlOM0F6Mm4xNHZERTk5WGo5eUxfWHNzelFGXzl2WXlwc0NHM2NYWHRfekMwYzdUaEV5UE81UEhlbG9TaWJETVVHemwzbmc4UWFFamlzZmtHaFdtSmE2dFFmSk93S3VZWGVpX2thXy05ZEs2MkQwb0E3Szlfd2RLR1ROYWV1QjI0M3FFcGh3dmg1SEc1Mmc?oc=5"
+        },
+        {
+          "title": "Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5"
+        },
+        {
+          "title": "Hegseth’s former chief of staff calls for his ouster",
+          "source": "Politico",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczhjZU1FSkxscXl4c0RUZ1BKSzVxZmE0RllCYXNzZE9IbEhieUQ2ZzFlNGNjX3oxTFd3RnM5RTc0ZmotSEh1M3o0eS1XNFFLY196b0Z1ZlY1VzF6em9ORVpHM29UU1dUM2xPMFFOdjh0RHhEMjY4OFZoYi1RMmxpeGFBYWJGVDdMM2hDdkZUWWE?oc=5"
+        },
+        {
+          "title": "Hegseth’s future in doubt as Trump said to discuss potential replacements",
+          "source": "The Times of Israel",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDlySU9CQWFrWU5fSjRoR2h0T0tGWXJjTVlZMGxoYUJjQk9QTTk4RnBKRm5LM2JfSG1vNTRQcE1aNXlaRXhYeTVoMWo3d2pDZ3Vvd0lzY2JaMkVCcW1fNlJLVXVhRE5sVDhpV1ZyT2Q4TFFUYXdBenlKV2l3MlF6MHpLUFBkUVB1QmQ0RmE0akRTRkpDbVVKR25NbFRvU3lUYmpJUU9SSdIBrAFBVV95cUxPaWQzYmdOckJxWEtMWFBGZVgtY3Z1bkZ2SzREY1Y0NDVpa1I3WEVURkoxZ1U4ZW5ONmNJLXFuSGVNeXRCZXVEQnF6Y0U3d2RqRkttMHNGMTF1QUdLVnhyaDRMQThoN184NWdjSjhXN09tMUpLcG5acUpSSWpRWl95a2pMbS1URVRFRWNsWWM3ZDlLUEQxcGppX1hnWV9VR0RyZmJvcHF0Y21qTXVs?oc=5"
+        },
+        {
+          "title": "Pete Hegseth | Military Career, Marriages, Boat Strike, Iran War, & Facts",
+          "source": "Britannica",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNkZUbkdFLXk4ajdoOFd3YkhpSmhxMVhGVDhUNFRkT0lmc1lqNTFmUFBFcU9EQmxzTGVhYWdvZ0t0X05HSUp0RElpTzF0NXdrTGdGTEhzVEI2RVplWVE?oc=5"
+        }
+      ],
+      "news_query": "Pete Hegseth leave Trump administration",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "Reports say Trump has asked allies about possible replacements for Hegseth, which raises the risk of his departure. However, Trump publicly dismissed the idea, and only four weeks remain. Cabinet changes often slip into the new year, after the holidays or once a successor is lined up."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.125,
+        "best_bid": 0.12,
+        "best_ask": 0.13,
+        "volume": 699479,
+        "liquidity": 33268,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.0 points; counting only part of it (cautious sizing) leaves 0.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "7277464",
+      "event_id": "1445704",
+      "event_title": "B300 average rental price in December 2026?",
+      "option": "Above $12.00",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn B300 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn B300 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B300 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the B300 (OCPI-B300), currently displayed at https://data.ornn.com/markets/b300.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-B300 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-B300 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of B300 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.205,
+        "best_bid": 0.2,
+        "best_ask": 0.21,
+        "volume": 475737,
+        "liquidity": 103959,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.48,
+        "reasoning": "I have no data on the B300 index, and $12 is likely near the current level. Compute prices appear to have been firm or rising given recent shortages. I put this at roughly even."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.21,
+        "top_price": 0.21,
+        "shares": 131.27,
+        "stake": 27.57,
+        "fee": 0.0,
+        "cost": 27.57,
+        "gap_pts": 27.0,
+        "edge_pts": 13.2,
+        "sized_on": 0.3425,
+        "kelly_full": 0.1677,
+        "fill": "order book",
+        "levels": 1
+      },
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.205,
+        "best_bid": 0.2,
+        "best_ask": 0.21,
+        "volume": 475737,
+        "liquidity": 103959,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Bought YES (AI's gap 27.0 points; 13.2 after cautious sizing)."
+    },
+    {
+      "market_id": "7277635",
+      "event_id": "1445719",
+      "event_title": "B200 average rental price in December 2026?",
+      "option": "Above $9.00",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn B200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the B200 (OCPI-B200), currently displayed at https://data.ornn.com/markets/b200.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-B200 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-B200 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of B200 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.475,
+        "best_bid": 0.47,
+        "best_ask": 0.48,
+        "volume": 675534,
+        "liquidity": 40728,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.55,
+        "reasoning": "This is the lower B200 threshold, so it should be somewhat more likely than the $9.20 line. Firm GPU rental pricing suggests a modest lean toward Yes, but without current data it stays close to even."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.475,
+        "best_bid": 0.47,
+        "best_ask": 0.48,
+        "volume": 675534,
+        "liquidity": 40728,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 7.0 points; counting only part of it (cautious sizing) leaves 3.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "6831497",
+      "event_id": "1337182",
+      "event_title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "option": "December 31",
+      "question": "US x Iran Effective Ceasefire by December 31?",
+      "rules": "This market will resolve to “Yes” if a continuous 14-day period during which the United States does not take a qualifying military action against Iran is completed, where the first day of that period is between market creation and the specified date (Iran Standard Time). Otherwise, this market will resolve to “No.”\n\nThe first day of the 14-day period will be the calendar date (Iran Standard Time) after the most recent qualifying military action. Military actions occurring before market creation are not qualifying military actions. Where no qualifying military action has occurred after market creation, the first day of the 14-day period will be the date of market creation (Iran Standard Time). The period runs through 11:59 PM Iran Standard Time on the 14th calendar day.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of Iran as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. To allow for the reporting of any qualifying military action occurring within a 14-day period, that period will not be considered completed until 11:59 PM Iran Standard Time on the third calendar date following its 14th day; only qualifying military actions occurring within the 14-day period will be considered for that period. If multiple sources conflict regarding the occurrence, attribution, or timing of a potentially-qualifying incident at that time, the incident will be adjudicated based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of the United States and Iran and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-31T20:29:00Z",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.7885,
+        "best_bid": 0.788,
+        "best_ask": 0.789,
+        "volume": 661442,
+        "liquidity": 79433,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "What Trump should do next about Iran",
+          "source": "Atlantic Council",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVW9kOUVYOU9ZUkVFaEM1OTV2WGVfeVhYNTFFOVg4QkJycEZrV0w3VmVHSUNPSW14alU0V3dKVTBUSGdCUEthdmo2MnR4b3ItdW1adUYteTRQQXl5bmZSdFJlUUlrNkxuNHhsdGtaT1hJSHNZTU1VRU9EclZjV2h2bE9GS1NlQXM?oc=5"
+        },
+        {
+          "title": "What could the US-Iran ceasefire mean for inflation, jobs?",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG9mUzk2Yk5FS1FlNU93NnNJRWo3dnZicGdjbU5IQ0ZhN21jSnRUWm8tVWJDV1JSaW9FZzd5eHFKQ2tlRHZ1X1h3WnY0bWdKVEh4ZS1jZFZSc1B6S0V0ZERjNnFqMHZHOUNPaWljWkR2Z0xuVHhpb1FxMGhHZ3Z5eEV2VGNwR2_SAYwBQVVfeXFMTUJiQ2MzNG9xendob0NOVTdmeEhrcnFCNVFodWpfc04zQ0VkS1h4aXZ4Z1VmV0c2MjFpN3hZdUtVbVFQN3NtWEU4T1VlemZHODlpYW5qeTlLMElpTUJUZG9ZU1BCT3l6VnliNG1ETE5PMWhsLWE5ME15ZWpncmpLcEV2MjduTEhjRGJhT1M?oc=5"
+        },
+        {
+          "title": "U.S. and Israel considering new assault on Iran, sources say",
+          "source": "CBS News",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzFPc1pJbDNCSGFPdEUxQjJ6ZTl0eGc2RlYwNVZ0WS1GRnVUWGNtemhtNENVcGFReklwbU9uSVFJcnBRSFJqTFVTX0hqc2VHSG16cUpiY2pCSW5JQ2hWa1J6RzZ2NENMQjQ2LTJNd3A5VFNWNGtFckRpaUFxdzlxN3JfVldfRmVmWE5SVg?oc=5"
+        },
+        {
+          "title": "NOT OUT OF THE WOODS YET: Iran Ceasefire Provides Hope, But Physical Oil Markets to Remain Stressed: Russell",
+          "source": "EnergyNow.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejU0T3dzTFBCcHdzMjRINjlqVzVYTFlzeFZyUmxEbDE0UGU5TmxOZHVoeTVWRm5pTFpFT3hzTjVZX0xSX0UwUlBsT3NjaDlxLVdrY2tyMGxfYU5UVkhBSEktWVdfX3liY1NJRC1OVGEtd2xZUlU4aHdnSXRwSmlkajBxUEkwS3ZBTFpUMHNMb2IzTE5ucGxsSHFCakpDUlMxSHJKcHBuRnJsbnppdVdjSw?oc=5"
+        },
+        {
+          "title": "How Yemen and Lebanon Can Spoil U.S.–Iran Peace",
+          "source": "The American Conservative",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUZpVEJ6UGJ4Sjl4VW8wa3o1R0NRM05TSVoyNWEwaHg4N09GYk9UazBrM1l3VmlmQWZ4azN3N0ZpQmZuOTVyV1ZlOGt6b1BFbXVxZk1aQnJ0MkRSZVhra292QThBWW96Q0RNRS1yaDNCSjRqX2ZwaWJPLUVNSHh6QUNJdXV2WERKUV9QbUNoVjA?oc=5"
+        },
+        {
+          "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+          "source": "Al Jazeera",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVZ0eVd0ZWRrM3Q2SG9Pa1N1M1RSbUxOZl9hdkdrUWNnMWVBZWc3U1pKVlpPYUpob1NJOE9ELVNUMU01UDFkeWIxNVp0bnppNTVpUXlId2o4V0EyWHZoUXJkU0V3RWlTZzlKU0l1MWY4MUJ1RDNHUWVPTHVBS2x1Mmk2aS05NFlnQzJTNzN1Qy1abVNHMVFsUzhqS3VKUdIBowFBVV95cUxOVFdnN08wV19EblFkdE1PamxVRFdKbTI4a2d4QzNKYXZ6ZGRyWlBTaDFvZlliT3VSU1RqSFZVMWJ4MjdzUDF4YmJrODNqVGE5cm9aN09HdWIxQ25ZQU5sM0E4Yml3cWdoNVgwVlFXaW9MTjctalVxMnNYQkdiQkV6ZUFSblZNai1OemlWMkFtWWd0dEctVFFtbGpjSDNPVXZxSk00?oc=5"
+        }
+      ],
+      "news_query": "US Iran Effective Ceasefire",
+      "forecast": {
+        "probability": 0.75,
+        "reasoning": "A US-Iran ceasefire was reported around November 27. If it holds, a 14-day window with no US strikes on Iranian territory would finish by mid-to-late December. The main risk is a breakdown, given talk of a new assault and spoilers in Yemen and Lebanon. But US strikes would require a deliberate decision to reverse the ceasefire."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.7885,
+        "best_bid": 0.788,
+        "best_ask": 0.789,
+        "volume": 661442,
+        "liquidity": 78689,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.8 points; counting only part of it (cautious sizing) leaves 1.9, under the 10-point minimum."
+    },
+    {
+      "market_id": "4199439",
+      "event_id": "961373",
+      "event_title": "USD x Iranian rials End of December?",
+      "option": "3.0 - 3.5M",
+      "question": "Will USD be between 3.0M and 3.5M Iranian rials on December 31?",
+      "rules": "This market will resolve according to the finalized USD exchange rate on Bonbast for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThis market will resolve according to the finalized free-market USD exchange rate for the specified date as displayed on Bonbast (https://www.bonbast.com/graph/usd), which publishes prices in Iranian toman, where 1 Iranian toman equals 10 Iranian rials (IRR).\n\nA daily figure will be considered finalized once the following day’s figure is released.\n\nResolution will occur once the specified exchange rate data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.\n\nIf Iran redenominates the rial, or Bonbast changes the unit in which it displays the USD exchange rate, before the relevant figure has been finalized, the displayed figure will be converted into current Iranian rials at the official conversion ratio between the new unit and the current rial (for example, 1 new rial equals 10,000 current rials), and the converted figure will be used for resolution.\n\nThe resolution source for this market will be Bonbast (https://www.bonbast.com/graph/usd). If the resolution source becomes permanently unavailable, another resolution source will be chosen.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/usd-x-iranian-rials-end-of-december",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.675,
+        "best_bid": 0.67,
+        "best_ask": 0.68,
+        "volume": 64177,
+        "liquidity": 16047,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Shafaq News..Iranian toman extends losses against US dollar",
+          "source": "شفق نيوز",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGVRS1ZGM1RlZVVZeC1SN283Nm9HTVRVVmJGME04TVNvWWdmd1dsWG5LY3EtcDZiSTVvZDFUYWVOVUgzZFc4Z1BSTG9nMC1MLWhRcmRzam11U0RURGx4UUNvYWtQaTFuRnBVdFhPaWRSVFhhaWJHcmFLXzhZcW11Zm53?oc=5"
+        },
+        {
+          "title": "Deep Data: Less orders, higher costs push down Iranian industry",
+          "source": "Amwaj.media",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXNkdWpjUnpJU3lTUmhqTDhoZHJRN0hZaG13YTZEQnBiX29QcVRVaXJVVkhVZTlvQ1BhZG1MenhOWDF5d0JDZlExNkVnWlRZOVN3NVUtT0FLbmo0ay1idUg0bXJ6YU5aZDB2LWxSNzE3TkFxamNWb0l0LWROcWVMWnptRGNteWZkNl9jbTNPbFhZS29PbC1F?oc=5"
+        },
+        {
+          "title": "Iranian rial hits record low near 3 million per dollar as sanctions bite",
+          "source": "Free Malaysia Today",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTZOYzdiSXYyeTZKSmRTVmU1NFV1UW52Tlg3TERSZ1RQOWZRTklNLWlPdzk3RFNzT1JaQUFiT1FvclVyRjNjWHhWanhpVE1yV1BpTzRnTlZsMXVfcnZsbGUwU084ZEE5RGo1bjRTTHd5RVFyS1Z6ZzBXMmRZc2FnX3J4RVNtX0g0bVVlYkw1VlRrVGVvUk5tYkowSEFDWU5ubE1RSU5CY3FRTkZLdDQySkpmNDlGbDJRaWxPN19qWGNaREV3RTUtaUI5T3d2SG50?oc=5"
+        },
+        {
+          "title": "Iran's rial hits historic low as USD surpasses 3 million rials amid soaring inflation and sanctions.",
+          "source": "Pluang",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTZ5QkVfZUI3UWZKNmdXRDFoNGNaUVNDTE9qb183UUg3UTBvZEo1UTI4MVRKNDJ4V3hwdzdHRkJoWkw4ekNLN3ZxcE9JUWU4N2JMRWljR0JfV3RRemstb3VSQ3lqRUdSRzhOa2lidEZOMGV4aGppc0FnTGstZGxXNEc4eklvZDhNbDJoLQ?oc=5"
+        }
+      ],
+      "news_query": "USD Iranian rials | USD Iranian rials December economists forecast",
+      "forecast": {
+        "probability": 0.58,
+        "reasoning": "The rial hit a record low and crossed about 3 million per dollar at the end of November, and the trend has been depreciation driven by sanctions and inflation. Over one month it most likely stays in the 3.0-3.5M range. The ceasefire could help it recover below 3M, and a renewed war could push it above 3.5M."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.675,
+        "best_bid": 0.67,
+        "best_ask": 0.68,
+        "volume": 64177,
+        "liquidity": 16039,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.0 points; counting only part of it (cautious sizing) leaves 4.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "4199440",
+      "event_id": "961373",
+      "event_title": "USD x Iranian rials End of December?",
+      "option": "3.5 - 4.0M",
+      "question": "Will USD be between 3.5M and 4.0M Iranian rials on December 31?",
+      "rules": "This market will resolve according to the finalized USD exchange rate on Bonbast for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThis market will resolve according to the finalized free-market USD exchange rate for the specified date as displayed on Bonbast (https://www.bonbast.com/graph/usd), which publishes prices in Iranian toman, where 1 Iranian toman equals 10 Iranian rials (IRR).\n\nA daily figure will be considered finalized once the following day’s figure is released.\n\nResolution will occur once the specified exchange rate data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.\n\nIf Iran redenominates the rial, or Bonbast changes the unit in which it displays the USD exchange rate, before the relevant figure has been finalized, the displayed figure will be converted into current Iranian rials at the official conversion ratio between the new unit and the current rial (for example, 1 new rial equals 10,000 current rials), and the converted figure will be used for resolution.\n\nThe resolution source for this market will be Bonbast (https://www.bonbast.com/graph/usd). If the resolution source becomes permanently unavailable, another resolution source will be chosen.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/usd-x-iranian-rials-end-of-december",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.141,
+        "best_bid": 0.137,
+        "best_ask": 0.145,
+        "volume": 35601,
+        "liquidity": 16264,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Shafaq News..Iranian toman extends losses against US dollar",
+          "source": "شفق نيوز",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGVRS1ZGM1RlZVVZeC1SN283Nm9HTVRVVmJGME04TVNvWWdmd1dsWG5LY3EtcDZiSTVvZDFUYWVOVUgzZFc4Z1BSTG9nMC1MLWhRcmRzam11U0RURGx4UUNvYWtQaTFuRnBVdFhPaWRSVFhhaWJHcmFLXzhZcW11Zm53?oc=5"
+        },
+        {
+          "title": "Deep Data: Less orders, higher costs push down Iranian industry",
+          "source": "Amwaj.media",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXNkdWpjUnpJU3lTUmhqTDhoZHJRN0hZaG13YTZEQnBiX29QcVRVaXJVVkhVZTlvQ1BhZG1MenhOWDF5d0JDZlExNkVnWlRZOVN3NVUtT0FLbmo0ay1idUg0bXJ6YU5aZDB2LWxSNzE3TkFxamNWb0l0LWROcWVMWnptRGNteWZkNl9jbTNPbFhZS29PbC1F?oc=5"
+        },
+        {
+          "title": "Iranian rial hits record low near 3 million per dollar as sanctions bite",
+          "source": "Free Malaysia Today",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTZOYzdiSXYyeTZKSmRTVmU1NFV1UW52Tlg3TERSZ1RQOWZRTklNLWlPdzk3RFNzT1JaQUFiT1FvclVyRjNjWHhWanhpVE1yV1BpTzRnTlZsMXVfcnZsbGUwU084ZEE5RGo1bjRTTHd5RVFyS1Z6ZzBXMmRZc2FnX3J4RVNtX0g0bVVlYkw1VlRrVGVvUk5tYkowSEFDWU5ubE1RSU5CY3FRTkZLdDQySkpmNDlGbDJRaWxPN19qWGNaREV3RTUtaUI5T3d2SG50?oc=5"
+        },
+        {
+          "title": "Iran's rial hits historic low as USD surpasses 3 million rials amid soaring inflation and sanctions.",
+          "source": "Pluang",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTZ5QkVfZUI3UWZKNmdXRDFoNGNaUVNDTE9qb183UUg3UTBvZEo1UTI4MVRKNDJ4V3hwdzdHRkJoWkw4ekNLN3ZxcE9JUWU4N2JMRWljR0JfV3RRemstb3VSQ3lqRUdSRzhOa2lidEZOMGV4aGppc0FnTGstZGxXNEc4eklvZDhNbDJoLQ?oc=5"
+        }
+      ],
+      "news_query": "USD Iranian rials | USD Iranian rials December economists forecast",
+      "forecast": {
+        "probability": 0.13,
+        "reasoning": "Reaching 3.5M would require roughly a further 17% fall in a single month. That is possible if fighting resumes, given how fast the rial has fallen before, but it is not the base case while a ceasefire is in place."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.141,
+        "best_bid": 0.137,
+        "best_ask": 0.145,
+        "volume": 35601,
+        "liquidity": 16942,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.7 points; counting only part of it (cautious sizing) leaves 0.1, under the 10-point minimum."
+    },
+    {
+      "market_id": "4178738",
+      "event_id": "956930",
+      "event_title": "How low will 30-year Treasury yield get before 2027?",
+      "option": "Below 5.10%",
+      "question": "Will the 30-year Treasury yield dip below 5.10% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 30-year yield is lower than the listed value for any date between September 2, 2026 and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 30-year yield is lower than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specially the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"30 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-low-will-30-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.125,
+        "best_bid": 0.11,
+        "best_ask": 0.14,
+        "volume": 40454,
+        "liquidity": 3285,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Global stocks rally on AI rebound after bruising month, while Treasuries dip",
+          "source": "Kitco",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3hGMUtrYWJNQ3JETUktX1hzeUlIZjFCUEJLRWpvRlR5d0twR0VkUW51YVJ2WEI4M20zRkpSRGgwbVhlVjZvNHFXd0dnTWVsMmVXX3I3R2VCaHlkczVmRmpydHN5LW1GWmxOWnpJS1pvMF9hd2huU3VqWmFvOUhKVUp0MWlLTk91WlFGR2JQeFNYZEFmenYyZWYzNm12dzB1ei1FTk40MkFIOG1nSVFmQnB5NmNUWnVqTXU4?oc=5"
+        },
+        {
+          "title": "Treasuries Retreat as Gains in Equities Sap Demand for Havens",
+          "source": "Bloomberg.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0taN3E4cG1RcDA0QnJMVnZWY3k0cExiNHlSRDJ5YVRZNlN1UlpLczR1Y0xtaFpyZnZwT2NLQlFqQjV0WGNVZ2V2a2ZBWnB1XzRoZm1oQmJ0cEFsRFIwdzdRd1dUdjdRVDlYb1pIaXZ1RmlVNF9DRHJ6OXd5VjNWLS1tRHZ1V19rQWVZWGZ0SDhHQnU3VnhkSDZMcm5mUE5teXktQUU4cHhWX0pTQ2gzdzF3?oc=5"
+        },
+        {
+          "title": "Morning briefing: The US treasury yields remain lower",
+          "source": "FXStreet",
+          "published": "2026-11-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2U5M2doS2t5Nm55WDBldFVUbFZuaUpQSUlYTkdqZ3BNRUxTNng1amJ4Y3RTVTNLRGs1d1pxa1d1V3g2WGZhZG10b1BDcm9xQ0l3T29pY3NFV0hROUYtWlpqZ3g0YUplcTZ6VFhsZjVJSnBVbmdfcTM0X1p3UHl1dVduRWxWbWNfTV9MelZZbFZEbGExdk9ack16a1NkRXhs?oc=5"
+        },
+        {
+          "title": "Speculators shift to net long in Treasury bond futures amid high yields",
+          "source": "Crypto Briefing",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEdtV2xyYVFyX2ZSSTlWOUhNdHc5c0VLYU1rUlFFMkdTTHNVcGdKWkZIUlRiQWZ6OFJFZS1fOERwWEQ2UnB4RVV1SURFSzU4d21TbnhEVXowZmZ5Q1FRTkVfdEhYOHRLMWZuMGI0OHpobHJHX0hCRUNnWHcxOWZlRm12LWxERkxBOVoyeURjb3pwWXlnOFROYWRZWWUxY2Zk?oc=5"
+        },
+        {
+          "title": "10-Year Treasury Yield Could Reach 5.5% in 2027",
+          "source": "Wisevoter",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTNpWkNCWVNCVjFMWWVTamJfSHZDWkpJZEpJLV9vRVZvdUxXUFRCVDRoMUtBdmVKZF90MkxXY05KSHpMNjkwR0J1UmxEM1NydFFkWGUzdkIwSVZ2cWRUVnVMcVh3ZzRIMlZaOVZXMVVlNkVfLVoySkdxYXpnYWJIRHpYdEZKa2ZONlkxSVlaeHFFZw?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield dip | Treasury yield dip economists forecast",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "The question is still open, which means the 30-year yield has stayed at or above 5.10% since September 2. Recent headlines point to high yields and Treasuries selling off. A drop below 5.10% in four weeks would need a meaningful rally, which is possible but not likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.125,
+        "best_bid": 0.11,
+        "best_ask": 0.14,
+        "volume": 40454,
+        "liquidity": 3545,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 6.0 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "692267",
+      "event_id": "85704",
+      "event_title": "Who will announce Presidential run before 2027?",
+      "option": "Andy Beshear",
+      "question": "Will Andy Beshear announce a Presidential run before 2027?",
+      "rules": "This market will resolve to “Yes” if the listed individual officially announces that they are running for U.S. President in the 2028 United States presidential election by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement by the listed individual  will be sufficient to trigger a \"Yes\" resolution, regardless of whether they actually filed a nomination to run, or whether they actually file a nomination to run in the future.\n\nThe primary resolution source for this market will be official statements by the listed individual (ex: via speech, social media, etc.), however a consensus of credible reporting may also be used.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-announce-presidential-run-before-2027",
+      "snapshot": {
+        "time": "2026-12-03T15:48:03Z",
+        "crowd": 0.1245,
+        "best_bid": 0.112,
+        "best_ask": 0.137,
+        "volume": 46242,
+        "liquidity": 15343,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Andy Beshear’s 2028 Chances As New Website Backs Presidential Run",
+          "source": "Newsweek",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDB3T0lleXpyaWZIZjlqWmFmYUJsY1BHbDBWaDhuc19sZkdTWUk4Rk5ZeF8zcjQtd3UwNVJYdEJuNlk0WHYxYUlvRlQ5NllNWHYweHNIcGQ4WDBTbzV0aHBvRHRuQ25maDBLTjd4dVBycWdtVXZWYm5jUFM2WF8xUzQ4RHo4bUhOdDBydA?oc=5"
+        },
+        {
+          "title": "Amy Klobuchar, JB Pritzker, Andy Beshear: Who is a dark horse candidate for the 2028 election?",
+          "source": "The Hill",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmplbTBaYnBwT2JoV2xrc3A3ZUNyX1FLT0lIVy1LZElOQzNYd2RldkdYbDhMakFfUlZ1dl9KT201c1IzSGxDcDNxNXdSNWVleGY5NnJVR1pxZ19GYVNoUU1DUHBadTNmUnBCNFdkTVg3S2o4cXNrRWxELUNUSEFfSUhPeW9XTkdCOUt3U3Nlb1BKb05TSGI5aVJaTWdrSjhFUDdBamJwUEM4MG1wRjFFNEZ1b0hpYzg0dUd5NnZneGVtVmhiTW8wSmd0a0xLRXPSAdQBQVVfeXFMTzZ3eXNJVkxYRVVRYWNwYnl0RGFLREIxRnhLMXlzZWJhYWVVQVdMdkV2SF81UXoybTYtRHRSMlBkRGdMdnQ2YmF4TXpWVW1GQ0gzWWRpRG53VHg2WXlYX1lsbkQwOE5lVXZ0S25XSFBxYnI1b1BWdk1vUHBIcFk0dUFzbXloX1pnV3ZPamRjdVhMd3BCNmNBUENhbHlfQU5XZkU4VGRSWV9pSGpZQjlzbkF1U0pTLVMyMnBiY1lMMThPQU1VWmlWYUF4QWpPNHc4Wm02V0k?oc=5"
+        },
+        {
+          "title": "As he eyes presidential run, Beshear’s dark money group reports $892K haul",
+          "source": "Louisville Public Media",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDRTNE9UVEV3SGt2MlNZNlpTOGZFWjVCcHNxVkRYZ2FkQXZCRkk4elM0SFZ3YXdUaVZNMzVYVlM1V2FjUmpZdGRYM3lGam5FRWtCRlhBU2xXd3UzWndaX1l2VHcwUjBNVXUzYnJhRldkV2g4ZHJ0bmpMRGI1THQxZW1ZbXZUZC1zUUJuR0RVSE9RMjRXQTlLSDJDQ3c4TEVvV0c0U003ckxjWms?oc=5"
+        },
+        {
+          "title": "Beshear floats Ossoff as possible new Democratic Senate voice amid Schumer challenge",
+          "source": "WXLV",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORWliVFdyYkoyRjhDYW5hRFRMSzYzMm1tYWVhUlRQRTZteFQ2NmVLbnFqeVh6a2RWZEFCVmoxLUI4N0JGcjJuRW1qb3hUSkxJQUFydkNFaGhIanp0MzBXQlRCU2wzeGkzYlBlekhtNG5haFZGOEVITkhMVHFvdGdmZXdKUkxRMktlOTZ4dzVKRU9KcVRnMGRlX0YtMU9PQUZYOUlfRjJKZ0JwOTJuMVdSbXNvZ0dqZmt2SXRlTktsU0xKVnFWckhnWVhoZXR0dVhBMWY1OGhHRHhDRWcwdHVjWWlHNlJoS2tkN2YtUndoX0dXUzBZeGpJWVk4YXVNbVNabWxLZVYzLThaLUJyV1J3UTllSmloVVAw?oc=5"
+        },
+        {
+          "title": "Beshear floats Ossoff to replace Schumer as majority leader",
+          "source": "The Hill",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY053enVHVjFURWxFaWJ2V0xFT0pLbWxMTTVfNTZ1Q2V4QncxN2NmcHg4amYxWjlzUVZGa3FPb0xQV0ZYVkhaazl6dGFSVHI0NzBYYWVoNk54QU9KS2lITWVEbm1iVEhPbTAzb0dtNm5pcHZ1VEpYSG81cjRiZnNVQzJjRkhONEJUY3RkUWxtSdIBlAFBVV95cUxPN2tydnVtd0NSY0RWMWd5cnJlUmkyUHJzdFNYNV9Cd21yb3RfeUlpaWdIQkZQM0h2cU4tNTkwYThvdnNEMlozRV9PRVd2YldxSnE4MDQzN1QwSjVPTkdmTjBQcGd1M2NsdEZuY29WUVAxOFRQeTN2c044WmpyS2xCMDllbDdXRkxWZ2pOSE1rNWFCUGNR?oc=5"
+        },
+        {
+          "title": "Gov. Andy Beshear kicks off national book tour in Lexington",
+          "source": "Z93 Country",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13SnBFX3Nub1VYZ3plX1VWZVdqejFkdklOclU1Y0RXTHg2QnYwUVc1eVFhZDJJS3Zpb2JWRHB0VUZ2VXc4VEl4VTVRTTAxUTBfa1o3cHNFOVN6bnZmeGNj?oc=5"
+        }
+      ],
+      "news_query": "Andy Beshear announce Presidential run",
+      "forecast": {
+        "probability": 0.08,
+        "reasoning": "Beshear is clearly preparing a run, with a national book tour, PAC fundraising and a supporters' website. However, serious 2028 candidates typically announce in 2027, and a book tour usually comes before a formal launch rather than with it. An announcement within the next four weeks is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-03T15:50:10Z",
+        "crowd": 0.1245,
+        "best_bid": 0.112,
+        "best_ask": 0.137,
+        "volume": 46242,
+        "liquidity": 15343,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.2 points; counting only part of it (cautious sizing) leaves 1.0, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01112LgD4khysnzEGE176C6r",
+  "forecast_at": "2026-12-03T15:50:09Z",
+  "usage": {
+    "input_tokens": 9237,
+    "output_tokens": 2463
+  },
+  "cost_usd": 0.0431,
+  "budget": 43.02,
+  "account": "phase-1.2"
+}
