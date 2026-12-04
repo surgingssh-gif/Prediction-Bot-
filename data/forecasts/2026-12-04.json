@@ -1,0 +1,710 @@
+{
+  "run_id": "2026-12-04",
+  "date": "2026-12-04",
+  "created_at": "2026-12-04T11:30:06Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Business": 1,
+      "Economy": 16,
+      "Entertainment": 3,
+      "Politics": 37,
+      "Science": 1,
+      "Tech": 64
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (336 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.241 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 35 times out of 107.\n    30-70%: it happened 72 times out of 143.\n    70-90%: it happened 27 times out of 46.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "7362306",
+      "event_id": "1461523",
+      "event_title": "H200 average rental price in December 2026?",
+      "option": "Above $6.25",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the H200 (OCPI-H200), currently displayed at https://data.ornn.com/markets/h200.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-H200 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-H200 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of H200 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.655,
+        "best_bid": 0.65,
+        "best_ask": 0.66,
+        "volume": 466582,
+        "liquidity": 28279,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.75,
+        "reasoning": "An earlier question in this experiment showed the Ornn H200 index was at or above $6.50 on November 30, 2026. That is well above $6.25 going into December. Rental indices like this tend to move slowly, so the December average will probably stay above $6.25, though a pullback is possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.655,
+        "best_bid": 0.65,
+        "best_ask": 0.66,
+        "volume": 466582,
+        "liquidity": 30604,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.0 points; counting only part of it (cautious sizing) leaves 4.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "6977084",
+      "event_id": "1367767",
+      "event_title": "Jensen Huang arrested by...?",
+      "option": "December 31, 2026",
+      "question": "Will Jensen Huang be arrested by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Jensen Huang, co-founder of NVIDIA, is arrested between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA qualifying arrest occurs when Huang is taken into physical custody by law enforcement authorities in any jurisdiction, voluntarily or involuntarily, and at least one of the following is true:\n\n(i) he is criminally booked or processed;\n(ii) he is taken into custody in response to a criminal arrest warrant, criminal charge, indictment, or equivalent criminal charging instrument;\n(iii) he is held for arraignment, bail, extradition, or other criminal court proceedings other than as a witness; or\n(iv) he is transported to a police station or equivalent criminal law enforcement center.\n\nThe issuance of an arrest warrant, being named in an indictment, or being charged without being taken into physical custody will not qualify. The following will not qualify on their own: brief detention, being interviewed or questioned, being searched, house arrest, electronic monitoring, protective custody, witness protection, or medical holds.\n\nRelease on bail, recognizance, bond, dismissal of charges, withdrawal of charges, acquittal, pardon, or any other post-arrest development will not affect resolution once a qualifying arrest has occurred.\n\nThe primary resolution source for this market will be official information from the arresting government and law enforcement; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/jensen-huang-arrested-byptptpt",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.1095,
+        "best_bid": 0.1,
+        "best_ask": 0.119,
+        "volume": 360061,
+        "liquidity": 17364,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal",
+          "source": "War on the Rocks",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3TlJheFFwN3lRbXp1cHJlbFRiRkNmd1F3ZC16TDdUeldnZmEyMlkySlZpY0RKd0pLQXU3Z3dfV05sdk9qaGE1dHZSSmdlaUxZckpKMWx3Z3VTWTZPMU1zVy0yaFJoaTdtRnh0MEZ6MmkxXzQ?oc=5"
+        },
+        {
+          "title": "Jensen Huang accused of lying during tense Senate hearing : Here & Now Anytime",
+          "source": "NPR",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWxqUERxaDVfTmhUWG9TTy1VcWdLTkc3TEdISzYwQTBQSkhZZHlCZ1lpaDZ0bFRQQkZUUzFJTy16dUJERk82N2ZKSEhoNHlSX2ZDby1RQUx0NWt0MHVwcVZHNzFnWHV0czlLTklfbW4waWhBaGdLQks1MHItNHEyUlRJODRMNXFFNDNBRVNMSUJSMEhFcFpiTGhJWjVNaWR4T3VJQQ?oc=5"
+        },
+        {
+          "title": "Jensen Huang Makes Startling Admissions—And Awkward Deflections—In Senate Testimony",
+          "source": "Forbes",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN29VaURRWjJUeDhOVnN2RHNsLUFxblNsUWhBRXZPNXF1eWJGQkc2TzR5bGlMenNJSGxaZkMtSGZrOUUyOGtnX25JZXdmN2ZFSFgyQzJyVS1zT083LW9aaXBRbHpCSThPTDZwWTAwZ09pTUdhT1NqQ0ktanpHak1JVE9CSWxwLWcxbGI3c0FpaUFwTDBHWVNXaFB6bVlVYVFwa193ZUVEdklfTU0?oc=5"
+        },
+        {
+          "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+          "source": "NBC News",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMWRnRWxTRzA0WXFBX1NiVzhDaTltcldrTDQyTG5ZMkR0SHVVTlU5Um5aUkdOWmdPN1JkdVUwQ3dqTUlmY0R3X2ozN2xWdUx1ZEZwVmotUW1KeC12MkgzbGVoQXhiQ2U4bzE1N3daNFpTWTZJM20wSExFUjVEYW5IWjZZVHAtR0pIbm91RExkOFRqdS1HVEdsYmdJdHp3TzRnNmJFOVN2VzZGX1BEVjRnUXFB?oc=5"
+        },
+        {
+          "title": "NVIDIA CEO Jensen Huang apologizes for affairs during Senate hearing",
+          "source": "FOX6 News Milwaukee",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92WHFjeFBzeTNLdTRJeVlvTnQyNVF3SzU5RkJPbE5PNXNxcGFKcmZMT21adDJ2WnFBS19xVEtZQklGZFp3NVZaQTF4Yk5mLXpZVFhBRmt0RWFFalp2a0R30gFkQVVfeXFMTTBuNDdHaHdJd1pQS2dVTmtJQ01KcUJTd2lWYXI5eWJsbDc0ekpMOHVfNW1PSURXUnk1VU9kSFBNanBsQ01CVGJrck1ldVVVMEpTRFRrVXJOaTM2T01GRGw2T1Y0cg?oc=5"
+        },
+        {
+          "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+          "source": "KSAT",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXlWdTRRMEFRYmMzRm4yRGFVVkZmUFVucS1FQklUald5RF9TV1Fqb1VlZ1BQMWllLWItTmtwOGFSSXlSeGFLUC1BNzRjaXBMXzd3bk5HYjdPbkVwU01LUzgyd0Z6QUdWaDBsUnJkWlc2azF4YVNCTm43X1Jkbk9WUGNzVklZTm5yakh3d1BKdmstaVE4aVZidjVOSzlPeVVrV2NmUGFWTXF3Y29rV210ejItQm1LQzhXWEF4ekVsdEdDdXZDMHc?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang arrested",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "Huang faces a scandal and accusations of lying in Senate testimony. Even so, going from a congressional hearing to an arrest within four weeks is extremely rare for a major CEO. Any perjury referral or investigation would take far longer than that."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.109,
+        "best_bid": 0.1,
+        "best_ask": 0.118,
+        "volume": 360061,
+        "liquidity": 18378,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 7.0 points; counting only part of it (cautious sizing) leaves 3.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "1105742",
+      "event_id": "143443",
+      "event_title": "Venezuela leader end of 2026?",
+      "option": "Delcy Rodríguez",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "rules": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir apparent to the head of state of Venezuela but not yet appointed; or holding a different role with oversight of the head of state of Venezuela but not the specified position itself.\n\nThe primary resolution source will be official information from the UN recognized government of Venezuela. If the Government of Venezuela does not clearly state who is the head of state, information from the UN and a consensus of credible reporting may be used. \n\nNote: this market is mutually exclusive.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.075,
+        "best_bid": 0.07,
+        "best_ask": 0.08,
+        "volume": 3009134,
+        "liquidity": 125485,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Venezuela’s interim president announces pardons for jailed protesters",
+          "source": "Al Jazeera",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkZqWTQ3T3kweDJvUHd4eXJDTklCci0xNkZ2cUVRMWpBbmlhaUxNUFhOYzdZTVJOWUUyN2ZIZUw4RmoxU3I4RFNrWXVlbTNpSUlUMGs1VDV2TWxIUXdzVC1VQURNNnQ0bHR4enhDQTh0bENXZjdLZC1FR2dwQndCTkFUd3hCWXJFTnAzejNqc3A1ZTF4RzJsT0lmUEd0V0l4ZF8wbkdUa1RZeF9PdHVfZGJJb9IBswFBVV95cUxQbkZqWTQ3T3kweDJvUHd4eXJDTklCci0xNkZ2cUVRMWpBbmlhaUxNUFhOYzdZTVJOWUUyN2ZIZUw4RmoxU3I4RFNrWXVlbTNpSUlUMGs1VDV2TWxIUXdzVC1VQURNNnQ0bHR4enhDQTh0bENXZjdLZC1FR2dwQndCTkFUd3hCWXJFTnAzejNqc3A1ZTF4RzJsT0lmUEd0V0l4ZF8wbkdUa1RZeF9PdHVfZGJJbw?oc=5"
+        },
+        {
+          "title": "Three women who don’t speak to each other hold the future of Venezuela in their hands",
+          "source": "EL PAÍS English",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDZ3SUFGdXNESVpfdk91ekxwLWdaZldTNW1ScklYc2FQWDNwUWJUcUhCdDY4dVpXc3FhSGpOVmRsdWFBeVRtTDN5UlpNcm54NE1ZLVVOX3R1NmxWc3RPNXUtaW4yLVRtVHplQzFablBxMlRXNHhsbEp4YVFKaDVYMkhDeldRZXdmY3MyOER1alNiMTV1TXdVeVJTaHNKSTNYOHBHWlVUaEhwdlJOTGMyVEZqd3ZRQnVLX0hqVkVWQUpsVldXdEtueGNXOUx6dk5DdGM3OWlzdm_SAewBQVVfeXFMT0plTVBNNVJ1Sm11QVpJVkplVkFjbjZKdy1JbUN6d3Z4cjh6NGhQbzdvTEo1VjJfcFVUYkNSanlSNVZwUTVnOW9jZG11dllOQ3dKWk1QVEstakJQY0JiRVZxMTJ6aEdzWHQ5bFBJcHpkUERQRGNfVlZXbEJDMEwxd2FDNU14ZUQ1MWg3OG56R2FWRS1hTUZpLUk2eWlMU2hXZ0JxT3BUQnluVThNajd0NlJ1R3BJTmFXdTYzZ3A4cFZZUXRjRXJzS2VnN21mSW8yUTVQQXBSZVBQNFpEc3dKZjM0akJuc044cE0tNjk?oc=5"
+        },
+        {
+          "title": "Venezuela to scrap law that bars opposition from public office",
+          "source": "BBC",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoYWFOYTJqT3prcHJnWmZzelQwb3JQR3FWYl9kc1k2aDI1b1g2OW5fZzJEeFBHaVYzSjdPYkYwZGp4c1VzeTRzUDRaMVFhSzRsMFViYnQ2Ym1LNVU?oc=5"
+        },
+        {
+          "title": "Venezuela data deluge cheers investors, but $237 billion debt test lies ahead",
+          "source": "Reuters",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnBhS2YxRk5nTjRFbDJON0ROb19SVEYzc2dGYUpnb0ozdzV0Y2p2eHRjMVlYd3p3M09lam1qTHN2dkNhVDhsZmVvNUE3NXg3dFlCOWh4NUNzVXNqUmt4LVBDRFNCdDNGdlU0ak9hVTY1c1J4VXJ4a2stZndwbzE3b2QxLWxjMlJydmNkUlJDTTRDTmdDV21PS2hraVRUT0pLM29OLXJtZV9kaVhqTWlRc2tWM25tMFdNUnR0RXU3TQ?oc=5"
+        },
+        {
+          "title": "Downbeat Venezuelans See Foreign Relations as a Rare Bright Spot",
+          "source": "Bloomberg",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtTWDNMVi1CdXpNOHRfbkxUeExUQkh2M2VhV0Q2NmkxWWVmamRUdUNuRHZFV1Q5c0d0NURrOEJkQTRBUkRJWXJJbGNBYzg5WE41NzFHcHE0MG1YU1FFVFZ4eUJKM0RRWjRzWi1sU3Fvd0VhXzdmTkN6N09HWl9UdURwX1RfVFhneEY3WmtwTHZZenRxSV9hUGpfUk1ZbXFzbk9lVkNKSzhyeXN0ZVVfZDRJRlZXUQ?oc=5"
+        },
+        {
+          "title": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamd3Wlc3WWNKbHNrN1pjMFBzelZpZk5ubkJ2QVN2SXN1c1FpaEw2T2lEcU9mZkJkTUtMeWYxYTc0ZzdVWFY4UkljaEFqczIyLVdwelluWnQzcnBtZkk5N1ExaW1HLUszZm1oRHlXTlExc3Z4MFEyRkxMMkZVdWJmSkFZQ0JZd0Z1SDk2NmM3cG5hRFFVcUFwTXBzbEtIdHdORktPRWEyUGJaNU12TGNRTUxpVFU0VmtMZ1F0T2ZiWHlBV3FM0gHEAUFVX3lxTFBqZ3daVzdZY0psc2s3WmMwUHN6VmlmTm5uQnZBU3ZJc3VzUWloTDZPaURxT2ZmQmRNS0x5ZjFhNzRnN1VYVjhSSWNoQWpzMjItV3B6WW5adDNycG1mSTk3UTFpbUctSzNmbWhEeVdOUTFzdngwUTJGTEwyRlV1YmZKQVlDQll3RnVIOTY2YzdwbmFEUVVxQXBNcHNsS0h0d05GS09FYTJQYlo1TXZMY1FNTGlUVTRWa0xnUXRPZmJYeUFXcUw?oc=5"
+        }
+      ],
+      "news_query": "Delcy Rodríguez leader Venezuela",
+      "forecast": {
+        "probability": 0.88,
+        "reasoning": "Delcy Rodríguez is currently acting as Venezuela's interim president and is announcing pardons and policy changes for December. Unless there is a sudden transition or election within the next four weeks, she will very likely still be head of state on December 31."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.075,
+        "best_bid": 0.07,
+        "best_ask": 0.08,
+        "volume": 3009134,
+        "liquidity": 90905,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 80.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1796706",
+      "event_id": "326604",
+      "event_title": "Howard Lutnick out as Secretary of Commerce by...?",
+      "option": "December 31",
+      "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "rules": "This market will resolve to “Yes” if Howard Lutnick ceases to be the US Secretary of Commerce for any period of time between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Lutnick's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from the Trump administration however a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.145,
+        "best_bid": 0.14,
+        "best_ask": 0.15,
+        "volume": 688586,
+        "liquidity": 47190,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\"",
+          "source": "CBS News",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG9uMVBQX2g2dmNDWFlOT3ltY1ZQOUtFbGs0YkNBT0tMNzB3VFp2TUZKU2VGWWtpYXY1UDFBUVpYQmtHb2lyeHU5LU02NERabl9lRGVJOUJpdXJ6N2VIMVRRQ2oxejhuLUszTTU4WjJCYVVjT3BLeFFkeV9uUXl4NEZ6emQ?oc=5"
+        },
+        {
+          "title": "Lutnick reverses decision to pull out of Senate hearing",
+          "source": "The Hill",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2VkQnlEZ0dMZ0tPdjBhalA2Vk1nSDFZMS1TdTdfRVBudXlPeFZLUFZGbU15U2FWdGhsMmVheWdqaFJtMXRTLWEzVUs4YVYxRDZFdVF1cHM0TWVOT3dSZUdJNnVzWUpTdk5PNXdqd3VvZW9DTGdDYWRRMk5rU3dSMlZDSkpDSlpkUkRIY2RJbi1PYkVHcWlfN3lWa3R0THc3VUHSAacBQVVfeXFMT2FhM29IWGFnZzRUMS0zd3lPRVU3X0R5UDdSeDJ5ZV9XTEFURHRkMmQyZ0JwemRiRk5HNkFMUjQ1Q0VSR2tlSjRTTUM0b0RCU21PS1Q3WnE3QWIybC1sZTVsS0FPUDRLLTBXRUl6UkhOQ3pycXo3SnlwemRJVmxwbkpzNjFuRm91cF81VFJOTXpwYWlEcTd6VFQxM0FxUloyMlpBYndUN3M?oc=5"
+        },
+        {
+          "title": "White House says Howard Lutnick to testify after subpoena threat from GOP senator",
+          "source": "NBC News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRjJGUGttLVlTSnJqLXVXTndLenI4RDk0QTczMi13cFRLZnNLc2hzSzYwWUREamtiM2JOeDlTZGlNZl9NVkdNVTZrZ1ZFR0l6cnlvbmpUbnl2dVlVdng3TnFuR1JwTlUzRGhsU29uMHJobDYxVWtRZzZxOXM3R05NSVVTRGdoWTZ6dTBndDdJVzdvYjhNRlhJcnViV2pqQjY5YWtobnc5OEtjUVdmaGVNTHZPZjMwRUthQ2NCYkJsYnFscklV?oc=5"
+        },
+        {
+          "title": "Commerce Secretary Howard Lutnick will appear before Senate after trying to back out, committee confirms",
+          "source": "New York Post",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVpLNHdmMTE4emFuQzFaOE5QZTU1ZnR1OHpoQndfU2RzODdzSEstWjFvMzAzVkZrU0xKNzJDc1I2aFFia1BPUUItWkF1ajk2OWJJdnhsX21vME53aGl0OUllVXVvcnF5TVdvQ25KSnluWVl1MHRQT3ZjOFZzbnFER2k5a0dqVVhpbUVCQmY2Xzc0WTRyOWQtRWZ0bVFrYzlMYTFPd3ZLOTloYndXV0VDWjNka21QSjlrSFA4UEZJSmlGeWg4c1BPTjZoOFE1aTNMMlV2bGFB?oc=5"
+        },
+        {
+          "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+          "source": "CNBC",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aZzB5OUZBTTV4YXRMUldyR0xObTNwX1JwaE1zMWtPcnd1aXI3Vl9UNy1RbnlnYm5xU2NWQm40X0Viay1waXE4SVVYaWpaRFhPTlFDRVhFWHBSN0xyd3VXT082dGRyMFk3SmdLQXh3YXhwcloweVlKVmFZWjhYOUXSAYQBQVVfeXFMTWJPNFkzbW9EX0Y3V0pEZHdVbVhfckJiWklVTGEtaU5rYl9lOTUtR1BhNTUyR1VEOGxzTU1VV3JSaUhxdzNuZjJaMWVKTmwtTGIyWTVwVG85Vm5iZFR3R0NGQjc5SGIwUU1UMW1mNEI3NV9qNzY5cjdwc0k3QnRqeW45c21O?oc=5"
+        },
+        {
+          "title": "The Agents Howard Lutnick Pulled off Their Jobs",
+          "source": "The Atlantic",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTNXT0FFUmhGbVlRa0t4Qm1RY1lIT0NJWjlWRHBnMzY3eFlPVVVLaU9LS3ZJZGh0bk1ZaFhBZzFpSFNmN1J0Rzk3bE5XMlo0V2UzN040RjBqVzBKekU1UnQyLTdnYzFOTmp6QnRUWGVla0R2VXUydURmVnNqOFBmSHBmYkNwb3NGNEVkOF9RRlQtQUg0N0xydEdDal9hM0hXWHc?oc=5"
+        }
+      ],
+      "news_query": "Howard Lutnick out as Secretary Commerce",
+      "forecast": {
+        "probability": 0.13,
+        "reasoning": "Lutnick is under heavy pressure, with reports that he impeded Nvidia chip-smuggling probes and a fight over his Senate testimony. But Trump rarely drops cabinet members quickly in the middle of a scandal, and only about four weeks remain. The risk is elevated but still well below even."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.145,
+        "best_bid": 0.14,
+        "best_ask": 0.15,
+        "volume": 688586,
+        "liquidity": 47190,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.0 points; counting only part of it (cautious sizing) leaves 0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7362307",
+      "event_id": "1461523",
+      "event_title": "H200 average rental price in December 2026?",
+      "option": "Above $6.00",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the H200 (OCPI-H200), currently displayed at https://data.ornn.com/markets/h200.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-H200 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-H200 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of H200 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.785,
+        "best_bid": 0.78,
+        "best_ask": 0.79,
+        "volume": 330224,
+        "liquidity": 19429,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "The H200 index was at least $6.50 at the end of November, which gives a comfortable cushion above $6.00. The December average would need a sharp, sustained drop to fall below that level."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.785,
+        "best_bid": 0.78,
+        "best_ask": 0.79,
+        "volume": 330224,
+        "liquidity": 18762,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 6.0 points; counting only part of it (cautious sizing) leaves 2.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "1090496",
+      "event_id": "48930",
+      "event_title": "NATO x Russia military clash by...?",
+      "option": "December 31",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if there is a military encounter between the military forces of a NATO country and Russia between January 2, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA \"military encounter\" is defined as any incident involving the use of force such as missile strikes, artillery fire, exchange of gunfire, or other forms of direct military engagement between NATO and Russian military forces. Non-violent actions, such as airspace violations, firing of warning shots (such as the June, 2021 Black Sea Confrontations between Russian forces and HMS Defender), or cyberattacks will not qualify.\n\nInterception of missiles or other one-way attack or loitering munitions (e.g. Shahed drones) which are targeting a 3rd party other than the listed countries or their respective forces will not alone qualify. Shooting down UAVs which are not munitions (e.g. MQ-9, Orlan 10, Orion, Bayraktar TB2, etc.) will qualify.\n\nIntentional physical collisions, including aerial interceptions and naval ramming without the direct use of weaponry, such as the 2023 Black Sea incident—where a Russian Su-27 damaged a U.S. MQ-9 Reaper drone's propeller, leading to its crash— will not qualify regardless of damage.\n\nMilitary contractors will qualify only if confirmed to be operating under the direct command or coordination of the respective state’s armed forces (e.g. the Battle of Khasham would not qualify).\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 4270923,
+        "liquidity": 36709,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "source": "Audacy",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMTE2MWhJTFdpUkRlRFlUQVZHZGxPZDdRTWpsTTFVM1oyb0pYWm9ndHp2VThsbWJmZnFQeUdLOThhUFJjcGlXWUVwem9HLTFpbVdSMF9tTFhSbE4tM3loeVlUOFE2dnJ4ZENCZV9TU0diNU94VmNZbGRFUGVkaGNKTVd1UTZiRmRtNWsteWcxOVhrQUtvRVF2eVd0YWs4ME5LY0lhUlJEMXRDblZaS1ZBM1lESGJQbnZScEE?oc=5"
+        },
+        {
+          "title": "Turkey - Russia, Regional Affairs, Erdogan",
+          "source": "Britannica",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWko5cXlobWwzWWVkc0pZYXhOaGFIdWhyWmo5ckxrdHBGbGgxRWI4RG9yc0liT01ieDM3TW9jRGJMdDBlTWR1MDdiSTYxLXNHWHVsUjZhaWNQZlZBZ0RSMlo5ZGhKVTlsR19lVWR1cFpCUVZBRGFYaW9SLURrTnltbTVEanM0dVNEQUd3bkFuQy1FU25ZbktPT2ptZ01TRWNXT0wxbkl5WjI?oc=5"
+        },
+        {
+          "title": "NATO Ally Reinforces Border With Putin’s Russian Exclave",
+          "source": "Newsweek",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckIwXzg5R0F6eW5VYmY1LTZQTVhLdnZVSVFpNE1iSjYyQVBURGliVEFqdUNWdjJwcDZOZjhURXRvNEE5WVJOMUlSN1lnVU5iTGpmNWxnYnpXZmhQMm03T2lvTkdGc3ZGTTlCenN0ZVNUX1BGMWpTVmlhQlJqTGxNM0QyVXpKbzFGQWg0NjRyd3dERFU?oc=5"
+        },
+        {
+          "title": "UK steps up war preparations as Russia threatens NATO with nuclear strikes",
+          "source": "Ynetnews",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xbkExdmxBMDBpVC11WDJxeGRJdmk4WVFDcjZyTXJicjVTazBUUHl4TkIxX3RRTm1ocVFRY29nOEFmMFYzZFJRM01OZk1oVjJaQTVURGN3?oc=5"
+        },
+        {
+          "title": "Russia-NATO War Risk May Outlast Ukraine, MP Warns",
+          "source": "Военное дело",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkdWb2oxRG9JSFZ2UVlocW9NMWVEUUJiZzI0OVlqUGpycnJZYWl3c0xFbVMxU3lmZmVCdWZvb1pPa21JYXNmcHVjTGFiUE1PUFBfSVYyWXl5UTZhUnhnZ2d4VlNybkg3RmNZZzBzY25Sa1ZoR3htLUo5Q1RSaVNReXZLcmc4dTJITGprSG1PVFhoZ2V4?oc=5"
+        },
+        {
+          "title": "Germany has reacted skeptically to the idea of shooting down Russian missiles over Ukraine using NATO forces",
+          "source": "LIGA.net",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGxucG9HUUhiSXRGNjF1TFBuRWJTVHNQYmFlSEduSmFyMW1FMW5kM0RGaDMxdnpLa1Z5R1dYMzVLWHF0eS1sb0ZLWVVlc0lrWC1VclJ6NnVzY3JlT2FCNTFLTVp5OGNoS3RqUlF2NmpxVnRVeGJvVDNxSXJsTzBldVVaSFZ3Tm9FOVlaV2hXLTRNMHJQTm1vNkViajk1WDJaRGpPaVFpX1BVUm1paVRyY0NfbklPOFZGazZqREc4eUh3WkNIa0F5cUVUOG5CUzF4c0tTdDVQZGVfZ9IB3wFBVV95cUxNbE5YbnZDZWZvVkZaRnBXeEVfQklCSURzLURheHJWeS1yM0hVNzhtU2QwTWYxVkEwVkowZHNOYnJKYVMtSUd5MDBzbVlfem9FeEtGTmxvd3BDb2FKc09rSk1lX25QeDZXNnFUaTI3V2YzdVA3X0o2SlB6M3VXXzVHNzFITkpjbnI3ZkpybURySi1aSlBNcG9zVW1iVjU3d3doY09UTzZGODZJeE1aVDhvUVIxbTdCX1MtUVFXNzNLdGJEbkw0cEdON0twSmxhWXluM2l6ZWs4ZFBUV0prbzQ0?oc=5"
+        }
+      ],
+      "news_query": "NATO Russia military clash",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Tensions are high, and Poland is pushing for NATO shootdowns of missiles over Ukraine. However, allies like Germany are skeptical, and Rubio is warning against widening the war. Direct use of force between NATO and Russian forces remains rare, and the window is short."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:39Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 4270923,
+        "liquidity": 38200,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.0 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "3392722",
+      "event_id": "808659",
+      "event_title": "2nd Largest Company end of December 2026?",
+      "option": "Alphabet",
+      "question": "Will Alphabet be the second-largest company in the world by market cap on December 31?",
+      "rules": "This market will resolve to the second-largest company in the world by market cap on December 31, 2026, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/2nd-largest-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.285,
+        "best_bid": 0.28,
+        "best_ask": 0.29,
+        "volume": 18707,
+        "liquidity": 9543,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Prediction: Alphabet Will Be the World’s Most Valuable Company by 2031",
+          "source": "The Motley Fool",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjB2RVN6Q0Q2M1FVa2FMWVVTc2RHNnZJangtNUdnal9mTExEQkw3dTdrTUJsNXNlZ0dDVE5WaHNtUEZrQS14dkFzX2RZNUpGbGZUc3AzRkpnX1VTdHQyaUphcjU5dUNfZXNyNk52a19NX3hoOTBFOTRRd244cDZZLXJYVllmUkhVbzEyQ215YV9Hb2hQQVBJbVhLN3hpUm5oQ19oczBnTnk1Rm5aX1NUUDF3?oc=5"
+        },
+        {
+          "title": "Alphabet Is Most Beat Down AI Company",
+          "source": "24/7 Wall St.",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVNsWEZKQTd4SFFpWElBa3MtaEE0NUtMU3JocG13VjlqZjAxUDVZUExZOHNuUkF4WEl3eUR3T3dYQThQTzFBRW5FTmt0VVFGQW9LeXRQYzMtcWNMRGdCWGNGdUxHb0hxempMYW8tOHpHLUZRZWNmMnp5SHNfM1hybXR3Y0FROXFG?oc=5"
+        },
+        {
+          "title": "Alphabet Shares Hover Near 52-Week Low as Cramer Calls Bottom, Truist Keeps $410 Target",
+          "source": "BigGo Finance",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAycEh3dWU2TGtoS25RMjhZNTFCOFdaQXZfaWN4RnI4SUI4TmtzekJEcHFDcWYtUk1mTDZ0Ti1jX3Vxd0pBMDlWR2F2dnViN2ZaZlZhNFVaWURVdkkzZHpSRlZvaXdYZkhzbmVuZU0wOXVBbXMtZVE?oc=5"
+        },
+        {
+          "title": "Prediction: Alphabet Stock Could Be One of 2027’s Biggest AI Winners",
+          "source": "Yahoo Finance",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjkzRTd3WHVnYTQwTE9zN1hRcXNvQVhuUU5FcjNYSFdlaUVnRHdWLUZxZVV0OGZTU1dsMmhqVkltMTN3NHhWcE1BZndDLVVYZWVLTVhYZlQ3dEdTSXhXbV9uRS1IWlFXTVhaa256aHF6LXZSUXFSQm1FM2FyeEdDOHlIM19IVE9oS1ItUnBnX2VmMUk2Y2lNeHcwckVyR0RR?oc=5"
+        }
+      ],
+      "news_query": "Alphabet second-largest company world market cap | Alphabet second-largest company world market cap economists forecast",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "Alphabet is described as near its 52-week low and the 'most beat down' AI company in late November. It is therefore probably ranked behind Nvidia and Apple and possibly Microsoft. Climbing to second place in four weeks would require a large relative move."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:40Z",
+        "crowd": 0.285,
+        "best_bid": 0.28,
+        "best_ask": 0.29,
+        "volume": 18707,
+        "liquidity": 9568,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 18.0 points; counting only part of it (cautious sizing) leaves 8.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "1250830",
+      "event_id": "91942",
+      "event_title": "Measles cases in U.S. in 2026?",
+      "option": "↑7.5k",
+      "question": "Will there be at least 7500 measles cases in the U.S. in 2026?",
+      "rules": "This market will resolve to \"Yes\" if there have been the specified amount or more confirmed cases of Measles (Rubeola) in humans in the territory of the United States of America in 2026 according to the CDC case counter between January 1, 2026, 12:00 AM ET and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market will be the CDC Measles (Rubeola) counter (see: https://www.cdc.gov/measles/data-research/index.html) at the resolution time. If the counter becomes unavailable, another credible source will be used.\n\nNote: Only cases reported by the CDC Measles (Rubeola) counter will qualify, regardless of reports from U.S. State agencies or other sources.",
+      "topic": "Science",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/measles-cases-in-us-in-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.89,
+        "best_bid": 0.88,
+        "best_ask": 0.9,
+        "volume": 366654,
+        "liquidity": 5477,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Map: Measles cases in each U.S. state",
+          "source": "Axios",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTGFIRzc4akdjV1ZiTi1ickJvMjNKX1pzc2VENndYd0MwSmFxaTlEYW9HOVBfcTFBYWdrZGlUYmEwaGowQ1Z5ZXNEcWxwOFBMSFAwallBLXJSRTRlUFdEWndLR0t4OGlza2RWVDgyc3lkTG5uNEZhRjJQYnZsZVU?oc=5"
+        },
+        {
+          "title": "US measles activity rises before holiday season, tops 6,000 cases",
+          "source": "CIDRAP",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1Q3LTJDX0tzbXhnYzc5d0VjU2pOZ0hWRV9CUUQwc2x0Q0dPU3E1dEFDQ3d3azJkcGRsckxHd3hrcHdSeEdCUFVLUzFER1hwYmpESTFNa2U3UE9naDgwZW5KQV9ZX0t4MU1WRHQwYUZpc0ZpLXZGUDhSOVE4MmQtM1JBMllQODZVLXVEdmsxLWJKRjlzS3c?oc=5"
+        },
+        {
+          "title": "Why are health experts concerned about rising measles cases in the United States?",
+          "source": "VCU Health",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUVvc1dkdlNBZEFaV2t3eWdMUGhwRHphUlVJeThkLXlnOVYyMWprMnMwNnc3M0xTMGVSN1Nna3hSX2VNaDVvM24wRVB1ZjljUERRUVZIQXhMZ3VCaGdsaFZJYnY4WGVsVWlGdWNjNUUycDlRTHZNMzdMLWlidmhoZEdWQUNfWTZxNFBPczc0eHRlUTZsNE12N1NGWXlZekFmRkRvQjBEbC1KVDh0SFBKTUZn?oc=5"
+        },
+        {
+          "title": "What the Return of Measles Means for the U.S.",
+          "source": "Time Magazine",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDFQVFlfWVFkY3lNYzN5ZFhjclNNQXQ5TkNwcE9xMEhScFpiX0dFY3JHSVhra3BLYnl4ZVN6clFLR21saWtvalFkb2RPMjVpWi1HQVpUNlFPZkxLM1JYVmVWLXdHWU1VRE9GRFRicmlTbVRSSDlKTVJxMXZpZVQ4VVhXOTM2QQ?oc=5"
+        },
+        {
+          "title": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak",
+          "source": "Oregon Public Broadcasting - OPB",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5"
+        },
+        {
+          "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026",
+          "source": "CBS News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5"
+        }
+      ],
+      "news_query": "measles cases U.S",
+      "forecast": {
+        "probability": 0.08,
+        "reasoning": "The CDC count just topped 6,000 at the end of November. Reaching 7,500 would require about 1,500 more cases in roughly four weekly updates, far above this year's average pace of about 550 a month. That would take a dramatic holiday surge."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:40Z",
+        "crowd": 0.89,
+        "best_bid": 0.88,
+        "best_ask": 0.9,
+        "volume": 366654,
+        "liquidity": 5564,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 80.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "690200",
+      "event_id": "84803",
+      "event_title": "What will Fed Rate hit before 2027?",
+      "option": " ↑ 4.5%",
+      "question": "Will the Fed’s upper bound reach 4.5% or higher before 2027?",
+      "rules": "The FED interest rates are defined in this market by the lower or the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to “Yes” if the lower or the upper bound of the target federal funds rate reaches the specified level at any point by December 31, 2026, 12:59 PM ET. Otherwise, this market will resolve to “No.”\n\nEmergency rate cuts and hikes outside the regularly scheduled meetings will be considered.\n\nThe resolution source for this market is the official website of the Federal Reserve at:\nhttps://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the relevant data showing the reached level is published.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/what-will-fed-rate-hit-before-2027",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.0525,
+        "best_bid": 0.043,
+        "best_ask": 0.062,
+        "volume": 61148,
+        "liquidity": 7024,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "The Fed Isn’t Done Raising Rates—These 3 Dividend Stocks Actually Win When They Do",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlpxTmw0aUdGOVNQVEVTM1hWVkJSVkNGMUFUMTlYNkJkSUFiaC16QkdpVk5aRjdTbVU5SHJScDNPc3dpS244M1Y5eHc2RU85TXFuT1FIWVJPOGtLdmtRWm1VbXl2V0JrSUhJX1k2eDRyTm9iLWJMbnlKWU1vNU9NdWROd2xkUEtWSWp6RFJwOExhaXlRMG9RNE5vUnZKRG1hR1JDRU8yRC1lU21LX3lBdFZXODY5YmxXTDVzNG1xSlAyanc?oc=5"
+        },
+        {
+          "title": "This Stock Market Selloff Could Block the Fed’s Rate Hikes",
+          "source": "24/7 Wall St.",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1U4dnBGMkhzWi1Rb29JRUtmWWgxYktRY2FsWE1HUzJPZUgzaGlUT0w1YnJQOFlOZjQtZ2FKdTVHTl9oUzJObXJ6NERDbG1mVG10R1JWR1YzdFVOaEt4SXVUU3RFVlcydHFrNVRZVjBKYkFaNWlpWXZHa2FqWnh0Zzlmcy1MRjZGZEtzX2IycC1ZSnJVYVZqYlZYak9xQlNCcW1j?oc=5"
+        },
+        {
+          "title": "US Dollar: Will Labour Market Resilience Lead to Two Fed Rate Hikes? – Commerzbank Sees That Outcome",
+          "source": "www.tmgm.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3VwMUM4aTVRRDlBU0FGVFFHek5mN0JiNzBqVHhRd3dJYU5EM2FJSEMzSjN0dk5YcWlUZ3FFclJ3OWlGajdiZ05ReENoVnRyeHpoWGhfVjF6Q1cxYktTV2Q0WGNhX2JzTW5EU2lNZzItalI3UDBiSU9pTGY5cWNndi1XNFlIaGZwTWhvRXJna0FfODVyVm9GcmcyTk5uXzM3SkMzY1ZVdmdqQkJ5ZndLS2lWRzZiY005T3E5LVRpWWh4NmkyRF9qUWd4bmotd3c?oc=5"
+        }
+      ],
+      "news_query": "Fed upper bound higher | Fed upper bound higher economists forecast",
+      "forecast": {
+        "probability": 0.18,
+        "reasoning": "The headlines suggest the Fed is in a hiking or hike-debating phase, but it is unclear whether the current upper bound is close to 4.5%. With only the December meeting left, reaching 4.5% would likely require the rate to already sit at 4.25% plus a hike that a recent stock selloff may discourage."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:40Z",
+        "crowd": 0.0525,
+        "best_bid": 0.043,
+        "best_ask": 0.062,
+        "volume": 61148,
+        "liquidity": 7021,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 11.8 points; counting only part of it (cautious sizing) leaves 5.4, under the 10-point minimum."
+    },
+    {
+      "market_id": "3565801",
+      "event_id": "148014",
+      "event_title": "What will S&P 500 (SPX) hit by end of December?",
+      "option": "↑ $8,000",
+      "question": "Will S&P 500 (SPX) hit $8,000 (HIGH) in December?",
+      "rules": "This market will resolve to \"Yes\" if, at any point between market creation and market close on the final day of trading for December 2026, any 1-minute candle for S&P 500 (SPX) shows a final \"High\" price equal to or above the listed price. Otherwise, this market will resolve to \"No.\"\n\nAll prices recorded during regular trading hours of the primary exchange for the instrument, as reflected in Yahoo Finance's 1-minute interval (\"1m\") data, will be considered.\n\nPeriods when the market is officially closed (e.g., holidays or maintenance breaks) will not be considered.\n\nAll times referenced are local to the primary exchange on which the index trades.\n\nThe resolution source for this market is Yahoo Finance — specifically, the 1-minute interval (\"1m\") chart data for S&P 500 (SPX) available at https://finance.yahoo.com/quote/%5EGSPC/. If, at market close on the final day of trading of December 2026, price data is unavailable from Yahoo Finance for any relevant period, price data from Wall Street Journal Markets, Google Finance, and Market Watch will be used, in that order. If price data is not available for the relevant period from any of these sources by December 31, 2026, 11:59 PM ET, this market will resolve based on the available data at that time.",
+      "topic": "Business",
+      "end_date": "2026-12-31T21:00:00Z",
+      "url": "https://polymarket.com/event/spx-hit-dec-2026",
+      "snapshot": {
+        "time": "2026-12-04T11:30:01Z",
+        "crowd": 0.06,
+        "best_bid": 0.041,
+        "best_ask": 0.079,
+        "volume": 10995,
+        "liquidity": 9805,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "S&P 500 Index(.SPX) Stock Price Today | Quotes & News",
+          "source": "Moomoo",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOc2RfamVhWC13emZlODdJaUYwNWEzZEpyMnFhdi1KMVBIejU3dVIzcVE1Ukd6STd5d2NWUnRpam9uTFl2b3JNUWRVOHBQb1d1Rk5tcEhOaHU1eHUwb29yckhWZXYtZjQ2Z0JQWnRKTDVENHVwMGVNa2pDVGJKVEtGQ3VMVm9IWDNDUVhZVHlQcHJhRzlHS0NWLXRYVzZxTEtrcVpKeFlvZFdqX0V2d2phei1oSmswX19VODM1d1pLZGxTZDZJSFRGZF8yM0hVbnJFWmhHekR5dkJJRXZMYUhnY1E5TVU2aU1OamE4ZUwwRDhiZzFsdjZnWVR6SjlibmNDZTRHdmJvaWRjdktLSnNZRXlPdzhzRGFacUU3bHRRS3gzRFJQeFdhalN3My1rR2QtLVZMSV9WMVVucHR3eVNrd2NGSU5PWTJ5NERWa090Z3Z2WXFpUXM0UmN2SEw?oc=5"
+        },
+        {
+          "title": "S&P 500 Update: SPX Records Its Biggest Selloff of the Year Ahead of NFP",
+          "source": "FOREX.com",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa29QV2pOUGV6VlBKd1g0SkdJRWtvOUN5S3hSeUhVdnRrd3VnbC0xSWdJbkd3R1VKVXJBSnZHczhGcDN2QXQ3ZEdiRXVYSjlpMjhRRGJQQ0YxMnlTSDlpQzJuM2VqREk2OVdzUnBLa095YXBxMlQ2ZTdWam1DSS1haEZBNnVLbEJOajY0N2Ita1luWm9DeVFPOHpSckxabTRHanJjdHV4a2pVYklaN1YyWUo4Xzl4VGsy?oc=5"
+        },
+        {
+          "title": "S&P 500 Forecast: SPX rises, extending gains with AI stocks in focus",
+          "source": "FOREX.com",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXVadE52SkNvRGtsdFhrYWR2ZFRGamJMMEQ2TnBCQzVEMWtzRlNKa3NGSXpZV29rSzBlN0xDNnc4ejRkS2Rndm1QVTRtdUJRaGYyZ3lNLVFsc250QVctZDlxVWJkczhXbnJMeENzVnhlYjZUVGpCMkIxdTVmR2hIN0FyQ2s2UFhwcmQtdm5OMnYtZFM2ZHh1eW8td2RJdXJVcHFqM28wRno2aS1xWm5ZRS13emdBZw?oc=5"
+        },
+        {
+          "title": "SPX: S&P 500 Futures Rise After 5.6% Weekly Rally as AI Stocks Regain Ground",
+          "source": "TradingView",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnpmc0xicGE0ODJlbG5Cb2RVOXhRWWNXUC1JZldrR2U4Q0N5R2M5TWNTeTNJSmUyU1lfazRfcTJIbFpOcEZkeGM1NXc2bTZKUGFtMmNnV1FZOVo1VEVWZzFvZ0QycUxJSnFEQi1iUjV0ZW81NGxQR2k2ajIwTnh4cFlwYWVySzdxNURyRDFMQWVfbVlYcUZfREJ0UnRwTHZ3UUltUGJPSm5OUjBra2FOYWZPaG1vWldyaTFsT1kwU3NaZS1DSGthQ0lqQ1RaSkZoYUE?oc=5"
+        },
+        {
+          "title": "S&P 500 (SPX) Ends October 2026 Correction. Is a New Record High Next",
+          "source": "Action Forex",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDVsZGdiZnV3NWZfOWJnekxlbWdWcXplbFk1bnhjRGdmbUJINF9YRU9VNmhydGVPeGJoTFQ2czFXSDBDTENyWUY3VzF2by1peGVoNjI5NjRodjB2a3dVYmNGSm50TnJ6U1k4SmZURklpWTVoTjZ1MnJGdFhHNUdBdFJDNE5BbGFKOFA4QnpER3VENVBxcko5UVdDTXkwN2hHeGVTS0daWTNwcF96eS1KYWdjN0pIXzNSanhwMUZOWWpoXzZsem15ZTdkUnhTUQ?oc=5"
+        },
+        {
+          "title": "Stock Market Today: S&P 500 SPX Eyes 7,500, Nasdaq IXIC +0.8%, Dow DJI Stalls as AVGO Rips 4.5%",
+          "source": "TradingNEWS",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0t3VjBhUVF3cWxKdnFJQXpqZUxOMmRLRm5TdU50bUREcHdFZHZzSlBYY3J2bUNtV1k4emFneFZJZXlvSWZnRTRzWGZ2SXpKWjM4d0lNamlOUm9fWC1QdXNGUGJXVl84MDdxc3gySktHVVNzX1I5ZktJQjdDbk9wS09XTk1lZnBrb0pjQzJUOVl2eWRNb1NFXzBlYWNFaHlCQ25rSjNpRGp3a3hwX19HdWN1TXh5N19j?oc=5"
+        }
+      ],
+      "news_query": "S&P SPX HIGH",
+      "forecast": {
+        "probability": 0.11,
+        "reasoning": "The S&P 500 was around 7,500 at the end of November. Reaching 8,000 in December needs roughly a 6-7% gain within the month. Given typical volatility, the chance of touching that level is low but not negligible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-04T11:32:40Z",
+        "crowd": 0.06,
+        "best_bid": 0.041,
+        "best_ask": 0.079,
+        "volume": 10995,
+        "liquidity": 9807,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.1 points; counting only part of it (cautious sizing) leaves 0.6, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_014fNxWv6oJBxxcEju1JKQHy",
+  "forecast_at": "2026-12-04T11:32:39Z",
+  "usage": {
+    "input_tokens": 8242,
+    "output_tokens": 2554
+  },
+  "cost_usd": 0.042,
+  "budget": 40.26,
+  "account": "phase-1.2"
+}

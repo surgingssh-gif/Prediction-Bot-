@@ -1688,5 +1688,35 @@
     "outcome": 0,
     "resolved_at": "2026-12-02T20:01:42Z",
     "question": "Will OpenAI’s valuation be between $1.20T and $1.30T at the end of November 2026?"
+  },
+  "6440141": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T07:02:23Z",
+    "question": "Will Trump speak to Emmanuel Macron by November 30?"
+  },
+  "6440148": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T07:02:23Z",
+    "question": "Will Trump speak to Luiz Inácio Lula da Silva by November 30?"
+  },
+  "5197571": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T06:34:33Z",
+    "question": "Will the Reserve Bank of India make no change to the policy repo rate at the December meeting?"
+  },
+  "5197570": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T06:34:33Z",
+    "question": "Will the Reserve Bank of India increase the policy repo rate by 25 bps at the December meeting?"
+  },
+  "6976265": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T10:37:39Z",
+    "question": "Will Puma Shen win the 2026 Taipei Mayoral Election by 8% or more?"
+  },
+  "6976264": {
+    "outcome": 0,
+    "resolved_at": "2026-12-04T10:37:39Z",
+    "question": "Will Puma Shen win the 2026 Taipei Mayoral Election by between 4% and 8%?"
   }
 }
