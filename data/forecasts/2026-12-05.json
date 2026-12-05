@@ -1,0 +1,781 @@
+{
+  "run_id": "2026-12-05",
+  "date": "2026-12-05",
+  "created_at": "2026-12-05T02:23:05Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Business": 1,
+      "Economy": 16,
+      "Entertainment": 5,
+      "Politics": 47,
+      "Science": 1,
+      "Tech": 56
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (337 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.241 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 35 times out of 108.\n    30-70%: it happened 72 times out of 143.\n    70-90%: it happened 27 times out of 46.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "7277466",
+      "event_id": "1445704",
+      "event_title": "B300 average rental price in December 2026?",
+      "option": "Above $11.00",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+      "rules": "This market will resolve to \"Yes\" if the average Ornn B300 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn B300 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B300 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the B300 (OCPI-B300), currently displayed at https://data.ornn.com/markets/b300.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution.\n\nIf any value for December 2026 is not finalized by 11:59 PM ET on the 7th calendar day after December 2026 ends, this market will resolve using the finalized values available at that time.\n\nIf Ornn discontinues the OCPI-B300 index, the page becomes unavailable, or Ornn materially changes the index methodology or unit of measure, and as a result no finalized OCPI-B300 values dated within December 2026 are available by 11:59 PM ET on January 7, 2027, another credible source of B300 rental price data will be considered. If no such source is available, this market will resolve 50-50.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.415,
+        "best_bid": 0.41,
+        "best_ask": 0.42,
+        "volume": 386690,
+        "liquidity": 26467,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "average Ornn rental price | average rental price",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "I found no data on the current level of the B300 index. Thresholds like this are usually set near the prevailing price. GPU rental prices in this period have run higher than I expected; I underestimated the H200 index earlier. I put this near a coin flip, slightly below."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:37Z",
+        "crowd": 0.415,
+        "best_bid": 0.41,
+        "best_ask": 0.42,
+        "volume": 386690,
+        "liquidity": 28125,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.0 points; counting only part of it (cautious sizing) leaves 0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "6992277",
+      "event_id": "83804",
+      "event_title": "Who will Trump pardon before 2027?",
+      "option": "Jensen Huang",
+      "question": "Will Trump pardon Jensen Huang before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual receives a presidential pardon, commutation, or reprieve from Donald Trump between November 12, 2026 and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe primary resolution source for whether the individual is pardoned or not will be official information from the US government, however a consensus of credible reporting will also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.0605,
+        "best_bid": 0.059,
+        "best_ask": 0.062,
+        "volume": 310194,
+        "liquidity": 40716,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Trump says pardon is always an option for Huang, invoking the Fifth isn’t necessary",
+          "source": "NBC News",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWWZqQ2JqTjh2aG9BQlBlbVI3TjFMNjFPQzY4anZ5WF9kYVNma1RkeWU4YmhHYUxqd2NVY1VHdW4ya1pJZ0wxYUFqaWJHT0MyYlowTFp0cTRGeHhQOGNIOG5OeVlVUUhFTTJ1YlhWNmE4Q21IbVZpVGlzS3lJUVlQRkhCNS1KYUp5X19OZ2owTVZoQWY2NGlnZkk5eGFCY09YeUJnblFSaE5QM3VKazZkN3NOS0JZS05WclZ4OEZUeHRFaExv?oc=5"
+        },
+        {
+          "title": "Trump open to pardoning Jensen Huang if needed: NY Post",
+          "source": "CNBC",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95TXVvak1TQUc4N04xX3d6OUwyOWdBTkdoX2lQTXlJVVhJX3pOMnJlSHJoY0RBNWxzcVhNSnpmTDNlamN6ODU4SE82Q2k0d2xTN3F6WXY3S1Y3b3FGTVhLaDVxMlZ1eUJMMmRDNEw0Wmk5d9IBd0FVX3lxTE1LbmFCUzFidnBiRmxpM2dHWlRfSFI3ajhIcDhVN0t2R2hjRXJ0c3pVYlJ3VURtTE9vRHdmUFR1c1dBSlN6SDRqOTlKRUxtajZzN0NRd1dSZTlPUVA0VlRiNG1zaDloakIwOW5IaEhOXzNUdjJ3eEh3?oc=5"
+        },
+        {
+          "title": "Vance says Jensen Huang doesn’t need pardon after Trump says ‘it’s an option’",
+          "source": "The Guardian",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUk2WFAzeE45VlllNGFmRXN3UXBzM3puMV9GdURNYVJIcWxwQmpCN2p4Ni0zSC11YzNMaVp4RVNtV1BSUVB4cFd4bG5fMlowU09FM0t1T1dMOVVQV2hMNEtJZDR3SkhtZVY5TnNPZmVQampKcXczVDUxZVR2ejJxV0thaVRnaE9GckRaZUlBYlBPT3A4LVE?oc=5"
+        },
+        {
+          "title": "Trump Says He’s Open To Pardoning Nvidia CEO Jensen Huang—Who Reportedly Still Holds Security Clearance",
+          "source": "Forbes",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTUtJeEpfeE9fd0ZaREJhazAyZkQ1dDNxWTZxWE1sQ2dVUnV5NjhnbTh3NGFUTG1oZm1fVXZZQnotRzBCTkdWSEVoZWFNN3pqeGlla29GS0hCZEQ5UWlJeG9QaHE5TkRnbHZ6MGU4Ym9mWkc2bE9uU3pCZF96LWo0STdrQlNtNE1YRkliWEhnTUZDVUVqUUxoZ2RHYTJzOElWQXRRWXBzamtvZGlVeHNGeDFEemNaRHk2THFYdk0xQWtqb04wVV9YZGtaRDdEY3NiRjJqSk5RT0tsVnRiY25fWUUzODVvQTZsN2M5ZA?oc=5"
+        },
+        {
+          "title": "Trump says pardon for Jensen Huang is ‘always an option’ but likely won’t be needed",
+          "source": "CNN",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEg4aDlMdzhneHQ5d3BwcGhHWjgxTXctM3RTVndfaFZSLS1sUTdyTG5fY0hENWJoSk1jek8yejZLRk1Fc05XZFIzc2ZDRk05M2padnk2V0luUkQ4WDJpQjVINGd6cXlXbjFQVGxGR3kxUUlXQjNoUE5MT0Nnc3VaU2pabEVjZw?oc=5"
+        },
+        {
+          "title": "Exclusive | Trump leaves door open to Jensen Huang pardon — and urges him not to plead 5th to Congress next week",
+          "source": "New York Post",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHVzd2h3em1OLWJ2ekNOTzZTMHZTSGVZdXFMcmJtM08ya1h3aWRUeXRBQnhRdGxCMldNZkh1Z0NzaFIxeEdMRmhZZ0hlMFFHUm9zcWM2a21MMEp3WjFQVk5kZVgxWDdldHFBSE0tdXJYT0RFSXpWbWJvMU4yX00wUW1UejRRRGZlT1Uzei1CbXdJeXl5a1A3TWNvN1BlQkpQaXh4WGp3Z0xoUTQ3dnVPdHBHOUZCN0Nza0FCRTF3eVpOUGE5cnFHVHhJUVNvN3AzQ3hz?oc=5"
+        }
+      ],
+      "news_query": "Trump pardon Jensen Huang",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Trump said a pardon is 'always an option' but likely won't be needed, and Vance said Huang doesn't need one. Pre-emptive pardons for uncharged people do happen, but rarely and usually not on a few weeks' notice. The window is under four weeks."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:37Z",
+        "crowd": 0.0605,
+        "best_bid": 0.059,
+        "best_ask": 0.062,
+        "volume": 310029,
+        "liquidity": 40457,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -0.1 points; counting only part of it (cautious sizing) leaves -0.1, under the 10-point minimum."
+    },
+    {
+      "market_id": "4418549",
+      "event_id": "995363",
+      "event_title": "Which math problems will AI labs announce solving in 2026?",
+      "option": "Riemann Hypothesis",
+      "question": "AI lab announces Riemann Hypothesis solution in 2026?",
+      "rules": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress toward a solution will not qualify. The announcement must present the solution as the work of the lab, its researchers, or its models, alone or jointly with outside researchers. An announcement that only credits or congratulates outside researchers, including researchers who used the lab's models, compute, or research credits, will not qualify. No further confirmation from the Clay Mathematics Institute or any other organization is required.\n\nThe eligible AI labs are Anthropic, Google, SpaceXAI, Alibaba, OpenAI, Baidu, Z.ai, Xiaomi, Moonshot, Meta, Nvidia, DeepSeek, MiniMax, Meituan, Amazon, ByteDance, Mistral, Tencent, StepFun, Microsoft, Harmonic, Axiom Math, Math Inc, Safe Superintelligence, Thinking Machines Lab, Reflection AI, Periodic Labs, Apple, IBM, Huawei, Samsung, Oracle, Salesforce, Cohere, AI21 Labs, Reka, Sakana AI, Poolside, Magic, Perplexity, Anysphere, Kuaishou, SenseTime, iFlytek, Baichuan, and 01.AI, together with their subsidiaries and research divisions, and any other company with a model listed on the MMLU-pro leaderboard (https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro) at the time of the announcement. Announcements by any other company, organization, or individual will not qualify.\n\nThe primary resolution source for this market will be official information from the eligible AI labs and/or their official representatives; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.385,
+        "best_bid": 0.38,
+        "best_ask": 0.39,
+        "volume": 1283369,
+        "liquidity": 22414,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "250,000-Page Math Slop: Why Anthropic Didn’t Solve the Riemann Hypothesis",
+          "source": "Emerald Book",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmVi1paHdkZ0p0US1LNDM0UFlQb3gzVC1MaUtxTi1iQkFfUWVqajlKVVEyemk0OGtlNGJKVGZwWVdhSDNfTjJRMFVuRG12R2s?oc=5"
+        },
+        {
+          "title": "Does AI solving the Riemann hypothesis usher in the era of technological singularity?",
+          "source": "Washington Examiner",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWVHaXdSV01HQ2c1VnpPYkVsbFFfMVRyWmJqRm5mcXFGa3ZyaGRqYnRwOU1lemg5ejZlb3dwLW1QMlIxRlNjVFhsM0F2d2pTb2tHazlQOWNRTmtLV1VQb2pmcTRuVVVoenRUcjBUNWtPX0ZZckdwQ0VweEhZYVRJaU9RWDNULTJMdHJEY21jSlpGY2NxSW82azlKR1Uwd04zS2NTdFRyRWpYakFxOG91NHkwVm5zbGFWcGZzWHBB?oc=5"
+        },
+        {
+          "title": "Kominers: The Riemann Proof Was Solved by \"Levent Plus an AI,\" Not by AI Alone",
+          "source": "BigGo Finance",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55R1NEMzRGd0NtTXRCREFHNlNDM2dWdXNseTY0ZFBHVE5mNUp0Z0psdmZFU254QUctZkhlS3FuNzJRVEt4TjZ1ajdGZHVlM2pXX0pLV1BVWi10UTQ?oc=5"
+        },
+        {
+          "title": "Anthropic Mathematician Releases 175,000-File Lean Archive Claiming Riemann Hypothesis Proof",
+          "source": "CASRAI",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjloLVl0ZFM0UU9rUFB2aWdqMjZLM2ZONkg1Z0JWcDZCQkxDQjZDdy1SUGlsRmQ3NXZidHhkVUlzVlBFUUo0b2hObHBrbDh1ODdyT01COS1uU0ZiSnN2cmxZbFdUWXptSHgwd0w2SFlyT0lXV3hZM1VhN2VNUERzQ0NwT20xLVlxOVBzZmZySUlOamc?oc=5"
+        },
+        {
+          "title": "Alpöge Announces a Solution to Riemann with Claude's Help",
+          "source": "Brief IA",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUpBNHdCUmZHUU9yOE4zNzlrbEV3TUlTbC1tSHg2YThBVE1aQ1FjY1RiaU5jTVJhWEpfNHczcUhfSUVWQzZvY3o3Z1VkMVhyaTYxbEdDU1I0cVU2aHdybDczTzJKUHBBQUd2d1FPNTF2M1Y3VG9TbmJyX1hJbnhfaEF6NjdaVnU4dFdMQzlkUWJHRWY2T0E?oc=5"
+        },
+        {
+          "title": "After the Riemann Hypothesis was proven by AI, domestic large models queued up to enter the laboratory.",
+          "source": "36氪",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lV2lzN0NtcXRSR3BLWTdCUU1CR0x1Q0d4LXhQdWdNWHgtWEljRVZYWWM4RmZid0dIbnZMSGlfdFR0VkJuamJLbnlucEF6dWM3WjRz?oc=5"
+        }
+      ],
+      "news_query": "AI lab announces Riemann Hypothesis solution",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "Multiple reports say a mathematician described as Anthropic's (Levent Alpöge) released a Lean-formalized proof of the Riemann Hypothesis made with Claude. Some outlets treat it as 'proven by AI.' The key question is whether this counts as an announcement by the lab or an official representative, rather than an outside researcher using its model. Critics are also calling it 'math slop,' so the outcome is genuinely ambiguous."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:37Z",
+        "crowd": 0.385,
+        "best_bid": 0.38,
+        "best_ask": 0.39,
+        "volume": 1282590,
+        "liquidity": 22210,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 11.0 points; counting only part of it (cautious sizing) leaves 5.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "4418550",
+      "event_id": "995363",
+      "event_title": "Which math problems will AI labs announce solving in 2026?",
+      "option": "P versus NP",
+      "question": "AI lab announces P vs NP solution in 2026?",
+      "rules": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress toward a solution will not qualify. The announcement must present the solution as the work of the lab, its researchers, or its models, alone or jointly with outside researchers. An announcement that only credits or congratulates outside researchers, including researchers who used the lab's models, compute, or research credits, will not qualify. No further confirmation from the Clay Mathematics Institute or any other organization is required.\n\nThe eligible AI labs are Anthropic, Google, SpaceXAI, Alibaba, OpenAI, Baidu, Z.ai, Xiaomi, Moonshot, Meta, Nvidia, DeepSeek, MiniMax, Meituan, Amazon, ByteDance, Mistral, Tencent, StepFun, Microsoft, Harmonic, Axiom Math, Math Inc, Safe Superintelligence, Thinking Machines Lab, Reflection AI, Periodic Labs, Apple, IBM, Huawei, Samsung, Oracle, Salesforce, Cohere, AI21 Labs, Reka, Sakana AI, Poolside, Magic, Perplexity, Anysphere, Kuaishou, SenseTime, iFlytek, Baichuan, and 01.AI, together with their subsidiaries and research divisions, and any other company with a model listed on the MMLU-pro leaderboard (https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro) at the time of the announcement. Announcements by any other company, organization, or individual will not qualify.\n\nThe primary resolution source for this market will be official information from the eligible AI labs and/or their official representatives; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.056,
+        "best_bid": 0.055,
+        "best_ask": 0.057,
+        "volume": 775418,
+        "liquidity": 50650,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "OpenAI Navier-Stokes Solution: 10,000 Agents, 0 Verified",
+          "source": "shattered.io",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1dxZ0ZHVzVaajl5YUFyWGdlVUFvNHo2T3RrX1VHRVhoU20yNm9EZ1hmcEhKSWVYb3RHS0c4SGV4THBJTkxjWlg3YmZsZDNudmhzRHhDaDRFb1FtUmh3N3BFS0VTQUdUX2I2X3dOdkE1TDVkeVcyMlMxcjBHWG5ISnNNT2FnMk1pN1dWVS1fRQ?oc=5"
+        },
+        {
+          "title": "Alpöge Announces a Solution to Riemann with Claude's Help",
+          "source": "Brief IA",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUpBNHdCUmZHUU9yOE4zNzlrbEV3TUlTbC1tSHg2YThBVE1aQ1FjY1RiaU5jTVJhWEpfNHczcUhfSUVWQzZvY3o3Z1VkMVhyaTYxbEdDU1I0cVU2aHdybDczTzJKUHBBQUd2d1FPNTF2M1Y3VG9TbmJyX1hJbnhfaEF6NjdaVnU4dFdMQzlkUWJHRWY2T0E?oc=5"
+        },
+        {
+          "title": "Mathematician's tears after the 'storm' of AI solutions.",
+          "source": "Vietnam.vn",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCZFVuNUhYclBMUUxxRDh6QURQZHR4akFlb1paZDdqdjJSZzJXTXZfSmlSREhPSndyNUNfUlRnZDRnaDZWSTdrRHFJaTdOVTlaY096X1B4d3lvT0FnNFBoQlpjQnpXQlhuRmhNQ3gxY1VsemVYU0NoTHkwak5kWWM?oc=5"
+        }
+      ],
+      "news_query": "AI lab announces vs NP solution | math problems AI labs announce solving versus",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "There is no news of any AI lab claiming a P vs NP solution. The only big claims are about the Riemann Hypothesis and a disputed Navier-Stokes attempt. A new P vs NP announcement within four weeks is very unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.056,
+        "best_bid": 0.055,
+        "best_ask": 0.057,
+        "volume": 775418,
+        "liquidity": 51792,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.5 points; counting only part of it (cautious sizing) leaves 1.7, under the 10-point minimum."
+    },
+    {
+      "market_id": "7393476",
+      "event_id": "634802",
+      "event_title": "Iran full airspace closure by...?",
+      "option": "December 15, 2026",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "rules": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reuters.com/world/middle-east/iranian-airports-cancel-flights-until-monday-morning-2024-04-14/), and the January 25 - April 25, 2026 VFR (Visual Flight Rules) flights suspension which did not broadly close commercial aviation in Iran (https://www.intellinews.com/iran-suspends-general-aviation-and-vfr-flights-in-new-airspace-directive-421997/).\n\nWarnings, No-Fly-Zones, or other flight restrictions imposed by airlines or countries other than Iran will not be sufficient for a “Yes” resolution.\n\nAirspace closures which occur solely due to weather conditions, earthquakes, or volcanic eruptions, will not qualify.\n\nThe primary resolution sources for this market will be official information from Iranian aviation authorities and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.079,
+        "best_bid": 0.071,
+        "best_ask": 0.087,
+        "volume": 136532,
+        "liquidity": 28840,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "No Gulf Airspace Closure Announced, but Iran-War Strikes and Record El Niño Complicate December Charter Planning",
+          "source": "Avi-Go",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MTlBkbXdTRlQ2UG5aQURzenpxUTBpUFFrZ1ZpbjJtT1A2WllUeDhaUnE1eWZET2llVUR2SjlReFE5Qy1jTldiWE1yT05xbW9NLXhYMHNndkU4bFdHTHZETnQxNG5qNENGZXh1MXZyTy15Ukk?oc=5"
+        },
+        {
+          "title": "Vahidi: Iran’s Airspace Is a Red Line for Armed Forces",
+          "source": "WANA News Agency",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IOUZGb0xSWlk0REdpWWF3ZmRmUW54cjlMbXZTYlJqcDBNd3N2V0NCNEIxS19pYzBPTVhDMTg3Y0wzWnB1d3RwcU1IU2JKb1FZZ3M0VWVVNW1kaHk2N1ZHa19DS2ZJNGVXci15bllHV2d0N19UZDlxLXlXQmk?oc=5"
+        },
+        {
+          "title": "Afghanistan Sees Surge in Overflights After Iran Airspace Shutdown",
+          "source": "TOLOnews",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kU0MyeDV2Y3dncUszOXJfRnJVRTBPLW45a3R2WnV5alVJRWFsZXV1VFZTM1hNUU15UEtjRWFhRHdBeWFjSUFacWtoQVZkUVFoS2hneVVqb1RBNzVoYUhr?oc=5"
+        },
+        {
+          "title": "US warns Americans in Bahrain of Iran, Houthi attack threats",
+          "source": "Iran International",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaXQwbkl0Wmdnek14Zy1TV3MwMHU4SGxUeEFHX21RellxcENmS0tPU1pUaWsxUmVmS1hHUXRieEN1cFRBUFA4Qkw4UkptUFlLX0E?oc=5"
+        },
+        {
+          "title": "Passenger flights diverted as Kuwait intercepts Iranian drone attack",
+          "source": "Euronews.com",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTVRaEJwRjVGNTBMemFRQ0NEYlAyZktOd2lhbV9iV2tNbjFmVVBKR2ViSW51RzBKS003TXFXNl82TVBZYm5zUnJ0UzhOdjVHMXY5cVNjS0FXblVwcGdiMWxHU0taNjFNUi1LcFZKbzRKdVkyOGhSU2dWelpCTWNSZk0zcmI1bWZWWHYtNmlOd3hSbEgtLWJZVjd2b3ViVjlVVWlIR0tRbzdrd093?oc=5"
+        },
+        {
+          "title": "EASA extends Gulf, Iran and Iraq conflict advisories to 31 January 2027; Pakistan's ban on Indian aircraft runs to 24 December",
+          "source": "Avi-Go",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zWnV5ZjV4cDl1X2Rfc0I2LXFZZUVKTzVweDNfdTQySmdtVkV0eUZJbXE0V0pFdE12VldqQmFpYURtTHZ0Q0dXMmVyMlpYdUhKNEZrNVBhU2wxSGY0ODRYM0tHS1VNNkgtWkd5SHJGSU1nbjg?oc=5"
+        }
+      ],
+      "news_query": "Iran full airspace closure",
+      "forecast": {
+        "probability": 0.38,
+        "reasoning": "There appears to be an active Iran conflict, with strikes, drone attacks on Kuwait, and a reported Iranian airspace shutdown in late November. That makes a qualifying general closure plausible. However, it is unclear whether a closure already in place before the market opened counts, or whether a new one will be initiated by December 15."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.088,
+        "top_price": 0.085,
+        "shares": 289.79,
+        "stake": 25.51,
+        "fee": 0.0,
+        "cost": 25.51,
+        "gap_pts": 29.5,
+        "edge_pts": 14.2,
+        "sized_on": 0.227,
+        "kelly_full": 0.1552,
+        "fill": "order book",
+        "levels": 4
+      },
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.074,
+        "best_bid": 0.063,
+        "best_ask": 0.085,
+        "volume": 136532,
+        "liquidity": 28699,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Bought YES (AI's gap 29.5 points; 14.2 after cautious sizing)."
+    },
+    {
+      "market_id": "716942",
+      "event_id": "91942",
+      "event_title": "Measles cases in U.S. in 2026?",
+      "option": "↑10k",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "rules": "This market will resolve to \"Yes\" if there have been the specified amount or more confirmed cases of Measles (Rubeola) in humans in the territory of the United States of America in 2026 according to the CDC case counter between January 1, 2026, 12:00 AM ET and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market will be the CDC Measles (Rubeola) counter (see: https://www.cdc.gov/measles/data-research/index.html) at the resolution time. If the counter becomes unavailable, another credible source will be used.\n\nNote: Only cases reported by the CDC Measles (Rubeola) counter will qualify, regardless of reports from U.S. State agencies or other sources.",
+      "topic": "Science",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/measles-cases-in-us-in-2026",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.1205,
+        "best_bid": 0.115,
+        "best_ask": 0.126,
+        "volume": 6562541,
+        "liquidity": 3271,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Map: Measles cases in each U.S. state",
+          "source": "Axios",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTGFIRzc4akdjV1ZiTi1ickJvMjNKX1pzc2VENndYd0MwSmFxaTlEYW9HOVBfcTFBYWdrZGlUYmEwaGowQ1Z5ZXNEcWxwOFBMSFAwallBLXJSRTRlUFdEWndLR0t4OGlza2RWVDgyc3lkTG5uNEZhRjJQYnZsZVU?oc=5"
+        },
+        {
+          "title": "US measles activity rises before holiday season, tops 6,000 cases",
+          "source": "CIDRAP",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1Q3LTJDX0tzbXhnYzc5d0VjU2pOZ0hWRV9CUUQwc2x0Q0dPU3E1dEFDQ3d3azJkcGRsckxHd3hrcHdSeEdCUFVLUzFER1hwYmpESTFNa2U3UE9naDgwZW5KQV9ZX0t4MU1WRHQwYUZpc0ZpLXZGUDhSOVE4MmQtM1JBMllQODZVLXVEdmsxLWJKRjlzS3c?oc=5"
+        },
+        {
+          "title": "What the Return of Measles Means for the U.S.",
+          "source": "Time Magazine",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDFQVFlfWVFkY3lNYzN5ZFhjclNNQXQ5TkNwcE9xMEhScFpiX0dFY3JHSVhra3BLYnl4ZVN6clFLR21saWtvalFkb2RPMjVpWi1HQVpUNlFPZkxLM1JYVmVWLXdHWU1VRE9GRFRicmlTbVRSSDlKTVJxMXZpZVQ4VVhXOTM2QQ?oc=5"
+        },
+        {
+          "title": "Pennsylvania measles cases continue to climb amid worst US outbreak in decades",
+          "source": "The Guardian",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmNhNjJUbzIyOFY2OHlzSzNVNmcwUXh2V2N5NmttMDhzV2RTaVJva2tIU2ptZ1ZtalEzMlN2cDBsSm9OWms5eDBmTUpjckhMVVY4RkU2S2ZaaEc4OU4yTUNvM2J0VVI5d2pKLUlHYjkySXQxd1luendmS0tXdjUwWVc1aw?oc=5"
+        },
+        {
+          "title": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak",
+          "source": "Oregon Public Broadcasting - OPB",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5"
+        },
+        {
+          "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026",
+          "source": "CBS News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5"
+        }
+      ],
+      "news_query": "measles cases U.S",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "The CDC count just passed 6,000 at the end of November. Reaching 10,000 would require about 4,000 more confirmed cases in one month, far above the current pace even with the Pennsylvania outbreak."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.1205,
+        "best_bid": 0.115,
+        "best_ask": 0.126,
+        "volume": 6562541,
+        "liquidity": 3271,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.5 points; counting only part of it (cautious sizing) leaves 4.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "1107582",
+      "event_id": "143669",
+      "event_title": "US military action against Cuba by...?",
+      "option": "December 31",
+      "question": "US strike on Cuba by December 31?",
+      "rules": "This market will resolve to \"Yes\" if a US-initiated drone, missile, or air strike on the soil of Cuba is announced or credibly reported to have occurred by the listed date ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including FPV and ATGM strikes as well as cruise or ballistic missiles) launched by any United States operatives, including military forces, intelligence agencies, or other U.S. government operatives, that physically impact ground territory within the listed country.\n\nA strike on any area within the terrestrial territory (including rivers, lakes, ports, but excluding territorial sea) of the listed country counts.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not be sufficient for a \"Yes\" resolution, regardless of whether they land territory or cause damage.\n\nActions such as artillery fire, small arms fire, ground incursions, naval shelling, or cyberattacks will not qualify.\n\nAny strike occurring during this market’s timeframe that is claimed by either Donald Trump or the U.S. government will qualify.\n\nThe primary resolution source will be a consensus of credible reporting.\n\nThis market will remain open until the end of the second day after the resolution time. If the date/time of a qualifying strike cannot be confirmed by a consensus of credible reporting by that time, it will resolve to \"No\" regardless of whether a strike was later confirmed to have taken place.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.0505,
+        "best_bid": 0.041,
+        "best_ask": 0.06,
+        "volume": 5655794,
+        "liquidity": 23722,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio",
+          "source": "CNN",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEVoSHBXNGhMTGNBZmRWbEdLOTczSHlmWmJfU3hITm03dkR4N0dVN1Npb0VTRXhTMGI5elI3VjNRV2NSeXNTTXBHQjBNaFpvUmpxRnhxUzRDdGtfX2FVT0RucENabDhOci1WTVp6OHRIYlpyNHVnOXZQNXQwWlJ5YXhncWVVeHNGSVJjZEVR?oc=5"
+        },
+        {
+          "title": "Trump weighs deploying 101st Airborne to Cuba amid new boat strikes in the Caribbean",
+          "source": "World Socialist Web Site",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tajF6OXdaYW81bXJzZ2R4bWRBV1pGSVc3NWh1U2xTMm1SN3VsVlMzNHhCN0VaaE5XbVJwR0VEa1dITVJ5YzhnekdFZnhMQ3E1SDBFaFk4b0lWVjZ2WWMtSmhWVVc2RFNz?oc=5"
+        },
+        {
+          "title": "A small plane flew over Havana, Cuba, on Friday, dropping leaflets criticizing the regime and expressing support for a political transition. Cuban leader Miguel Diaz-Canel said in a post on X in Spanish: \"We denounce before the world the flagrant violation of Cuban airspace over densely populated urban areas, in a clear counter-revolutionary provocation, which is part of an escalating aggressive scenario against Cuba and compromises our security and territorial integrity.\" Video provided by Cubanet shows the plane dropping the leaflets as people look on. #cuba #plane #regime #leaflet",
+          "source": "Facebook",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNk1vUjE3WkpGbHI1ZTJtcWdLUDlWUXlpY283T3owb0xKSzI4d2E4WE1jVzFuREJIWmIwbHNUb2J2MVVrV2t2QlAyVUNWNHB6SUNaQndIb21pOHdabFY1R295Q1ExVkpQdWtaVXQ3Wkh5cWcyNDQ4WWhha213NjRLTjNVU2xUSlc0UW9HQmtaNEFwWEVMVW4xXzZOc2JJRW52TmdjYUJ4VlV5LXJJMUxzclUyNXBuZTZOZy1wWjJjUnF6WFN0S1NMT0dHeHJGMFltXzhHRFdUR1M0dk5nZl9KbA?oc=5"
+        },
+        {
+          "title": "Cuba: Maps and Geographic Resources",
+          "source": "GlobalSecurity.org",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5N3IxSmh5eEVMV0thM2ExV1laR1dLbEV1dHItUWlZd2tIRzNoX2JpckNPZnozQkJ1RVZJSjRsUlZJYlJ4M2FCU1B4NDJXTUdzUDRfenNqNzdENnVFempQRmxNWEk2dDROY0hJ?oc=5"
+        },
+        {
+          "title": "Bolívar, Cuba, and the Continued Relevance of Anti-Imperialism",
+          "source": "International Viewpoint",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0plYTRrNUdiN2t0QWFnQ1E1NGxDWjRIOUxsZmwybkh4Z2hKMVpzWVNEYWtJQ29sN1hwMnRGdGEwTEhvTkdoSW5TY2x0eVpXUE5pNTBwX1AzaG5LRWxFcVNMb3FUYU5jdElzeG14TEljSmowZmFLeDhZdm9CUlFoYWducXJiZ0d6c3Q0SmRmTGhwMW5POFF5N3B5MA?oc=5"
+        },
+        {
+          "title": "The New York Times. . A small plane dropped leaflets over Havana on Friday that called for the overthrow of the Cuban government. Cuba’s president denounced the action as a violation of the island’s sovereignty. https://nytimes.visitlink.me/nz1n0C",
+          "source": "Facebook",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSW9aMHBfSS1QQkhrV3dHY1FoZWZBUThoczVJcndMZlpWSW52N2FfNVFTbnZNUEF5dmQxaGMxLVF6TWdtRmNLOTRhU0hJUEZuNkk4RjBJYldkNkFfR1Q2Z09Ram5QYmxUUHZ5cU9LU19UY2JhYXFUcGF0Y2tScHdzb0gyQ01aTTIxaXZoZTJjMEItT19mMm0xZG5DdXZDQWtjenM4SU9oV3BMQW1uakQ1Skg2aGktdGo3NEs2ZVMySjNHRXhyMGxJTTl0dWhnVkNTbXNFMA?oc=5"
+        }
+      ],
+      "news_query": "US strike Cuba",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "Tension is escalating: boat strikes in the Caribbean, talk of deploying the 101st Airborne, and a leaflet-dropping plane over Havana. But no strike on Cuban soil has happened, and boat strikes at sea don't count. An actual air or missile strike on Cuban land within about 26 days would be a major escalation."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.0505,
+        "best_bid": 0.041,
+        "best_ask": 0.06,
+        "volume": 5655794,
+        "liquidity": 23722,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 4.0 points; counting only part of it (cautious sizing) leaves 1.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "1048199",
+      "event_id": "22448",
+      "event_title": "Taylor Swift pregnant by...?",
+      "option": "December 31, 2026",
+      "question": "Taylor Swift pregnant before 2027?",
+      "rules": "This market will resolve to \"Yes\" if Taylor Swift announces that she is pregnant between December 28, 2025, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nOnly credible announcements will qualify. Pregnancy announcements that are not credible, for example jokes, will not suffice.    \n\nThe resolution source will be statements from Taylor Swift or her representatives; however, a definitive consensus of credible media reporting may be considered.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/taylor-swift-pregnant-in-2025",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.23,
+        "best_bid": 0.22,
+        "best_ask": 0.24,
+        "volume": 57945,
+        "liquidity": 2236,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Taylor Swift Video Sparks Debate Over Pregnancy Speculation",
+          "source": "Newsweek",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVBoRVBxakQ5MGhtaEpHQVRjNWl2X2ZIRWNwZnRWYlduSTM5OEQ4S2E1U0s5b0h0c2R3TXJFYkNvc05pRzJKM0xoYUR3ZTRDdHZSR0hhX0d6OWJLQzNWOFJOcDl3bXNSRnVVZmtqdVVfUm9weWhkeUo5akNaVnltYmtDR0VDeUI4T2ozb0ZLNUo3RGV0cVlYbg?oc=5"
+        },
+        {
+          "title": "Taylor Swift sparks rampant pregnancy speculation among fans after sporting 'very baggy' sweater to Travis Kelce’s Chiefs game",
+          "source": "Page Six",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM0Y4Ui1zLVdiY1k2aDMxMjZMYk41dE13Q0V5aW1sLXlacWpyZUhacldnd1ZDbGtVRGJJTEZoRDRaaFhoNjFEdXhIQ1g5VldtYXhwemhZR1kyX3VhejhyUTZQUm83eVVuSW13M25RaXE0R21TZDZpS3NXQjZxaWRXc1kwVUJKREZGd0czSUplMUVoMjdFblp3R0d1eFVkeFVKMS1HdEw3SlBKQjJuSUZraWJjMmVWWUFwTXk4RDVWU2ozTXRKcHNUTzVTd1B5YW9tcTgxUElJWlY4N1pIMzVMM1E2YnhXNkhQSG1hcUY1OVAxT3ZNdElOYzRzbkExQQ?oc=5"
+        },
+        {
+          "title": "Taylor Swift Already Shared The Best Response To Pregnancy Rumors",
+          "source": "SheKnows",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOFpDeVZXaE9TY0lua0pnQXNtZ2thaklBVWEtVzUtenQ1MnpCajJqT3FKN21yYUNiQUt4bjgwdU9Ic2c5WlRjZ1ZGYlhaaGtHaDV0bzU1a2hBMm03cHlid19GMnVUS0htQTZ0NXpRUTRRQWRLLWRnYkpRQ1poYkhEdkxZUWt3SWxVOWw2cw?oc=5"
+        },
+        {
+          "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
+          "source": "Fox News",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdlBIWm1obHZFMXA3RmtPTldnSFZibW5TOEhLY2ZQQXNaR3dULWxiWHBzOTJqNGEwOHh0c0F3MUd4bTNjOGU1R3c3T293RXVyYndwdzdYbldjQkRjelU5dkJkdHVQd0FiR3hHTDItVUxFMy1ZakJla0lZQlJSc21BVEFvQkRKaVBrZU5LZXA0TWhLemRwN01GQlZVblprY0M5ZVZWdlgtUHFjeHhuMVVGa082cVAzZw?oc=5"
+        },
+        {
+          "title": "Taylor Swift Sparks Pregnancy Speculation With Appearance During Chiefs-Rams",
+          "source": "Sports Illustrated",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnB2bnROQ29GQzd0MDN1bmFEczdaWENPOV81Z3hXSHhzTTQtUU54VEo1XzRjZkZTNk1PQzBRQmJJNVhVWkVuQkVnLVk4WmhBZXlnd3Y2OUwtWjNjdkVibVRHXzJ4X3p2N3BNeXZEZXNuUlVjMWZkaXQ2Y2otbW0wQ1BoMlpYTkVvQ1ZZYXdSNkVpbE1DOUhyaGdIblV6ekhLbkVPVE84M0FxZ3VDSkFkanhldw?oc=5"
+        },
+        {
+          "title": "Former NFL Reporter Fuels Taylor Swift Pregnancy Rumors Days After Singer Addresses Scrutiny of Her Private Life",
+          "source": "Yahoo",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkpXdWtlYXowOW1kNWVjRkdoNXN6VDdCY1gzS1djeUdDOG1wN3Y4OWwyNi1iSHRkbHFOZld1bTJzVWJ0Uk5pczdfaXhhaFdLNTNhcVdSRVZERjVxM2dMMlU3b1RSa0E4OFFjSlNia2xGOGtSRUJjNERkM3FVaGRnSTNZdGhhaTk4VFlzZ0g1Ry1HU28zZlBwcTFKZ25Melp1UDNoaA?oc=5"
+        }
+      ],
+      "news_query": "Taylor Swift pregnant",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "The pregnancy speculation rests on fan readings of a baggy sweater, and the news shows no confirmation. Swift is very private and would control any announcement. The chance of a formal announcement in the last weeks of the year is low."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.23,
+        "best_bid": 0.22,
+        "best_ask": 0.24,
+        "volume": 57945,
+        "liquidity": 2242,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 16.0 points; counting only part of it (cautious sizing) leaves 7.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "1348500",
+      "event_id": "200713",
+      "event_title": "South Korea Annual Inflation 2026",
+      "option": "2.4% to 2.6%",
+      "question": "Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?",
+      "rules": "This is a market about the variation of consumer prices in South Korea in the 12-month period ending December 2026, as reported by the South Korean Ministry of Data and Statistics (MODS).\n\nThis market will resolve according to the percentage change in South Korea’s Consumer Price Index (CPI) over the 12-month period ending December 2026 (December CPI % change compared to the same month of the previous year), according to the monthly MODS Consumer Price Survey report for the specified month.\n\nThe resolution source for this market will be the MODS Consumer Price Index monthly report released for December 2026, currently scheduled to be released on December 31, 2026. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://mods.go.kr/board.es?mid=a20109020000&bid=11751&eng_board_type=01\n\nNote: This market’s resolution source reports percentage change in the South Korean Consumer Price Index to only one decimal point (e.g. 2.0%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://mods.go.kr/schdl.es?mid=a20301000000",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/south-korea-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.3785,
+        "best_bid": 0.368,
+        "best_ask": 0.389,
+        "volume": 26894,
+        "liquidity": 4071,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "South Korea's inflation eases to 2.7% despite high oil prices",
+          "source": "upi",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWdLUE5XN0VSQU9TQzRGdWUxcDZWV21YbW1JNW9NUVJiZWhJdlRzeXR4VnVFWHJfdkRnZ3Y5UjRhYU95b1dTVU1xUXE5cjRuV2Y4MzBOSWdQUTV0UnRhWVZ6NDZrbTJOc1N2OFFFX3RwdnVrZGV3UEJidk85cGFiMngzZTZvaGpKclRqaVdzcldaVU10NHfSAZsBQVVfeXFMTjR6azVmeEJWc09jVkh0ZzlQXzZvU0gyRGRhVDU0YVY5aTJTZGZUU3VTY3o0bGdNTHVYbHNKcDFtaXRkNUxsclI5WFd6YVY3OEdZb2FBdTJXS3F2SmNnSENVcWc1QmhoSGhjTURMRFY1aUFkMGRKX0JiWHpCdy1WX25Ha0VTSWxOdXVFb0h2Tll1ejJsdWdvY3ZwVFU?oc=5"
+        },
+        {
+          "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
+          "source": "Bloomberg.com",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5"
+        },
+        {
+          "title": "South Korea November inflation softens to 7-month low",
+          "source": "Reuters",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5"
+        },
+        {
+          "title": "S. Korean inflation drops from 2.8% to 2.7% in November",
+          "source": "Breakingthenews.net",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWVpQmxZeDloQ241VFNtR3ZIbmxPMjU0Uy0xRm1WcDBsREx2d2VfdWdrd0g0MFZzZGxYM0dwaTI5V2tTbjV5a3d4cU9kalIyNUlfWGEzTHc1NFZWOXdrTGw5YzRtdDI3QU0zQ1g2am42SThZcmJlS3VNNTNFYmFsRnBGSm1HVjgtb0kxRUJFSkJrR29sejBjNFlZaE9CbTQ?oc=5"
+        },
+        {
+          "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
+          "source": "Munich Re",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bUhsaGoxckxvNUljZXlMVkZIalJGUWdDSmJJaWNyeEx5RGdPRmVMclJJQWZFQ2xVRldjR3pYc2ZLZHJzdHFNRWY5VzNOUGRWZHZ2c1R5dVhxNXBhMmRVVlZub0NnYThKeU5Ta0FEZEhFbmZlZng4YkJYRQ?oc=5"
+        },
+        {
+          "title": "South Korea lifts rates to 3.25% and 2027 growth forecast to 4.1%",
+          "source": "Yahoo Finance",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT3N2NzFuNmVpbWtISVBFd3dLdWFRMzJIRzJ0QndHQU9jc0xZcVhybGN6UVZ1cURkNVB4TEJlZ2V0TF9yZDZROUJuV3Vib0JfOG9qWkVxdXJPM25zTmRTbHFxeTlFV1R6cklheXJYUzJDdnlGYXZ4ckVyRFc4VHVUMzFnZTR4a2VUZ0owcTFHNjNldDYw?oc=5"
+        }
+      ],
+      "news_query": "South Korea Annual Inflation | South Korea Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.42,
+        "reasoning": "Inflation eased from 2.8% in October to 2.7% in November, a seven-month low, and the Bank of Korea is tightening. That trend makes 2.4-2.6% in December quite possible. Still, high oil prices and sticky inflation make 2.7% or higher a strong alternative."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.3785,
+        "best_bid": 0.368,
+        "best_ask": 0.389,
+        "volume": 26894,
+        "liquidity": 3939,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.1 points; counting only part of it (cautious sizing) leaves 1.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "7549986",
+      "event_id": "1498261",
+      "event_title": "Will Trump and Xi hug at the G20?",
+      "option": "",
+      "question": "Will Trump and Xi hug at the G20?",
+      "rules": "Xi Jinping is expected to visit the United States to attend the G20 Summit at Trump National Doral in Miami, Florida, on December 14–15, 2026, where he is expected to meet Donald Trump.\n\nThis market will resolve to “Yes” if Donald Trump and Xi Jinping hug at any point during this visit. Otherwise, this market will resolve to \"No.\"\n\nVideo or photographic evidence of the hug must be released during the calendar days (ET) of the visit to qualify.\n\nA qualifying hug is defined as an in-person greeting or gesture involving the two individuals wrapping at least one arm around the other individual's shoulders or back while facing each other in a manner consistent with a hug.\n\nGestures where only one individual places an arm around the other, or where both individuals place arms around each other while standing side by side and not facing each other, will not qualify as a hug. Brief incidental contact, such as a pat on the back or shoulder without arm-wrapping from both parties, will similarly not qualify.\n\nFor the purposes of this market, the visit begins when Xi Jinping enters the terrestrial or maritime territory of the United States and ends once Xi Jinping physically departs from United States territory.\n\nThis market may resolve at the end of the calendar day (ET) that Xi Jinping physically departs from United States territory at the end of the visit. If Xi Jinping does not physically enter the terrestrial or maritime territory of the United States by December 31, 2026, 11:59 PM ET, this market will resolve to “No”.\n\nThe resolution source will be based on photographic/video footage.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/will-trump-and-xi-hug-at-the-g20",
+      "snapshot": {
+        "time": "2026-12-05T02:22:59Z",
+        "crowd": 0.145,
+        "best_bid": 0.13,
+        "best_ask": 0.16,
+        "volume": 10507,
+        "liquidity": 5391,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit?",
+          "source": "NPR",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3o5czdSSEZrYm9PNkFpdnZEZ0VCcHk2QXB6dUx4YXY0Q2gyWVBsU0FUUldBcFE0NGYzYkZZaWRwUjRFWDhfeFpYTlFwajZhTWVlRWltS1JKZTczdXFnX1A2TTRxTXJmM0JCeHFQZ1IyelJqdlZoV0RkdTFfMjVoLWJ3UjBvUTJlWkJSc3ZudmdiaUZiLVBZSWtQNkFySWFPTl9CRFFzYUZCN0FtRHNKNnlRT3ppT2R3bzV6eQ?oc=5"
+        },
+        {
+          "title": "Xi Knows How to Play Trump",
+          "source": "Foreign Policy",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWhzZ05HRTItbi1IeXNaam5Nb2M3Zk54Z0FxSG1FdzBORTF5ZzM5SWhaVFdlWm02T2FRRTM2UTlNMnFnaXNrTk0tdWs4bGRUdTBhNGFJNFN3Ylc3MmhFTl9GaFhLWElobFZnUjZEVGoxZ2p5akFtWWZITGtfbjRxZEh4Rk1yU0xUVmlYNU9VTnlXWFB1UGdr?oc=5"
+        },
+        {
+          "title": "Pacheco: In Shenzhen, Trump gets a hug and Xi gets the win",
+          "source": "Albuquerque Journal",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0txUGZwLW9XNFctYnhxbkM3aFMyQXVxVnNjTjVKQnlUQWNkM21GWDRVWWl6Q21taEJZbnl3TXJ2clAtaHJDRnJ3NElTSmNUcWFuLW1jNzhWQlBsYUxtUFo5OXd6bjNsVnNIMm5lN3phd2NJTFp0d21zSW94R0xvWVBKaXZ6bVdXQmZQRjI2QlVKbS1PX2ZBQzlhLXVvZ203Tnc?oc=5"
+        },
+        {
+          "title": "As Trump basks in summit pomp, China's Xi strengthens his hand",
+          "source": "Reuters",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWm1waHdJRVp4M2dKRlhKSHRHQmpEOFZZdGJRRndnR3ZXb0pmc1d6cUNmZWcwX3VwTHBzY1VMVmh3RDJBNVYtV2tDV1pDX25kNFhMWlE4a3N0RVpIMV80alNzRl9VQ0NMNF81UzVXTUJWVk1ZSmkwSFZDOHFNNHBLZ2RlNWloalpTOWs5UXFVQWJqenE4RGFXLWZRN1JlS1l6MnJlWQ?oc=5"
+        },
+        {
+          "title": "Trump, Xi, Putin release ‘peace declaration’ from unprecedented summit",
+          "source": "Fulton Sun",
+          "published": "2026-11-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVNSQnJ0b0RiMlpOaDlrNHBLZFBiS3ZXcWxFT2JRdlpFX09Nd3dLbTRncGtlbVVXR29IUldUb2JLNkc3ZmJ3T004VzZ2ZG42a05mYmM3bTZOdHFJdS11V2ZuTzNJeGxTWWhmT25OUTdFZFZ6NmZoOHdBZEhMYmZScklkLUg4LU1IS2NUVFUtakY3N2s?oc=5"
+        },
+        {
+          "title": "Trump meets with Xi and Putin",
+          "source": "KRWG Public Media",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnRPZ0tGNE9KN2hhcVZHZzlTSGVQOEVfc0NOV1NZNFR1cko0U3FyT0ZuTkhhdndJWnZ1c2IzcXByVUVNVENwbWhzMEhha0tNbWl2TUNOczRPRWxEZi1QZERJaHdmblFIaURuYjhGYlJJLUgwNzNieWJLaTVsVmJwaXlMbHE?oc=5"
+        }
+      ],
+      "news_query": "Trump Xi hug",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "Trump and Xi shared a widely reported 'bear hug' at the Shenzhen summit, so there is precedent. Still, Xi rarely hugs, the rules require a mutual face-to-face embrace, and his attendance in Miami is not fully certain."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-05T02:25:38Z",
+        "crowd": 0.14,
+        "best_bid": 0.13,
+        "best_ask": 0.15,
+        "volume": 10507,
+        "liquidity": 5479,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 12.0 points; counting only part of it (cautious sizing) leaves 5.5, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01KvzAYyVyWz6u9jmp3PHBxm",
+  "forecast_at": "2026-12-05T02:25:37Z",
+  "usage": {
+    "input_tokens": 9563,
+    "output_tokens": 2743
+  },
+  "cost_usd": 0.0466,
+  "budget": 40.26,
+  "account": "phase-1.2"
+}
