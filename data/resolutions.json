@@ -1723,5 +1723,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-04T15:31:30Z",
     "question": "Will the November 2026 unemployment rate be 4.1%?"
+  },
+  "7355221": {
+    "outcome": 1,
+    "resolved_at": "2026-12-05T19:03:47Z",
+    "question": "Will MrBeast's next video get at least 110 million views on week 1?"
+  },
+  "7355220": {
+    "outcome": 0,
+    "resolved_at": "2026-12-05T19:03:47Z",
+    "question": "Will MrBeast's next video get between 100 and 110 million views on week 1?"
   }
 }
