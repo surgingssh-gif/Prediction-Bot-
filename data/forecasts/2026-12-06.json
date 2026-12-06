@@ -1,0 +1,752 @@
+{
+  "run_id": "2026-12-06",
+  "date": "2026-12-06",
+  "created_at": "2026-12-06T01:36:23Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 12,
+      "Entertainment": 1,
+      "Politics": 44,
+      "Science": 2,
+      "Tech": 47
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (337 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.241 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 35 times out of 108.\n    30-70%: it happened 72 times out of 143.\n    70-90%: it happened 27 times out of 46.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "3091051",
+      "event_id": "745229",
+      "event_title": "China x Philippines military clash before 2027?",
+      "option": "",
+      "question": "China x Philippines military clash before 2027?",
+      "rules": "This market will resolve to \"Yes\" if there is a military encounter between the military forces of China (People's Republic of China) and Philippines between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA \"military encounter\" is defined as any incident involving the use of force such as melee weapons, missile strikes, artillery fire, exchange of gunfire, or other forms of direct military engagement between Chinese and Philippine military forces. Non-violent actions, such as warning shots, artillery fire into uninhabited areas, or missile launches that land in territorial waters or pass through airspace, will not qualify for a \"Yes\" resolution. Intentional ship ramming that results in significant damage to (e.g., a hole in the hull) or the sinking of a military ship by another will count toward a \"Yes\" resolution, however minor damage (scrapes, dents) will not.\n\nNote: the China Coast Guard (CCG) is part of the military, however, Philippine Coast Guard (PCG) is not.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/china-x-philippines-military-clash-before-2027-20260723214807932",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.056,
+        "best_bid": 0.046,
+        "best_ask": 0.066,
+        "volume": 735437,
+        "liquidity": 37874,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "China's defence ministry urges Japan to stop 'stirring up' South China Sea disputes",
+          "source": "Reuters",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbUJVQ2JZcnNsSFBFOTVuU0tTUjZUOHpSNFhpMXFkOVIxR0NFSUJ5d0F4a3BVa1BRcXdIUldMZjFKd1lMV2c3VjYxRHZEWnpvOTY2UE92dXowSUh6U00xRHpVYm52Y3VYQklTaVNQWFJBdFVFNUxxSk9uX2R6X25qNjkzNE1LOUM1a011ZmpUd29sMHI2OTdyNmJrSVFScmNUTkl3WFhfc0h4N3ZHZkctRnlWNFRncUg1Wi13SHVDU0ZldkE?oc=5"
+        },
+        {
+          "title": "China Warns Japan Against Escalating South China Sea Disputes as Tokyo Deepens Philippines Military Ties",
+          "source": "Modern Diplomacy",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMC1LU3lycGdfbmdrV0dISzVCbmFTU1NVNWt5cFJWT3FmZ1FNTW9HTzRmNXItNXhmYmY4VnQ5ak5hOHFGbEpHX21FLXJ1bWxCS1hENHEzTDFFMGk1VGQ1OUkzNWtuM1NzMVozdmFhcl9KVzVTeHNlM09mRHB0Tm9NcV9GNEdtTXRQelk4UERnazhCY0xIUDUtQUtPWDE2WUJyeGwxX1NtSDBvN0JrNDZwMld3eGZMUTA3Yk5kYTlFVWd1dXhwZm5Oal94LUFXWkxxNk9xVDlYcS1QVFk?oc=5"
+        },
+        {
+          "title": "China declares Scarborough Shoal reefs ‘healthy and vigorous’ after survey",
+          "source": "South China Morning Post",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDJheDJqMzV3ckR1UWNkLTNoS0Q3U0ZWdXFXc0MwVkE1QUNBS0k1Ml83S0tDUUt3ak5mMGRYVlYyZmhJRS1UYlhybEVibEVqSmp6OGR1eVZJYjhzV0lMa2xrMTBVLTlHd1VsaUtkWEFXZ0I1SGl1dVJWc2xnQjgtc1d0MHJmMEp2WjQ0b29LV0FEUF82ODl6d0c5RGx5bHBuZ0JwWG42MFR3azFhNjRod0NfSDA0WWJfeFNMTUhVTnR5SFJmV25UNEc4aC1maXVRMS1N0gHTAUFVX3lxTE8tNXBmM0tDVzI4bHdSUG1oVkJzLTlsVXhqT21hem9icVVJbHg0cTJKSFM0cXpxTy1HeHE5UVpabVVKQ242eXlXdzRKZWVKZE84VjNmRnE3RTBCajQzaUFRV2tQSmZrY2FlRFFkWE5DcjVZN3FkTk5kR0RMcmxPUGx3M0xjWmF1b013SmtWYXJ2X0h4Sy1oMl9lbEFHbzJ6c0lsWVFLV1J4WW5wNjVIaGZwV2J1NGthQkxFV3lFUDN6eXY4SWhZblkxVGhmWUUybGdVNUE?oc=5"
+        },
+        {
+          "title": "China warns Philippines to be cautious over South China Sea",
+          "source": "朝日新聞",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53M3RsTkxzSUNEYkxSclZpdDhRWkhGXzRCTDF5NC10c19OMU9tOER0S3o0RTVfdmh1aHpKanZQUnNIdHhwUF9XZWFLUmw3UGZQRmRvNjJ2aGNHLXAwbkE?oc=5"
+        },
+        {
+          "title": "World war ‘could erupt from clash involving Philippines or Japan’",
+          "source": "The Times",
+          "published": "2026-11-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUxIZlh6bkhzTnVEdXliSHZpS1ZBODM3MklPNnJ3QUFzdXhpc0NFYnhKRm5SMEV6d1VqQXlUNjNXQjNTa0RXVUFPQWlWSE5veGJUTGJMS2hyQlRkNXc0SW1UR0JfNVdzUkh6SFM4NUFaeXNVLWRaV1JYdFNWaXpIMVE1cWVVaWdHOF9Cd2xlWHU4MUtPQzJySFI0WnA3a1NBRmZJZ3Zrako1eWcwZUlybF9heWI4MEQzRmc?oc=5"
+        },
+        {
+          "title": "Self-Defense and the Philippines' Advice",
+          "source": "조선일보",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVaR0FRalBKNm1tSzVaeHpSVXZkYmptazM3Wkp1SmlHTmVWTWZxbmt3X3NIM3hjTWwyMWJKZENoemJ0MGdPTjlSaWNpVTVNSDNzRnNBSWZfc1g0UDlUcUU4VDUtVUExeUlBVjJIajdJMUxRT1B1Mk4wMHpkbzlzNEs0NkdlS3c?oc=5"
+        }
+      ],
+      "news_query": "China Philippines military clash",
+      "forecast": {
+        "probability": 0.04,
+        "reasoning": "Only about 25 days remain, and qualifying clashes are rare. To count, an incident must involve force against Philippine military forces, not the Philippine Coast Guard, or ramming that causes serious hull damage. Since the June 2024 Second Thomas Shoal melee, incidents have mostly been water cannons against coast guard ships, and current news is warnings and rhetoric rather than violence."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.056,
+        "best_bid": 0.046,
+        "best_ask": 0.066,
+        "volume": 735437,
+        "liquidity": 38639,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.6 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "3358974",
+      "event_id": "800884",
+      "event_title": "Nvidia’s Market Cap end of 2026?",
+      "option": "<$4.00T",
+      "question": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
+      "rules": "This market will resolve according to Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026.\n\nIf the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this market is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/nvidias-market-cap-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.878,
+        "best_bid": 0.876,
+        "best_ask": 0.88,
+        "volume": 286604,
+        "liquidity": 31305,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Why Jensen Huang and Nvidia Matter So Much to Markets",
+          "source": "Bloomberg.com",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3U4bjRCajFkbkxFcEZJU0NGNTVBZ3hBcm1WSEdwT0dJeGoxUHp0U3F6TERhVmtyajhTcDM5U2VmUFFWUnQ1a2lUSzU5NzdpQWF4T2pHU3FHcjlMUnhCUTgxSlRDUGgwTnhnZ3BfOXF5SDRfbDBYWVJKQmI3OExlajhDNmJYNFJ6b0xpWWdyUVJRclM3TXhOSDd3UHdqSXk4QlhSdzNNYnR6NDB2V2wxeDZ0NXc?oc=5"
+        },
+        {
+          "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
+          "source": "Nasdaq",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnpzVnVmM1ZFUi1RdHVEOE5ZbjhBTkhJZGxIb2ExUS12TUdqOEppamwwdEViNGdxXzNrQWt4RFBQc1R4d1hhR0l0R29SVlR5RW14ODhoanJYcUNQNWF5cXpYVGY1b1k3ZUxIZTQwY3UyUWwxZGJnaUNVNDk1cWN6MmNISFQxcUtvNEpab3BGZ05DQU1YZTNsSEFIYWxJWlNCREgzdFY0RHBocFhtcURWRHFteEtjZW8?oc=5"
+        },
+        {
+          "title": "Nvidia Market Cap Wipes Out approximately $400 Billion as Internal Control Disclosure Adds to 'Succession Vacuum'",
+          "source": "BigGo Finance",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52by1uWm85OGlERklyLWxjVnczYWdkOG9HaG83LTNMUzBLM3lqNzBrVGVJcThKSEZlSUdxZ09ZWUlyanhfX1JLdGZpQ0NWalZZMVhOakg0MWkzVXkzOVhCY2d4OW5Xc0Zaby1QOVRKeWF3S0tyX3c?oc=5"
+        },
+        {
+          "title": "A selloff, a POTUS, or a recession: What really made Nvidia bring Jensen Huang back as CEO?",
+          "source": "Fortune",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWxES3lqenRmcVdMby1RZW5SbzQyMFNNNloyckhBeGtJR002Y2VKa0EzdU5rdnA4SWVqTXZQRVRFYUpMTmVNSmVrVmJjcTJpYnFJT0Rzb1V1VmdVVy13WEdyNHBkS0JsOXdBMUgyc2REN0EybVkwaXNWMEE5czRJaXZUd0U1MUZ5a3d5bl9JbXlUTG9PNHBUcDZXOEp0ZjdNalNXVXd5TEFoZGlSankyUkUyTmZ4WWJyR3kyT1dXdmk?oc=5"
+        },
+        {
+          "title": "Market cap evaporates by over RMB 1.8 trillion overnight; NVIDIA officially announces delay in filing quarterly 10-Q report",
+          "source": "Moomoo",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHRjYnNhRmJsZU5ETjEzX2NjbDRpMXk3bmJfQ2xIcHpCTkdpM3FKak80a3hIZXJRa3FRZ0JoVkRJQjNWeWlKUTRTcGsxZ3kxdHhRd1lLMXh0cXlXVWJQVzU0bUxrYzE0aTE1Y2hrbWlGeVRhRDhmRExUQ1IxeVFmT3N3NHppSkFKZFZldVpRMU8xblRaanM2NjFFYVlrRE85dXc?oc=5"
+        },
+        {
+          "title": "Nvidia, Intel among market cap stock movers on Wednesday",
+          "source": "Investing.com",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlRhU3J5UE5TWW5aSm1mdW93TEh6bVpHRnBsa0RiVnR1d0toLUFtaEJQM3BZaHgta0N1NDk4bVEzOVRBYllzeUFPSTk3dkVFcWllLUVjd0JGWUdGeFVoRW1DbmtsYnlTVjdLYVFCRXpoR2x5anV2X1BiNmxTcmZ3T204Vnhlei1hVnVZRDdOSEtSMk14Q3hwaVJvaThtY0FreUNaMi1kalRoMjAwSHJjbGY2ZG1Qb2xv?oc=5"
+        }
+      ],
+      "news_query": "Nvidia market capitalization",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Nvidia just lost roughly $250-400B after delaying its 10-Q filing and disclosing internal-control issues, following a CEO resignation-and-return saga. Those numbers suggest its market cap is now hovering near the $4T line. Further bad news on the filing could push it below $4T, while a rebound is also plausible, so this is close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.878,
+        "best_bid": 0.876,
+        "best_ask": 0.88,
+        "volume": 286604,
+        "liquidity": 32456,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 42.6 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "2839991",
+      "event_id": "678716",
+      "event_title": "Will any state enact a data center moratorium by December 31?",
+      "option": "",
+      "question": "Will any state enact a data center moratorium by December 31?",
+      "rules": "This market will resolve to \"Yes\" if any U.S. state enacts legislation that establishes a statewide moratorium on new data centers by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying moratorium must temporarily or indefinitely prohibit, suspend, or pause the approval, permitting, construction, connection to the electrical grid or other utility infrastructure, or operation of new data centers, or a defined category of new data centers, within that state.\n\nQualifying legislation includes any state bill that establishes such a data center moratorium.\n\nQualifying legislation must be enacted into law in accordance with the applicable state’s constitutional and legal procedures. This generally requires final passage by the relevant state legislature and approval by the governor, becoming law without signature, or taking effect through a veto override or other lawful mechanism. Legislation that does not become law under the applicable state process, including vetoed bills that do not take effect, does not qualify.\n\nThe primary resolution sources for this market will be official state legislative trackers, governor’s office announcements, secretary of state records, and other official information from the relevant state government; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.559,
+        "best_bid": 0.542,
+        "best_ask": 0.576,
+        "volume": 94072,
+        "liquidity": 4273,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+          "source": "Electric Choice",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5"
+        },
+        {
+          "title": "Cromwell enacts six month moratorium on data centers",
+          "source": "CT Mirror",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGxKc2E1bG5DeUY3eVdpQnF5ZlgyM253d3ZTSlo5Q1FFcjV4eWVnYUFHV2pSWkZVU0ZYc0tRcnpKZkw5SGN4QzdfY3Nic1JLdEpZV2czUnpZdU50cF82NzJURUdMRVJUNGJjR2U5WVAwLXJ2dlByNkIwaU1PNjkzVGxUMEE2RU9pXzU0RFln?oc=5"
+        },
+        {
+          "title": "East Fishkill among 97 NY municipalities enacting data center moratoriums",
+          "source": "The Poughkeepsie Journal",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRjBxblhNbFBwQnJvcXFTd2hCM2pOUEdudVM5VERDb3FKOEVZMVNoTnhXMGRzbUNIdUprbm02WmtOZDJxbDNXU2s1TExxWTRBWVh4QjAzRkNZUldBU01pNmFZVG1GblBtTzN2bUZxemZsWW1xR2xKM3NQdV9UOU8zc3JyWmhtSVdieGpiUWdadXIyOTUxRVgwem1UUGJaaGtWVWF6TWhFeU15VWVaUHdSc01xMEVCcE5mMTB4eHkwNzhCaWhPdjJCVG5PaUlGcjQteEFKMWl3RnlQQQ?oc=5"
+        },
+        {
+          "title": "Six states have active moratoriums on data center permitting or tax incentives",
+          "source": "Ballotpedia News",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUF0MHRDdWtqY0JMZnNlNUtCbVFTM3N3M3JnVDZRX0pCdXJhMC1sOGpYaC1PU1VqUlhCc1g3S2VWd2taOGlEZmNiMzRRdjlocEFIRGtmNXR5cU5rNkloTEhsOWdRTGZmVTBtbWZhRkplS3Z3VzVDOF9nQ0FSWGxRVlVQeVBqV0Rvc1hNTjh0cnlReGRDWXdjYnc4OEJHbW1kNm5KUzNuMHE3Y3BSTXNtRHZ3cFctS3dvLU5Z?oc=5"
+        },
+        {
+          "title": "Negotiations Over Illinois Data Center Regulations Stall",
+          "source": "Inside Climate News",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TzVZLXZkMUZYY05xMnRVbjR1bkkyMWpLR0I5Um1QSlk3WlIwYk10UTA3X082YUFhbGpFaEZ2Y3NBc2huc3ZPaW5Bc1VUUEV5MnhKUk5uN2tnZlFCYWkzTXh6ZmRBMTlfbDRYRFFEOUloRDlGd0p1Wmln?oc=5"
+        },
+        {
+          "title": "New State Executive Orders Seek Labor Approval Amid Divisive Data Center Debate",
+          "source": "OnLabor",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUtqR0l5ZElvOG5tM1R4bEkxWGFBcXFTZWFhRVZSZEtXTVNCd2E0Y28wYUdqQ2Q0N21ZQktFYkZRak5NcWUyejhmQkd3bzlIbHFKY3o3NXo0Rkg5YnBnSVpuVkRzN2o1LXBlbU1vTnFnelNCdHlJSDNFd2NPMEVEN2hUVExDek9kNjZYLXdEdWFiNVduSDBhc2pWUWNqRkVJOEE?oc=5"
+        }
+      ],
+      "news_query": "state enact data center moratorium",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Moratoriums are being adopted by towns and counties, and some states pause permits or tax incentives through regulators or executive orders, but none of those count as state legislation. Most legislatures are out of session in December, and Illinois talks have stalled. Enacting a statewide legislative moratorium in the next 25 days is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.559,
+        "best_bid": 0.542,
+        "best_ask": 0.576,
+        "volume": 94722,
+        "liquidity": 4465,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 48.2 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "6976743",
+      "event_id": "1367610",
+      "event_title": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+      "option": "Resigned/removed; Over $4T",
+      "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?",
+      "rules": "This market will resolve according to the combined outcome of (1) whether Jensen Huang’s departure through resignation or removal as CEO of NVIDIA is officially announced by December 31, 2026, 11:59 PM ET and (2) whether Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is above $4 trillion.\n\nOptions beginning \"Resigned/removed\" require Jensen Huang’s departure through resignation or removal as CEO of NVIDIA to be officially announced by December 31, 2026, 11:59 PM ET. Options beginning \"Not resigned/removed\" require no such announcement by that time. Each option then names the result of the second component (\"Over $4T\" or \"Under $4T\"), as defined below. The option matching both results will resolve to \"Yes\", and all other options will resolve to \"No\".\n\nJensen Huang resignation or removal: The departure will be considered to be announced when Jensen Huang, NVIDIA, or their authorized representatives publicly and definitively announce that Huang has resigned or been removed, or will resign or be removed, as CEO of NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as CEO, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA’s Board of Directors.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other temporary changes to the specified person’s duties in the specified position do not qualify.\n\nThe following do not qualify as public and definitive announcements: statements that the specified person is considering or open to departing; conditional statements that the specified person will depart only if certain conditions are met; the announcement of an offer of resignation that requires acceptance and remains pending or has been refused; media reports that the specified person plans to depart; statements made in sarcasm or jest; and statements by persons other than the specified person, the relevant authority governing the specified position, or their respective authorized representatives.\n\nIf the specified person holds the specified position on a predefined term with a scheduled end date, only announcements that they will depart the position prior to the scheduled end of their term qualify.\n\nIf the specified person formally ceases to hold the specified position before the end of their scheduled term through such a departure without a qualifying announcement, this component will be \"Resigned/removed\" if a qualifying resignation or removal occurs by December 31, 2026, 11:59 PM ET. If the specified person ceases to hold the specified position by any other means, this component will be \"Not resigned/removed\".\n\nThe primary resolution sources for this component will be official information from Jensen Huang and NVIDIA; however, a consensus of credible reporting may also be used.\n\nNvidia market cap: This component is \"Over $4T\" if Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is $4 trillion or greater. Otherwise, it is \"Under $4T\".\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this component is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/jensen-huang-resigned-or-removed-and-nvidia-market-cap-above-4t-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 172451,
+        "liquidity": 43806,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nvidia Updates: Huang’s Resignation Reverberates Through A.I. Industry",
+          "source": "The New York Times",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWxaN0tPUFI1US1TR2ppVnJqdmVuQTJLWmI0LVNDSDc0YkNOdjgxQUQ2elZjQjRQZzlyVlZuTGU4NndKOFJVT3dUeXBFNUhHV2c0d05lVndNVzZoZHZ6YWVqel8zN2l5Wnc0OXg3M3RxVWIxZ0RuMUptWm13YWRTR0dB?oc=5"
+        },
+        {
+          "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+          "source": "Forbes",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5"
+        },
+        {
+          "title": "Trump sealed deal for Nvidia to rehire Jensen Huang as CEO",
+          "source": "CNBC",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ab2habU9pTTllNmRCRDdqTjgwQ3hsVFZDX1hhVkJxaVVCWHNhYjRHLXFMaWtnME41NGZ1Z1REMkh1d2Y0NUJGamJSdVJQcV9rZEV1aW9nUlhHQWN1WkFSU3RRMnZrNEpobEp5bVBoY9IBdEFVX3lxTFBXNkNGSW1MaGlybGVOX0YtaVI0YVFfd3NYMi1BenZKN2Ewd1JJT3NMMjdpaElsRF9jSThyVzBHYlg4dUxocjBjYnV1dml4czdrWHR4akNId1g3SVJYa0oyRkdEUHJPMnRUVFpkbUpxWHRtWUxE?oc=5"
+        },
+        {
+          "title": "Jensen Huang’s Return Will Cost Nvidia",
+          "source": "The Dispatch",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzdPWHM2amMxVFhZMzVXOWt4LWhQRGNheHA4ZmY4aUtXMS1TRkVNaEhDdjh1U25WX2V2OHk5SnpXajFFQ3dqb2JBWGt6c0Q5T1M0QS1jQ0JqM044NTRUanowUkhXZVB4bWZFRnZ0Rkk3ODRUVjFFRWhsZ2JkWGp0Qw?oc=5"
+        },
+        {
+          "title": "Jensen Huang reinstated as Nvidia CEO after Trump pushes board",
+          "source": "NBC News",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaEh6QTZFYnYwckh0TDFqV2ExekUtZ1VodWtvZGk4ci1MZFhObzhLM1V4Mms3RXBhcnZYMXRMcjFGUU5JNFhmMTZFUnZadGMyY3F3azJOc1UwUWtTWEFCMEMwZUEtODl4MmItQjdIOGNmMlI5aE1UX3puUVlwWjZoZ0dtNjNid28?oc=5"
+        },
+        {
+          "title": "Wall Street rebounds as Jensen Huang returns as Nvidia CEO",
+          "source": "Reuters",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang resignation removal announced Nvidia market",
+      "forecast": {
+        "probability": 0.49,
+        "reasoning": "Huang's resignation was publicly announced, per the New York Times and others, before he was reinstated, so the resignation part very likely already counts. The outcome therefore mostly depends on Nvidia ending 2026 at $4T or more, which looks roughly even after the recent selloff. I keep this consistent with my 45% for under $4T, discounted slightly for doubt over how the resignation is judged."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 172451,
+        "liquidity": 44970,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 37.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1107878",
+      "event_id": "143691",
+      "event_title": "Will the U.S. invade Cuba in 2026?",
+      "option": "",
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "rules": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Cuban land territory by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by Cuba or the United States as market creation, will be considered the sovereign territory of that country.\n\nThe resolution source for this market will be a consensus of credible sources.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.0675,
+        "best_bid": 0.067,
+        "best_ask": 0.068,
+        "volume": 3879518,
+        "liquidity": 58197,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "DW News. . A Canadian man and his dog flew over Havana, dropping small food packets and pro-democracy leaflets — a stunt Cuba's president condemned as an anti-government provocation. #dwnews #Cuba",
+          "source": "Facebook",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2lmUlFsczdCVW81VGIyVlFBOW9HVGFFcDZYaHBOT0ZrdHg5SkZ3cVRBcFhwV1BhVEtYRjNyUTVWajcxQlc4RkFzMTl3dWFrN0VRTW5FYkttQXFGZVByMV9NOWFmM3NZMnVNS0VDVGwzSDI1TnAtbWVUTHFid2hrYnNQZXlYVE42LUtDNGVGTUdCaEtrMEtxTkZEYmR6M2dYRHhqaTdaVkJuX3VOZE0zRXotYjRCSnhvWmJfdV9TOGpscnV4Q2NBcmdWNWI3QVZMeXRkQzg2NnhwSUVUSGN5eg?oc=5"
+        },
+        {
+          "title": "The two words which show Trump may not be done with Cuba yet",
+          "source": "The i Paper",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVNXVFZUdiWUt5R2dtdU1pa2dHNlNNbkVXcDZ0dFlZeE5uUlh0b2lCQXpDLXQyZkM2c2tVMTdZMVFoNS1sS2xJaHRmOUVIelBVTV9BcGVoYnhPWHhud2hIekZfYWFfMEFVWFE?oc=5"
+        },
+        {
+          "title": "Trump's Cuba Warning: Is America Preparing Thousands of Troops for an Invasion? | Firstpost America",
+          "source": "Firstpost",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJsQlQwUFpEdmVRNHRSNXFuTlE3VnZJcHhXR1k2NUdyWWlZaUU3ZHoxdmExUE8tbUhuY3JpTVowSElrUUF4UktBYlpUbk4wemJQRmZEX1pLd3pIN2FxOWNuczZLUUpoYldES0dDN2tBWk5CX0hkWDNTNG1rNkdjYWJmRkR3LW9BZll2R2xSd1RlaWU3TVRfaUZqbzJWQTR4NU5KNzQwdzNMVHBadDczM2loYUdrV3A0b0taYjVIamk2eEMwNVVoM1JHWDRFY203TTE1ZVhVR2RSQXpSZW05T3hIbXdYRDJHUWpFUV9PZ9IB9AFBVV95cUxONEFMNEtFWXZNckVrOW1lTGhkSDhLbWVDYUhsOVJfakl5T3JkdDJrSm1JWjFHeTh0b0xTQ2hkWXFpUzItYkgyUUtsbmxrOWgzbmQyWmctR2U0TE5IYkQ0anV3NDJ0b3dQdFpFWGF2c0JnN18tQUVaU3dUMjVMeU12cUphcWs3dkQ2MXIwcnFHNHlvUzNRMEttanQ0ajY4QWNJYjdyVktKaXhoZnB3NlNaaGFCa0J3ZzZrQ1RaMGhlcnhhdmhIVHFmUkFPRlRXNDFSS1FTUVkteFlTam5WZEpnUldDemNRNm41ZVRHb3VqLTg0aS05?oc=5"
+        }
+      ],
+      "news_query": "U.S invade Cuba",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "Trump's warnings and speculative reports aside, there is no sign of an actual offensive to seize Cuban territory. A ground invasion starting within 25 days would be extraordinary, and the base rate is extremely low."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.0675,
+        "best_bid": 0.067,
+        "best_ask": 0.068,
+        "volume": 3879518,
+        "liquidity": 59198,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 4.7 points; counting only part of it (cautious sizing) leaves 2.3, under the 10-point minimum."
+    },
+    {
+      "market_id": "2750302",
+      "event_id": "653446",
+      "event_title": "Next leader out of power before 2027?",
+      "option": "Netanyahu - Israel PM",
+      "question": "Will Benjamin Netanyahu be the next leader out before 2027?",
+      "rules": "This market will resolve according to the first listed individual who ceases to occupy their listed office.\n\nAn announcement of a resignation/removal, or a scheduled departure from office due to the outcome of an election, will not alone qualify.\n\nOnly permanent removal from office will qualify for resolution. Temporary removals, such as impeachment suspensions (e.g., Yoon Suk Yeol's recent impeachment), temporary invocation of the 25th Amendment, or any similar provisional transfers of power, will not count.\n\nAdditionally, if an individual continues in a caretaker or interim role (e.g., Gabriel Attal remaining as caretaker Prime Minister of France), they will not be considered to have ceased occupying the office for the purposes of this market.\n\nIf this criterion has not been met for any of the listed individuals by December 31, 2026, 11:59 PM ET, this market will resolve to “None before 2027”. No additional individuals will be added to this market after its creation.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.88,
+        "best_bid": 0.87,
+        "best_ask": 0.89,
+        "volume": 921233,
+        "liquidity": 31492,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+          "source": "NPR",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaG5YaUdfdElHQ2VTSy15WENNZGIwRmp1blhLZHQtaHRHTkdkY2NuNENvbWFLWXJfd3J0aXBfMjRUTjlTc1NoVDFWU1hlS3c4c29OU05hNlFOR2RKbEg1dWd1aVE2YzJFcEM3R282eTZOQWg5MmJScXl6U3k5TGhlODhHUHRYU2hrUUFVVUdmal9GeHQyMW4yYzR5Ny1GUmRISGtIS1M3RQ?oc=5"
+        },
+        {
+          "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+          "source": "Al Jazeera",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1VwSlZDV0lJRWE0RXJxMmp2N0ttRFR2OXlSU3ctY3NPa3BLd3dYUG5lbVJ0SHEwQTBZcjVVLTZkdTBhaWJxdVllMm8yd0FGRHJ5RUYyenNXN0lnYTJ5bHpJYmtHdGs0NE1JU3JKd0tSWjFRbXNrYUhwSGZRYllQYnI0N0UzbnJiNW80OFZaMlZwRkRnSXF0RlhnR3A5NFhBNUs0ZnFBX0pWUXVraVVF0gG0AUFVX3lxTFBxMDdtN1F3QmxZcVpKd2JLVjJXTFg3enVCR3lLaGZIeGtzNXFvRWo1Y2lSRGhKNkZmV2xKRGx1UUFxRkpmRlAtNzZFUkVqWkUwajVTTzRMS3lXT1BRVmpUaUFWdTVWR255VWhXTkpmLTVTNWduMzExX2hSaDQxQkpoVU55eVV1MlFFaTN4X0dfN0ZYdXhFdld2SmtnSU1XR2RUOFUyUWxGNzBXU0hqY2lKdlk1Sg?oc=5"
+        },
+        {
+          "title": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
+          "source": "CNN",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbXZlRDQ5YUU3RFQ0QXVSZzVxeGNlcXZTMVZiT3FqV01qcVBHelp1aE9RU1VZcGIzd0l2V1NraHBhTGpQbmx3T084Zk1LeDdEbDBSRWtQRUJRaWhFRXJORS1wY29OZEl5eXlIYktmcnVUX1R4Zjh5Y19WeDE?oc=5"
+        },
+        {
+          "title": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel",
+          "source": "AP News",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5"
+        },
+        {
+          "title": "Opposition Makes Progress Toward Ousting Netanyahu, Party Leader Says",
+          "source": "The New York Times",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmJVU2pvd1otVEZZUWs1MUdHdXVvS3I2V2hjSUEyRGRtZ3NXSzB0Z0xkeEtFVkxYV05Bam5RT2RYa3dxQmVUdWlvTnVSa2pBU3ZyZVplaHAweF9yU3l3QWZScHFJQkxPbDdmWWc5RGNyTVluRjlwanF0TGxMTUV3OUdoWVVoOXE3UEgwRjJnOWg4UWFaQVVZRlhWbFdpV3I5?oc=5"
+        },
+        {
+          "title": "Trump holds first call with Israel’s Eisenkot as ex-general moves closer to ousting Netanyahu",
+          "source": "NBC News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWVnNjBJNWFxSzBLdThXV1VTUnU1NEFwbmRCbVNVTU1mamJ0bGdPWGE3SE8zcExIZEN6c2tVeGFlRmdfNzJMVFgyMnY4Tk5fOVluWm5EeGc3Mzh5cjd5N1JZWW9BZzktU2ozZXpmejFqZW5xQ3h1Y1NwM2I2V1VvRHVkWDRpbHRSQndSLUJzZmk0VGdxZkU3VTU1Umt2RTEtTllB?oc=5"
+        }
+      ],
+      "news_query": "Benjamin Netanyahu leader out",
+      "forecast": {
+        "probability": 0.38,
+        "reasoning": "Netanyahu appears to be a caretaker while Eisenkot tries to form a government, and Trump has already called Eisenkot. Netanyahu only counts as out once a new government is sworn in, and Israeli coalition deadlines with extensions could push that into January. Other leaders on the list could also leave first."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.88,
+        "best_bid": 0.87,
+        "best_ask": 0.89,
+        "volume": 921233,
+        "liquidity": 31492,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 49.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7359730",
+      "event_id": "1460891",
+      "event_title": "University of Michigan Consumer Sentiment - December 2026",
+      "option": "53.0 to 55.9",
+      "question": "Will UMich Consumer Sentiment be between 53.0 and 55.9 in December?",
+      "rules": "This is a market about the University of Michigan Index of Consumer Sentiment (ICS) for December 2026, as reported by the University of Michigan Surveys of Consumers.\n\nThis market will resolve to the bracket containing the final University of Michigan Index of Consumer Sentiment for December 2026, as reported in the University of Michigan Surveys of Consumers final release.\n\nThe resolution source for this market will be the University of Michigan Surveys of Consumers home page (https://www.sca.isr.umich.edu/), which, upon the final release, displays a \"Final Results for December 2026\" table. The relevant figure is the December 2026 value in the \"Index of Consumer Sentiment\" row of that table. The final release is currently scheduled for December 18, 2026, at 10:00 AM ET. Resolution of this market will take place upon release of the aforementioned data. If the home page is unavailable, the December 2026 value in \"Table 1: The Index of Consumer Sentiment\" (https://data.sca.isr.umich.edu/data-archive/mine.php) may be used.\n\nNote: This market resolves based only on the final results for the specified month; preliminary results will not be considered.\n\nNote: The University of Michigan Index of Consumer Sentiment is reported to one decimal point (e.g., 44.8). Thus, this is the level of precision that will be used when resolving the market. A value displayed as a whole number (e.g., \"48\") will be treated as that number with a zero decimal (e.g., 48.0).\n\nIf the University of Michigan does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next Surveys of Consumers report. If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2026-12-18T06:00:00Z",
+      "url": "https://polymarket.com/event/university-of-michigan-consumer-sentiment-december-2026",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.555,
+        "best_bid": 0.55,
+        "best_ask": 0.56,
+        "volume": 12528,
+        "liquidity": 2043,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+          "source": "investingLive",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVNNWWM5RVhvVGN5djA5UnRmNktyYmg2RFhHU3o3WXRJVFFYZ2p0ODBmLWdvdEo4REV4ZnVNMS1jTE9wRG9HckU3Nms1c2hjMy1mWjdPQ1haVHM2UjVodzNXcWVUYjhQMkNBT3hTV3ZWUWtFY0hBUEkxQXEwWmZzYmx3LVNDT2dfWUw5OS1xWWxZU2FsMEI0?oc=5"
+        },
+        {
+          "title": "Two Measures of Consumer Attitudes: November 2026",
+          "source": "Advisor Perspectives",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1BrMEVrZFpUdzc3Skp5bGxRZzdnbzc0c1IwZnFaRmlWckVGS19jU2RRdWtyMUV2eGtZYm5BUDNqQkNLU1QzRDNaR3RGLV84dHJfajdGczN6Y0VIemdOdkhtZjRqVFpEX1RoVnhNM1c5WUVsUUJCUHhqelRQNVA3MUdwVkU0d2tONFltRER4a3dYaWttbHdQb2IwSThfOHZBS1EtQndLaWlqZEVTNzAw?oc=5"
+        },
+        {
+          "title": "US Consumer Sentiment Rises to 10-Month High on Outlook",
+          "source": "Bloomberg.com",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFJBMU5tZXl1aTR6U0cyb0lBTUk4YnRIVzBILURxYW5DR21NZ1lxWUh6Y2EyUUs1YXNBNWNURVNlNlRMbUNfT01zZWxsQXNSNU1NMS1BT2NkY0t1cV81UmdiYW9rdHgxQjBZMTJyTU9vNG1nYmhkZ2lIUUh6ZHFjeDl3TW1kZlpRU29WYks1QWdMVFhGV3FVVm9mcm9wZHJpMlpDWFFabklYT3RlcUFKOTV6dnBSQQ?oc=5"
+        },
+        {
+          "title": "Preliminary UMich Sentiment Upside Surprise",
+          "source": "Econbrowser",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0FwbUlfU2dMZ09EM0JZZzN1UmRlZ29rV0wzWjZ1S0hHMlpUcjNJb0F3Y081RlNLajVPUFh1YnE3c2xwd0RrZzF4TFc0dWNndmF2ZjJVTDl3QjZuUXYzQ3Vib2RKdjZYclcwTzlFYU55SFlQdnNEQlZBVXRNZFJpajZBdnlGUFpIZXNLRw?oc=5"
+        },
+        {
+          "title": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
+          "source": "Kitco",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktYcXc4eU1BczROdjVWRzdza25tY1dmUFBVcW1xQkdIR1luTW02bXV3cTFVUlVfTTN6MUxTRXFMdHBfNUtyb3RkZG1YZE4zRW1ZMktrTkUzMHhYclRxTEFkYmtXVVAtNzg3d1c3b19rc1NXd3NKUk9haHFfMmhHUGd3M2plSVlwanpGelNJRlRjZzdiUkhPa281bXB5b0Y0cWNSdVItRF9WS3gyZlozX0MyQnlxSFNnaWc?oc=5"
+        },
+        {
+          "title": "US December Consumer Sentiment Index Beats Forecasts at 55.7; Inflation Expectations Ease",
+          "source": "BigGo Finance",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02N29OamZPWGZaZE9nQWtqSS1Tb05VNXROOG5oYThwbzVSSGY4cFEzUDNWSnNaQWgzUFB3ay1rLVVBUHY1Nld0X0dGdzBDa1l1dllzSkZuLVhwMXZmZTdfdjY1SEE4NXBLSmdvYXpIMU5PdGViZ0E?oc=5"
+        }
+      ],
+      "news_query": "UMich Consumer Sentiment | UMich Consumer Sentiment December economists forecast",
+      "forecast": {
+        "probability": 0.55,
+        "reasoning": "The preliminary December reading was 55.7, inside the 53.0-55.9 bracket but only 0.2 points below its upper edge. Final revisions typically move the figure by about 1-2 points either way. Falling below 53.0 is very unlikely, so this hinges on whether the revision is upward by more than 0.2."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:25Z",
+        "crowd": 0.555,
+        "best_bid": 0.55,
+        "best_ask": 0.56,
+        "volume": 12528,
+        "liquidity": 2202,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "5204875",
+      "event_id": "1119284",
+      "event_title": "EU emergency diesel stocks end of December 2026?",
+      "option": "37M+",
+      "question": "Will EU emergency diesel stocks be at least 37M tonnes at end of December 2026?",
+      "rules": "On October 1, 2026, Reuters reported that the United States had told France and Germany to release emergency diesel stocks or face a potential US diesel export ban, as Washington presses European countries to draw down their reserves to ease surging diesel prices. You can read more about that here: https://www.reuters.com/business/energy/us-tells-france-germany-release-diesel-stocks-or-face-us-export-ban-sources-say-2026-10-01/\n\nThis market will resolve to “Yes” if Eurostat publishes a figure for the European Union’s closing stock of EU emergency stocks of gas oil and diesel oil for the month of December 2026 that is greater than or equal to the specified value. Otherwise, this market will resolve to “No”.\n\nThe relevant figure is the value in Eurostat’s “Oil products stock levels - monthly data” dataset (nrg_stk_oilm) for: Geopolitical entity “European Union - 27 countries (from 2020)”; Standard international energy product classification “Gas oil and diesel oil”; Stock or flow “Closing stock - EU emergency”; Unit “Thousand tonnes”; Time “2026-12”.\n\nThis market will resolve as soon as Eurostat first publishes a figure for December 2026. Revisions to that figure published afterward will not be considered unless in the case of obvious data integrity issues.\n\nIn case of obvious data integrity issues (i.e., erroneous data), the market may remain open until the end of the third calendar day (ET) after the date on which such data is first released to allow for corrections. Data integrity issues refer only to clerical or other similar errors in the underlying data.\n\nValues will count regardless of any status flag (e.g. estimated, provisional). The figure will be used as published, without rounding.\n\nIf Eurostat becomes permanently unavailable or has not published a qualifying figure for December 2026 by June 30, 2027, 11:59 PM ET, this market will resolve based on the latest data available.\n\nThe primary resolution source for this market will be Eurostat, specifically the nrg_stk_oilm dataset at https://ec.europa.eu/eurostat/databrowser/view/nrg_stk_oilm__custom_22993801/default/table. If the dataset is discontinued or restructured, the equivalent successor series published by Eurostat will be used.\n\nNote: this market’s resolution source publishes values in thousands of tonnes (e.g. 35M tonnes = 35,000 thousand tonnes). Thus, this will be the level of specificity used to resolve this market.\n\nNote: Eurostat publishes monthly emergency oil stock data with a delay. The European Union aggregate is generally published approximately three months after the end of the reference month, once all Member States have reported (for example, data for June 2026 was the latest available as of October 1, 2026). Data for December 2026 is therefore expected to be published around late March or April 2027, and this market will remain unresolved until the publication of qualifying data.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/eu-emergency-diesel-stocks-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.121,
+        "best_bid": 0.118,
+        "best_ask": 0.124,
+        "volume": 21586,
+        "liquidity": 27286,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Ship transporting 7,000 tonnes of diesel sinks off Ibiza, one crewman dead",
+          "source": "Euronews.com",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlNTQ084eF9pYTZEZERmNTd4MHdFLTlqUG02SjlZOU5FN3k5M1hXTDdGSlBsUGkzemEyNkJTV1F6RDJXYkk0TEtFSk50R05QeGV0d3hON21nN2NvdUtvZWs5NXRpRjZhajhqRnc5MHFXUkF3bHl5WWZzay03bjNLNkpyMzNlQVVxeV9DWE5ZdWFoV0tyS1l3T2F3MGNTcTdmOEdlOGk5RW1hM0J3?oc=5"
+        },
+        {
+          "title": "Goldman Sachs sees diesel and jet fuel margins staying high in 2027",
+          "source": "energynews.pro",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQkJIbWRvUWdfcG01cTNObGd6cWFUanlpejZVb1JPYlgxWjhwTzFpQXcwSjNrVG5wUG5mX3p3Z2tOYUxIRmVZZE1pcEh1STAxRWRGVEpXbTg2S1ZUMGhvQlY5eUMtV3BqUmVvSmRlRWZTaEdqZm1pNzZGOUtxaG1OLXZJRXN4VGl6OVFZaWNjamJjbUtQUEp3QQ?oc=5"
+        },
+        {
+          "title": "Global Diesel Market Faces Renewed Supply Pressure As Refinery Output Falls: Report",
+          "source": "Forbes Middle East",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb2RYcnZ2SThkczdXb0s3V0l4a1dnYkZJUVI4OXVuaHZ6WER0SV9CcThYZVhpNENpQU9JVkI1aXJobF9SXzJac2VEVmtBQWdQT0o1dDJCMWc0S3EweE1leTdOc2hOVFJKUWZxUzVzaEdPY3QtZW9fczVaV0Z1Q2FFU0ptQWVqU2dqaW5PN1dKTHVHWnNOSHFzRUJlaWpScTkydnZtRExLUlpZTUd2YTMwd3Q5QzBoQ25VZ2h3cE9ubGRMQQ?oc=5"
+        },
+        {
+          "title": "EU Proposes Narrowing Emergency Oil Stock Fuel List",
+          "source": "Wisevoter",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzdYbHNyLXd2b3NTRDFNcmFsb3NkSFg3U2hOVVFTbXRaNjU3MlVsb1gxQnlObEZiQ1NFUm9HTnpZeWQ2Qm5sYUhGTlAtWVRJd0twYXhPN1NwbmVoVENXUU10N1VXRl9CdUpmVjI2SHRYY2NrR2F3Y3YxTEU3QlpLa2Q2eU1BN1NJbnJfWA?oc=5"
+        },
+        {
+          "title": "G7 Emergency Oil Release: Diesel Shortage and Refinery Crisis",
+          "source": "TradeFlock",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9od1k3VVkwdllISENBcW9abmhUN0dSd1BwWnNFUzB4REZYNm5SY0ZKNy1LWXRUalZyT2VXRGMzX2llOTZwNy10OGdDUC0xZTJnQVU3N3l6OV84VVpSZFU3aDNIWktnNWZnWWREaXE4WjBDOV9jaUdHOVFR?oc=5"
+        }
+      ],
+      "news_query": "EU emergency diesel stocks tonnes | EU emergency diesel stocks tonnes December economists forecast | EU emergency diesel stocks",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "There is strong pressure to draw down emergency diesel stocks: US demands on France and Germany, a G7 emergency release, and tight refining margins. The 37M-tonne threshold was likely set near recent levels, so drawdowns through December make falling below it somewhat more likely than not, though my uncertainty about the baseline is high."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.124,
+        "top_price": 0.124,
+        "shares": 165.82,
+        "stake": 20.56,
+        "fee": 0.18,
+        "cost": 20.74,
+        "gap_pts": 22.6,
+        "edge_pts": 11.2,
+        "sized_on": 0.2355,
+        "kelly_full": 0.1262,
+        "fill": "order book",
+        "levels": 1
+      },
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:26Z",
+        "crowd": 0.121,
+        "best_bid": 0.118,
+        "best_ask": 0.124,
+        "volume": 21586,
+        "liquidity": 24669,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought YES (AI's gap 22.6 points; 11.2 after cautious sizing)."
+    },
+    {
+      "market_id": "670058",
+      "event_id": "75598",
+      "event_title": "NYSE marketwide circuit breaker by...?",
+      "option": "December 31",
+      "question": "NYSE marketwide circuit breaker before 2027?",
+      "rules": "This market will resolve to \"Yes\" if a marketwide circuit breaker is triggered on the New York Stock Exchange (NYSE) at any time between November 7, 2025, and December 31, 2026. Otherwise, this market will resolve to “No”.\n\nA marketwide circuit breaker is defined as a trading halt that is initiated due to significant declines in the S&P 500 Index, specifically a Level 1, Level 2, or Level 3 halt as per NYSE rules.\n\nThe primary resolution source for this market will be official information from the NYSE, however a consensus of credible reporting will also be used.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/nyse-marketwide-circuit-breaker-before-2027",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.05,
+        "best_bid": 0.046,
+        "best_ask": 0.054,
+        "volume": 226315,
+        "liquidity": 11434,
+        "fee_rate": 0.05
+      },
+      "news": [],
+      "news_query": "NYSE marketwide circuit breaker | NYSE marketwide circuit breaker economists forecast",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "A marketwide circuit breaker needs a 7% intraday drop in the S&P 500, which has happened only in rare crises like March 2020. None has occurred so far in the window, and only about 25 days remain."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:26Z",
+        "crowd": 0.05,
+        "best_bid": 0.046,
+        "best_ask": 0.054,
+        "volume": 226315,
+        "liquidity": 11315,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.6 points; counting only part of it (cautious sizing) leaves 1.1, under the 10-point minimum."
+    },
+    {
+      "market_id": "692275",
+      "event_id": "85704",
+      "event_title": "Who will announce Presidential run before 2027?",
+      "option": "Mark Kelly",
+      "question": "Will Mark Kelly announce a Presidential run before 2027?",
+      "rules": "This market will resolve to “Yes” if the listed individual officially announces that they are running for U.S. President in the 2028 United States presidential election by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement by the listed individual  will be sufficient to trigger a \"Yes\" resolution, regardless of whether they actually filed a nomination to run, or whether they actually file a nomination to run in the future.\n\nThe primary resolution source for this market will be official statements by the listed individual (ex: via speech, social media, etc.), however a consensus of credible reporting may also be used.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-announce-presidential-run-before-2027",
+      "snapshot": {
+        "time": "2026-12-06T01:36:18Z",
+        "crowd": 0.0605,
+        "best_bid": 0.057,
+        "best_ask": 0.064,
+        "volume": 16801,
+        "liquidity": 22100,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Mark Kelly right behind Kamala Harris in early Arizona 2028 presidential poll",
+          "source": "KTAR News 92.3 FM",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmVoM1RzVlVrT1ZSeXAtS1N1T05zYm1SZmhvRTlJdTdfMWszZVFEenl2UFhsTkl1UzNKMVRIUkhZbjQ4cTdiUGZ6aF9ZZGpDS00wS080UDFsWkhwcngzZmZwX0Q1M1Z5S0RLdDRPWGppYWRFQTNmNVJBTGJweHNVMEVfMnIyMERB?oc=5"
+        },
+        {
+          "title": "Mark Kelly, Ruben Gallego help Schumer win Senate leadership vote",
+          "source": "azcentral.com and The Arizona Republic",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM2FXdk8xLWJSWHFOYmlhOWUtS3pNYmw4Rm4wMDNJbEM2S1I3dnJuUkZ3QzBZU0tKR3pXMjhEdFNnTXR1YVZUZC1pTFczMXZqaTRKbmliN29EQVJneFlpeVZ6VXNhcVlwMThHcDBxUHdxYU1GMF9YdnR1aFhBTWZ4UnNoYmlUZ3JyTkEzWUNYWUF5bjlMZzd6blVycnlONjF5bEppT3ozbkJMTVVjNVExUTVnTVNfWmtoUks5dno4eVVUdVlaMUJ6clZUbHdaSUxBVFBkdF9HR3FsNWpD?oc=5"
+        },
+        {
+          "title": "AOC leads 2028 Democratic VP market",
+          "source": "The American Bazaar",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVlBIX216c3FGN0Zva1FUNXUzcloxaV9GRExXeXI4dGhiSGJpdGZUZXlVRFh0bUp3SENlMmx2bmdsQ21qczFPX1g2eUtZby0wUUo3ZEw2WnBFeTJHZ1M4NmNMLUJ5UE0waFlEOEc0dURsbTIxU3hSMmk5d2JsUDQ3S2FZaTR2bk0xc1NjTGdiN2NXbmI5TV9N?oc=5"
+        }
+      ],
+      "news_query": "Mark Kelly announce Presidential run",
+      "forecast": {
+        "probability": 0.07,
+        "reasoning": "Serious 2028 candidates usually announce in 2027, after the midterms and holidays. Kelly is polling well and positioning himself, but there is no sign of an imminent formal announcement before year's end."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-06T01:38:26Z",
+        "crowd": 0.0605,
+        "best_bid": 0.057,
+        "best_ask": 0.064,
+        "volume": 16801,
+        "liquidity": 22160,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.6 points; counting only part of it (cautious sizing) leaves 0.1, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01WNmdvqanYctPV7aeoSdvT5",
+  "forecast_at": "2026-12-06T01:38:25Z",
+  "usage": {
+    "input_tokens": 9551,
+    "output_tokens": 3408
+  },
+  "cost_usd": 0.0532,
+  "budget": 37.71,
+  "account": "phase-1.2"
+}
