@@ -1,0 +1,769 @@
+{
+  "run_id": "2026-12-07",
+  "date": "2026-12-07",
+  "created_at": "2026-12-07T01:49:55Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Business": 1,
+      "Economy": 12,
+      "Entertainment": 4,
+      "Politics": 45,
+      "Science": 1,
+      "Tech": 46
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (338 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 35 times out of 108.\n    30-70%: it happened 72 times out of 143.\n    70-90%: it happened 28 times out of 47.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "6999516",
+      "event_id": "1375151",
+      "event_title": "How many Jensen Huang affairs will be reported by December 31?",
+      "option": "4",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "rules": "On November 8, 2026, Jensen Huang acknowledged in a message to NVIDIA employees that he had been unfaithful to his wife; news reports have identified the woman involved as Alice Huang. On November 11, 2026, The New York Times reported that Huang had also had an affair with Kimberly Powell, NVIDIA’s vice president of healthcare; Huang, Powell and NVIDIA have not confirmed that report. On November 12, 2026, Reuters reported that Huang had an intimate relationship with a second NVIDIA employee, whom it did not name.\n\nThis market will resolve according to the number of people with whom Jensen Huang has been reported to have had an affair as of December 31, 2026, 11:59 PM ET. The count starts at three (Alice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters) and increases by one for each additional person who is the subject of a qualifying report published by a qualifying outlet between market creation and December 31, 2026, 11:59 PM ET.\n\nAn affair refers to a romantic or sexual relationship outside Jensen Huang’s marriage. The affair itself may have taken place at any time during his marriage; only the timing of the report matters.\n\nThe qualifying outlets are The New York Times, The Wall Street Journal, The Washington Post, Financial Times, Reuters, the Associated Press, CNN, Bloomberg, ABC News, CBS News, NBC News and Fox News. Only news articles published on an outlet’s own platform qualify; editorials, opinion pieces, columns, broadcast or video segments, podcasts, social media posts and sponsored content will not qualify.\n\nA report will qualify if it meets any of the following:\n1. presents the affair as fact;\n2. reports the affair based on the outlet’s own sourcing, such as people familiar with the matter, documents or recordings (as in The New York Times’ November 11, 2026 report on Kimberly Powell);\n3. reports an alleged affair between Jensen Huang and a specific person other than Alice Huang, Kimberly Powell, the employee reported by Reuters or anyone else already counted, regardless of whether the outlet presents the allegation as credible; or\n4. reports that Jensen Huang, directly or through his official or legal representatives, has acknowledged such an affair.\n\nReports under 1 or 2 qualify whether or not the person involved is named, provided they clearly distinguish that person from Alice Huang, Kimberly Powell, the unnamed NVIDIA employee reported by Reuters and anyone else already counted. A report does so if it, or other reporting from a qualifying outlet, makes clear that the person is not someone already counted (e.g., by describing them as a third NVIDIA employee with whom Huang had a relationship, or as someone who has never worked at NVIDIA). A report confirming that Huang had affairs with at least a stated number of people will set the count to that number if it is higher than the count otherwise established.\n\nIf it is unclear whether a person in a report is someone already counted, that person will be treated as already counted, and this market will resolve to the lower number.\n\nThe following will not add to the count:\n(i) reports that name or otherwise identify the NVIDIA employee reported by Reuters or anyone else already counted;\n(ii) reports about any person, named or unnamed, that do not make clear, on their own or together with other reporting from a qualifying outlet, that the person is not someone already counted;\n(iii) general references to Huang’s infidelity (e.g., “Huang has been unfaithful for a while”); and\n(iv) allegations about an unnamed person that the outlet only relays from others, such as social media posts or other outlets’ reporting.\n\nA report under 4 qualifies only if it reports an acknowledgment, including one in private testimony that has been made public, that names a person who is distinguished from those already counted as described above, or makes clear that Huang was unfaithful with more people than the count otherwise established (for example, by acknowledging affairs with four or more people). Reports of acknowledgments that are not explicit and unambiguous, or that are clearly sarcastic, made in jest or immediately clarified as not being genuine, will not qualify.\n\nAlice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters count toward the total even though they were reported before market creation. Any additional person counts only if a qualifying report about them is first published between market creation and December 31, 2026, 11:59 PM ET. Reports that only reference or link to articles published before market creation will not qualify unless they themselves meet the requirements above, and an article first published before market creation will qualify only if a later update first makes it meet those requirements, in which case the time of the update governs.\n\nThe resolution source for this market will be reporting from the qualifying outlets; for acknowledgments, official information from Jensen Huang or his official or legal representatives may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.835,
+        "best_bid": 0.83,
+        "best_ask": 0.84,
+        "volume": 300050,
+        "liquidity": 5367,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Jensen Huang Reportedly Admitted To More Affairs Before His Return",
+          "source": "Forbes",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeHRKdG0yN3BJZVdaZWpBb3R5YzZPOTdidGt5ZXZZX0VRNjFxRWZJWFRna0FTZ1VHUkt4eWhlMmNBWlkwRmExOFF2cXRZczVoOWdtLW9QU0g5aS1vSTRScEhqNjhERXp0RXhidjdOeExBaEdmYXdsYWNUYnpNNzVmb2FGcVFLRWlxMGUtZmFtOFU2R29ZWmRXX1dsVHdsbWtKUkRyTHl2dks2SmJQb3ZWR25FTnd3a3Vmdmd0Sm5MRTRHYVkwZXdZbGFLaHJRSFpBNnV5RUw5TFBjZw?oc=5"
+        },
+        {
+          "title": "Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGsxN3hIdFQ2cDJMTGlJeG1XbU1wUm1LUEpvNi1YYXJoODU4OFIyekdFR0FEUE5iSVlXRjlrSVFrMVRzUk1wb21MOEsxZHRRYlZabHJ5a01RY0FzYzQ1X2FBeWV2ZDFsQXM2MmE0MzkwOENSbjJlSHItNS15Z0ZETWFzZUxkNjZELVBNaUh1Xy1la0tQSU1PTUpyUHgwUdIBowFBVV95cUxNVjRDYWZfVjJTLWNEVXFXbkhLR3ZTYkNONFpZOGhULWY2MlJYeHdqdHpWRFJOQXZ2RzlWR1ZiRGR4X1pZUjMwNjhmaWJGbVhXYjl1ZFdwQno2ZmRlTVR1bFJVaHMtRVNyUHM4aEtMaG1nX2JaWjRZMXRpeTVKWFVEb0VYMHFFMGoxRUkzMURIaDdReXItaWpQdUY0amdLcjdhNV9B?oc=5"
+        },
+        {
+          "title": "Jensen Huang's reported affairs rattled Nvidia, echoing scandals that hit Bill Gates and Jeff Bezos",
+          "source": "Fortune",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1YyRGhiNE1hY3o3VXB2NHRYTHo4eUZWQ013T19MOXJuVTVUWm9wb25HZnc0bExORy1BR2dzZi1RZFgtNHB4ZWpUR2k0X1p6OXJEQkllQnc5b1I0cGV1ak15enpHcEhjZWp1Rmd4WHM2aEZQNXRLVUl3Z0hJU1c4WDA3czBkZVkwOVpjRmZTUFNuNnRSa3AwcHEybmhRN1VBVGxlaWV6NWFwaV9VcG1ScHdLTm5rQQ?oc=5"
+        },
+        {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "source": "TechCrunch",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1xdFVQTmNaWERYWmc4c3YxOTU1SFo4TFR6QTdVOHpLYkp3Q0xYYWJhV3ZTNjFRUmQtMXhtZHdEOTZ1aVRIamRfQXhsWndKY0ZTLTJhVHZkdXhiWkJRVGd0R1hQc2ljY0loMUF6QnMtMEk2RVRNckZzRTA2dWU5MGx1RklBWmpscXlpVkV3d3FZX0NRMUd2TndJMXVtZEU5QzdkcQ?oc=5"
+        },
+        {
+          "title": "A Timeline of Jensen Huang’s Affairs That Upended Nvidia",
+          "source": "The New York Times",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSEw1RUdiclV0TXY0THoyc3NCalFZZDBTZ1JsazRkMEJhaGpqdllzdDl3VjB2Z3h1aTk1bWpxQkhXaDF5YWw2a2JuaGR3a1Q3ZVN5d1FlV0Q3MEpaQlg5M3FPMFhRUk94UXJrZGRoLVRSNHZRWGdjbE9FaGdTaUZCZTRxTjRPRFE4V1JselhR?oc=5"
+        },
+        {
+          "title": "Jensen Huang admitted to more affairs before Nvidia took him back: report",
+          "source": "New York Post",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUdVc2cyUHhDTERoNkxwdGdtMHFEcmhRbHB5cWJqbDdQS0hEZ25uYWNHb25OSnFnV0ZRYUx3WlBRRTRvU01yM1BMYXdjbmNtUHNFTXIzZkxpOTJNaFZrc0Q4ekh0eklYOXlTaEVYdGQ4T1hRbThsSEJKTWVsVnR0RC1FbjZubk1Tc1VXdjhFMlh3MThjMmFMdVJKSzZ1bGZWWjRBVDlYek51RHIyZkhYa1ln?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang affairs reported",
+      "forecast": {
+        "probability": 0.38,
+        "reasoning": "The count is currently three, so this needs one more distinct person reported by a qualifying outlet before Dec 31. The scandal is still very active: there are reports he 'admitted to more affairs,' the board is reportedly preparing to oust him, and the 10-Q filing is delayed. That keeps investigative pressure high and makes a fourth report plausible within about three weeks. However, the 'more affairs' report may only cover people already counted, and the rules treat any ambiguity as already counted."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.835,
+        "best_bid": 0.83,
+        "best_ask": 0.84,
+        "volume": 300050,
+        "liquidity": 5357,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 45.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "3358975",
+      "event_id": "800884",
+      "event_title": "Nvidia’s Market Cap end of 2026?",
+      "option": "$4.00-$4.50T",
+      "question": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+      "rules": "This market will resolve according to Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026.\n\nIf the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this market is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/nvidias-market-cap-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.1375,
+        "best_bid": 0.134,
+        "best_ask": 0.141,
+        "volume": 88329,
+        "liquidity": 32721,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Stocks surge in best day since 2025, adding trillions in value after Jensen Huang returns to Nvidia",
+          "source": "NBC News",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWR5WHAwZmExU2UyZkd2d0w4UWxCcXh0X1hJajU4alplUUVUdGM5bk52dDRoazNfamJfbWdQRGhEVExVeFAtZldhcmxYOTlaMmJKTkNQN2Yza1dNS0dfZkhQZTRTTGZudGI1d0JNbWR3SWJzN1hRYWxxWktYS2hNaFR3ajgzQ3FRUlJLVjE5d0cwVnc?oc=5"
+        },
+        {
+          "title": "Why Jensen Huang and Nvidia Matter So Much to Markets",
+          "source": "Bloomberg.com",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3U4bjRCajFkbkxFcEZJU0NGNTVBZ3hBcm1WSEdwT0dJeGoxUHp0U3F6TERhVmtyajhTcDM5U2VmUFFWUnQ1a2lUSzU5NzdpQWF4T2pHU3FHcjlMUnhCUTgxSlRDUGgwTnhnZ3BfOXF5SDRfbDBYWVJKQmI3OExlajhDNmJYNFJ6b0xpWWdyUVJRclM3TXhOSDd3UHdqSXk4QlhSdzNNYnR6NDB2V2wxeDZ0NXc?oc=5"
+        },
+        {
+          "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+          "source": "Yahoo Finance",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORlc3N2ZUTnM5ZDRtaTBiVTBiT0VPdWtuRGc3MjlDaW9Udzl0ZEVrSk9YMWNxY2tmOW5RcFBJUGVQZjJXWnFvQTNZNjdVc3JDWVU2MHl3MkxkN0M2Tl9Ibm1HejBNdzFpdDhJbHMzREFvNjhsZjhJajB5bXlDM1Jac3JtaUVsRmFjTnozTkRCTGxtM0RMcDFF?oc=5"
+        },
+        {
+          "title": "Nvidia Market Cap Wipes Out approximately $400 Billion as Internal Control Disclosure Adds to 'Succession Vacuum'",
+          "source": "BigGo Finance",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52by1uWm85OGlERklyLWxjVnczYWdkOG9HaG83LTNMUzBLM3lqNzBrVGVJcThKSEZlSUdxZ09ZWUlyanhfX1JLdGZpQ0NWalZZMVhOakg0MWkzVXkzOVhCY2d4OW5Xc0Zaby1QOVRKeWF3S0tyX3c?oc=5"
+        },
+        {
+          "title": "Apple and Nvidia have each led the race to $1 trillion and beyond",
+          "source": "qz.com",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PX0MzdlJaV1VSSzlyVWxNT0xCeG5vd1J4cDdOTWUyRGIwb2JWdHQzWTdST3JsS1Vpa0ljUFJDcEZhUXlSWGg5a1pCcjRCUy0tUGZuSlp5WDIzQm54QnA0MEVmTTI1U2NjRWxSSktZQU1adw?oc=5"
+        },
+        {
+          "title": "Market cap evaporates by over RMB 1.8 trillion overnight; NVIDIA officially announces delay in filing quarterly 10-Q report",
+          "source": "Moomoo",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHRjYnNhRmJsZU5ETjEzX2NjbDRpMXk3bmJfQ2xIcHpCTkdpM3FKak80a3hIZXJRa3FRZ0JoVkRJQjNWeWlKUTRTcGsxZ3kxdHhRd1lLMXh0cXlXVWJQVzU0bUxrYzE0aTE1Y2hrbWlGeVRhRDhmRExUQ1IxeVFmT3N3NHppSkFKZFZldVpRMU8xblRaanM2NjFFYVlrRE85dXc?oc=5"
+        }
+      ],
+      "news_query": "Nvidia market capitalization",
+      "forecast": {
+        "probability": 0.37,
+        "reasoning": "Nvidia just lost about $400B in value after delaying its 10-Q, and Apple has reportedly passed it in market cap. That suggests Nvidia sits somewhere near the $4T to $4.5T range, perhaps around its lower edge. Possible CEO ouster news and the internal-control issues make large moves in either direction over the next three weeks quite possible, so the odds of landing in this one $0.5T bracket are moderate."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.1425,
+        "top_price": 0.141,
+        "shares": 92.28,
+        "stake": 13.15,
+        "fee": 0.57,
+        "cost": 13.71,
+        "gap_pts": 22.9,
+        "edge_pts": 11.3,
+        "sized_on": 0.2537,
+        "kelly_full": 0.1251,
+        "fill": "order book",
+        "levels": 3,
+        "scaled": 0.667
+      },
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.1375,
+        "best_bid": 0.134,
+        "best_ask": 0.141,
+        "volume": 88329,
+        "liquidity": 34086,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought YES (AI's gap 22.9 points; 11.3 after cautious sizing). Scaled to 67% to fit the daily budget of $35.64."
+    },
+    {
+      "market_id": "6999517",
+      "event_id": "1375151",
+      "event_title": "How many Jensen Huang affairs will be reported by December 31?",
+      "option": "5",
+      "question": "Will 5 Jensen Huang affairs be reported by December 31?",
+      "rules": "On November 8, 2026, Jensen Huang acknowledged in a message to NVIDIA employees that he had been unfaithful to his wife; news reports have identified the woman involved as Alice Huang. On November 11, 2026, The New York Times reported that Huang had also had an affair with Kimberly Powell, NVIDIA’s vice president of healthcare; Huang, Powell and NVIDIA have not confirmed that report. On November 12, 2026, Reuters reported that Huang had an intimate relationship with a second NVIDIA employee, whom it did not name.\n\nThis market will resolve according to the number of people with whom Jensen Huang has been reported to have had an affair as of December 31, 2026, 11:59 PM ET. The count starts at three (Alice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters) and increases by one for each additional person who is the subject of a qualifying report published by a qualifying outlet between market creation and December 31, 2026, 11:59 PM ET.\n\nAn affair refers to a romantic or sexual relationship outside Jensen Huang’s marriage. The affair itself may have taken place at any time during his marriage; only the timing of the report matters.\n\nThe qualifying outlets are The New York Times, The Wall Street Journal, The Washington Post, Financial Times, Reuters, the Associated Press, CNN, Bloomberg, ABC News, CBS News, NBC News and Fox News. Only news articles published on an outlet’s own platform qualify; editorials, opinion pieces, columns, broadcast or video segments, podcasts, social media posts and sponsored content will not qualify.\n\nA report will qualify if it meets any of the following:\n1. presents the affair as fact;\n2. reports the affair based on the outlet’s own sourcing, such as people familiar with the matter, documents or recordings (as in The New York Times’ November 11, 2026 report on Kimberly Powell);\n3. reports an alleged affair between Jensen Huang and a specific person other than Alice Huang, Kimberly Powell, the employee reported by Reuters or anyone else already counted, regardless of whether the outlet presents the allegation as credible; or\n4. reports that Jensen Huang, directly or through his official or legal representatives, has acknowledged such an affair.\n\nReports under 1 or 2 qualify whether or not the person involved is named, provided they clearly distinguish that person from Alice Huang, Kimberly Powell, the unnamed NVIDIA employee reported by Reuters and anyone else already counted. A report does so if it, or other reporting from a qualifying outlet, makes clear that the person is not someone already counted (e.g., by describing them as a third NVIDIA employee with whom Huang had a relationship, or as someone who has never worked at NVIDIA). A report confirming that Huang had affairs with at least a stated number of people will set the count to that number if it is higher than the count otherwise established.\n\nIf it is unclear whether a person in a report is someone already counted, that person will be treated as already counted, and this market will resolve to the lower number.\n\nThe following will not add to the count:\n(i) reports that name or otherwise identify the NVIDIA employee reported by Reuters or anyone else already counted;\n(ii) reports about any person, named or unnamed, that do not make clear, on their own or together with other reporting from a qualifying outlet, that the person is not someone already counted;\n(iii) general references to Huang’s infidelity (e.g., “Huang has been unfaithful for a while”); and\n(iv) allegations about an unnamed person that the outlet only relays from others, such as social media posts or other outlets’ reporting.\n\nA report under 4 qualifies only if it reports an acknowledgment, including one in private testimony that has been made public, that names a person who is distinguished from those already counted as described above, or makes clear that Huang was unfaithful with more people than the count otherwise established (for example, by acknowledging affairs with four or more people). Reports of acknowledgments that are not explicit and unambiguous, or that are clearly sarcastic, made in jest or immediately clarified as not being genuine, will not qualify.\n\nAlice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters count toward the total even though they were reported before market creation. Any additional person counts only if a qualifying report about them is first published between market creation and December 31, 2026, 11:59 PM ET. Reports that only reference or link to articles published before market creation will not qualify unless they themselves meet the requirements above, and an article first published before market creation will qualify only if a later update first makes it meet those requirements, in which case the time of the update governs.\n\nThe resolution source for this market will be reporting from the qualifying outlets; for acknowledgments, official information from Jensen Huang or his official or legal representatives may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 127746,
+        "liquidity": 7063,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Jensen Huang Reportedly Admitted To More Affairs Before His Return",
+          "source": "Forbes",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeHRKdG0yN3BJZVdaZWpBb3R5YzZPOTdidGt5ZXZZX0VRNjFxRWZJWFRna0FTZ1VHUkt4eWhlMmNBWlkwRmExOFF2cXRZczVoOWdtLW9QU0g5aS1vSTRScEhqNjhERXp0RXhidjdOeExBaEdmYXdsYWNUYnpNNzVmb2FGcVFLRWlxMGUtZmFtOFU2R29ZWmRXX1dsVHdsbWtKUkRyTHl2dks2SmJQb3ZWR25FTnd3a3Vmdmd0Sm5MRTRHYVkwZXdZbGFLaHJRSFpBNnV5RUw5TFBjZw?oc=5"
+        },
+        {
+          "title": "Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGsxN3hIdFQ2cDJMTGlJeG1XbU1wUm1LUEpvNi1YYXJoODU4OFIyekdFR0FEUE5iSVlXRjlrSVFrMVRzUk1wb21MOEsxZHRRYlZabHJ5a01RY0FzYzQ1X2FBeWV2ZDFsQXM2MmE0MzkwOENSbjJlSHItNS15Z0ZETWFzZUxkNjZELVBNaUh1Xy1la0tQSU1PTUpyUHgwUdIBowFBVV95cUxNVjRDYWZfVjJTLWNEVXFXbkhLR3ZTYkNONFpZOGhULWY2MlJYeHdqdHpWRFJOQXZ2RzlWR1ZiRGR4X1pZUjMwNjhmaWJGbVhXYjl1ZFdwQno2ZmRlTVR1bFJVaHMtRVNyUHM4aEtMaG1nX2JaWjRZMXRpeTVKWFVEb0VYMHFFMGoxRUkzMURIaDdReXItaWpQdUY0amdLcjdhNV9B?oc=5"
+        },
+        {
+          "title": "Jensen Huang's reported affairs rattled Nvidia, echoing scandals that hit Bill Gates and Jeff Bezos",
+          "source": "Fortune",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1YyRGhiNE1hY3o3VXB2NHRYTHo4eUZWQ013T19MOXJuVTVUWm9wb25HZnc0bExORy1BR2dzZi1RZFgtNHB4ZWpUR2k0X1p6OXJEQkllQnc5b1I0cGV1ak15enpHcEhjZWp1Rmd4WHM2aEZQNXRLVUl3Z0hJU1c4WDA3czBkZVkwOVpjRmZTUFNuNnRSa3AwcHEybmhRN1VBVGxlaWV6NWFwaV9VcG1ScHdLTm5rQQ?oc=5"
+        },
+        {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "source": "TechCrunch",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1xdFVQTmNaWERYWmc4c3YxOTU1SFo4TFR6QTdVOHpLYkp3Q0xYYWJhV3ZTNjFRUmQtMXhtZHdEOTZ1aVRIamRfQXhsWndKY0ZTLTJhVHZkdXhiWkJRVGd0R1hQc2ljY0loMUF6QnMtMEk2RVRNckZzRTA2dWU5MGx1RklBWmpscXlpVkV3d3FZX0NRMUd2TndJMXVtZEU5QzdkcQ?oc=5"
+        },
+        {
+          "title": "A Timeline of Jensen Huang’s Affairs That Upended Nvidia",
+          "source": "The New York Times",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSEw1RUdiclV0TXY0THoyc3NCalFZZDBTZ1JsazRkMEJhaGpqdllzdDl3VjB2Z3h1aTk1bWpxQkhXaDF5YWw2a2JuaGR3a1Q3ZVN5d1FlV0Q3MEpaQlg5M3FPMFhRUk94UXJrZGRoLVRSNHZRWGdjbE9FaGdTaUZCZTRxTjRPRFE4V1JselhR?oc=5"
+        },
+        {
+          "title": "Jensen Huang admitted to more affairs before Nvidia took him back: report",
+          "source": "New York Post",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUdVc2cyUHhDTERoNkxwdGdtMHFEcmhRbHB5cWJqbDdQS0hEZ25uYWNHb25OSnFnV0ZRYUx3WlBRRTRvU01yM1BMYXdjbmNtUHNFTXIzZkxpOTJNaFZrc0Q4ekh0eklYOXlTaEVYdGQ4T1hRbThsSEJKTWVsVnR0RC1FbjZubk1Tc1VXdjhFMlh3MThjMmFMdVJKSzZ1bGZWWjRBVDlYek51RHIyZkhYa1ln?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang affairs reported",
+      "forecast": {
+        "probability": 0.16,
+        "reasoning": "This requires two new distinct people to be reported, not just one, within about three weeks. The scandal is intense and investigations could surface more names. Still, the strict rules on distinguishing new people from those already counted make a count of five considerably less likely than four."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 127746,
+        "liquidity": 6627,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.0 points; counting only part of it (cautious sizing) leaves 2.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "6619179",
+      "event_id": "1305426",
+      "event_title": "Swiss Federal Council By-Election Winner",
+      "option": "Pierre Alain Schnegg",
+      "question": "Will Pierre Alain Schnegg win the Swiss Federal Council by-election?",
+      "rules": "Switzerland's Federal Assembly is currently scheduled to elect a successor to Federal Councillor Guy Parmelin on December 9, 2026.\n\nThis market will resolve to the first individual elected by the Federal Assembly to succeed Guy Parmelin as a member of the Swiss Federal Council by June 30, 2027, 11:59 PM ET.\n\nAn individual will be considered elected once the Federal Assembly officially declares them elected. Whether the elected individual accepts the election, is sworn in, or assumes office will not affect the resolution of this market.\n\nIf no such individual is elected by June 30, 2027, 11:59 PM ET, this market will resolve to “Other”.\n\nThe primary resolution source for this market will be official information from the Government of Switzerland and the Swiss Federal Assembly; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2026-12-10T04:59:00Z",
+      "url": "https://polymarket.com/event/swiss-federal-council-by-election-winner",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.711,
+        "best_bid": 0.691,
+        "best_ask": 0.731,
+        "volume": 14181,
+        "liquidity": 48459,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Farmers give their blessing to the SVP ticket, while Pierre Alain Schnegg haunts the corridors of the Federal Palace",
+          "source": "Le Temps",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb2RURXVzX2Z5YXVYSDRXZkdGUUtyU0tWOWtNRFNLTEk0clpzbWNvMjVjV2JCWVZfN2JpVG9sMXNmNTVfQ1ZIRmhoc0tZRUNiYnFzbTY2OVRJWjRmR1dsdWJkTkR5YU5lZHFiSEhHdmUxVUl3U2hVT3ZMRVl5ZlhDeHhZdmgzNGh1S2dJUDRFUl9IaHpzSkJsNTUycEoyN3ZKeEdkTUpLUXVhQjNUdUVoN3RJVHlTVTRGSGRDZnZ0cUdwcE5ueGlzaGdHdDVPZlhKaU4xSFZscE5PYk0zSUJiTEh1N1U5ejJh?oc=5"
+        },
+        {
+          "title": "Pierre Alain Schnegg is said to have canvassed for votes",
+          "source": "blue News",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWdvT0x2elRYUnFaT19CNXhMNGJIbFc4RGxRQUNCSzVYUVZDSzNUWXhZaEZ0ME9qSmgzOW5KdHAwRTBfRlZ6QkZRTDB1Ynk5c2ZGNW5KZjlMWkhvbmxGRTV5T1k0TzBMSUZCU05jX003Z3Z4SjFvMUxFR3c0VXc4ZFpuZS1oSk9BVzIyaE1JQWE5c3B6eFBPUG1HVm1qeDkzSXNPdW1HZDZCWkVDWWxj?oc=5"
+        },
+        {
+          "title": "Aeschi surprised by Swiss People’s Party pick of Graber for Federal Council ticket",
+          "source": "SWI swissinfo.ch",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYkdMMHIxazBPa3FCNlJXWTNhR0F0bWpQVTlEaUFwTnFxd3IzbVFKTDlxNllHRFBrSTVTc1pxbGlGOGZWVE1aaEJhM2RUeERnUEhKWTUxY2phdXFJZTVnVWVQcWNWUE53blFkcXpSSi1HUEZxQ0hjMXdEWkRtWjJhMGpBS1JqMXRMZWdzVHJGZW5zN3AtdkdrdU5oVFdndXZXamZ5M3k2WkNZVEMxWWlBQjBtNlJwcW9vRnYydFhkS2dxQ2g4b3J3YllweVcwUjQ?oc=5"
+        },
+        {
+          "title": "Swiss lawmaker Graber withdraws government candidacy after video emerges — Der Spiegel",
+          "source": "UA.NEWS",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEJHVlpWWmtZTDZUTURBR2VyYk1EVGtqMnZVZ0tUTGVCQ2NwOXZ1cW45c2c5U2ZnemRjYmMtMk1wMEZrSDFIbXhqUjNYamRuUWZ0YUNSQmNOd2JJZVNRQmtGQ0QzR0dCWWZlUzY5VFlYZmUxQkI0eXJtUnRTU0c2WnFoUW1qT1V6NGFxQU0tdmZGMWppZUxaX1J4enAwcTk5VUQ0UFR0c3liX2l0Zm1MZWNfamQ3VXYyUWZRYjJn?oc=5"
+        },
+        {
+          "title": "SVP Ahead of the Federal Council Election: Crisis Meeting, Criticism of Blocher, and Interview with Aeschi",
+          "source": "blue News",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWM4N1I3X3BLd0hiSjJoWURoM01yOTRvOE50a2ozV1JWdkNfNW1WdmNtSWdUZGN3ckVWenFSUGRLMW9GdEVxaGNtM2c0RnJlRlFtbWV5ZmQxX2lqbnZYTTNvUER1eVdBU3JOZC1XcDh3ODVhYmRQV3gzeWtyWkN3Szdkc19WMjhuREpWM29CYVp2ZmZPdElSbjI4eDZrN3A1MEQzSi1FWjFLcFZnSUsyTWx1ak0ybGtoeV9OY0Zhc044TXVjblhzYUNHYVM4VXAwb2M2MUN6SG1hVVVKQV9NeWJnOVNpOVE?oc=5"
+        },
+        {
+          "title": "In Bern, \"Le Temps\" celebrates its multilingual edition during the parliamentary session and explores Swiss identity",
+          "source": "Le Temps",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN2VIWF9kajBBWXc5MV9oQk1keDVub1U4cE85ODZnMlFTTWNwTjk5X1lBSUdlOXUzRTIyM1VBTFA5ZHJNWmNZcV9QYnl4cHRuYzlkNTd2R01YdGRERy1CYndZQUdvanJ0dGlheldGd29WUjFMT3VQTDQzNW1xeGxsR2VmTmtjbk5ZQ3FydGMyTVZBYjF3UG5oZGpEOEtES0FQRDlXTVZ2UmVGZkVjdzY1d2REQ1FtdFhWZVIwb2d5STZaRk5HakdVbFZXQUYwTUU1V1hJN3BtSGNjNy11bS1zazhYd05Fa0tRQmNXdkhBSlV3ZEVCWThQYXRtamxqMlIzWHdHaTN1a0NKQlE?oc=5"
+        }
+      ],
+      "news_query": "Pierre Alain Schnegg win Swiss Federal Council",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "Schnegg is not on the official SVP ticket but is reportedly canvassing for votes, and Graber's withdrawal after a video emerged weakens the party's ticket just days before the Dec 9 vote. The Federal Assembly has occasionally elected off-ticket candidates, as in 2000 and 2007. Even so, the remaining official nominee is still the default favourite."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.711,
+        "best_bid": 0.691,
+        "best_ask": 0.731,
+        "volume": 14181,
+        "liquidity": 48459,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 47.1 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "666665",
+      "event_id": "73897",
+      "event_title": "Who will leave Trump Administration before 2027?",
+      "option": "Howard Lutnick",
+      "question": "Will Howard Lutnick leave the Trump administration before 2027?",
+      "rules": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.185,
+        "best_bid": 0.18,
+        "best_ask": 0.19,
+        "volume": 290426,
+        "liquidity": 26530,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "White House says Howard Lutnick to testify after subpoena threat from GOP senator",
+          "source": "NBC News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRjJGUGttLVlTSnJqLXVXTndLenI4RDk0QTczMi13cFRLZnNLc2hzSzYwWUREamtiM2JOeDlTZGlNZl9NVkdNVTZrZ1ZFR0l6cnlvbmpUbnl2dVlVdng3TnFuR1JwTlUzRGhsU29uMHJobDYxVWtRZzZxOXM3R05NSVVTRGdoWTZ6dTBndDdJVzdvYjhNRlhJcnViV2pqQjY5YWtobnc5OEtjUVdmaGVNTHZPZjMwRUthQ2NCYkJsYnFscklV?oc=5"
+        },
+        {
+          "title": "Howard Lutnick | Cantor Fitzgerald, 9/11, Donald Trump, Jeffrey Epstein, & Biography",
+          "source": "Britannica",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dlRPaF90Nng0aUJESEVOUDdhZHpZUXZoVXVUMHVyeWJ0dXN6MU1KaU9UMmwwZ1k4SnFWa0Q3WmxTMnlLUzVvY0Z1MXgyOTdZWkFULWpGdDRuS2s?oc=5"
+        },
+        {
+          "title": "Trump backed off Lutnick firing after donation: Haberman",
+          "source": "The Hill",
+          "published": "2026-11-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdm5VVDR1S0UyRWEwLUdvYnJ1TnRzc28wTkdDeks0UDJtT19SODRRd04wZjRFTGhaZko4Wk1JX0xwdWlBYnluSGRDZkw0SGdCaFNDV0w0TUNLMUt2MUoyYVpQOXJrQ1Q2WlBRMzh5dUc3Y3JJeXlCdDJGdzdkcUV3N0d4T19PeFo1NEVSZGpmU0RJblB4UlZ1UFpZZWTSAaIBQVVfeXFMTUVobGhIWFQzaHZQMDdkLVZpbkczaWFRaGhybzhMeHF2cmlYNmYwX0Jwb2lKNUJrZXlGc1Rub1pBV1drUkpfT2FfbVdvNzBPajdqbFAyeUt0TGFZajRKUElNMkZYcVVoQjNEQzM2Y3VuWVo3Y2pWWG9hdklsLUd4YWh6T213MFdieVUtVEZZYktnT0ExWG1CTmFUdU9sZkNNSUVB?oc=5"
+        },
+        {
+          "title": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
+          "source": "CNN",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBydTk5QkIyNVpLNWZjRlZRNmlxb3N4MWFCSXlScTlQa185VjEta3lrdDFmSnlQNnFhREY4OV9RcGFvd19uN2QyYjRjTWZ5SkNlX19lY1hBbHo1THhZVU9FX3lHRW5LTzc2eXpTdjlER0gySGtLQ2tZMkJn?oc=5"
+        },
+        {
+          "title": "The Agents Howard Lutnick Pulled Off Their Jobs",
+          "source": "The Atlantic",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTNXT0FFUmhGbVlRa0t4Qm1RY1lIT0NJWjlWRHBnMzY3eFlPVVVLaU9LS3ZJZGh0bk1ZaFhBZzFpSFNmN1J0Rzk3bE5XMlo0V2UzN040RjBqVzBKekU1UnQyLTdnYzFOTmp6QnRUWGVla0R2VXUydURmVnNqOFBmSHBmYkNwb3NGNEVkOF9RRlQtQUg0N0xydEdDal9hM0hXWHc?oc=5"
+        },
+        {
+          "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
+          "source": "Bloomberg",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlZmaVRCTUpoYVRPd1RGeHJkZFRCSjZoR1JRWmo0Q2dsQlNjMlBQUUE3WkJWYUswcVZvVHA4cjJ4N1lJWWNxSEFMblRJVUZfUlVLSDVEQU9ZekJ6Z1pZam8zcDJFQnZpNUJndTI3Sjk5ZWI3Q1N6MllrYnpNaHlnaVB6WTZlSUU3ZXFfUUlaVXpobnpveWI3aXB1Mm00ZHU5N0d2N0xDV0lYa1JpQU5tdTlNMWU?oc=5"
+        }
+      ],
+      "news_query": "Howard Lutnick leave Trump administration",
+      "forecast": {
+        "probability": 0.13,
+        "reasoning": "Lutnick faces a subpoena threat and a grilling from senators over the Nvidia scandal, and is described as the most disliked person in the Cabinet. However, Trump reportedly backed off firing him once already. With only about three weeks left, Cabinet members rarely depart this quickly even under pressure."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.185,
+        "best_bid": 0.18,
+        "best_ask": 0.19,
+        "volume": 290426,
+        "liquidity": 26530,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.0 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "2750319",
+      "event_id": "653446",
+      "event_title": "Next leader out of power before 2027?",
+      "option": "None before 2027",
+      "question": "Will no listed leader be out before 2027?",
+      "rules": "This market will resolve according to the first listed individual who ceases to occupy their listed office.\n\nAn announcement of a resignation/removal, or a scheduled departure from office due to the outcome of an election, will not alone qualify.\n\nOnly permanent removal from office will qualify for resolution. Temporary removals, such as impeachment suspensions (e.g., Yoon Suk Yeol's recent impeachment), temporary invocation of the 25th Amendment, or any similar provisional transfers of power, will not count.\n\nAdditionally, if an individual continues in a caretaker or interim role (e.g., Gabriel Attal remaining as caretaker Prime Minister of France), they will not be considered to have ceased occupying the office for the purposes of this market.\n\nIf this criterion has not been met for any of the listed individuals by December 31, 2026, 11:59 PM ET, this market will resolve to “None before 2027”. No additional individuals will be added to this market after its creation.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.07,
+        "best_bid": 0.06,
+        "best_ask": 0.08,
+        "volume": 595828,
+        "liquidity": 44337,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "One size fits none: Local leaders given flexibility to tailor public services",
+          "source": "Wired-Gov",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdUEwb252dkRLLV9kVmktNVRFMjNWdVpzSkpDTmVVb3RxRlFRNTQySG5IeGt6S3F4N2hiSGgwX1FjV3JvcmJneS1iYzNmM1FmWm1ab2RlZzFXMzd1Y20wbHNhdHQ0N2lrTEdNS2dzNnNJRUh2TEtVbDdxTEdqTWVmbDd5cENiTF9fZVdfZkhqV3UyUWx4b3lLNzlJOUtyMW1DY0FRUkZaeVYtc0ZYeTRSWW4zVjVadlByM09IV0l5Z1d2eEFLQk9PblpENFVaaWNsR1cyY0d6WmRpQjQ?oc=5"
+        }
+      ],
+      "news_query": "listed leader out | leader out power None",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "The list of leaders is not shown, but such markets usually cover a handful of world leaders. Permanent departures within a roughly three-week window are uncommon, and announcements alone or caretaker roles do not count, which favours the status quo of no one leaving."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.07,
+        "best_bid": 0.06,
+        "best_ask": 0.08,
+        "volume": 595828,
+        "liquidity": 44435,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 72.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "5375148",
+      "event_id": "798490",
+      "event_title": "Iran-Oman Hormuz Management Agreement by...?",
+      "option": "December 31",
+      "question": "Iran-Oman Hormuz Agreement by December 31?",
+      "rules": "This market will resolve to “Yes” if a diplomatic agreement between Oman and Iran over traffic in the strait of Hormuz is announced by the specified date, 11:59 PM ET.\n\nA diplomatic agreement refers to an official agreement, treaty, deal, or substantially similar diplomatic instrument that establishes agreed actions, policies, obligations, or commitments between Oman and Iran.\n\nA qualifying diplomatic agreement must establish Iranian or Omani policies, obligations, or commitments aimed at managing, permitting, restoring, or increasing vessel or shipping traffic through the Strait of Hormuz, including agreements defining vessel traffic corridors, fee collection policies, or other management policies.\n\nAll listed countries must announce their acceptance of the same qualifying diplomatic agreement for the Payout Condition to be met. A joint announcement will qualify, as will separate announcements from each entity of its own acceptance of an agreement which, taken together, directly indicate that all the listed countries accepted the same agreement. Separate announcements of individual policies will not qualify if the policies are not announced as part of a diplomatic agreement.\n\nEach announcement must be a declarative statement that clearly and unambiguously communicates acceptance of an agreement. Statements that reference ongoing negotiations or a prospective agreement, or that allude to or express support for an agreement without confirming acceptance of the agreement, do not qualify. A qualifying announcement need not reference the agreement by name or use specific terminology, provided it clearly communicates acceptance of an agreement.\n \nWhether announcements from the listed countries represent a diplomatic agreement and whether such an agreement qualifies will be primarily determined through the announcements themselves. Where an announcement is made by all listed countries but, based on the announcements, it remains ambiguous whether the announcements represent a qualifying diplomatic agreement between the countries, this market will remain open until either i) definitive confirmation that the announcements represent a qualifying diplomatic agreement between the listed entities is achieved through further announcements from the listed countries or a consensus of credible reporting or ii) 14 calendar days (ET) have passed after the date that the last country made their first potentially qualifying announcement. If, at the end of the fourteenth calendar day, no definitive confirmation has been achieved, this market will resolve based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments of Oman and Iran and a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.09,
+        "best_bid": 0.081,
+        "best_ask": 0.099,
+        "volume": 432381,
+        "liquidity": 9762,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Iran Offers Proposal Allowing Ships to Exit Oman Side of Hormuz Free of Attack, Source Says",
+          "source": "EnergyNow.com",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkpiNms4aU92MG1WdER5UV9xVVNNUmRmN0dfVk1xQk5CeXlJTHIzZzQ1S2pfczBfZDRkT0kyOFVWWmk2MEtNb1B1ZzlGN3cyam80ejNpRURkU2hxSjhNTHg2bE15bktiNmsybkFWUzlQU0wzQU5pck9NdWlQVWMzMXpPWDI5akJWZHRmbkdHakt2V1p3aTFWcl9nSkpCRVlmRV9nZXFCaGdBZXRWb3dKQTFEQnU5YlhIWThwV1B3?oc=5"
+        },
+        {
+          "title": "Iran Says Oman Deal is in ‘Final Stages’ But US Must Act to Open Hormuz",
+          "source": "EnergyNow",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHl3czFITnNqYmNVeFo5OVpDY3dMUmZieGVtSm42eWFzcjM4V3AzdDdxV2NPY2pKVkEyOXpSNTV4STRBZmxQekh5MmJwOFBKcGplQlZ4T1BDbDh2R3R4bmdaZm5FVjNUZXNwUHVXeEFrTHNkX3BnU05xNElJUm1hTXVuang2V0pyMXNoQ2NTQVptMFprY29FenlVYWxSSGU2?oc=5"
+        },
+        {
+          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+          "source": "Al Jazeera",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5"
+        },
+        {
+          "title": "Trump reveals secret US operation near Hormuz; Iran, Oman launch Hormuz committee",
+          "source": "Shipping Telegraph",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb2hzb1FWZVZmdmNUeHZ3U28zSk8zLUFqQkF2MmN6NmppTS1EWkM0WWFseGJ3bGdyd1pBTXVIODZmejR4eHFhYlFOT2tKbWZ6RjRCTU1Pc0otSjRabW9tRmk1NmdTc0kzYzRSY1V2NFZsb1JfUXBGbE5wOVlvV3pQbERrbk8xVTJnLVgzV2xMMDVnc2pRSklPZy1wVEJVN2k0aUlNY2w4VkEydzl0OUVsZ045MVB6aDd3VjdUS0ZET3N6ZWFodEE?oc=5"
+        },
+        {
+          "title": "Trump says on 'same wavelength' as Eisenkot on Iran",
+          "source": "The Express Tribune",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGg3bHY4aFpCNTROby0tNXVoX2J4WnhkVXQwRW4tNWJleDVTdGZuQjlUcWhnS3JiYlR5WTYxVFlBSXBzMU5sSk1ERXZzNG51Q2E4UTZSdHh1Ym9FR0hiUEtpLU1MZmVRYU1lZVl4cWxhWU5oRGJkQlIwUnNRUGx3RWFPeEx0MUdvelpiV0xDa3hNb3hRTFBFRTZOY1VjZWVzYWc?oc=5"
+        },
+        {
+          "title": "Iraq, Kuwait Ministers Discuss Ties, Hormuz Impact",
+          "source": "Wisevoter",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3BuMVZJMmZWRDk4U2VCZkN3MWs0SGtIN0I5bTg2c0dfSUFydXk5c3RQdENYMHVKbV9oMnZvZ3B2WGRTejRPSmgwOUpXbUo5VWNvSUVhai1sNkoyNTI1cXVNOFVqUVRwTkFBSFlMTG5NWmpzV25BbFFlMTZucmRTVGtneEwyUWZOYld3Q3h3?oc=5"
+        }
+      ],
+      "news_query": "Iran-Oman Hormuz Agreement | Iran-Oman Hormuz Agreement December economists forecast",
+      "forecast": {
+        "probability": 0.28,
+        "reasoning": "Iran says an Oman deal is in its 'final stages,' the two countries have launched a joint Hormuz committee, and Iran has proposed safe exits on the Oman side of the strait. However, Iran also conditions progress on US action, and its claims of 'final stages' often drag on. The rules also require clear acceptance announcements from both governments."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.09,
+        "best_bid": 0.081,
+        "best_ask": 0.099,
+        "volume": 432381,
+        "liquidity": 9762,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 18.1 points; counting only part of it (cautious sizing) leaves 8.6, under the 10-point minimum."
+    },
+    {
+      "market_id": "2872613",
+      "event_id": "688638",
+      "event_title": "Will Clavicular wear a Yarmulke in 2026?",
+      "option": "",
+      "question": "Will Clavicular wear a Yarmulke in 2026?",
+      "rules": "This market will resolve to “Yes” if Clavicular, otherwise known as Braden Peters, is photographed or videotaped wearing a Yarmulke/Kippah at any point between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThe resolution source will be a consensus of credible reporting, including photographs or video from reputable media outlets.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-clavicular-wear-a-yarmulke-in-2026-20260710172344899",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.59,
+        "best_bid": 0.58,
+        "best_ask": 0.6,
+        "volume": 215399,
+        "liquidity": 11142,
+        "fee_rate": 0.01
+      },
+      "news": [],
+      "news_query": "Clavicular wear Yarmulke",
+      "forecast": {
+        "probability": 0.12,
+        "reasoning": "No news suggests Clavicular plans to appear wearing a kippah. The market may have been prompted by some online chatter, and Hanukkah falls in December, but streamer stunts like this are unpredictable. The base rate for a specific act like this is low."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.59,
+        "best_bid": 0.58,
+        "best_ask": 0.6,
+        "volume": 215399,
+        "liquidity": 12487,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 46.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1125397",
+      "event_id": "148015",
+      "event_title": "What will S&P 500 (SPX) close at end of 2026?",
+      "option": "<$6,000",
+      "question": "Will S&P 500 (SPX) close at <$6,000 in December?",
+      "rules": "This market will resolve according to the official closing price for S&P 500 (SPX) on the final trading day of December 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nIf the final trading day of the month is shortened (for example, due to a market-holiday schedule), the official closing price published for that shortened session will still be used for resolution.\n\nIf no official closing price is published for that session (for example, due to a trading halt into the close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is Yahoo Finance, specifically the S&P 500 (SPX) \"Close\" prices available at https://finance.yahoo.com/quote/%5EGSPC/history, published under \"Historical Prices.\"",
+      "topic": "Business",
+      "end_date": "2026-12-31T21:00:00Z",
+      "url": "https://polymarket.com/event/spx-close-dec-2026",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.0605,
+        "best_bid": 0.042,
+        "best_ask": 0.079,
+        "volume": 45844,
+        "liquidity": 10117,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "S&P 500 Index(.SPX) Stock Price Today | Quotes & News",
+          "source": "Moomoo",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNalRIaTJKSk9LLUN5bHIta0g1M0FoLUdzelFuVFQxUFJzV3ZUSGJ1QWlaNnhXZnJQcVp2YUxBZFdJNkhPaFZCMmptbzhzVzdNLTg2OXlScU4zR3hIVXlneUpCUmFTSWszYl91MEc4T19oVlFDTHF6ODZNUUVhMDVjVGpKVU0wQVNLT0g1QkRvc3hQdFI4MHVrRGs3cUtRNTZhWmF0Y0duNnUyVWNpSTJYZXE1VHdHOTVUbWNWalVlb2hOc19TQzNDbHFuRHdUa2Zna1piVXZ0S3doa0o2Z2IwMkE3V3UzZDgzbkNiZ1hXSWFRQkNubElYa2JrRHhPanhsc3hQNVJtWUxkWlJSSFh5ZG5BZ2habW9fc0R2SA?oc=5"
+        },
+        {
+          "title": "S&P 500 0DTE EOD Recap, 4 Dec 2026: SPX Customer Calls Diverged From Price; Close At 7297",
+          "source": "Seeking Alpha",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVDM5aWxiaWJQWGxTSmNSTVFXVlpENnJQTW9aU1l2TEVzakJONjh2TXhRVTVEaHgtWTFuTUNLUGp3eHRlTXFuQlpUU0h2dTNWM3BQa3VQOXRralNPb1hzZThMOTMtSHJ1eXZiNmQ2djVWV1UzTjZmV3lHWkNjclh0ZDZnYWpLTjZET21ELXZFck5QcDhrMzdOR1BIcmJDdEFOYmpTVjZscmxnUUswTmxETFoxcnBxU1VrSDEwRWs2NWJlZ3hJM0RCUjNNWWVfQ0dwTmZ2T1RvcXpRd2hwREVfa0ktZmRETTUzMnE4?oc=5"
+        },
+        {
+          "title": "S&P 500Forecast: SPX rebounds after a volatile week",
+          "source": "FOREX.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3VlRWZLUVZrX29FWUd5Slp1MERSbm9KSVJYVE93Ny1NUjJxV2owN1ptTjJyczJHdUxvQS1uQTFXRTFKdGZwV3ZGdEV0YWFIU0NnTEZxWjM1RDJGX3BSV0hFWGpCdHNRNTZ5ejBWaTRva092V3EyZFJMa2oxREV1c0hsRXdkRmNHWGJUalI1UmdDdTkwSUF2ZXBEYzJBVWhU?oc=5"
+        },
+        {
+          "title": "Stock Market Today: S&P 500 SPX +1.2%, Nasdaq IXIC +1.5%, Dow DJI +1%, SNDK +10% — 7,500 Target",
+          "source": "TradingNEWS",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjQxdlp5YTZzNjNpakVqN3pEVE1SZ0FvdWVNUUg2RTIySWtreFVmU0VPMXZXOWd4b1FHRTlTajlkOWVDTFdwWWZIa1Bzcmo3WWJtU0VBdnRRMkdQVVE2QkpEVTJPNkc2eWRZMTZjemg4aWlLUVgzNFRIcTN2MnVRTnlwMkluTWFTTGZKa05zenZaZ3FUaGE2Qmt6MmFJbU5ZampDOXlGZl95S1NOQ3ZzWE92UlhTNW5IdjM4bHB2MnBmcHQzOW1lcFlMZnJGanBTd0E?oc=5"
+        },
+        {
+          "title": "Stock Market Today: S&P 500 SPX Eyes 7,500, Nasdaq IXIC +0.8%, Dow DJI Stalls as AVGO Rips 4.5%",
+          "source": "TradingNEWS",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0t3VjBhUVF3cWxKdnFJQXpqZUxOMmRLRm5TdU50bUREcHdFZHZzSlBYY3J2bUNtV1k4emFneFZJZXlvSWZnRTRzWGZ2SXpKWjM4d0lNamlOUm9fWC1QdXNGUGJXVl84MDdxc3gySktHVVNzX1I5ZktJQjdDbk9wS09XTk1lZnBrb0pjQzJUOVl2eWRNb1NFXzBlYWNFaHlCQ25rSjNpRGp3a3hwX19HdWN1TXh5N19j?oc=5"
+        }
+      ],
+      "news_query": "S&P SPX close",
+      "forecast": {
+        "probability": 0.01,
+        "reasoning": "The S&P 500 closed around 7,297 on Dec 4. Falling below 6,000 by Dec 31 would require a drop of about 18% in three weeks, which is a crash-level event that almost never happens."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:57Z",
+        "crowd": 0.0605,
+        "best_bid": 0.042,
+        "best_ask": 0.079,
+        "volume": 45844,
+        "liquidity": 10109,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.2 points; counting only part of it (cautious sizing) leaves 0.7, under the 10-point minimum."
+    },
+    {
+      "market_id": "3840852",
+      "event_id": "872544",
+      "event_title": "US-Canada diplomatic agreement to lower tariffs by...?",
+      "option": "December 31",
+      "question": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+      "rules": "This market will resolve to “Yes” if a diplomatic agreement between the United States and Canada to lower US tariffs on Canada is announced by December 31, 2026, 11:59 PM ET.\n\nA diplomatic agreement to lower US tariffs on Canada refers to an official agreement, treaty, deal, or substantially similar diplomatic instrument that commits or obligates the United States to lower any tariffs on Canada, or includes the lowering of US tariffs on Canada as part of its stated terms.\n\nAny reduction, revocation, or suspension of US tariffs on Canada, or the cancelled or suspended implementation of previously announced tariffs not yet effective, mutually announced as part of a diplomatic agreement, will qualify as lowering tariffs.\n\nAll listed countries must announce their acceptance of the same qualifying diplomatic agreement. A joint announcement will qualify, as will separate announcements from each entity of its own acceptance of an agreement which, taken together, directly indicate that all the listed countries accepted the same agreement. Separate announcements of individual policies will not qualify if the policies are not announced as part of a diplomatic agreement.\n\nEach announcement must be a declarative statement that clearly and unambiguously communicates acceptance of an agreement. Statements that reference ongoing negotiations or a prospective agreement, or that allude to or express support for an agreement without confirming acceptance of the agreement, do not qualify. A qualifying announcement need not reference the agreement by name or use specific terminology, provided it clearly communicates acceptance of an agreement.\n\nWhether announcements from the listed countries represent a diplomatic agreement and whether such an agreement qualifies will be primarily determined through the announcements themselves. Where an announcement is made by all listed countries but, based on the announcements, it remains ambiguous whether the announcements represent a qualifying diplomatic agreement between the countries or whether the agreement qualifies, this market will remain open until either i) definitive confirmation that the announcements represent a qualifying diplomatic agreement between the listed entities is achieved through further announcements from the listed countries or a consensus of credible reporting or ii) 14 calendar days (ET) have passed after the date that the last country made their first potentially qualifying announcement. If this period would extend past the end date, this market will remain open to allow for 14 full calendar days to pass. If, at the end of the fourteenth calendar day, no definitive confirmation has been achieved, the announcements will be adjudicated based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments of the United States and Canada and a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/us-canada-diplomatic-agreement-to-lower-tariffs-by-august-31",
+      "snapshot": {
+        "time": "2026-12-07T01:49:50Z",
+        "crowd": 0.315,
+        "best_bid": 0.31,
+        "best_ask": 0.32,
+        "volume": 52165,
+        "liquidity": 2355,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Tariffs and sovereignty: the history of Canada–US trade",
+          "source": "Engelsberg Ideas",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45ZzZDVnJzTlBCYU1XbW9oM3FJZFdzMEtEWlJnQk82RmoxdDltRk8xR3E2Z3pBLXFZOE0ySzRTNnFsYU1QY3Y5SE1Hcm1mVElqNFRsbUdfVkpLdVdNMlEwUkhpX3lpV2dyX0tVdnJvdUhvYlRpWGMyVHBNaw?oc=5"
+        },
+        {
+          "title": "Could Trump’s Auto Tariffs Push Canada into China’s Arms?",
+          "source": "Autoweek",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDRLVm1CVlE0ZWRCR3V2NnpYT3J6TVVucmpuYTlMVHJnRHNiVVZvaThUTlRtQTRqRlpsckUwNkd4Vno4NkxIYzRlZjFSQkdtWHh2THVqNmQ3aENTbVBZZ1FldG9Ic0dfa1U0bmhZUkxOaWJ6czRnem15dHVvcnd1N2Z0SXd1Qk0?oc=5"
+        },
+        {
+          "title": "Canada woos state politicians with Disneyland diplomacy",
+          "source": "CBC",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkc5eUhvQ0tmVWJMUThHRjEzekV0S2tQMXlQaFRkQUduZldXbXRtX2lhb29obkFQWXN6anNicHZGdHV5TEhSOTd5cU8xTVBCQURjNU56WjF3X1A3aVkxZy14ZklOdHFnVjMwTHp6dTVwQThfMUdMTnJtVVpWRHgwQzNnaUZSVlhMc3I4RVItUWJZRUxBbGZGX1BxWGVzZw?oc=5"
+        },
+        {
+          "title": "Modi’s Canada Visit Could Seal Defense Pact and India-Canada Trade Deal",
+          "source": "South Asian Herald",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYl81bmFTZ3RyQldsckVLb1hfRzlRWjdBdkxtTzRjUGs5eVl6M3ZSWHdqb2ZNQ1VEYkEzMV9zNWlQX2E5M1FDMXpLSGdGZWsydk45WkdjZ3p6NTVIVEFIYWwwNGY0dEY3S3BEeTd0NUNhNk8tX0hjVG1wd2lRdGxTbXBYdGtqQVBXWXVCV05tRGlCRFRNeGtYM3Zud2lnTUZSUWc?oc=5"
+        },
+        {
+          "title": "Canada Courts India As US Trade Risks Mount",
+          "source": "StratNews Global",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjR2QlNXRnVNNHFmaEtKSUhkazRDbWVILVJIcHZLdEZMVmVDX2gyQmRkVV9EajlESDNNaHFnb2dkdS1LTHRfdUpnN2E0eG04X3RialBIcGRsRTJYeUMwOUxSZVJ5MlNjMHdmalUxNHNKVDhLekhSZkQtcUNJZW5NSlFSNC1SUQ?oc=5"
+        }
+      ],
+      "news_query": "US-Canada diplomatic agreement lower tariffs | US-Canada diplomatic agreement lower tariffs December economists forecast",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "There is no sign of an imminent US-Canada tariff deal. Canada is instead courting India and other partners as US trade risks mount. A formal agreement announced by both sides in the next three weeks is unlikely."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.69,
+        "top_price": 0.69,
+        "shares": 31.67,
+        "stake": 21.85,
+        "fee": 0.07,
+        "cost": 21.92,
+        "gap_pts": 26.0,
+        "edge_pts": 12.8,
+        "sized_on": 0.1825,
+        "kelly_full": 0.4072,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.667
+      },
+      "trade_snapshot": {
+        "time": "2026-12-07T01:51:58Z",
+        "crowd": 0.315,
+        "best_bid": 0.31,
+        "best_ask": 0.32,
+        "volume": 52165,
+        "liquidity": 2119,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Bought NO (AI's gap 26.0 points; 12.8 after cautious sizing). Scaled to 67% to fit the daily budget of $35.64."
+    }
+  ],
+  "batch_id": "msgbatch_01FWWR8X4yNdUGsxDf85PzW8",
+  "forecast_at": "2026-12-07T01:51:57Z",
+  "usage": {
+    "input_tokens": 11294,
+    "output_tokens": 3022
+  },
+  "cost_usd": 0.0528,
+  "budget": 35.64,
+  "account": "phase-1.2"
+}
