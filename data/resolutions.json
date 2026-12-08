@@ -1748,5 +1748,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-08T05:32:36Z",
     "question": "No change in Reserve Bank of Australia's interest rates at the December 2026 meeting?"
+  },
+  "6618795": {
+    "outcome": 1,
+    "resolved_at": "2026-12-08T06:04:39Z",
+    "question": "Will Joy O'Donnell win the 2026 Brantford—Brant South by-election?"
+  },
+  "6618794": {
+    "outcome": 0,
+    "resolved_at": "2026-12-08T06:04:39Z",
+    "question": "Will Kevin Davis win the 2026 Brantford—Brant South by-election?"
   }
 }
