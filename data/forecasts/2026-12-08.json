@@ -1,0 +1,716 @@
+{
+  "run_id": "2026-12-08",
+  "date": "2026-12-08",
+  "created_at": "2026-12-08T02:55:04Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 12,
+      "Entertainment": 2,
+      "Politics": 31,
+      "Science": 2,
+      "Tech": 34
+    },
+    "picked": 9
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (340 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 35 times out of 109.\n    30-70%: it happened 73 times out of 144.\n    70-90%: it happened 28 times out of 47.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "6976744",
+      "event_id": "1367610",
+      "event_title": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+      "option": "Resigned/removed; Under $4T",
+      "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?",
+      "rules": "This market will resolve according to the combined outcome of (1) whether Jensen Huang’s departure through resignation or removal as CEO of NVIDIA is officially announced by December 31, 2026, 11:59 PM ET and (2) whether Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is above $4 trillion.\n\nOptions beginning \"Resigned/removed\" require Jensen Huang’s departure through resignation or removal as CEO of NVIDIA to be officially announced by December 31, 2026, 11:59 PM ET. Options beginning \"Not resigned/removed\" require no such announcement by that time. Each option then names the result of the second component (\"Over $4T\" or \"Under $4T\"), as defined below. The option matching both results will resolve to \"Yes\", and all other options will resolve to \"No\".\n\nJensen Huang resignation or removal: The departure will be considered to be announced when Jensen Huang, NVIDIA, or their authorized representatives publicly and definitively announce that Huang has resigned or been removed, or will resign or be removed, as CEO of NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as CEO, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA’s Board of Directors.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other temporary changes to the specified person’s duties in the specified position do not qualify.\n\nThe following do not qualify as public and definitive announcements: statements that the specified person is considering or open to departing; conditional statements that the specified person will depart only if certain conditions are met; the announcement of an offer of resignation that requires acceptance and remains pending or has been refused; media reports that the specified person plans to depart; statements made in sarcasm or jest; and statements by persons other than the specified person, the relevant authority governing the specified position, or their respective authorized representatives.\n\nIf the specified person holds the specified position on a predefined term with a scheduled end date, only announcements that they will depart the position prior to the scheduled end of their term qualify.\n\nIf the specified person formally ceases to hold the specified position before the end of their scheduled term through such a departure without a qualifying announcement, this component will be \"Resigned/removed\" if a qualifying resignation or removal occurs by December 31, 2026, 11:59 PM ET. If the specified person ceases to hold the specified position by any other means, this component will be \"Not resigned/removed\".\n\nThe primary resolution sources for this component will be official information from Jensen Huang and NVIDIA; however, a consensus of credible reporting may also be used.\n\nNvidia market cap: This component is \"Over $4T\" if Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is $4 trillion or greater. Otherwise, it is \"Under $4T\".\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this component is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/jensen-huang-resigned-or-removed-and-nvidia-market-cap-above-4t-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.885,
+        "best_bid": 0.88,
+        "best_ask": 0.89,
+        "volume": 178307,
+        "liquidity": 21851,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+          "source": "Forbes",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5"
+        },
+        {
+          "title": "Jensen Huang’s Return Will Cost Nvidia",
+          "source": "The Dispatch",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzdPWHM2amMxVFhZMzVXOWt4LWhQRGNheHA4ZmY4aUtXMS1TRkVNaEhDdjh1U25WX2V2OHk5SnpXajFFQ3dqb2JBWGt6c0Q5T1M0QS1jQ0JqM044NTRUanowUkhXZVB4bWZFRnZ0Rkk3ODRUVjFFRWhsZ2JkWGp0Qw?oc=5"
+        },
+        {
+          "title": "Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+          "source": "Reuters",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd19EYmc4X2wzaW5zXzZ5VXZ1cUFJbS1OYzJsZ2VSTVRnMkQteWdiN3Z0dTBlNmltdll6Vy1RWnpxVUthOF9XX3g0YmVvNWdXODJUMGpSeXdldVdYQWE3N2hCQXU3RExXSDViSWI3S2xHNVZFc0NUVmh5bGRhem5aUzdDa29xb1hH?oc=5"
+        },
+        {
+          "title": "Nvidia removed and then reinstated CEO Jensen Huang: a timeline",
+          "source": "qz.com",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96Qm5LRmZ1andZTDJoTW1mQVdyNVNKaFFmc0J6cXB4Uk1OS1haVG1XN3B0c3hRcUtsalZrNUh1dDZfX2xZU0JOa21LTV8tMjFJWDF3dVZxSWtDMXgyYVQtUV92N1k?oc=5"
+        },
+        {
+          "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+          "source": "BBC",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGLU9yX2djdGRQV01hM0llUENSZ0U3a1YzQU1WdWx5Z0dMMVJGUFduWkhJTjBxOHVVeE9SN1lyaE1sNjdJYWVENzhrRUJ2cXNUZEZHaUpRUHE0UXM?oc=5"
+        },
+        {
+          "title": "Jensen Huang Nvidia CEO: Reuters 11-Minute Brief",
+          "source": "shattered.io",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVpfVkh6azN3WjEycWtadWh3LTdOX2xodlZwQk5KZUozU2g3WlFGSXE2TEpOVHdsVmpHV3RqeDI0LXducUxEd3ZHZm4wTEI4ckxHVDd1WFo2dnM1cmhQdXF4S0gyaDFoLURTTVJ3Q1R3ZkpSMldLdG4tUEhSaWtOQnZCU0ZVd1JFT1VzUEEyTG0?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang resignation removal announced Nvidia market",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "Recent coverage says Huang resigned or was removed and then reinstated in November. That likely satisfies the 'resigned/removed' part, since the rules count any qualifying announcement by year-end, though how it was framed is a risk. The second condition, Nvidia's market cap below $4T at year-end, is uncertain. The scandal may have hurt the stock, but Nvidia has spent most of the past year above $4T. Combining the two, I land near 25-30%."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.885,
+        "best_bid": 0.88,
+        "best_ask": 0.89,
+        "volume": 178307,
+        "liquidity": 21973,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 61.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7374009",
+      "event_id": "1373158",
+      "event_title": "Russia x Ukraine any diplomatic meeting by...?",
+      "option": "December 15",
+      "question": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+      "rules": "This market will resolve to “Yes” if there is a direct or indirect diplomatic meeting between Russia and Ukraine between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA diplomatic meeting occurs when representatives of both listed countries who are acting in an official capacity and are authorized to engage in diplomacy on behalf of their respective governments or governing authorities deliberately meet for the purpose of diplomacy or negotiation. A qualifying meeting need not result in any agreement, joint statement, prisoner exchange, or further engagement.\n\nA meeting qualifies regardless of its subject matter, including meetings limited to humanitarian issues (e.g., prisoner exchanges, the return of civilians or children, or humanitarian pauses), whether or not broader Russia-Ukraine peace terms, such as a ceasefire, peace agreement, territorial issues, security guarantees, or similar, are discussed. Representatives include officials mandated by their government or parliament to negotiate such humanitarian matters on its behalf, including Ukraine's Parliamentary Commissioner for Human Rights and Russia's High Commissioner for Human Rights. Mediators or other third-party officials do not count as representatives of either listed country.\n\nA direct meeting refers to a diplomatic meeting where the representatives of both countries directly interact with each other in person. Meetings conducted through translators qualify, provided direct, face-to-face communication occurs. An indirect meeting refers to a meeting conducted indirectly through designated mediators or facilitators. A qualifying indirect meeting must meet both of the following criteria (i) the designated intermediaries act with the knowledge and authorization of both entities; (ii) representatives of both entities are physically present in the same facility, venue, or city as part of a single organized round of talks convened for the purpose of diplomatic engagement, with the intermediary conveying communications between the representatives or delegations on the same day. “The same day” means the same calendar day local time at the meeting location.\n\nSessions, proceedings, or convenings of standing international organizations, treaty bodies, or recurring multilateral summits or conferences (e.g., the United Nations General Assembly, G7, and G20 summits) do not qualify, unless a qualifying and deliberate diplomatic meeting between representatives of the listed countries is separately held alongside such a convening.\n\nThe following do not qualify as either a direct or indirect diplomatic meeting: chance encounters; standalone exchanges limited to greetings, courtesies, or photo opportunities; meetings conducted remotely, by telephone, or by any other means where the relevant representatives are not physically present at the same facility, venue, or city on the same day; discussions involving persons not authorized to engage in diplomacy or negotiation on behalf of their respective governments.\n\nThe occurrence of a qualifying meeting must be confirmed by the resolution sources by the resolution date.\n\nThe resolution sources for this market will be official information from the governments of Russia and Ukraine and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.405,
+        "best_bid": 0.38,
+        "best_ask": 0.43,
+        "volume": 21528,
+        "liquidity": 5361,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Zelenskyy says Ukraine waiting for US to set date for new round of peace talks with Russia",
+          "source": "Anadolu Ajansı",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHNXN0lvYUR6NW8wSjlwbVB0Ym9MMDc2d0VmMGI5WV9lV1VnWWloWXR2SDhHUGQ3R0liN01tRktkY1p3SUVCUGJHTVZwZTNpdDhIbVA3NjROWTNwQnRuZVNkYmxkQkl0aFZjamg5TlhFaklUNGh1SFZUVW5ucmE3M3VIelRrYkZsaFlEdm9WMkFHX1UycC1McEMwdklrODlHazNORVlHLVpNS1F4TlR5cGVHUGdmempVc2Y5M3pMUmM4LVQtMkhOaE1RNA?oc=5"
+        },
+        {
+          "title": "Washington 'Soul-Searches' Over Ukraine Peace As Rubio Questions Putin And Congress Presses For Action",
+          "source": "Radio Free Europe/Radio Liberty",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUhsY09xSTM1amV0eGlaRXR0YXZzMkR3MHdXWU1NR09kV3BTVHhYSXZTbDkyanVKeGItTGJweGhTLVp2SHpaMnc2RTZkSGF2SVA0cGVjWGUxV3dncG5rZi1ybElMNVpIMFE2SGdURlQtZVc0LTk3VF9KX2h3RHZaRC1XRGJ4TTcxelJLX3pR0gGQAUFVX3lxTFBWNjVQcDNQU2otRDBYSk43U3A2WDE2cE5tcmZnbDh3U1d1QkhvYlNMbTJEUno4OElRZGhMci11ajk0NDBOUEVfYXVvMHI3d3RPaGxZN2k1Njg5ZVd2dmdlcDNnOVprWUZDZURqNzdRY1dzLWlYdGE4bjJQZjJCRFR4UUJyZHNpZVI1RENSMElCYg?oc=5"
+        },
+        {
+          "title": "Russia attacks Kyiv as diplomatic hostilities intensify",
+          "source": "AFP.com",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlozRGhQSXdYY3I1N0YyRm54cGEwRjl0SVFsNGxHdlh1Y01VOE5lb3djcjJ4czd2WlNMV3pwV1N4cGFxT2hXVnp4RnNlZ19aWE03eFh3NHZLVnBPRkViREVxQThoYjM0UnFtT1NCbUZ5Zlp6NHpUSG9ubEZ3bVBJcA?oc=5"
+        },
+        {
+          "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa21fbWMxZXZnSHludzJOdVZOS04zbi1sdkxSZ3hPS3JlR2c5VmNKSVVNQVhJVFJra0F4VVB6QmRYRzBjMnZJQmVJMWtzajZMSmkybG12c0ZWNWpsMWw3cURQTU5jbVAtc3FiSFNKY3BSYlF3S0l5QU5GdF9Kb2xkTkplUFBxWFItRDAxV29UVWUzdGdaaHU5Ym1HT1hycGtfNXlJdlpjQUpCUzNVSURmZ2FTR29IeDBma2c?oc=5"
+        },
+        {
+          "title": "US, Europe and Ukraine say they’re ready for peace talks with Russia",
+          "source": "NewsNation",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzNtX243eDlFeTJIal9vLVFSb0ZsUlVWTGJiN0JISm5ITWxsYks4NC1RcWtyYnppYk9wZXhmelM4OFRXYnFGV1d4cno5ZGlaTy1YRWNTVnRUV2J4N250cjM2VlJpdjV5YnRGZVltRjduRXJ3NV96NFpIM19LZ0VrUzFCcE1uSGdodGRpM1hsckxIV1BibWJqbDFsLWo4SzRCWEdsSdIBqgFBVV95cUxPc0I0dHc5S09aQUZVcWFmYUpZMGozLS1TWWhjTG5yZzNaS3JKanlaaEdiSDJuMDVSWkQ1TnhKcklxTk9YTGNWS3YyaEw2QnYzWXBOVXltSGZwYWFGY3JRWmFaa0YxNlpsVGhrT3NQUkMwOHpSQ0p5MVltUm1Kc3JiN3ZGU0FYRnI3YWZUWW52V1NGbjRlaXVva0lBNXV4MmJfNDgyblI5UVcyZw?oc=5"
+        },
+        {
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "source": "Reuters",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5"
+        }
+      ],
+      "news_query": "Russia Ukraine hold diplomatic meeting",
+      "forecast": {
+        "probability": 0.18,
+        "reasoning": "Only a week remains. Ukraine says it is waiting for the US to set a date, and the CIA chief says Russia is unlikely to engage seriously until spring. A humanitarian meeting, such as the two human-rights commissioners meeting during a prisoner exchange, is a possible backdoor route. Talks being scheduled this quickly looks unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.405,
+        "best_bid": 0.38,
+        "best_ask": 0.43,
+        "volume": 21528,
+        "liquidity": 5361,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 20.0 points; counting only part of it (cautious sizing) leaves 8.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "6992295",
+      "event_id": "1373238",
+      "event_title": "Next Russia-Ukraine senior diplomatic meeting by...?",
+      "option": "December 31, 2026",
+      "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if there is a direct or indirect senior-level diplomatic meeting between Russia and Ukraine between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA diplomatic meeting occurs when representatives of both listed countries who are acting in an official capacity and are authorized to engage in diplomacy on behalf of their respective governments or governing authorities deliberately meet for the purpose of diplomacy or negotiation. A qualifying meeting need not result in any agreement, joint statement, prisoner exchange, or further engagement.\n\nA meeting qualifies regardless of its subject matter, including meetings limited to humanitarian issues (e.g., prisoner exchanges, the return of civilians or children, or humanitarian pauses), whether or not broader Russia-Ukraine peace terms, such as a ceasefire, peace agreement, territorial issues, security guarantees, or similar, are discussed.\n\nA diplomatic meeting is senior-level if each listed entity is represented by a head of state, a head of government, or a vice president; a foreign minister; a minister of cabinet rank; the secretary or head of a national security council; the presiding officer of a national legislature; a special envoy; or another individual designated by the head of state or head of government to conduct diplomatic negotiations on their behalf. Individuals authorized only for technical, implementation, monitoring, staff-level, preparatory, or working-group-level talks will not be considered designated to conduct diplomatic negotiations on behalf of the head of state or head of government. Ukraine's Parliamentary Commissioner for Human Rights and Russia's High Commissioner for Human Rights will not be considered senior-level representatives. Qualifying individuals include, regardless of their position: for Russia, Vladimir Putin, Sergei Lavrov, Vladimir Medinsky, Igor Kostyukov, Kirill Dmitriev, Sergei Ryabkov, Mikhail Galuzin, and Yuri Zhigarlovsky; and for Ukraine, Volodymyr Zelensky, Rustem Umerov, Kyrylo Budanov, Serhiy Kyslytsya, Davyd Arakhamia, Andrii Hnatov, and Vadym Skibitsky. In each case, a qualifying representative must participate in the meeting. In each case, a qualifying representative must participate in the meeting.\n\nA direct meeting refers to a diplomatic meeting where the representatives of both countries directly interact with each other in person. Meetings conducted through translators qualify, provided direct, face-to-face communication occurs. An indirect meeting refers to a meeting conducted indirectly through designated mediators or facilitators. A qualifying indirect meeting must meet both of the following criteria (i) the designated intermediaries act with the knowledge and authorization of both entities; (ii) representatives of both entities are physically present in the same facility, venue, or city as part of a single organized round of talks convened for the purpose of diplomatic engagement, with the intermediary conveying communications between the representatives or delegations on the same day. “The same day” means the same calendar day local time at the meeting location.\n\nSessions, proceedings, or convenings of standing international organizations, treaty bodies, or recurring multilateral summits or conferences (e.g., the United Nations General Assembly, G7, and G20 summits) do not qualify, unless a qualifying and deliberate diplomatic meeting between representatives of the listed countries is separately held alongside such a convening.\n\nThe following do not qualify as either a direct or indirect diplomatic meeting: chance encounters; standalone exchanges limited to greetings, courtesies, or photo opportunities; meetings conducted remotely, by telephone, or by any other means where the relevant representatives are not physically present at the same facility, venue, or city on the same day; discussions involving persons not authorized to engage in diplomacy or negotiation on behalf of their respective governments.\n\nThe occurrence of a qualifying meeting must be confirmed by the resolution sources by the resolution date.\n\nThe resolution sources for this market will be official information from the governments of Russia and Ukraine and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.18,
+        "best_bid": 0.17,
+        "best_ask": 0.19,
+        "volume": 42812,
+        "liquidity": 11383,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+          "source": "WSJ",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5"
+        },
+        {
+          "title": "Witkoff and Kushner tout ‘progress’ on Ukraine. Critics say they’re out of their depth.",
+          "source": "Howl.Link",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zZ05Oc2tZTVdGY1BRMV9uNWJLZXNLeXdzWWRiYXNhallrV0ZBcWMzVjhjdFl5NWV0WTRV?oc=5"
+        },
+        {
+          "title": "Washington 'Soul-Searches' Over Ukraine Peace As Rubio Questions Putin And Congress Presses For Action",
+          "source": "Radio Free Europe/Radio Liberty",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUhsY09xSTM1amV0eGlaRXR0YXZzMkR3MHdXWU1NR09kV3BTVHhYSXZTbDkyanVKeGItTGJweGhTLVp2SHpaMnc2RTZkSGF2SVA0cGVjWGUxV3dncG5rZi1ybElMNVpIMFE2SGdURlQtZVc0LTk3VF9KX2h3RHZaRC1XRGJ4TTcxelJLX3pR0gGQAUFVX3lxTFBWNjVQcDNQU2otRDBYSk43U3A2WDE2cE5tcmZnbDh3U1d1QkhvYlNMbTJEUno4OElRZGhMci11ajk0NDBOUEVfYXVvMHI3d3RPaGxZN2k1Njg5ZVd2dmdlcDNnOVprWUZDZURqNzdRY1dzLWlYdGE4bjJQZjJCRFR4UUJyZHNpZVI1RENSMElCYg?oc=5"
+        },
+        {
+          "title": "Europe Mixes Its Signals on Support for Ukraine: Your Weekly SPIEGEL Recap",
+          "source": "DER SPIEGEL - The German View",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wOFBGSEdYb0F2RlI2eVJNRWNuR1lQSHBpcDZZYlQ2Y1dtQkxzaTd5UzkyTmgtNGlmZmFMalJvQlNZaHBuR1pfUmx1M051blJSc2VzbkVJMVJqenR5VkhhU3lnTjJic21CY04zcnpDMkhieFNwbzRQcA?oc=5"
+        },
+        {
+          "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa21fbWMxZXZnSHludzJOdVZOS04zbi1sdkxSZ3hPS3JlR2c5VmNKSVVNQVhJVFJra0F4VVB6QmRYRzBjMnZJQmVJMWtzajZMSmkybG12c0ZWNWpsMWw3cURQTU5jbVAtc3FiSFNKY3BSYlF3S0l5QU5GdF9Kb2xkTkplUFBxWFItRDAxV29UVWUzdGdaaHU5Ym1HT1hycGtfNXlJdlpjQUpCUzNVSURmZ2FTR29IeDBma2c?oc=5"
+        },
+        {
+          "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+          "source": "France 24",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUZjb3g2aUZYeFdaUmlNbVJ2N0pTNnlYbTZid3VKaGxVOG9yV09GQUQzYlZNNDRvQVdPd1FQWnN3Z1pBZFkwaFRiTFd5U2JhbVFyVG05OVZ3cGdCNzF2eFFSOE4yMFp6RXl1OXd5bFpiWkVISVpMLXByRFV0X0thY2J3dHBKNzVySlA1aUFzODQ2LWtyVU5JeklYRVRfWGo4dEw1QXF4WQ?oc=5"
+        }
+      ],
+      "news_query": "Russia-Ukraine senior diplomatic meeting",
+      "forecast": {
+        "probability": 0.28,
+        "reasoning": "The US, Europe and Ukraine are coordinating positions ahead of a new round of talks, and the US envoys Witkoff and Kushner report progress. However, Rubio and the CIA chief doubt Russia is serious. Rounds earlier in 2026 did happen, but holidays and Russian reluctance make a senior meeting before year-end less likely than not."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.18,
+        "best_bid": 0.17,
+        "best_ask": 0.19,
+        "volume": 42812,
+        "liquidity": 11383,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.0 points; counting only part of it (cautious sizing) leaves 4.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "6991847",
+      "event_id": "1373158",
+      "event_title": "Russia x Ukraine any diplomatic meeting by...?",
+      "option": "December 31",
+      "question": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if there is a direct or indirect diplomatic meeting between Russia and Ukraine between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA diplomatic meeting occurs when representatives of both listed countries who are acting in an official capacity and are authorized to engage in diplomacy on behalf of their respective governments or governing authorities deliberately meet for the purpose of diplomacy or negotiation. A qualifying meeting need not result in any agreement, joint statement, prisoner exchange, or further engagement.\n\nA meeting qualifies regardless of its subject matter, including meetings limited to humanitarian issues (e.g., prisoner exchanges, the return of civilians or children, or humanitarian pauses), whether or not broader Russia-Ukraine peace terms, such as a ceasefire, peace agreement, territorial issues, security guarantees, or similar, are discussed. Representatives include officials mandated by their government or parliament to negotiate such humanitarian matters on its behalf, including Ukraine's Parliamentary Commissioner for Human Rights and Russia's High Commissioner for Human Rights. Mediators or other third-party officials do not count as representatives of either listed country.\n\nA direct meeting refers to a diplomatic meeting where the representatives of both countries directly interact with each other in person. Meetings conducted through translators qualify, provided direct, face-to-face communication occurs. An indirect meeting refers to a meeting conducted indirectly through designated mediators or facilitators. A qualifying indirect meeting must meet both of the following criteria (i) the designated intermediaries act with the knowledge and authorization of both entities; (ii) representatives of both entities are physically present in the same facility, venue, or city as part of a single organized round of talks convened for the purpose of diplomatic engagement, with the intermediary conveying communications between the representatives or delegations on the same day. “The same day” means the same calendar day local time at the meeting location.\n\nSessions, proceedings, or convenings of standing international organizations, treaty bodies, or recurring multilateral summits or conferences (e.g., the United Nations General Assembly, G7, and G20 summits) do not qualify, unless a qualifying and deliberate diplomatic meeting between representatives of the listed countries is separately held alongside such a convening.\n\nThe following do not qualify as either a direct or indirect diplomatic meeting: chance encounters; standalone exchanges limited to greetings, courtesies, or photo opportunities; meetings conducted remotely, by telephone, or by any other means where the relevant representatives are not physically present at the same facility, venue, or city on the same day; discussions involving persons not authorized to engage in diplomacy or negotiation on behalf of their respective governments.\n\nThe occurrence of a qualifying meeting must be confirmed by the resolution sources by the resolution date.\n\nThe resolution sources for this market will be official information from the governments of Russia and Ukraine and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.625,
+        "best_bid": 0.61,
+        "best_ask": 0.64,
+        "volume": 16110,
+        "liquidity": 11171,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Zelenskyy says Ukraine waiting for US to set date for new round of peace talks with Russia",
+          "source": "Anadolu Ajansı",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHNXN0lvYUR6NW8wSjlwbVB0Ym9MMDc2d0VmMGI5WV9lV1VnWWloWXR2SDhHUGQ3R0liN01tRktkY1p3SUVCUGJHTVZwZTNpdDhIbVA3NjROWTNwQnRuZVNkYmxkQkl0aFZjamg5TlhFaklUNGh1SFZUVW5ucmE3M3VIelRrYkZsaFlEdm9WMkFHX1UycC1McEMwdklrODlHazNORVlHLVpNS1F4TlR5cGVHUGdmempVc2Y5M3pMUmM4LVQtMkhOaE1RNA?oc=5"
+        },
+        {
+          "title": "Washington 'Soul-Searches' Over Ukraine Peace As Rubio Questions Putin And Congress Presses For Action",
+          "source": "Radio Free Europe/Radio Liberty",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUhsY09xSTM1amV0eGlaRXR0YXZzMkR3MHdXWU1NR09kV3BTVHhYSXZTbDkyanVKeGItTGJweGhTLVp2SHpaMnc2RTZkSGF2SVA0cGVjWGUxV3dncG5rZi1ybElMNVpIMFE2SGdURlQtZVc0LTk3VF9KX2h3RHZaRC1XRGJ4TTcxelJLX3pR0gGQAUFVX3lxTFBWNjVQcDNQU2otRDBYSk43U3A2WDE2cE5tcmZnbDh3U1d1QkhvYlNMbTJEUno4OElRZGhMci11ajk0NDBOUEVfYXVvMHI3d3RPaGxZN2k1Njg5ZVd2dmdlcDNnOVprWUZDZURqNzdRY1dzLWlYdGE4bjJQZjJCRFR4UUJyZHNpZVI1RENSMElCYg?oc=5"
+        },
+        {
+          "title": "Russia attacks Kyiv as diplomatic hostilities intensify",
+          "source": "AFP.com",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlozRGhQSXdYY3I1N0YyRm54cGEwRjl0SVFsNGxHdlh1Y01VOE5lb3djcjJ4czd2WlNMV3pwV1N4cGFxT2hXVnp4RnNlZ19aWE03eFh3NHZLVnBPRkViREVxQThoYjM0UnFtT1NCbUZ5Zlp6NHpUSG9ubEZ3bVBJcA?oc=5"
+        },
+        {
+          "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa21fbWMxZXZnSHludzJOdVZOS04zbi1sdkxSZ3hPS3JlR2c5VmNKSVVNQVhJVFJra0F4VVB6QmRYRzBjMnZJQmVJMWtzajZMSmkybG12c0ZWNWpsMWw3cURQTU5jbVAtc3FiSFNKY3BSYlF3S0l5QU5GdF9Kb2xkTkplUFBxWFItRDAxV29UVWUzdGdaaHU5Ym1HT1hycGtfNXlJdlpjQUpCUzNVSURmZ2FTR29IeDBma2c?oc=5"
+        },
+        {
+          "title": "US, Europe and Ukraine say they’re ready for peace talks with Russia",
+          "source": "NewsNation",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzNtX243eDlFeTJIal9vLVFSb0ZsUlVWTGJiN0JISm5ITWxsYks4NC1RcWtyYnppYk9wZXhmelM4OFRXYnFGV1d4cno5ZGlaTy1YRWNTVnRUV2J4N250cjM2VlJpdjV5YnRGZVltRjduRXJ3NV96NFpIM19LZ0VrUzFCcE1uSGdodGRpM1hsckxIV1BibWJqbDFsLWo4SzRCWEdsSdIBqgFBVV95cUxPc0I0dHc5S09aQUZVcWFmYUpZMGozLS1TWWhjTG5yZzNaS3JKanlaaEdiSDJuMDVSWkQ1TnhKcklxTk9YTGNWS3YyaEw2QnYzWXBOVXltSGZwYWFGY3JRWmFaa0YxNlpsVGhrT3NQUkMwOHpSQ0p5MVltUm1Kc3JiN3ZGU0FYRnI3YWZUWW52V1NGbjRlaXVva0lBNXV4MmJfNDgyblI5UVcyZw?oc=5"
+        },
+        {
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "source": "Reuters",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5"
+        }
+      ],
+      "news_query": "Russia Ukraine hold diplomatic meeting",
+      "forecast": {
+        "probability": 0.33,
+        "reasoning": "This is slightly broader than the senior-level question because humanitarian meetings, like ombudsmen contacts during prisoner exchanges, also count. Formal talks still look unlikely before spring given Russia's stance. Three weeks gives modest room for a new round or a humanitarian contact."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.3981,
+        "top_price": 0.39,
+        "shares": 80.58,
+        "stake": 32.08,
+        "fee": 0.0,
+        "cost": 32.07,
+        "gap_pts": 28.0,
+        "edge_pts": 13.2,
+        "sized_on": 0.4775,
+        "kelly_full": 0.2172,
+        "fill": "order book",
+        "levels": 2,
+        "scaled": 0.9758
+      },
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.625,
+        "best_bid": 0.61,
+        "best_ask": 0.64,
+        "volume": 15995,
+        "liquidity": 10974,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Bought NO (AI's gap 28.0 points; 13.2 after cautious sizing). Scaled to 98% to fit the daily budget of $32.08."
+    },
+    {
+      "market_id": "4425386",
+      "event_id": "996200",
+      "event_title": "Top 5 Most Searched People on Google 2026",
+      "option": "Bad Bunny",
+      "question": "Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual is ranked in the Top 5 of Google’s official Year in Search Global \"People\" list for 2026. Otherwise, this market will resolve to \"No.\"\n\nThe specified list is expected to be displayed on the Google Trends Year in Search hub, with location selected to Global. The navigation procedure as of market creation involves going to trends.withgoogle.com/year-in-search/ and clicking through Global → Trending → People. The 2026 page is expected to appear using the same navigation once released (as the 2025 page currently shows the specified ranking). This market will resolve based on the specified list regardless of navigation procedure.\n\nThis market may resolve as soon as the specified list for 2026 is released. If Google does not release the specified list by March 31, 2027, 11:59 PM ET, this market will resolve to \"No.\"\n\nThe resolution source for this market will be the specified list as published by Google.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/top-5-most-searched-people-on-google-2026",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.5,
+        "best_bid": 0.49,
+        "best_ask": 0.51,
+        "volume": 78239,
+        "liquidity": 5522,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Ella Langley Ranks Among Top 5 Most Googled Musicians, Surpassing Ariana Grande",
+          "source": "AOL.com",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pLUF4VkxLcGNjZ0Y0RVJLUm5VYnZHanJ6M1ZLZkVNd1hvR0tPWFYwbjJqdHpvNkEzcHd3V244QU9nUk5MbjdvallZVkdrS1dGYUt5bmpSVlFnRDEzcE45bjkwYUYyaElCT0haNGMxMFBWSnpxRWh0VmZxcjk?oc=5"
+        },
+        {
+          "title": "Bad Bunny Tops Spotify’s 2026 Global Artist Rankings For Fifth Time",
+          "source": "Arise News",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjVlOGdnU2p2MkVqeTlGcmpqNG5vX01hMFFPVGZfQ2NGSU5jM25adFNMS0tlQTBjTHN4SWw0QXc1Yy1IR0ZEUkNra0JVQzFZRGdlb1lBUTBxT2lPdGFlNmJDYVRyTlU3TFBFZkRwRkxkSkQzVFREMlJpeHc3X2wxMldDV3RhMVdEWVVJMWlwUnJTdw?oc=5"
+        },
+        {
+          "title": "Spotify Wrapped 2026 Names Bad Bunny Global Top Artist for Fifth Time",
+          "source": "findarticles.com",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnZCQ1hyNEtheGQwbzVwM1I2VkNUTlJILVlTY3RLdnBQRUpDU1MwWm5SNWFqNTRieEd6X0ZIekdOcG9Kd0Jlek92U3Jjeml3ck4xaERPRWRrQlNTcEdxaDhHT3A2YWZUU21NQnYxVlhyNC1XY0F6NkhCcGZhanN3eWJyNUxWMkxVaWMzUg?oc=5"
+        }
+      ],
+      "news_query": "Bad Bunny rank Google Top Searched People",
+      "forecast": {
+        "probability": 0.32,
+        "reasoning": "Bad Bunny had a huge 2026, with the Super Bowl halftime show, a Grammy and topping Spotify globally. But Google's 'trending' list rewards spikes over the prior year, and he was already heavily searched in 2025. Politicians, athletes and people who died often take the top slots, so he is a plausible contender but not a favorite."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.5,
+        "best_bid": 0.49,
+        "best_ask": 0.51,
+        "volume": 78239,
+        "liquidity": 5119,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 17.0 points; counting only part of it (cautious sizing) leaves 8.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "6992350",
+      "event_id": "996200",
+      "event_title": "Top 5 Most Searched People on Google 2026",
+      "option": "Jensen Huang",
+      "question": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual is ranked in the Top 5 of Google’s official Year in Search Global \"People\" list for 2026. Otherwise, this market will resolve to \"No.\"\n\nThe specified list is expected to be displayed on the Google Trends Year in Search hub, with location selected to Global. The navigation procedure as of market creation involves going to trends.withgoogle.com/year-in-search/ and clicking through Global → Trending → People. The 2026 page is expected to appear using the same navigation once released (as the 2025 page currently shows the specified ranking). This market will resolve based on the specified list regardless of navigation procedure.\n\nThis market may resolve as soon as the specified list for 2026 is released. If Google does not release the specified list by March 31, 2027, 11:59 PM ET, this market will resolve to \"No.\"\n\nThe resolution source for this market will be the specified list as published by Google.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/top-5-most-searched-people-on-google-2026",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.615,
+        "best_bid": 0.61,
+        "best_ask": 0.62,
+        "volume": 143122,
+        "liquidity": 8758,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+          "source": "BBC",
+          "published": "2026-11-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGLU9yX2djdGRQV01hM0llUENSZ0U3a1YzQU1WdWx5Z0dMMVJGUFduWkhJTjBxOHVVeE9SN1lyaE1sNjdJYWVENzhrRUJ2cXNUZEZHaUpRUHE0UXM?oc=5"
+        },
+        {
+          "title": "The Top 10 Richest People In The World | December 2026",
+          "source": "Forbes",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTM4ZlcwcHdyMXlWREltMHdiTnc1YV9rVHdpR19XVmQ0RXVfeDZKbjZPcXUycE92dk96ZmxFSEhfRVlMVUJkSXhVb2JfU2lCUGw2WUZxbzZPVFJra0NqMHl5bWFGaWhKNlBLSENwZWNpeE9WbmFJenJhbldPVmx6aXV6S0RaMmpOWkhNVXkya3pSZk03ZEJNZVBR?oc=5"
+        },
+        {
+          "title": "Jensen Huang and the Risks of American Chips Reaching China",
+          "source": "The New Yorker",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHBCNWRxeW85RFladUdaTXl5UWl4LWNpNWRGWlFaWlN6YXQ0UkEtdHBDMjJ3Tkt1Z0Z0UXAydklXRnRDeUZVWFNheTFKdkZZNDZXRG1xaFB4c2lsNHBhRjJFdmhBLWxtSjRTVVNMR3N1YnYzaDNPQi1keGtZcGhzMURNcWFPNGF6Mmh1R2dtR0ZOX3FvS2ZLeXZkSzVfUmF3dGlFTTVB?oc=5"
+        },
+        {
+          "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
+          "source": "Variety",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWJucGRrQlhOaXVHY3pFX1E2Q2RmMU50dnVUczRFaXNmdEZiYW5PeXNmckFBb1FLUmdMZ2NvNUt6U3pBQmVwdFFjSGZYVUt4Qzh5bXRlS3ZSVWxWanE5Q3ZrNXlNTHBUaHQ0am84bDE4MzBIS0tIU2Z4M25YdVY4Ui0wcDQ5SC1uUXJMaVR2YUZZcnJ2UV9fMjllV3JvOV9pRTdOaXhB?oc=5"
+        },
+        {
+          "title": "Why Google’s search chief insists AI is the ‘best thing that’s ever happened’ despite it leading to the ‘splinternet’",
+          "source": "Fortune",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXNkaXdORzZEelU5a3ZmYTVlVS1MTk9OZzc2SmZVM050ZU1JeDA4Y0w2V001VUNaVFdGVTVfVVVDVEFieEhWZjluNnZhb0VjVmdFME9ySVYwUXlETHNLQVR2RmNEcUVVcDFJTnNLdUt4LXVBOU1kS0dGaTNsd1NQN3lYNHVnT3RKQW9EbDlZQ2VmXy10Q1lzdW1WdjAzMFE?oc=5"
+        },
+        {
+          "title": "See how Jensen Huang's fortune compares with the richest Americans in history",
+          "source": "Business Insider",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWVDJ6WTI5SXFsdFFZWVZuNHI2Nkp6UDhoTVBYZXUwcWxVemFOTXFmNlNmTzdlbWpYLVRpcGhkNzBTMmlscl96Mi1CSmZFdkd3SUdUanVnb1h5Yk56UWZ2V1pTRHl1XzU2XzdkcA?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang rank Google Top Searched People",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "The removal-and-reinstatement saga, Trump's involvement and the SNL parody created a large spike in interest in Huang. However, it came late in the year, possibly near Google's data cutoff, and global trending lists skew toward entertainers, athletes and political figures. That makes a top-5 global finish a stretch."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.615,
+        "best_bid": 0.61,
+        "best_ask": 0.62,
+        "volume": 143122,
+        "liquidity": 7842,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 39.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "6971966",
+      "event_id": "1366219",
+      "event_title": "Core CPI YoY - November 2026",
+      "option": "2.9%",
+      "question": "Will November 2026 Core CPI YoY be 2.9%?",
+      "rules": "This is a market about core inflation (excluding food and energy) over the 12-month period ending November 2026, before seasonal adjustment, as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the percentage change in the Consumer Price Index for All Urban Consumers excluding food and energy (Core CPI-U) over the 12-month period ending in November 2026 according to the monthly Bureau of Labor Statistics (BLS) report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for November 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on December 10, 2026, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports core inflation (all items less food and energy) over 12-month periods to only one decimal point (e.g., 2.8%). Thus, this is the level of precision that will be used when resolving the market. For the avoidance of doubt, this market resolves on the core CPI figure — the all items index excluding food and energy — not the headline all items CPI figure.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2026-12-10T13:30:00Z",
+      "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.44,
+        "best_bid": 0.43,
+        "best_ask": 0.45,
+        "volume": 12525,
+        "liquidity": 2697,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Goldman expects US core CPI to ease to 2.8% year-on-year in June",
+          "source": "investingLive",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb04xNGNxUmNMSzhqN3p3OTZRdDBGanBpMmlNS1ZYN0VoS05jZjF5S2VHTmxkd0VXcFVnZWhPZy1uT1lWaTYtWUZfS0NuTl9PSFN5NnpHb0RiOEFYMGh5Nm5MSFdPbnpxWmFrcDdlWDNjQ0U2ekNJLVlWUTN3Nmh4OVU2Z1ZiamFQMTR0WmlqMlc1ejVFU21vUE90THNhVmFJbmRxcU9iaw?oc=5"
+        },
+        {
+          "title": "Bitcoin and Gold Flash Crash: Why a 2.4% CPI Print Still Ran Hot",
+          "source": "BeInCrypto",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84di12aVd0WndRVERjYzRPaUJPclg3aVZnQktLbU0ybC1taTZOYlFUS05waUFBX2hBRTVfV0paaDJ3RTM4azBrdVE3Z0RROFFEZzBoTW9renF6VDRpWHJkTjBR?oc=5"
+        },
+        {
+          "title": "Eurozone CPI Falls to 3.7%, Core Inflation Eases More Than Expected to 2.4%",
+          "source": "Action Forex",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWw0d0YyUDJSOHdlaXhSbnVQUlhSenpYQkc3dU1FUlJVbmkwUEllM2FraDJFMUpyWXpnRVZUU2hWV25kdkVuN2tzNGpRaHh3WHI4bm14eDdhNmhGMENWb2tJZnN5U0JLQTdNSHNzMG4wRG15U2pXdXlPM19oZWR4cDVOVmtzeTJyZTJudm4tUUcwbF81OFlyYkJ6UmV5SXA0cXhDZFYxcVNYSE00V1hBRnVBWEhkOXVTem1sMFJiTQ?oc=5"
+        },
+        {
+          "title": "Turkey’s November CPI sends encouraging signals",
+          "source": "ING Think",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHFCZGZOemdFN0lnZWNGOXpoNEVtOExyaVBici1YYVl4YmFDbjBVYjlGc3VHcWFMSXVSUzlPVVoyRVA1d1UxdjFNcHJ6ekRPeTlnM0xXQVM3Njg4Qlk5VzNIUUxQOXZ5Mnc5ZVJwVHkyTFR3R2dveUpJZFhSenktRXJhc291eks3bFE?oc=5"
+        },
+        {
+          "title": "Turkey's November CPI Rises 30.1% Year-on-Year; Monthly Gain Slows to 1.1%",
+          "source": "finance.biggo.com",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ejFPUkxPTEJnVUtyTERlU1N0VnRNaVphOVg3dWpjbUlzeFVHWnVTUXJ5TXJqMHh0TlpXMGY3WkxvazNtRERQTXRpR2oxWkF0a3ZlVERXZ3lleHlYQ0plMmJOb0EzeDBmTWhMNUJUZTlrelVyb2c?oc=5"
+        },
+        {
+          "title": "Germany’s November annual CPI inflation unchanged at 2.8%, above 2.7% forecast",
+          "source": "www.tmgm.com",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSlBVcDBtNnhkTjludzlEekYzQ210ZE5Rd1RXM3lCOUJ5U2Zua1pmSDd2R3NBZDRFNWp3YW9ub3lfNzlCa2djMUVoUFplNkdiMTJkZE85ZlBrNndTanN2dVA1dkhRTkR6UDVEdUZVcjVLamJ6LWdXQnBzdUFwdmdZUFBYek12Ump6SEtZSWFXSTN2TXFLMF9aVU54UUQ2bVpBbncxMUJDdDJHZWxiazZ3b1FfSWxQUmxKQzVsakpNVC1vQU4yalJtbXh0MFB2RVd3YmdhSUZFTUZjeU0?oc=5"
+        }
+      ],
+      "news_query": "Core CPI YoY | November Core CPI YoY economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "Goldman expecting core CPI to 'ease to 2.8%' by June implies the current rate is somewhat above 2.8%, so 2.9% is a plausible value. November 2025's data was distorted by the shutdown, and that base effect adds uncertainty. With several adjacent outcomes plausible (2.8 to 3.1), a single 0.1-point bucket gets about 25%."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.44,
+        "best_bid": 0.43,
+        "best_ask": 0.45,
+        "volume": 12525,
+        "liquidity": 2697,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 18.0 points; counting only part of it (cautious sizing) leaves 8.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "4853273",
+      "event_id": "1065849",
+      "event_title": "U.S. tariff rate on China on December 31, 2026?",
+      "option": "5–15%",
+      "question": "Will the U.S. tariff rate on China be between 5% and 15% on December 31?",
+      "rules": "This market will resolve according to the general tariff rate on imports into the United States from the People's Republic of China on December 31, 2026, 12:00 PM ET.\n\nThe general tariff rate refers to the base tariff rate paid on imports, including any general tariff the U.S. imposes on all imports (e.g. a 10% tariff on all U.S. imports and a 10% tariff on top of that on Chinese imports would equal a 20% tariff).\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nItem specific exceptions or increases will not be considered (i.e. this market does not refer to the effective tariff rate).\n\nOnly tariffs which are in effect will qualify. Tariffs which are paused, or which have been announced but have not yet gone into effect will not be considered.\n\nThis market's primary resolution source will be official information from the Trump administration, however a consensus of credible information will also be used.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/us-tariff-rate-on-china-on-december-31-2026",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.935,
+        "best_bid": 0.91,
+        "best_ask": 0.96,
+        "volume": 23542,
+        "liquidity": 4734,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "US announces new tariffs on host of countries including China",
+          "source": "BBC",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IQkloM185eWdfMGhXTkZBYmdEWHM2cy1CQjNpODYzQTRRV0V1VzU4akFoUkdsLTJucFZKTlF2MlZtMTgxMV9xZTRoZjdnTjdkRmMtTnd3Y3pZV28?oc=5"
+        },
+        {
+          "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
+          "source": "Yahoo Finance",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUU1FZDY5UnlETEhNeFdMUGJEOUpJWUh2TTRVU2pYa1NIaWJPZmIxZTVOZ3MyOU1kUmk4RXluQThXd0lnbWJJcGNPbzlLYnFrZHI4R094VnB2UHVCdjFDRmNleVNZT1pxTUJxdzFWdWkzS29senQ0WGRRZmxKcjZ3NThMemZSQzJEX2JxcVRrczF4ZlpHOUt0TGlMSGVPSE1seWo2bXluSjhJME1oa2Ytd0l6N0UxWXB5S3E4X2RaZDV3V2RpbVNicUR3?oc=5"
+        },
+        {
+          "title": "New Tariffs on China Risk Undermining Trade Truce With U.S.",
+          "source": "WSJ",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUcwQ3JjLUlNWjhSZnFuYWMzVEFGd0RMR2lZT2VmWUdBejNHckpxbWFSb0lsTUNuTzktdm9qTk94eTgxMXFRQkplOTdZZkFDSEVaUkVZcWFfb1lEMTNEVzFHd013bXhoRFU4ajZjOTB0UXFhM1FacVliRVdqcFY5dG11UURVYmFZang5ZEpaZEVCazhBMjFz?oc=5"
+        },
+        {
+          "title": "Trump Administration Unveils New Tariffs for China, the European Union, and More",
+          "source": "Time Magazine",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFhtMHlCRmo0RXBTdk9ObEE1X3RickdBOUwydnhxN25sbjBubGM4eE9qZlBaTTBmOW5IbWVQNUw5MXBvVlg0TlduTmJuR1lrLW1zRV9NaXRzcXBaRGlxMHUxS1luN1htcndZaGpBNl9yZU8tU1ptbjA0WG1yV2wwRW03M0ViODMzRHZ2WEY5RnpaTUJYSWk3T0lOdU4?oc=5"
+        },
+        {
+          "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO",
+          "source": "Peterson Institute for International Economics",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5"
+        },
+        {
+          "title": "Trump’s Latest Tariffs Undercut the ‘China Plus One’ Idea",
+          "source": "Bloomberg.com",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlZxT2c1ekdQZ3lIOXg3OW1kakF5bnFLMHhYLWluR2EyVUlvSGc0R2d4TmgzSUsyTlRWdVo4M0NLdTU5YmpDbnNWOEpIQWtGSE1ORFhuZE0xaTFYQ3pFR0JmR1ozMnFZc3lyZ0Y2T3dRckRIWE51ZjhnODR5cVlzSFJDaXlmNVpzOUd0TXZBQlJHZ1JSNU5CeG5ZdG9lTEJCTmZQQlZQcFVEWGI3c0E?oc=5"
+        }
+      ],
+      "news_query": "U.S tariff rate China | U.S tariff rate China December economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "New tariffs of up to 20% were just announced on China, the EU and others. China is probably near the high end, which would put the general rate at or above 15%, and the rules push an exact 15% into the higher bracket. The 5-15% range would require China to land around 10% or the new tariffs not to take effect, which seems less likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.935,
+        "best_bid": 0.91,
+        "best_ask": 0.96,
+        "volume": 23542,
+        "liquidity": 4612,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 66.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "3222415",
+      "event_id": "192787",
+      "event_title": "What will Gold (GC) hit__ by end of December?",
+      "option": "↓ $3,500",
+      "question": "Will Gold (GC) dip to (LOW) $3,500 by end of December?",
+      "rules": "This market will resolve to \"Yes\" if, on any trading day, the official CME settlement price for the Active Month (front month) of Gold (GC) futures is equal to or below the listed price between market creation and the final trading day of December 2026. Otherwise, the market will resolve to \"No\". Price action before this market’s creation will not be considered.\n\nFor CME Gold (GC) futures contracts, the Active Month is the nearest of CME's designated delivery-cycle months (February, April, June, August, October, December) that is not the spot month. The Active Month changes automatically on the contract's First Position Date, at which point the next eligible contract month becomes the Active Month.\n\nOnly the Active Month's official settlement price published by CME Group will be considered. Intraday trades, highs, lows, bids, offers, midpoint values, or indicative prices do not count.\n\nNote that the settlement price may differ from the last traded price. CME's methodology to determine the settlement price can vary by commodity and contract.\n\nOnly days on which CME publishes an official settlement price for the Active Month will be included. Days without settlement prices (weekends, holidays, or market closures) are ignored.\n\nThis market will resolve based on the settlement price as it appears on the CME settlement page at the time it is first published for that trading day, regardless of any later corrections or updates.\n\nThe resolution source for this market is the CME Group website — specifically, the daily \"Settlement\" price for the Active Month of Gold (GC) futures.  If the official settlement price for any relevant trading day has not been published on the CME Group website within 72 hours of the final trading day (ET) of the specified period, the market will resolve based on the settlement prices published through all CME channels up to that point.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/what-will-gold-gc-hit-by-end-of-december",
+      "snapshot": {
+        "time": "2026-12-08T02:54:59Z",
+        "crowd": 0.19,
+        "best_bid": 0.18,
+        "best_ask": 0.2,
+        "volume": 162828,
+        "liquidity": 17840,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+          "source": "Yahoo Finance",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejhXRUdMOWtSRm5EbmdDUTNFTHZTYmg0TzNyel9SZVpNSUZTQW4tLVV1Q29ZaTdvQzgzQ3lqay1hU3Q2RzZFTFR2VUp6al8yc0R3cC1YdkEtYmlKUGxKcnh5Wmc2OGJoRzlibGNPVGgycmNkOWwtQkJzNUhyX0hiM29sOHNLcnRzaUtGYjM2TXljLWpUdHNsMUpfdDlMRUhDSEE?oc=5"
+        },
+        {
+          "title": "Gold and Silver Lose $310 Billion After Positive US Economic Data",
+          "source": "Yahoo Finance",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQXVIdGJrUW5UeWJnQnVyY1RQV0tNSVNkNWF5WDctNGRLRDl5bjZBRXVCMGQ0c0ZadFJOWnRHS2ZEd2Z0QzdkNkJodVlqSEh1UE5YRWkxZ29fcldLX2NLWlhreWdQalhOaUNFYkU0Y3hfa3VrSEpIWC1kLXp2dlZWMWd0ZkFsUUtSM1RDRTh0ZUhDRVd4M3hINGlPb09RelE?oc=5"
+        }
+      ],
+      "news_query": "Gold GC dip LOW | Gold GC dip LOW December economists forecast | Gold GC hit__",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "Gold has fallen recently but appears to be trading well above $3,500. That level would require a very large drop in about three weeks, measured on settlement prices only. Such moves are rare even in volatile years."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-08T02:56:36Z",
+        "crowd": 0.19,
+        "best_bid": 0.18,
+        "best_ask": 0.2,
+        "volume": 162828,
+        "liquidity": 17863,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 13.0 points; counting only part of it (cautious sizing) leaves 6.0, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_014gfYedSgFiiQhY1344dUgy",
+  "forecast_at": "2026-12-08T02:56:36Z",
+  "usage": {
+    "input_tokens": 11338,
+    "output_tokens": 3758
+  },
+  "cost_usd": 0.0603,
+  "budget": 32.08,
+  "account": "phase-1.2"
+}
