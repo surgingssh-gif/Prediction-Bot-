@@ -1768,5 +1768,20 @@
     "outcome": 0,
     "resolved_at": "2026-12-08T09:11:10Z",
     "question": "Will PSOE win 120 or more seats in the 2026 Spanish general election?"
+  },
+  "4393678": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T03:13:30Z",
+    "question": "No change in Reserve Bank of New Zealand's interest rates at the December 2026 meeting?"
+  },
+  "4393683": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T03:13:30Z",
+    "question": "Reserve Bank of New Zealand increases interest rates by 25 bps at the December 2026 meeting?"
+  },
+  "6991534": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T03:43:32Z",
+    "question": "Will China's monthly inflation increase by ≤0.0% in November?"
   }
 }
