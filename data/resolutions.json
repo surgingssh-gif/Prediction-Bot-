@@ -1758,5 +1758,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-08T06:04:39Z",
     "question": "Will Kevin Davis win the 2026 Brantford—Brant South by-election?"
+  },
+  "6027297": {
+    "outcome": 1,
+    "resolved_at": "2026-12-08T09:11:22Z",
+    "question": "Will Podemos win exactly 0 seats in the 2026 Spanish general election?"
+  },
+  "6027264": {
+    "outcome": 0,
+    "resolved_at": "2026-12-08T09:11:10Z",
+    "question": "Will PSOE win 120 or more seats in the 2026 Spanish general election?"
   }
 }

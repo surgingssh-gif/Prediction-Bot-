@@ -1,0 +1,701 @@
+{
+  "run_id": "2026-12-09",
+  "date": "2026-12-09",
+  "created_at": "2026-12-09T00:00:33Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 15,
+      "Entertainment": 2,
+      "Politics": 27,
+      "Science": 2,
+      "Tech": 35
+    },
+    "picked": 9
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (346 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 36 times out of 112.\n    30-70%: it happened 74 times out of 146.\n    70-90%: it happened 29 times out of 48.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "6424795",
+      "event_id": "907008",
+      "event_title": "Israel military action against Syria by...?",
+      "option": "December 31",
+      "question": "Israel military action against Syria by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Israel takes a qualifying military action against Syria by the specified date, 11:59 PM Syria Standard Time. Otherwise this market will resolve to “No.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel, that directly impacts Syria. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Syria do not constitute a military action regardless of any damage incurred.\n\n“Syria” refers to the terrestrial territory of Syria, including its internal waters. Syria’s maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of Syria as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant military action, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the action based on a consensus of information available from the resolution sources or ii) 3 full calendar days (Syria Standard Time) from the date of the first credibly reported evidence of the action. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. At the end of the third calendar day, if conflicting reports remain, the incident will be adjudicated based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of Israel and Syria and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/israel-military-action-against-syria-byptptpt-21",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.47,
+        "best_bid": 0.46,
+        "best_ask": 0.48,
+        "volume": 75462,
+        "liquidity": 4364,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Israel’s expanding operations in southern Syria raise the risk of local clashes and wider strikes",
+          "source": "ACLED",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDhNVW1BZzVYY09fbVRkRzNvZDE2SmExRkJUQ05EZ21hNlNwODBnbnRPZXV1aXlpZi0zeGhJR3FPb3dUTk9QdUlGb3NpRHZNWFRpMmdKUnlFVzltRVV4LWd4R2t6NXpseTJVcVBucVFzVkQtUFVZNXhwa3AzbWZqLUpYbTFVZ1ZNWmI5ZFo3TFpBcUNfbDExVnZkQzk5bkpqZV95UGZkdEN1ZU90M1d4SUR0a1RxQQ?oc=5"
+        },
+        {
+          "title": "Two years on: How Europeans can help Syria’s transition hold",
+          "source": "European Council on Foreign Relations",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzlrUHMxVlF2aFJlbllDV3VIR3lrY1RWVU1oNG9IMzhWSTJuU3J5b1dnMkJzWEt6WHJ6Y1BZWHdPbWhoRGppWXBOUnFWRlhMNDFwdWZqdnZiQU8xQlRDS0d6UndNWmZGZzJvelc0RGhLdjJ6WUNpcVZ4NmlybVJ1NXRtSm1tS2VZdkIw0gGQAUFVX3lxTE5lYkNOVWZSTDdXN2xwT1lhTVVmX0hHX3RUMjFXSlNmNzYxWmhBZUZGN0JTdE9DbE92cjJ4eFBEZU1YWV95VlNUOWNCYjd1N3d4aDMweTNrcW1oenUyNDlmUU8ydWRNaGdLQW9PNFVsemlRY1JfUnY2d3hHNk1tNnZNUUJQdnR4S01jVnhyelJpQQ?oc=5"
+        },
+        {
+          "title": "Israeli military says it killed six armed suspects in southern Syria",
+          "source": "Reuters",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ?oc=5"
+        },
+        {
+          "title": "Israeli army kills six people near southern Syria buffer zone",
+          "source": "Al Jazeera",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjItUXRUazBOTE1UZnlCUGlpS0FnYlJMWmQxdGJHMXN2Xy1UNnI1cFZKMXkwaDZ4RmxjeldVaUItR0RXVElESzc1Z1diY3puM0ZwX0J6MUtIUExMSG9jSTNWdjZKR01DVmk2MUN3cFN4alM1VjJQQjJmcV9faWlma092Rng1V1JZRVNJRHU3dUV2V3gzZ0JXZ3MycUpsTjlKUkNkS19sY1hwQjVYeUhpWUhn0gG3AUFVX3lxTE0yRndiZGZ0YmE3VUlBc1JDNVJhMGFNSHczWVhqdXhnUlBOcjlLYm5vNFlCbnhIeDIya2lDVUxIc2s3ZXFad3hCbUxMSmpfcDBCbXBOU1VhS3JkTER6cXBQVmQzY0RLSnBpMFIwSzZSNXRzX2UwY2ZSTVhJSkREdjNmcTk1elhqcWdtTFJyVi00Nk1NMWhSaC1BY1FPQWZYVWtJYmhjSktOMFkyU291MnpRdTJicnUtMA?oc=5"
+        },
+        {
+          "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+          "source": "NPR",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5"
+        },
+        {
+          "title": "Why is Israel humiliating Syria? The politics of the searing of consciousness",
+          "source": "People's World",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2lHUjRGeHR0OUVRdFlrNlNySGpnMWVuY2FzOFhMYm41bE9PanNXYWVEZU9kOERnOTVqdWRnNEQ3M245QnZxemdKV09lT3VmNm1tMWJmMU5KMnJzcHZPSEJYNjdacWlWNEFNdHQxamJzTzlZeUVZaVBZc093Vm9NdDlpdVNKVEV3aDZSOVlVT1JNMDRyRTJpRTNzTVhaVXlhTHIzb25VVkdTM3JjQ2txUU1QTUs?oc=5"
+        }
+      ],
+      "news_query": "Israel military action against Syria",
+      "forecast": {
+        "probability": 0.87,
+        "reasoning": "Israel has struck Syria often since late 2024, and recent reports describe expanding Israeli operations in southern Syria, including a deadly incident near the buffer zone on December 4. Over a roughly three-week window, at least one qualifying air or drone strike is likely given this pace and wider regional tension. The main risk is that some actions are ground or artillery operations, which don't count."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.47,
+        "best_bid": 0.46,
+        "best_ask": 0.48,
+        "volume": 75462,
+        "liquidity": 4364,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 39.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "3072293",
+      "event_id": "740925",
+      "event_title": "Highest score on Humanity’s Last Exam in 2026?",
+      "option": "70%+",
+      "question": "Will the highest score achieved on Humanity’s Last Exam in 2026 be 70% or higher?",
+      "rules": "This market will resolve to \"Yes\" if any model achieves at least the specified accuracy on Humanity’s Last Exam by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor resolution, “accuracy” refers solely to the value labeled “HLE Accuracy” or a clear equivalent metric if the data’s presentation or terminology is restructured, regardless of the model’s Calibration Error or any other displayed metric.\n\nThe resolution source will be the official Humanity’s Last Exam leaderboard at https://agi.safe.ai/. If the resolution source becomes unavailable during the listed timeframe, this market will remain open to allow the relevant data to become available again. If the source remains unavailable after the end of the listed timeframe or is otherwise confirmed to be permanently unavailable, official Humanity’s Last Exam results published elsewhere may be used. If no official alternative source is available, this market will resolve to \"No\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/highest-score-on-humanitys-last-exam-in-2026-20260723190142922",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.245,
+        "best_bid": 0.24,
+        "best_ask": 0.25,
+        "volume": 44382,
+        "liquidity": 2533,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Number of near-perfect scores in civil service exam spikes as tests get swept up in AI cheating fears",
+          "source": "Korea JoongAng Daily",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDc1TEhOc00yZGFCU212YlhwdjFERjJycnN0NmpSSmttTFo0WUcwcWRZTUJBTmFad010QlRmNG9CY0M0Ql9MQ3FLNjh6Z25vbzNaSlY4S0RDRFY5LU0wdmx1SXotRlpPUWhHemFHR0FYM0hkbGo1UXBiV0dFZVJCTUFSTmVwWm8teE14UXlGdWpDMUV4ZkhRcl9XVHVaZHFJRDd2a3FTNDhoS2p6aEM5VzVoZjkwTER2bFRYSlBrZTVhd0ZBQ1hMemVBNDd4X09ZMU9qZ0NrbE52dEo2OWlnVFE4VzE?oc=5"
+        },
+        {
+          "title": "😺 DeepMind's Humanity's First Exam Tests AI Consistency",
+          "source": "The Neuron",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6TnNuRktXbmlIbmdIZk9adDNPQUZzVzdIMzdZLXlrRmZFU1kyb2VrTnVPTDZUOUZLcXJRWEJFWUpMdG5MaExwckVINzY2ajdLWFZMV2pLMWZMOXBYckFIM1pmWjhzUQ?oc=5"
+        },
+        {
+          "title": "Google launches Humanity's First Exam to test AI on easy questions",
+          "source": "Pasquale Pillitteri",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemhFT1Z5NFNRZGpWTzBVWm5TY3BwV2VhSG4wWm1tRnBQWTFJZEUwSUd1ZS1WeFlMbFBKMmg5eXUzYmFnQTlJZGNiZ3gwdHAzNzJEMlFtWE9UendJUEVTNlBkdGdXc0prdHM2TWZ5YjZQVmZfUXk0VDlZZ1lwMm91VHlGcXpGWmI2?oc=5"
+        },
+        {
+          "title": "Fewer Students Earning College Credit With AP Exams Can Do College Work",
+          "source": "The Federalist",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGlZNWN3X3M5cmlMOGI1SDJ6a1JPSmg1NFhhUDRDZThuWlpubFJpd2pTS3ByNUE0UGNtUnRuRTJNeWVDYWpxRlRVeDRLUDc0VElzeldMTDlpbEdobFp6dG8yS21CeWNEWTR1Nnl3WWkwcTR6a0ZsS1BCNXo5R01CQy1ZQUprUkFEeEowRDlqRndpb05Qa0JJLXp4OXhmYkZFb25kQ21rT05CMzdHQVE?oc=5"
+        }
+      ],
+      "news_query": "highest score achieved Humanity Last Exam higher | Highest score Humanity Last Exam",
+      "forecast": {
+        "probability": 0.13,
+        "reasoning": "Only the official agi.safe.ai leaderboard counts, and it updates slowly and has historically shown scores far below 70%. Frontier models have improved quickly, but reaching 70% on that official board within three weeks seems unlikely. No headline reports a score near that level."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.245,
+        "best_bid": 0.24,
+        "best_ask": 0.25,
+        "volume": 44382,
+        "liquidity": 2522,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 11.0 points; counting only part of it (cautious sizing) leaves 5.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7096087",
+      "event_id": "83804",
+      "event_title": "Who will Trump pardon before 2027?",
+      "option": "Howard Lutnick",
+      "question": "Will Trump pardon Howard Lutnick before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual receives a presidential pardon, commutation, or reprieve from Donald Trump between November 16, 2026 and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe primary resolution source for whether the individual is pardoned or not will be official information from the US government, however a consensus of credible reporting will also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.0605,
+        "best_bid": 0.037,
+        "best_ask": 0.084,
+        "volume": 12160,
+        "liquidity": 6035,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Senate Banking Committee OKs Lutnick Subpoena",
+          "source": "Forbes",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTctd0RUb2VERU80dTBtYmtmVE9vYU1fT1B4OGNlSUlMeGFkTWtuY21zQlJPUVZWeEFHR1F0WXhKa1BrQ19WWlNicFdJcW9ia0Fkd2RISUdGaUZBa0RUclVFUS0zLWJucmlaaW1pdXdYcDR3YU1GM0JrVjdSOWN3SzJnd0l5b18zbU0xcUFVbnpwQW9HMFE?oc=5"
+        },
+        {
+          "title": "Senate panel authorizes Lutnick subpoena if he skips hearing",
+          "source": "Axios",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kdWQxSzNjYlJfWXdjeDkzUGVKcnVzWlFqVzRrdEhuUUg2MmY0c1B4NGRlZEpqV05yX1puQU1rX0xBNEZSVjlVdjZyenJmNFpzQnB0czJ0VG5odHV2Z0NGTXB2LTNEdjlNRm1oTDFUbkVlZi1FTW1QWA?oc=5"
+        },
+        {
+          "title": "Trump stands by Huang after testimony, says Lutnick has 'nothing to hide'",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZvaXVjc2c5YXRjWHBGZFRDdUhTbXR1OVBpVXFBRmViMWlqWVY1bkVMWUY1QUgwRkpUTFdPWTd4d0ZPV241YXJDTDNrZUpTSHJ3aHFEMEcxS1p4SGRBTWRER296bGlTNGxtTUJPOWhYNmE4eUd4ZTNPNlluRm4wb3c0NldINVlhNGRYZzVB0gGTAUFVX3lxTFBMZk5DbjY0dlVyZV9uZjBVRklqUDluc3ZPWUc2c0ZQS1pya2NWTmlDMmloNUVCZmx2ZTJKRWZ4WV8tbl9JNU5UY3NXU3BIUy0wTFBRRjB3NVYycWZmYkgtaC0xZ1BnZzhDUFpidzd3Y2FCUUZmYTJNc0RzMk1xelhlWENHSlJZQWRnT214ZjFQWnVoWQ?oc=5"
+        },
+        {
+          "title": "California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang",
+          "source": "CBS News",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01hY2pqdGtxbzNGaTgtX1NPbGdTU0txOWNtUTI2SGxWV2hKaGFlaDBvbWltVDFtaEZSNnVMSXNCYkhxcmV6ZDF6eG14VXFYMjJnZzQ0T25pUjN2MTVPS1RCUVVNX09MYlpUai1vRkFPa210TGFMdzR3YzZyaHc2RjF1anhCMWgwYTNFUzRQb2ptNURkS2RBQw?oc=5"
+        },
+        {
+          "title": "Howard Lutnick’s Survival as Commerce Secretary Is Key to Understanding Trump II Corruption",
+          "source": "Talking Points Memo",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVhKblZRSERIdkZUUDVub0toVXhZdi1KLS1ocjhVR3VPSWNHY2JUMGc4VTZiTjNta0JqOTVuSXAwOVJJQUxsLS1qVHFGclpTVzY1WTZaUnd6d1ZsUFdvbE5LSkhfUlpJLXg1aGVKODBVb003RnFTT3JBOWhqTzE0QjhJVHhSWTRwc1dCT1NBTnhCSWVPYVZsLXZtZDNvazlmU3NnT0d0cGdHSDlMc3ZBQ3JLdXAzNHBvR05QYlJyWHp0Rk9WV1E3UEtxMTA1Y0RsX3EzUS1R?oc=5"
+        },
+        {
+          "title": "OPINION: In Trump’s America, everything has a price",
+          "source": "Juneau Empire",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS240RnZocFpoQ2ZxaWg4b3U5OTBxaXRUNWN6UXR1UjlZUHJETHFtTUpXUjJjZHNqMEpGLUhNREk2TzJQdTRsUjFzQXF6d3ZWSnI0U0REejJQV19INmdjTUFRUmx0RlRqbGpTQ0JZX0VqeWEzTGF3UVBFUTdHZ185VjBGYV9FTnNZb0VHRTRBN0tIRU0?oc=5"
+        }
+      ],
+      "news_query": "Trump pardon Howard Lutnick",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "Lutnick faces Senate scrutiny and a possible subpoena, but he has not been charged with any federal crime. Trump says Lutnick has 'nothing to hide.' Pre-emptive pardons of sitting cabinet members are very rare, especially mid-term, so a pardon in the next three weeks is unlikely though not impossible given talk of pardoning Huang."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.0605,
+        "best_bid": 0.037,
+        "best_ask": 0.084,
+        "volume": 12160,
+        "liquidity": 6406,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -1.3 points; counting only part of it (cautious sizing) leaves -1.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "2318107",
+      "event_id": "508281",
+      "event_title": "Will Russia capture Orikhiv by...?",
+      "option": "December 31",
+      "question": "Will Russia capture Orikhiv by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if, according to the ISW map, Russia captures the train station in Orikhiv (47.559860° N, 35.786219° E), Zaporizhzhia Oblast, between market creation and the specified date, 11:59 PM ET.\n\nThe train station will be considered captured if any part of the icon is shaded under a below specified layer on the ISW map (https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375) by the resolution date. Otherwise, the market will resolve to “No”.\n\nFor any change on the ISW map to qualify for this market’s resolution, the relevant shading must persist through the next full ISW daily update cycle. If ISW skips a day, shading must persist until the next finalized ISW update is published, regardless of the date.\n\nAny continuous shading under the following layers will qualify:\n- Assessed Russian-Controlled Terrain\n- Assessed Russian Advances\n\nShading under the following layers will not qualify:\n- Assessed Russian Infiltration Areas\n- Claimed Russian Territory\n\nOnce a qualifying condition is met, any subsequent loss of control will not be considered towards the resolution of this market.\n\nIf Russia comes into control of the specified territory as a result of a negotiated settlement, this will qualify for a 'Yes' resolution, regardless of whether it is shaded under a qualifying layer on the ISW map. However, an announcement of a negotiated settlement that gives Russia de jure control will not qualify. Actual control must be established.\n\nTrain Station Location: https://polymarket-upload.s3.us-east-2.amazonaws.com/1-c65ebdaaff.png\n\nTrain Station Location in Orikhiv: https://polymarket-upload.s3.us-east-2.amazonaws.com/2-b63c422f94.png\n\nOrikhiv Location: https://polymarket-upload.s3.us-east-2.amazonaws.com/3-aee64f6cc6.png\n\nLocation on Google Maps: https://maps.app.goo.gl/DrzoGJft79yx9dxd9\n\nThe primary resolution source for this market will be the ISW Ukraine map. If the ISW map is rendered unavailable, information from DeepStateMap (https://deepstatemap.live/) may be used. If information from both the ISW and DeepStateMap are rendered permanently unavailable, a consensus of credible reporting may be used.\n\nNote: Any temporary glitches or errors in the map will not be considered.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-russia-capture-orikhiv-by",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.0565,
+        "best_bid": 0.045,
+        "best_ask": 0.068,
+        "volume": 249882,
+        "liquidity": 7274,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Russian Offensive Campaign Assessment, December 5, 2026",
+          "source": "Critical Threats",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUotVno1TjhhdXdEWDh5QlJKZFJqSHJkWTQwZ1pReF93TGxHTkgyRV9TTEgwREYzVEpOVTFPdUpzTXNVa2JnTEpjR2ZicDdQOGw3QmlFUER6Q2UwZjBBMXVrVFgtQXRLaUQzUmwxUUg2MG9sWUY5SmNuLWNvbTk5aXZwcTlYQm5JalRLekd4djJTRGYwZUVHSkZn?oc=5"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, November 30, 2026",
+          "source": "Critical Threats",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFI4bUNiLThnOEFCbU9FVGI0SnAyNjNXbFQwYkhXLVFSYURReHUyRUV1Wk1VT1ZtemdvOExlSXJIUGszbTVmOWtvbmh3YXd5dGtpOEVJRzhMS1habFp3c1VMMHdxQmt3UkdqbEtrWjYyM2hFaHN6LURJOWpJNWZyQVlDYkNNbEhhLUdidFNGN0xaYldXR21Lbk5jUy12bHc0dF82RXB6UjBVUEhXQ3c?oc=5"
+        },
+        {
+          "title": "Zelenskyy visits troops defending Zaporizhzhya as Russia presses its offensive",
+          "source": "The New Voice of Ukraine",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1BhWEMzNm93a1NsLVhqaVJJcnlGcHdDZjVHUW1ybFZLcnZ0STYzWWJlU0JsYy1EeVdlWm55T2dSbmF1X09PQWo0WXNiSnZ4Nm5OX0hfbFB6NjVwWm5sdjA4dkh2MUxwS0NIRTlzcmgwNHNmYzlzQjFBdnB1VjRBTFlsVzJkLXh1ZUxqdXdZOWxuejV4Mm9FNW9pV1BzQXR6S0JCbUpXV3pUMk02a2NxMUthVW1VRWdr0gGuAUFVX3lxTE5oM015MndVWk9zZlFRaGNHTmtuczQ2N0s2d1BGMU12aG16eV9fRzFFVDBabGJaZS1Rdzk3ZHZBMTZXYTVfSHFXUXZzMUdyTlcwUXh6UWpJMUVZRGlQX1EycVBJZlhGUVZDYkY5SU5tU1V2MVBVaHd3ZTB6TVJqZjZmNnd3UUtDSTZKMFZkUVdHY1F1NHMtZWc5VW50Vkh1Z3BzTGVvVG03VVJURWpRZw?oc=5"
+        }
+      ],
+      "news_query": "Russia capture Orikhiv",
+      "forecast": {
+        "probability": 0.11,
+        "reasoning": "Russia is pressing its Zaporizhzhia offensive, but Orikhiv is a heavily fortified town and the question exists because the station has not yet been taken. Taking a defended town's centre within about three weeks would require a fast collapse, which the ISW map rarely shows over such short windows."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.0565,
+        "best_bid": 0.045,
+        "best_ask": 0.068,
+        "volume": 249882,
+        "liquidity": 7424,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 4.2 points; counting only part of it (cautious sizing) leaves 1.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "1348501",
+      "event_id": "200713",
+      "event_title": "South Korea Annual Inflation 2026",
+      "option": "2.7% to 2.9%",
+      "question": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?",
+      "rules": "This is a market about the variation of consumer prices in South Korea in the 12-month period ending December 2026, as reported by the South Korean Ministry of Data and Statistics (MODS).\n\nThis market will resolve according to the percentage change in South Korea’s Consumer Price Index (CPI) over the 12-month period ending December 2026 (December CPI % change compared to the same month of the previous year), according to the monthly MODS Consumer Price Survey report for the specified month.\n\nThe resolution source for this market will be the MODS Consumer Price Index monthly report released for December 2026, currently scheduled to be released on December 31, 2026. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://mods.go.kr/board.es?mid=a20109020000&bid=11751&eng_board_type=01\n\nNote: This market’s resolution source reports percentage change in the South Korean Consumer Price Index to only one decimal point (e.g. 2.0%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://mods.go.kr/schdl.es?mid=a20301000000",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/south-korea-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.345,
+        "best_bid": 0.33,
+        "best_ask": 0.36,
+        "volume": 49288,
+        "liquidity": 5082,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "South Korea's inflation eases to 2.7% despite high oil prices",
+          "source": "upi",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWdLUE5XN0VSQU9TQzRGdWUxcDZWV21YbW1JNW9NUVJiZWhJdlRzeXR4VnVFWHJfdkRnZ3Y5UjRhYU95b1dTVU1xUXE5cjRuV2Y4MzBOSWdQUTV0UnRhWVZ6NDZrbTJOc1N2OFFFX3RwdnVrZGV3UEJidk85cGFiMngzZTZvaGpKclRqaVdzcldaVU10NHfSAZsBQVVfeXFMTjR6azVmeEJWc09jVkh0ZzlQXzZvU0gyRGRhVDU0YVY5aTJTZGZUU3VTY3o0bGdNTHVYbHNKcDFtaXRkNUxsclI5WFd6YVY3OEdZb2FBdTJXS3F2SmNnSENVcWc1QmhoSGhjTURMRFY1aUFkMGRKX0JiWHpCdy1WX25Ha0VTSWxOdXVFb0h2Tll1ejJsdWdvY3ZwVFU?oc=5"
+        },
+        {
+          "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
+          "source": "Bloomberg.com",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5"
+        },
+        {
+          "title": "South Korea's central bank raises key interest rate to fight inflation",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-11-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3FBWG5BVV9BQ1J1X0dSX1drbzF5UnpjYlpDcEFrRmsyOElXTHVKbGEyRUVIaWh2YU9jeC1JYzJnWkU2MlJuaXQ5aFZ6OXJFSEpqVlVUb0t0UFg2aUd5RE4wSlQydzlxSmRTU2RiY0tOQlhLUE1TWExncGoyczVnQWQwWkVRZFpyZ19BOTdHaGpFWTVLZms1cGFPenc5bkZs0gGmAUFVX3lxTE9WTWZlS2s4Y2g1Z05QcTJRc0ZnbU1FWjJoc2ozeHVfbHFFSkhvcHB3Mng4V09CeWRtVW50aWlJYzBpb25WbzJrR2ZRNkdyTExXN1dyVDZkS29leW9oRnhUU1BIZGkzNURYNk4yaVhxTV93d1U5VWFGMWhycFFudnlyUnFGRmpzM3hoWlVyNlExeFFYN21QYWVtdG42aWJHbDNIcFQ3VHc?oc=5"
+        },
+        {
+          "title": "South Korea November inflation softens to 7-month low",
+          "source": "Reuters",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5"
+        },
+        {
+          "title": "South Korea lifts rates to 3.25% and 2027 growth forecast to 4.1%",
+          "source": "Yahoo Finance",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT3N2NzFuNmVpbWtISVBFd3dLdWFRMzJIRzJ0QndHQU9jc0xZcVhybGN6UVZ1cURkNVB4TEJlZ2V0TF9yZDZROUJuV3Vib0JfOG9qWkVxdXJPM25zTmRTbHFxeTlFV1R6cklheXJYUzJDdnlGYXZ4ckVyRFc4VHVUMzFnZTR4a2VUZ0owcTFHNjNldDYw?oc=5"
+        },
+        {
+          "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
+          "source": "Munich Re",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bUhsaGoxckxvNUljZXlMVkZIalJGUWdDSmJJaWNyeEx5RGdPRmVMclJJQWZFQ2xVRldjR3pYc2ZLZHJzdHFNRWY5VzNOUGRWZHZ2c1R5dVhxNXBhMmRVVlZub0NnYThKeU5Ta0FEZEhFbmZlZng4YkJYRQ?oc=5"
+        }
+      ],
+      "news_query": "South Korea Annual Inflation | South Korea Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "November inflation was 2.7%, a seven-month low, while oil prices remain high and the central bank is tightening. The December figure will likely land somewhere between about 2.4% and 3.0%. The 2.7–2.9% band captures roughly half of that likely range, and a soft base from December 2025 slightly supports a reading in the band."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.345,
+        "best_bid": 0.33,
+        "best_ask": 0.36,
+        "volume": 49288,
+        "liquidity": 4988,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 14.0 points; counting only part of it (cautious sizing) leaves 6.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "5176734",
+      "event_id": "1113951",
+      "event_title": "Which company has the best Text-to-Image AI end of December?",
+      "option": "OpenAI",
+      "question": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
+      "rules": "This market will resolve according to the company that owns the model that has the highest rank based on the arena.ai Text-to-Image Leaderboard when the table under \"Text-to-Image Arena\" filtered for \"Models\" is checked on December 31, 2026, 12:00 PM ET.\n\nResults from the \"Rank\" column under the \"Text-to-Image Arena\" Leaderboard tab at https://arena.ai/leaderboard/text-to-image (Overall) filtered for \"Models\" will be used to resolve this market.\n\nNote: Models marked “AutoEval” at the applicable check time will not be considered, regardless of whether they display a rank or score.\n\nModels will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by which model is listed higher on the leaderboard. If a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., “Google” would be ranked ahead of “SpaceXAI”). This market will resolve based on the company that occupies first place under this ranking.\n\nThe resolution source for this market is the arena.ai Text-to-Image Arena Leaderboard. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to \"Other\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-company-has-the-best-text-to-image-ai-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.945,
+        "best_bid": 0.94,
+        "best_ask": 0.95,
+        "volume": 32880,
+        "liquidity": 4541,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Sam Altman needs a physical AI device because Apple won’t give OpenAI data for ChatGPT—Tony Fadell",
+          "source": "Fortune",
+          "published": "2026-11-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOC1ablRUWlFkY1k3MWlpZ0RZYzh2LTVfb01ZRUFTeFMxWXBzWElBVmhpMEVwd3JRbXBXR0ZGdTRRc19BMFdtQlBqODZZZ09OeXhfRlU2Nzk3d1pCVTVHdlpld1VYOUVNWjZMckluZTg4dnJWaEpOdUYtMVRHLXhyRHBiSDk5QnUtRTBKM2ZRRU5JMDlDZmFCYTdabGFEUUdQMHlDWWR4cVJGeFNSVUxrUkthd0VVTWZkVTZTWTY5b3UwQ3I4LVljODZrbmlFYXNqQUMxeGR6YklKOEw5ZF9YQ0NxX1pDMlNsUWpVblJTamp0b3lZOFlrMmpORkZ6ejZUUnJ6RGM5OA?oc=5"
+        },
+        {
+          "title": "Families Suing OpenAI Over Deaths Take Their Fight to a San Francisco Courtroom",
+          "source": "KQED",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ25zdFM2UWlhcUktbE9WUFpxX2ZVN211aW5Pa1pCb2VSbVRvanRFTHk5N1BXWi1kcXA1dV9BU19ZN0xNMXAtcTczMHU2bDNGWVhIeEhLTzE4cWQzQ1NRZ20wSWZPb19hR1h6QjJxa0s0NEE4NHV1cGFESXVxbnY3LUhYcl9mYVZXc1hOLXh1VC1SQ0xVa1BTcGFWbEx5WFVmMlp0MGZ2Tzd1V3NFSHNWUUhBc2Y?oc=5"
+        },
+        {
+          "title": "OpenAI, Microsoft Back Portable AI Agent Context",
+          "source": "The Neuron",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMk5OOUpteHoyNkY4MXR5b0w2M1dXWDF5c0UyajA0LU0tQ0xOSUpSamNKRVB5RmFtQ0lkV3R2ZUlCSFJ0YkFIQ1NNZFRRM3Z5dEhQay1NQUV1djExQUtISHNERF83YVZBLUpTSTNFNUtXQkVYRldsbUxENkx6eFZaYUVLNERlRFRGTC1iQ1Q5bWpoT1pSQXc?oc=5"
+        },
+        {
+          "title": "OpenAI, Nvidia, Microsoft Want AI Agents to Get Better at Sharing Context",
+          "source": "PCMag",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjl1Rm5raFA3S1JNcEJfZmxTS01yUGNzR2ROdjNadlFuYmVQRzlNS3hDLVYxMHQ0STVWMGw0b2hpTWMzM2RZcHhsaGhxTkZOajdjbGU1RUxrZEVTREVGS1hrV2EzckRVSHNqLUN4c0l5c1hmQTVvVUFOTUQ0VEdKaVE1dHhua1Z2b0JrdVhMN1VaOGN3RTAzSWtpX1VzTzQ?oc=5"
+        },
+        {
+          "title": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption",
+          "source": "Fortune",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5"
+        },
+        {
+          "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+          "source": "Yahoo Finance",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnMwRGlXOHNZcGVROVp1TnhyaVZnbDJZX1U5aDF4bWdQNXhSUDFsOVlPS2duZndONE84Nm1WOWROTVNFaWFGSHJmdllORmdPUWgxSURzQ1g1VkdTNmQtZjE3b2R2SW5XT3ZkZF9YNmFTQ0hTaXFJVjRZU0ZyY0t1TTlKT0o3RjdJSEIwMFVRYk9JQWozazZQNHVpN1c0YzJtaWp4bDA5S0lIby1zdUNqTXVmbmtiVkVVdlRZS1h0OUI2QQ?oc=5"
+        }
+      ],
+      "news_query": "OpenAI best Text-to-Image AI",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "OpenAI and Google have traded the top spot on the text-to-image leaderboard, with other labs occasionally competing. There is no recent news of a new OpenAI image model release. Without evidence of who currently leads, I give OpenAI a below-even share."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.945,
+        "best_bid": 0.94,
+        "best_ask": 0.95,
+        "volume": 32880,
+        "liquidity": 4541,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 64.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "6328829",
+      "event_id": "964460",
+      "event_title": "Next Muse Spark (1.4+) released by...?",
+      "option": "December 31",
+      "question": "Next Muse Spark (1.4+) released by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if Meta's next Muse Spark model (1.4+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to \"No\".\n\nA qualifying model must have a name or model identifier that includes \"Muse Spark\" and be designated as version 1.4 or higher, regardless of capitalization, hyphenation, spacing, or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 1.4 or higher named in the same manner as Muse Spark 1.2 or Muse Spark 1.3 would qualify, including a new whole-number generation such as Muse Spark 2, while models whose name does not include \"Muse Spark\" or which retain a version designation below 1.4, such as Muse Spark 1.3 (released September 2, 2026, including any of its reasoning modes, open-weight re-releases, rollouts, promotions, or snapshots), Muse Glimmer, or Muse Image, will not qualify.\n\nA qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by Meta as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.\n\nThe primary resolution source for this market will be official information from Meta, with additional verification from a consensus of credible reporting.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-muse-spark-1pt4-released-byptptpt",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.455,
+        "best_bid": 0.43,
+        "best_ask": 0.48,
+        "volume": 15594,
+        "liquidity": 2203,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+          "source": "Meta AI",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ?oc=5"
+        },
+        {
+          "title": "Meta Muse Agent Hit by SEV-2 Flaw, Rolled-Back Calls",
+          "source": "shattered.io",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV2dmWGt0My1zS05uSnJLZF80bF9FSnhUSENXQ2tUNGE5TkZXSnpQdTc3ZEx1TVo2X0h6VGFBY2VzZDlBT1p6TktuY2hJUHRMd1FMVzh1V1RmU3NQeHZvVXNLeWJqRV84bWhfQVc1dDhGWjJlRDYtVXAyZzhEc0xEb09QdXFaU25FZU5TQ1VB?oc=5"
+        },
+        {
+          "title": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
+          "source": "CNET",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42ZlF4SWtHNk9vS040MFAwV2t0cDhoZnNjb2tsc0NlRWdjdGRsX0Y3MHZZNFZjcFBjZ2dnOEV1RzZlaUI0QXhteXUwVUJDN2k4dFJidEVZR0FjcUNBeldILVRKLS1ZMXpFRnhhcjQ0WW8taFdLRzh4WVA0SWRsUQ?oc=5"
+        },
+        {
+          "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWC1OU1BNbzhlR1Zkc1U0bklnTFYxcFJ6aWswM2Jad0Rqc2plU0ZyNllPckw0QjlRbVJtb0NsRnpRd21yR2Z1amV4emt6MHoyUVo4ZWdsUFpBdXpTLWIxVGRvWUliUGtvMnJfOHJfYVJscmFjS3BtdHpNclRELTVLOGl6Ry1sWVpISGZQWDVaaFFfejZzWnpEbVdQY3E1YUItNDA2TzhtVWtpeFdrM2FvYmw2TlpnTjFtekV3bmx2S2ZVUHBBZks4?oc=5"
+        },
+        {
+          "title": "Muse AI agent from Meta is now available in the EU",
+          "source": "TestingCatalog AI News",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWJyYjFnN3JQVXRRZF9SZkRTLUJqcE43ZkFobHVHcl91MEZub3ZrWFpqa0liYnF0b05wZTF6X2Q5R2pScjRRb0tQSjlUcjk5VkFVb0Q3TEJkUUdOMi1rd2R5cXVGWVR5amNuWkpjRTg5U0ppYXJFelhXaDNPTUFUTTV5MWR6TTRxS0E?oc=5"
+        },
+        {
+          "title": "Meta Muse AI Agent: Cost, Plans and Muse Tokens",
+          "source": "Fello AI",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kdEFSS0U4VEtEWGYxUHpMa2E1aXVnd1lROW1HRlZPUXBNOVAzWjBUcGN4OWlkZmV3Ry1TYTU4aXpqNHBRYVBZR3lrZWpndUsy?oc=5"
+        }
+      ],
+      "news_query": "Muse Spark released",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "Muse Spark 1.3 came out September 2, and Meta has just launched a different model line, Muse Ember 1.1, on December 8. A Spark 1.4 release within the next three weeks would fit a roughly quarterly cadence but has no announcement. Holiday timing and the fresh Ember launch make it less likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:36Z",
+        "crowd": 0.455,
+        "best_bid": 0.43,
+        "best_ask": 0.48,
+        "volume": 15594,
+        "liquidity": 2181,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 21.0 points; counting only part of it (cautious sizing) leaves 9.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "4641070",
+      "event_id": "1038649",
+      "event_title": "Trump publicly insults Warsh by...?",
+      "option": "December 31",
+      "question": "Will Donald Trump publicly insult Kevin Warsh by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if Donald Trump makes any public statement in which he insults Kevin Warsh between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA public statement is any written, verbal, or recorded statement which is either made in a public setting, published by the speaker, or on the record to media, and the direct language of which is made publicly available within the specified timeframe. Pre-recorded public statements will count for the date (ET) that they are made publicly available. Statements made in private that are subsequently leaked will not qualify, even if credibly reported. Narrations and paraphrasings do not qualify.\n\nImages and videos posted on verified social media accounts will only qualify if they contain insulting language clearly directed at Kevin Warsh, whether within the content itself or in an accompanying caption. Language within the content of a video will only qualify if Donald Trump is clearly portrayed as saying it. Insulting language within the content of a video said by anyone other than Donald Trump or a portrayal thereof will not qualify.\n\nA quote post will qualify if added language independently qualifies as an insult, or endorses insulting language directed at Kevin Warsh within the quoted post; a repost of another account's post will not qualify.\n\nA public statement qualifies as an insult if it mocks, degrades, or disparages Kevin Warsh either personally or professionally. This includes calling him a clearly insulting trait (e.g., weak, stupid, disloyal, a failure), using an insulting nickname (e.g., Crooked Hillary), using other clearly derogatory language, or using the negative form of a positive trait in a clearly derogatory manner (e.g., “He isn’t smart”, “He has no judgment”). Disparaging Kevin Warsh in his professional capacity will qualify (e.g., \"He is a disaster candidate,\" \"He is terrible at his job\"); however, negative comments directed at his specific actions, policies, or decisions will not qualify (e.g., \"He has bad policies,\" \"He is wrong about healthcare\").\n\nA statement made in direct reference to Kevin Warsh will qualify even if he is not named, so long as it is reasonably clear from context that he is the subject.\n\nThe resolution sources will be public statements made by Donald Trump and a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/trump-publicly-insults-warsh-by",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.082,
+        "best_bid": 0.081,
+        "best_ask": 0.083,
+        "volume": 35616,
+        "liquidity": 6819,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Transcript: Trump Unravels in Early-AM Posting Spree as New Losses Hit",
+          "source": "The New Republic",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDY1akxKaW5HUlNhczFWQlNDUko0SloxTncxdU83QnJQOFF4RlVPWDM0V3d3a3VRSS1HVUxsSVhWTXlUQVRlckxIaXo3aDFMdjgwQ0FPb1NSS2h1WjNQV0Z3UVgxa2g0Vk95WVhrZGZHeEYzRWxfdURDOE1mN2ZSNGtlR2Z0QkxwMVNlVG9TcnF5QjUtcU0tZDZnaUNXVldhT0gyTQ?oc=5"
+        },
+        {
+          "title": "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank’s policy meeting next week, at which officials are expected to raise interest rates. Read more: https://nyti.ms/4zZLfRS",
+          "source": "Facebook",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDNrdFQxZUgxSmpuV3FiYzdUYXFvc1pmNTY0ckpjRlEwM0RCOTIxX0tOd3E2ck9xS0w0ZWxoeVgzaFVMdU1nTndTY09mUlZTQk5oRmxQNHhCQmRidERtdzJYSUJ4MFUwRkZxTTdIRElFSUttRWxNbjhjNWlWRzc3X090YlpCNmFYazRHdi1HM2RwTjA5YU1ILWdIb2twcTdVX2RfZnFKeEJLd1Z6aEpJQkVHd3l0Vnh2WmdVMVhJbk1mV0lJUlBleG1XcFFudXJCNHJkSQ?oc=5"
+        },
+        {
+          "title": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy",
+          "source": "Politico",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeE5HUlJ5X3Z6bnZEQ0lpWUd3b0g5VGgxN1BTSVg4OUxMbmFFLVNtbjZST1RFY3dlRDczNjRjd1lIeEJ4M2FqWncxYXpZVENvcllHU0xhN3drU253RWNuTFlWa1VvRElEX3FRZE4yY1BlNHJjcHJOam1NdmYwUWNlQkhHSTRHQUE?oc=5"
+        },
+        {
+          "title": "Trump renews pressure on Fed to cut interest rates",
+          "source": "KMPH Fox 26",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM1JJLXhQeWR2UmNhUWU1WjZmc1BCMHdpMjdEX1lXYW9Lc0xOaVVEWEd0LTVvbkJhM29lVWFHWGFxRXRDdmk3RFcwZFdkS2pZck5EZTVQU1hGclJFLWYwNWJzdl9KNlB3TFV1WEJtdjcxQUdUMjFNek9qMTZCM2ZLc21mTnBXUzdtdGpZVTI5SmttLXdrQ3pZREplNjczTUd1QkVyYmJVWGJPYzNhbFNBb3VjTW1mU3NZVWUzR253RTJkd3BOV212eHZnUG5hVWY5Q2p3?oc=5"
+        }
+      ],
+      "news_query": "Donald Trump publicly insult Kevin Warsh | Donald Trump publicly insult Kevin Warsh economists forecast | Trump publicly insults Warsh",
+      "forecast": {
+        "probability": 0.28,
+        "reasoning": "Trump picked Warsh and recently praised him, citing Warsh's call about the strong economy. However, the Fed is expected to raise rates next week while Trump publicly demands cuts. Trump has a history of personally attacking Fed chairs, but criticism aimed only at the rate decision would not count, so I put a qualifying insult well below even."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:37Z",
+        "crowd": 0.082,
+        "best_bid": 0.081,
+        "best_ask": 0.083,
+        "volume": 35616,
+        "liquidity": 6668,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 19.7 points; counting only part of it (cautious sizing) leaves 9.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "6071559",
+      "event_id": "956931",
+      "event_title": "How high will 5-year Treasury yield go before 2027?",
+      "option": "5.15%",
+      "question": "Will the 5-year Treasury yield hit 5.15% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 5-year yield reaches or is higher than the listed value for any date between market creation and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 5-year yield reaches or is higher than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"5 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027",
+      "snapshot": {
+        "time": "2026-12-09T00:00:28Z",
+        "crowd": 0.132,
+        "best_bid": 0.119,
+        "best_ask": 0.145,
+        "volume": 32919,
+        "liquidity": 7129,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+          "source": "CNBC",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5"
+        },
+        {
+          "title": "Treasury Yields Snapshot: December 4, 2026",
+          "source": "Advisor Perspectives",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1ZLSVFWWHY2cVlXWkxsMkstTDc0cXktTFVkakVSaXNfNzBSWG96Z1V3V1VRZFhpeElyWXExNlg5dTFhblU0b3hlNEsweEFTX1BRamg0VzRXbUhvZ2ZCRHhpOWdCUmpuR0dBWjMySEZkVnlpcFVRTU1jN25SSzV5d09NUDh5aXVkd2gzLVlOeW92Y2ppVHpMSUoySGRwM25XT3JNbg?oc=5"
+        },
+        {
+          "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+          "source": "WSJ",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5"
+        },
+        {
+          "title": "Ultra 10-Year U.S. Treasury Note Futures",
+          "source": "CME Group",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTlTLTZBYWhkNnRqUEg1VE5pS09SVDZQU3AtQjhzNlh2Sy0tQnYtQzNyVVdtdV9vWHgzU29HZldWTlNudTg1MlN3WVNpSGxYcTktY0lGbkg0OVFOVTRrZzVBOEFNbTBiV1duVE5hTXZ3ZTl1OTdQTmgycTZNdkZUN21ETVBpOENURUJ4My13NHVDNEV0?oc=5"
+        },
+        {
+          "title": "Treasury yields slide across the curve in response to the latest payrolls data",
+          "source": "TradingView",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlNxRVV4aGJpU1pwNGZaMnk2NUE0VGFnckRsZW1hOWx1RE92OUU2R2JzZzJwdS10LUNNS1RTdVhIQUt6M1cyTlBXbUlmZVR0TGtSNC0tY0dRaG5uc2NhSzNUa0c4Vi1YUEdLTVlTc2pBd2tWcnhSSldsMVM4TXRBa19rbG81ZEZkRUg5QWRRSy1ZeEhycmNjNU1QUnBzRnJid3pjUzhHWFpuRjlHUWRkLUNwTHczTzRFMjNOT210S28zZUV3MEt5dy03RTNQYk8wNFZuRFZxODE?oc=5"
+        },
+        {
+          "title": "10-year Treasury yield jumps back above 5% as job openings hit two-year high",
+          "source": "Startup Fortune",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkxVUkJveGk2a293Q3ZBaEN2N2Q0b2VmNHp3QkxhN1ZoZ0dzT0daWE5mNTBjZ1BsTnBrU0hBRklCczhDMll4QzB0UFdYaGtkenZJci1QZ1JZLUcwd3ZFZW1xRFRSYzRNTkM0RE1wWFNjQmlFYmtTcjFjblVPM3JvWnE5dkpDLUJkUzBwNUZWTTc3RWZmemFLZk9HdWI1RnhRZ1plSGJn?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield | Treasury yield economists forecast",
+      "forecast": {
+        "probability": 0.12,
+        "reasoning": "Yields fell after a weak November jobs report, and the 10-year was only around 5% in early December. The 5-year likely sits meaningfully below 5.15%. Reaching that level within about three weeks would need a sharp selloff, perhaps after a hawkish Fed hike, which is possible but not the base case."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-09T00:02:37Z",
+        "crowd": 0.1315,
+        "best_bid": 0.118,
+        "best_ask": 0.145,
+        "volume": 32919,
+        "liquidity": 6898,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -0.2 points; counting only part of it (cautious sizing) leaves -0.8, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_013CeZXRgJJwiRVr9kvZ1m1F",
+  "forecast_at": "2026-12-09T00:02:36Z",
+  "usage": {
+    "input_tokens": 8919,
+    "output_tokens": 2664
+  },
+  "cost_usd": 0.0445,
+  "budget": 28.87,
+  "account": "phase-1.2"
+}
