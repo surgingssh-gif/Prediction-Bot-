@@ -1,0 +1,766 @@
+{
+  "run_id": "2026-12-10",
+  "date": "2026-12-10",
+  "created_at": "2026-12-10T04:02:33Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 8,
+      "Entertainment": 8,
+      "Politics": 22,
+      "Science": 2,
+      "Tech": 27
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (358 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 38 times out of 116.\n    30-70%: it happened 77 times out of 153.\n    70-90%: it happened 30 times out of 49.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "678416",
+      "event_id": "79831",
+      "event_title": "Highest grossing movie in 2026?",
+      "option": "Avengers: Doomsday",
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "rules": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. \n\nNote: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross.\n\nIn the event of an exact tie the film that comes first alphabetically will be considered the winner.\n\nIf there is no final data available by January 7, 2027, 11:59 PM ET, another credible resolution source will be chosen.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-08T04:59:00Z",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.3425,
+        "best_bid": 0.342,
+        "best_ask": 0.343,
+        "volume": 3427159,
+        "liquidity": 180627,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "New ‘Avengers’ And ‘Dune’ Movies Will Fuel Best December Box Office In Years, AMC CEO Says",
+          "source": "Forbes",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1Y2VHZ4SDl5clNocXhVSmkwZFMyY1VTRVFLeXNJcTIwYnB6TWlIZVVfUElUb0s0c1BkR09BM3NjTU91c3NBLWhJZW9rM2J2bUZ5VkY0aXRKSjFBMWdvald6dS1DWEJFV0sxaktCSmNsUV8tMkJHNklTZGJKRVo0YU9rT3lfWkNrck41dnhLeGN5VHVJSUtkTlNWOXNBUXo0RUV2cS1DbThWYXNRQ0Y2SGhkTGJpRjVNWG5rU1RwbGs5YXU2anFqa3N6UU5KU0Z2cUd4dVMwd3pMaVNOQTdGcmxQUnAzZw?oc=5"
+        },
+        {
+          "title": "Spider-Man's 'Avengers: Doomsday' encore makes $5 million, a fifth of 'Endgame's' rerelease",
+          "source": "Fortune",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1drSkN4MFJ6RWcxc1N0WTU3NUlMNWdRZ1JobFhnT09Mb3pXSDVSX3VuUWJxUzIwNDlaanU2M2hWMjNXcDgxOHBXV0pmbUN6bktoUU9sT013OV9RV25fUEtCMEZuNm1PM0hRakVmNUNSV3ZoRndSb2FfeWRibm1vQ2poVFMwN0hrZWtWV2VqTzQycnozR0xWZzFqYw?oc=5"
+        },
+        {
+          "title": "The Real ‘Avengers: Doomsday’ Watch Guide",
+          "source": "The Ringer",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEhQNkJmYW0zTDJESTNBelRyQWpQRTYtVVM4c0hSZFdIdzhBTkYwY1FHZFJVOEU1MkRJZ3BmSXpHNU42OU5wYnhjQi1nQzExYUFQWjJsWm51WW55NTBKcFZfdHF2SUpSSXFSdU5zTlg2QXEzREgxZ3VzejdkUjYzTVFFT25lZnpyTXpoa3BZT1ZkVjBRU0ZuYw?oc=5"
+        },
+        {
+          "title": "Box Office: 'Jumanji: Open World' Eyes $45M+ As 'Doomsday' Heads to $300M+",
+          "source": "Deadline",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1J5Zlo0RVg2QmNJZGY5anFQSVBkcW80TldoV0JTTUZfSExYaWZudHo3NTNUOGVDaURkOS13YXo1YlZMTWZVRE13RW9FamxNR3JRRmVCZnI5MURTT0ZlYWxiOUM3MVN0a2szX2RXVUM3ZUtOcDYzUndyR0lnTHRzWXliLVRiN21TWER1M0tTblJDeFlUR1E?oc=5"
+        },
+        {
+          "title": "Robert Downey Jr. takes 'Avengers: Doomsday' to 'a darker realm', cast say",
+          "source": "Reuters",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWVGeXlLVE5vRjR2OF8zdkhSUmFpV1hEQWk0OHY3ZVotX3RnU19VUmxPbWxKSGV0Z3FwWnJ2VUFEM2ZsRzZ0OWlvdHl0VmtxNGlPZ25nY1hKV21ZQmdodlpPeElCNE5VWlBwcklSSE1MMWh6Y0RtMFhBOGN6WnJXZHFRS21GWU5QT3pZM2tTSWk5aGtwSERfX0kwYjdZUzdMSWJVMzlWUkJfOFlxQkN3?oc=5"
+        },
+        {
+          "title": "'Avengers: Doomsday' Box Office Forecast Hits $370M–$400M Opening Range",
+          "source": "Murphy's Multiverse",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1JIakR4M2JFaGNjamFNSThrOTNsVnNqVG1nZjJMdXJLZk93aUxBa2ZGQVFsR09uMG9yMmxIenBqNXpBZG1rX2NRQkp6UnZDdmR0VE1TcE1vcFZPN3psRFlTeEcwMHIyVlJZVXUwQkhHaVFkd3hwOTlmV0J5ZVgzdy1sVl9zemhIMU1jblhYUUhlWlBrT1N4RFZ5Yw?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday top grossing movie",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "Avengers: Doomsday opens December 18 with tracking between $300M+ and $370-400M, and it only counts its first 14 days, which include Christmas. That could plausibly reach $650-800M. Spider-Man: Brand New Day had a 'historic' run since summer, and its exact total is unknown to me, so this is close to a toss-up. A Dune release on the same weekend is a slight headwind for Doomsday."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.3425,
+        "best_bid": 0.342,
+        "best_ask": 0.343,
+        "volume": 3427159,
+        "liquidity": 183716,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 15.7 points; counting only part of it (cautious sizing) leaves 7.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "678414",
+      "event_id": "79831",
+      "event_title": "Highest grossing movie in 2026?",
+      "option": "Spider-Man: Brand New Day",
+      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "rules": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. \n\nNote: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross.\n\nIn the event of an exact tie the film that comes first alphabetically will be considered the winner.\n\nIf there is no final data available by January 7, 2027, 11:59 PM ET, another credible resolution source will be chosen.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-08T04:59:00Z",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.665,
+        "best_bid": 0.66,
+        "best_ask": 0.67,
+        "volume": 2103528,
+        "liquidity": 114601,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Spider-Man: Brand New Day Box Office Surges With Its Biggest Haul In 11 Weeks",
+          "source": "ScreenRant",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWstX2lCSEt2X0p2a1ZmYUhkTDhFaEppV0dkbmJXTW5Vc28tNXluNDhsb2ZvaXNqbHAzc0FYd0V4T0pXRDJFckZ2Y1dJTjFaaFh0UmlqOUMxYWVVMmZtRGV3MFhTbGlEaHFIS0l4WHY5a0EteUdMN3lRaU9Dalh4bG5yUDJtNk1CSldV?oc=5"
+        },
+        {
+          "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+          "source": "Variety",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTUyNGJJcHdhRUl4aGZ1MEU5NXNRdWVGdEd0WHVyRzJPOUNDY1h0VFR0T3JQUkpjREpDajdpakx3ckFvczdQMURiTVBRVXhpN0lvbGdicjdVTG1SMFVIY2tpUGI0LVI2OGdkWnV2ZUhhYm04T2JKbE9qY0xORHJRVWtjNV9tcGdENjdpSkFNc3dLckV5TU9OaThna0Z4QQ?oc=5"
+        },
+        {
+          "title": "Spider-Man's 'Avengers: Doomsday' encore makes $5 million, a fifth of 'Endgame's' rerelease",
+          "source": "Fortune",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1drSkN4MFJ6RWcxc1N0WTU3NUlMNWdRZ1JobFhnT09Mb3pXSDVSX3VuUWJxUzIwNDlaanU2M2hWMjNXcDgxOHBXV0pmbUN6bktoUU9sT013OV9RV25fUEtCMEZuNm1PM0hRakVmNUNSV3ZoRndSb2FfeWRibm1vQ2poVFMwN0hrZWtWV2VqTzQycnozR0xWZzFqYw?oc=5"
+        },
+        {
+          "title": "'Spider-Man: Brand New Day' Sets Netflix Streaming Release Date After Historic Box Office Run",
+          "source": "MovieWeb",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UEFLZTd3bXZxWWU0Y2FhTms3M1p4TlhhTmxHV0ZXSXhJSHBQWUJaOFJ2VUVobzRqNVRfWjdtLXg3bFJuWE9fVG9vMWgweEZrd0k5V3BMWDNXNkh2TFpsNm45cElxVk5CS1c4WUlmYkM0ZmpRQUE?oc=5"
+        },
+        {
+          "title": "‘Spider-Man: Brand New Day’",
+          "source": "Northern Iowan",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lZ2dsUW40bUttcERhM2VKOXZqdFZQQ3JRUTJLY1ZVOXAxSjZFUlRWbURsa1F0VEhObUJQTFFWLTg1NkNvdGtVTVZlbmZFSDdtN2RnaGF3RzNTblg3eTVyUW1lZEw1eVYyRm9sZUJ2LTBtWEQ4bWZRXw?oc=5"
+        },
+        {
+          "title": "‘Spider-Man: Brand New Day’ Back In Theaters This Week With New Scenes",
+          "source": "Forbes",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXdWMGw4c1FGcG5kZFpfcUhSLWNBSk1JNUNub1Z0R1kyeDZNQ3M5TnhNY2hTVHFFcGJEMFdMYy0xMzRaZjFUeG5wNGV5NlNrLVV2a0sxSHlCc2ppdjV1ZUhBWFpMT0R4VkQwUDV0X2p4RVJZRncxS3IzVFBGREM2WXltc1FCeC1DdWhIcWpmUFhlZ3otSXdJR1J1VHduNWdUX210TlQ4aHYwUkVIZC1rZmQzSHBrQm1MeW1v?oc=5"
+        }
+      ],
+      "news_query": "Spider-Man Brand top grossing movie",
+      "forecast": {
+        "probability": 0.48,
+        "reasoning": "Spider-Man: Brand New Day's large domestic total is already banked, plus a small boost from the re-release with new scenes. Its main threat is Doomsday's two-week holiday haul, which could plausibly exceed it if the opening lands in the high end of the tracking range. This is roughly the mirror image of Q1."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.665,
+        "best_bid": 0.66,
+        "best_ask": 0.67,
+        "volume": 2103528,
+        "liquidity": 106993,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 18.0 points; counting only part of it (cautious sizing) leaves 8.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "1795655",
+      "event_id": "226019",
+      "event_title": "Kash Patel out by...?",
+      "option": "December 31",
+      "question": "Kash Patel out by December 31?",
+      "rules": "This market will resolve to “Yes” if Kash Patel ceases to be the Director of the Federal Bureau of Investigation for any period of by the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Patel's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from the Trump administration, however a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/kash-patel-out-by",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.063,
+        "best_bid": 0.054,
+        "best_ask": 0.072,
+        "volume": 552525,
+        "liquidity": 12516,
+        "fee_rate": 0.01
+      },
+      "news": [],
+      "news_error": "HTTPError",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Only three weeks remain and there are no headlines (the search failed). The base rate of a cabinet-level official being removed in any given three-week window is low, though Patel has faced periodic reports of trouble."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.063,
+        "best_bid": 0.054,
+        "best_ask": 0.072,
+        "volume": 552525,
+        "liquidity": 12891,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -0.6 points; counting only part of it (cautious sizing) leaves -0.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "7657980",
+      "event_id": "1523163",
+      "event_title": "How many gifts will Santa deliver in 2026?",
+      "option": "8.2 - 8.3B",
+      "question": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
+      "rules": "This market will resolve according to the total number of gifts Santa is reported to have delivered for Christmas 2026 on the NORAD Tracks Santa website.\n\nThe total will be the final figure shown on the website's gift counter once NORAD's Christmas 2026 tracking has ended. If the reported total falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nIf no total is available by December 31, 2026, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nThe resolution source for this market will be the NORAD Tracks Santa website, https://www.noradsanta.org/en/.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-26T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-gifts-will-santa-deliver-in-2026",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.903,
+        "best_bid": 0.879,
+        "best_ask": 0.927,
+        "volume": 10496,
+        "liquidity": 4235,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Santa Ynez Valley Christmas program to provide gifts, food to 120 families; donations still accepted",
+          "source": "Santa Maria Times",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQOTdIYkNKVmgyTUVJZkZyMzQwRjRRVTJLZU9CakNlN2NzVC15d3JsTjhFOWFsV3huaFdEZnZNcXEtNWh6YUZ6THJkYzhMdWJFOWM4VzlfYVBHVUsxOTl6TV9kYzc4OEJhalplWjNQM2djNFI2TDZRdUNvOFlZZWNIQmNJYXRJb2YybFZCYmNkUTV4WjlOS3V3NG9MbFNiUFRKUHdiZDg4OWZ4eWFIVVFubkNrazNIaGJUeXVFVXVvd3BrREtOVDF1MUZ3WWdrTVlJNVJrNHlta2RGb2hOZmNRYmE5djJfNWxUU3dkVWtIYndtQmo0dS0taFdzdVlKRkQ1Ykt5Tmd3NHotSU5KekNsTkNKclN5d9IBmwJBVV95cUxNYm9pY3o2MUFZUTZUb1lNZGpGM2YzVzhkQjhFTTNTLTBrT01MQ2h0SHNSaFF4dVdrVXlTSklWUi1RRERlMHJydzdUMlJhSUhKaUR4TDVBY0c3LXE5enZEUmlKQmJVaGVpZnpLdkdwQ2FlNUw5ZUE4NjFuc0RhWTJrN3VWM3MwT3llVTIxYjVqSFBwRDZrNUVmMU1iOVhCeGZxWnVvR3Q5MWNVRXF6c29GWlZ4bE5qZlhzeHNyZFJDLWY5NlY2Qkc5YjE1b2VpblkyeEFVZExTTnNaUHVnUnFveHdYNzVyQUM4S1dSaGlKZW1WSmYycU9BU1VsOE92SjhyQ0NVYVdNOHlKRlNuOTFzd3JqbGFPVnV4STlZ?oc=5"
+        },
+        {
+          "title": "Be one of Santa's helpers! Volunteer to deliver holiday gifts on Saturday, December 12.",
+          "source": "Riverside-Brookfield Landmark",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYVUwdGIxbGdSX0pNVnF6cUpNNEMtd1JyWlJDRE9VcERHamJiZ1doQkxPd3Z2U2ktTGRpcldLR1RvSVp2amp0aDVKN2hCaEpYVmxERTMxcEtYSm9LSTBOcmItV3dXWElFSlpzOE1HaVlFNnJYOVUybVhkVmRjSXQ2d2o0d0JpSmpWTXQ3bi1BcWJ3OC10RUhYV2xWbmRTaG95VlhOVTVqcWVObk1YQXptdExNN3ZMMFM0eTd2QXBlaklTNE1pNXRtSUFsYnNHZlNkWmZNQXlIMTBCaHU2eUI3SHQzck5uTHFTZGc?oc=5"
+        },
+        {
+          "title": "Nice: Santa set to deliver gifts in a custom electric semi truck",
+          "source": "Electrek",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1ZQ01HRllVRjlySGJpRnd2X3Q0WnNxNFQyX1dOTXRUWUxacGd2SGx2TFpyQUdLUDktbDJSMUNmSU8ySVpzOTJJSDlCbFBwOGlyMEJHYndzYjhTWWlGdE5nb3lOYTJyMG5TWm9CSDlua0pwY1BBWHlCVlF4b2lhbTRtdFdIM3V4QUxFc09SWTItMHZhT1p6V1ZmSQ?oc=5"
+        },
+        {
+          "title": "Santa and Mrs. Claus visit Lady Bamford Center with gifts for children",
+          "source": "WTOC",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWJGdzJNb3gyZXNzbFBmemNRYnVXc2ZDN1o0bXNqdlVqbFFzQmJGNDJKeVF1aHhyWUlvZVJiT2lSb2JIZU1lZHBvMEFoT3piSDJiamZqR0p4SnpYaFdSRVhnTFAxTWVHN0hITzVJRUFMQnNGRzZMcW1WS0ZJeGpwb0VrWHVadkE2LVFvelVGZlc5dDZtd09VMGJB0gGuAUFVX3lxTE5wbnozT08tRWJwSXRRc01qSEc2OUdSZXpHUi1tQS1ESERrbTQ3M2RUbzNLd3AwenpIX3E1NkI1Vk1nZHZlSFoyMzZ0SDRZQmVaYXR3Nmt0eDNxd3JadGRDVjVTWDhxaENnUWRRMnVjM1d3ei1kTEhNVGFTbUhiYWFIYWN3Ni05UTlaSXVFVHIxYXdKMnBkQVdhTmhoSWk2d1BjU1dNTk1BLXRLYlJuZw?oc=5"
+        },
+        {
+          "title": "How Santa met his reindeer: A Seattle author’s tale",
+          "source": "Seattle's Child",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTYwS25hc2s4SW9YUGpZbElQS2hyYnM0aTlSSTBkdHVTQk5NLWVucktNb1RDeGdwTGE2MGY0VTFhV09CVGp4YVVJYk1wcWt6RmZNRDhCY0JoUmlvTkNZdmh2eVRrMEhEdDZfek9hMHAtMElxd0taeGxjSUdyWW9LNw?oc=5"
+        },
+        {
+          "title": "Here’s how to help Santa deliver gifts to Tri-City kids with USPS program",
+          "source": "Yahoo",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTJxOWl5RGtTWGwxZVB1M2RXeThYVkUtQzBhQklRdXJoSjltaGtFSWFBTWVyOHAtQXpfVHh6X3luZ2NfZVVmQU9jRGd1X1NsbHFNM0hmaUxacG9SRjRPaTFpcUVGd2djbW1wS1ZGb25mSFRvR0lfaWdlb2c0bU5UOF9XZEUxZw?oc=5"
+        }
+      ],
+      "news_query": "Santa deliver gifts Christmas",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "NORAD's gift counter has crept upward year to year and recent totals have been in the high-7 to low-8 billion range. The 8.2-8.3B bracket is a plausible landing zone, but brackets are only 100M wide, so no single bracket is very likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.903,
+        "best_bid": 0.879,
+        "best_ask": 0.927,
+        "volume": 10496,
+        "liquidity": 4235,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 67.9 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "3072294",
+      "event_id": "740925",
+      "event_title": "Highest score on Humanity’s Last Exam in 2026?",
+      "option": "75%+",
+      "question": "Will the highest score achieved on Humanity’s Last Exam in 2026 be 75% or higher?",
+      "rules": "This market will resolve to \"Yes\" if any model achieves at least the specified accuracy on Humanity’s Last Exam by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor resolution, “accuracy” refers solely to the value labeled “HLE Accuracy” or a clear equivalent metric if the data’s presentation or terminology is restructured, regardless of the model’s Calibration Error or any other displayed metric.\n\nThe resolution source will be the official Humanity’s Last Exam leaderboard at https://agi.safe.ai/. If the resolution source becomes unavailable during the listed timeframe, this market will remain open to allow the relevant data to become available again. If the source remains unavailable after the end of the listed timeframe or is otherwise confirmed to be permanently unavailable, official Humanity’s Last Exam results published elsewhere may be used. If no official alternative source is available, this market will resolve to \"No\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/highest-score-on-humanitys-last-exam-in-2026-20260723190142922",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.052,
+        "best_bid": 0.048,
+        "best_ask": 0.056,
+        "volume": 14425,
+        "liquidity": 4756,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Number of near-perfect scores in civil service exam spikes as tests get swept up in AI cheating fears",
+          "source": "Korea JoongAng Daily",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDc1TEhOc00yZGFCU212YlhwdjFERjJycnN0NmpSSmttTFo0WUcwcWRZTUJBTmFad010QlRmNG9CY0M0Ql9MQ3FLNjh6Z25vbzNaSlY4S0RDRFY5LU0wdmx1SXotRlpPUWhHemFHR0FYM0hkbGo1UXBiV0dFZVJCTUFSTmVwWm8teE14UXlGdWpDMUV4ZkhRcl9XVHVaZHFJRDd2a3FTNDhoS2p6aEM5VzVoZjkwTER2bFRYSlBrZTVhd0ZBQ1hMemVBNDd4X09ZMU9qZ0NrbE52dEo2OWlnVFE4VzE?oc=5"
+        },
+        {
+          "title": "Google launches Humanity's First Exam to test AI on easy questions",
+          "source": "Pasquale Pillitteri",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemhFT1Z5NFNRZGpWTzBVWm5TY3BwV2VhSG4wWm1tRnBQWTFJZEUwSUd1ZS1WeFlMbFBKMmg5eXUzYmFnQTlJZGNiZ3gwdHAzNzJEMlFtWE9UendJUEVTNlBkdGdXc0prdHM2TWZ5YjZQVmZfUXk0VDlZZ1lwMm91VHlGcXpGWmI2?oc=5"
+        },
+        {
+          "title": "Fewer Students Earning College Credit With AP Exams Can Do College Work",
+          "source": "The Federalist",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGlZNWN3X3M5cmlMOGI1SDJ6a1JPSmg1NFhhUDRDZThuWlpubFJpd2pTS3ByNUE0UGNtUnRuRTJNeWVDYWpxRlRVeDRLUDc0VElzeldMTDlpbEdobFp6dG8yS21CeWNEWTR1Nnl3WWkwcTR6a0ZsS1BCNXo5R01CQy1ZQUprUkFEeEowRDlqRndpb05Qa0JJLXp4OXhmYkZFb25kQ21rT05CMzdHQVE?oc=5"
+        }
+      ],
+      "news_query": "highest score achieved Humanity Last Exam higher | Highest score Humanity Last Exam",
+      "forecast": {
+        "probability": 0.08,
+        "reasoning": "Top scores on the official HLE leaderboard were in the 30-40% range at end of 2025, and the leaderboard updates slowly and typically reports scores without tool use. Reaching 75% by Dec 31 would require an unusually large jump, with no news suggesting one."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.052,
+        "best_bid": 0.048,
+        "best_ask": 0.056,
+        "volume": 14425,
+        "liquidity": 4573,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.4 points; counting only part of it (cautious sizing) leaves 1.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "4867865",
+      "event_id": "1066485",
+      "event_title": "Where will the next US-Iran senior diplomatic meeting take place...?",
+      "option": "No Meeting by December 31",
+      "question": "Will no qualifying US-Iran senior diplomatic meeting take place by December 31, 2026?",
+      "rules": "On June 22, the first round of U.S.-Iran diplomatic talks in Switzerland concluded, with mediators reporting progress toward a roadmap for a final deal and follow-on technical talks expected to continue (see: https://www.aljazeera.com/news/2026/6/22/us-iran-agree-on-roadmap-towards-final-deal-in-switzerland-talks).\n\nThis market will resolve according to the country in which the next direct or indirect senior-level diplomatic meeting between the United States and Iran begins by December 31, 2026, 11:59 PM ET.\n\nA diplomatic meeting occurs when representatives of both listed countries who are acting in an official capacity and are authorized to engage in diplomacy on behalf of their respective governments or governing authorities deliberately meet for the purpose of diplomacy or negotiation. A qualifying meeting need not result in any agreement, joint statement, or further engagement.\n\nA diplomatic meeting is senior-level if each listed entity is represented by a head of state, a head of government, or a vice president; a foreign minister; a minister of cabinet rank; the secretary or head of a national security council; the presiding officer of a national legislature; a special envoy; or another individual designated by the head of state or head of government to conduct diplomatic negotiations on their behalf. Individuals authorized only for technical, implementation, monitoring, staff-level, preparatory, or working-group-level talks will not be considered designated to conduct diplomatic negotiations on behalf of the head of state or head of government. This definition includes, but is not limited to, all of the following individuals: for the United States, Donald Trump, JD Vance, Marco Rubio, Scott Bessent, Steve Witkoff and Jared Kushner; and for Iran, Mojtaba Khamenei, Masoud Pezeshkian, Abbas Araghchi and Mohammad Bagher Ghalibaf. In each case, a qualifying representative must participate in the meeting.\n\nA direct meeting refers to a diplomatic meeting where the representatives of both countries directly interact with each other in person. Meetings conducted through translators qualify, provided direct, face-to-face communication occurs. An indirect meeting refers to a meeting conducted indirectly through designated mediators or facilitators. A qualifying indirect meeting must meet both of the following criteria (i) the designated intermediaries act with the knowledge and authorization of both entities; (ii) representatives of both entities are physically present in the same facility, venue, or city as part of a single organized round of talks convened for the purpose of diplomatic engagement, with the intermediary conveying communications between the representatives or delegations on the same day. “The same day” means the same calendar day local time at the meeting location.\n\nSessions, proceedings, or convenings of standing international organizations, treaty bodies, or recurring multilateral summits or conferences (e.g., the United Nations General Assembly, G7, and G20 summits) do not qualify, unless a qualifying and deliberate diplomatic meeting between representatives of the listed countries is separately held alongside such a convening.\n\nThe following do not qualify as either a direct or indirect diplomatic meeting: chance encounters; standalone exchanges limited to greetings, courtesies, or photo opportunities; meetings conducted remotely, by telephone, or by any other means where the relevant representatives are not physically present at the same facility, venue, or city on the same day; discussions involving persons not authorized to engage in diplomacy or negotiation on behalf of their respective governments.\n\nIf a qualifying senior-level diplomatic meeting occurs in more than one country, resolution will be based on the country where the first qualifying senior-level diplomatic session begins.\n\nIf the next qualifying senior-level diplomatic meeting begins in any country in the Middle East or North Africa other than the listed options, this market will resolve to “Other - Middle East/North Africa.”\n\nIf the next qualifying senior-level diplomatic meeting begins in any country in Europe other than the listed options, this market will resolve to “Other - Europe.”\n\nFor purposes of this market, countries’ regions will be determined based on the U.S. State Department’s regional classifications in the “Countries and Areas List” (https://www.state.gov/countries-and-areas-list). Any country classified as part of “Europe and Eurasia” will be considered to be in Europe. Any country classified as part of “Near East (Middle East and North Africa)” will be considered to be in the Middle East/North Africa.\n\nIf the next qualifying senior-level diplomatic meeting begins in any unlisted country that is not classified in either specified region, this market will resolve to “Other.”\n\nIf no qualifying senior-level diplomatic meeting begins by December 31, 2026, 11:59 PM ET, this market will resolve to “No Meeting by December 31.”\n\nThe resolution sources for this market will be official information from the governments of the United States and Iran, and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/where-will-the-next-us-iran-senior-diplomatic-meeting-take-placeptptpt",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.925,
+        "best_bid": 0.92,
+        "best_ask": 0.93,
+        "volume": 297049,
+        "liquidity": 73696,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+          "source": "Axios",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLLWxpWkI0ZFlVcUprM2J0RkxKdVdfTjJLaUUxLTFhTUhNNm5fVmxOb2YtZjZyMW42VnB4M181VnVJaHdzYW9KRExXYjNNcHg0ZmhnM09WZTZHNkx6UVVYVjdHOWF0d1FJeEtzaW42dGdIdjg?oc=5"
+        },
+        {
+          "title": "At Doha Forum, officials cite desire to end Iran war. But US is absent.",
+          "source": "The Christian Science Monitor",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUk9sRmE3OHlOWUFDdE42NUhaTWNEc1VEaG50Vl8zTDFKQWZvRmMzcnJVdHZTTjFKU1BaaEVwY3E4SjNQeHBPQURSdUhQYW92YXhUdm82MHhkY3htbWg4RmNNUHBqWmVYeDVweWNZSWVJRFItT0ZMODZ4V21pZDhXUkR2X1Z4MjZWM3lN?oc=5"
+        },
+        {
+          "title": "JD Vance coordinates diplomatic outreach to Iran through Qatar, UAE",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zb3k1SmF5UDlFVUZncVMxR1EtcU1iYVZVaUFOVjJqR0lBQU4yOHVoaGd4M01taDRDUk5jMnRhaUVPZU96MXNnT0h2OEtRQTg4dXFLTUkyTVYyYXV2czZ6U2dpS0YyZGs3Qnc?oc=5"
+        },
+        {
+          "title": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says",
+          "source": "CBS News",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5"
+        },
+        {
+          "title": "Iran turns to British mediation in US talks - Telegraph",
+          "source": "Iran International",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLYkgycGsyYV81UFh1bTFORFVjRnhLTGM4Yk9hczNMOTRaQUZxRVo2c2JUZkM0OFJYUm1HR0ZZMHBKRElROTc3aW5mSWpqYm5kcVE?oc=5"
+        },
+        {
+          "title": "Iran Sent Washington A 2-Day Hormuz Deal Through US Allies And Got No Reply",
+          "source": "https://houseofsaud.com/",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EVDBMVWh3aTVLdjQzWjRMVHRqaTdGdk9hTUpMdVZxV21MX0lVVE43QzdDVVZnTDkwWXltSzNUa3o4SHJQdzRNeTlDbVpjcWhCekJuQUpSOFFzVWF3SUdiRVZqMVZHNTd4U29BeUZHMHB2aXdNMUNVRTBHNEU?oc=5"
+        }
+      ],
+      "news_query": "qualifying US-Iran senior diplomatic meeting take place | Where US-Iran senior diplomatic meeting take place",
+      "forecast": {
+        "probability": 0.84,
+        "reasoning": "The US is pursuing 'strategic patience' and was absent from the Doha Forum. Outreach is running through intermediaries (Qatar, UAE, the UK) rather than organized rounds of talks. With three weeks left and holidays approaching, a qualifying senior-level round seems unlikely, though back-channel activity leaves some chance."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.925,
+        "best_bid": 0.92,
+        "best_ask": 0.93,
+        "volume": 297049,
+        "liquidity": 73696,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 8.0 points; counting only part of it (cautious sizing) leaves 3.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "1426259",
+      "event_id": "227701",
+      "event_title": "Which bills will become law in 2026?",
+      "option": "Export-control chip security",
+      "question": "Will Export-control chip security become law this year?",
+      "rules": "This market will resolve to \"Yes\" if legislation that would require location-verification security mechanisms on certain advanced chips before export is passed by both chambers of the U.S. Congress and signed into law by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nQualifying legislation includes the H.R. 3447 (119th) — “Chip Security Act.”\n\nQualifying legislation may include joint resolutions and must pass both the House and the Senate, and must be signed by the President, become law without signature while Congress remains in session, or become law through veto override. Presidential pocket vetoes that expire resolve to \"No\".\n\nThe primary resolution sources for this market will be Congress.gov’s legislation tracker (https://www.congress.gov/bill/119th-congress/house-bill/22), the Library of Congress (congress.gov), and other official information from the government of the United States; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-bills-will-become-law-in-2026",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.47,
+        "best_bid": 0.46,
+        "best_ask": 0.48,
+        "volume": 28866,
+        "liquidity": 3427,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5"
+        },
+        {
+          "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
+          "source": "Bloomberg.com",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5"
+        },
+        {
+          "title": "GOP, Trump on course to clash over chip export controls",
+          "source": "The Hill",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5"
+        },
+        {
+          "title": "Senate Banking Panel to Examine Export Controls as Bills Advance",
+          "source": "Legis1",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tU1VfcmVGZGczVjltRzVhMU1wOFZXbV9Jak5vZFcxMTUtdmU0ckJUNFN5VWtwUjI3YXFjT1pLLTZnM3R6N0x4Z0tmRXJJYUU5TDB1UGVONW0tcFdCdWw4Zld5UEU1YmRsUWQ2X3A3NnRQQWJZZ0Jv?oc=5"
+        },
+        {
+          "title": "Lawmakers Look for Trump’s Approval to Move on Stricter AI Chip Export Controls",
+          "source": "NOTUS",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1NtRTRobFljelJKYWxnWjQxZzdSTXJCbDktSzVtNm12N3hTcVB4eUduNmVFZFI0aDFRWGRsZzlhenJnalMyVXV6NHkxZi1WVnlzWXNva3ZZOFNJbjZzcDZjbGlpVHZ5bGgwSHoxZzFGWlIzZS12SkFIWDhMS1ZYX1U1QkZlNnNlcjFWUlluQ3dmZmFGcmVlaTVR?oc=5"
+        },
+        {
+          "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+          "source": "South China Morning Post",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3FoZ2FMRXdhRDZxZmJaaExuRGpwTllqTXJYRk8xQV91c1ZwelZnMWUtZU44VG9zTE15UVRRTE1NZGlqUU9iTW5nbE9iRmU3dVhhbWlmajFnMjFSYlR3ZVhScENCcGphWEVwaXJCaHlUUXdtQ1FNQVlzaHdkMlRjeTFQUVc5Y09ZTno0c0Y5NzBqa2I1RktYaXhSVU8xcHJJaG5nMmhhXzBYZWtLNzVyQ1AxNF9fNjltOGF4NGZmOGxXVzdn0gHEAUFVX3lxTE9EbGREMS1OMjFJdHBDWnNjbFdvclBWOG9DVkM2S1gwUUJsQWkwc1FmUFdEaEZCdS1sY1BNYVg1a1k1bHY2ckNQZ00xZkJVLW1FNkxLQTV1OC13LXNIMkVCWkhoOVlSbWNJZldiYVlTcVVudzlWblRwaGQ0ZFZzOWl6S2ZWUnJ5Tk5pQmtlajE2MnE3SkJTT0ttT0ZacjYtN3NseDBhN2t6YVB5N0ZocWpaeElITE1GV3VyT29JdWRCbWFGTTA?oc=5"
+        }
+      ],
+      "news_query": "Export-control chip security become law",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "Bloomberg reports that export curbs on Nvidia chips are set to pass Congress, likely through the FY2027 defense bill, which is usually signed in late December. However, it's unclear whether the location-verification requirement from the Chip Security Act is in the final text. Trump has also clashed with the GOP over chip controls."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.47,
+        "best_bid": 0.46,
+        "best_ask": 0.48,
+        "volume": 28866,
+        "liquidity": 3622,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 6.0 points; counting only part of it (cautious sizing) leaves 2.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "4178740",
+      "event_id": "956930",
+      "event_title": "How low will 30-year Treasury yield get before 2027?",
+      "option": "Below 5.20%",
+      "question": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 30-year yield is lower than the listed value for any date between September 2, 2026 and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 30-year yield is lower than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specially the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"30 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-low-will-30-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.36,
+        "best_bid": 0.34,
+        "best_ask": 0.38,
+        "volume": 41521,
+        "liquidity": 2310,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Treasury Yields Dip Ahead of Jobs, Fed Decision",
+          "source": "Briefs Finance",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlAwZzZfa290UWwzYl9neXVjZE1YQWhGLTBOVTAxVFRuSGZhY01ZNEZoOWdOaGJOWndlZXVaVVFhbmlMVUJqWm5NbENPb211OEVkQks3ZG8xMzlzMlFqQmNlaW1aMnFPYjRiN3RMdFl0cjZ3VVVEUmhOTmh0S19LY3ROLVNHcXZ0S2o1MGU0ZGpvUQ?oc=5"
+        },
+        {
+          "title": "India bonds seen rising as Treasury yields dip on weak US data",
+          "source": "TradingView",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2ZfOXJ2ZmExVG5oQVRhQV9JcmtXLUpicE53NVJ5VDhwNEFSc1RPWDhmQmp2LWNaYjFJRzJPNEZIbWR0S0NhZTd5N01CLV9ScHV4RnhuOWxaTGx6MmZXa2JWVlExeURmWVZFd0FzbU4wVVBLNTUwaGpza0w5bFRyRkg4dTVzdnlwLXdCZ21ZZjJ4dmlWb3U5MUdYNG83Z1B6QXZUV0I0UlQ4ZjNLR2otZmhNMmtPVm9JWHpPX0ZoaG9mbFZaY3VTME93RmY?oc=5"
+        },
+        {
+          "title": "Global stocks rally on AI rebound after bruising month, while Treasuries dip",
+          "source": "Kitco",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3hGMUtrYWJNQ3JETUktX1hzeUlIZjFCUEJLRWpvRlR5d0twR0VkUW51YVJ2WEI4M20zRkpSRGgwbVhlVjZvNHFXd0dnTWVsMmVXX3I3R2VCaHlkczVmRmpydHN5LW1GWmxOWnpJS1pvMF9hd2huU3VqWmFvOUhKVUp0MWlLTk91WlFGR2JQeFNYZEFmenYyZWYzNm12dzB1ei1FTk40MkFIOG1nSVFmQnB5NmNUWnVqTXU4?oc=5"
+        },
+        {
+          "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo00gF0QVVfeXFMT0IwMU9lUjB5RG9NalFJcHBnRXQ2RFh2dkZ4bVIwWHlaX3Y1QUdJemFxODRVcHgwOXBKcGEtZHBna0Q2SEdrZFktWHZEZzBJT2R2Tl82clg1UVVFQW83bnBtU3JGM2o5VzJBMWxXNDhNdGRsejQ?oc=5"
+        },
+        {
+          "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
+          "source": "FXEmpire",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5"
+        },
+        {
+          "title": "INDIA BONDS-Indian bonds rally alongside Treasuries as oil slips",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGNkcVJHZFdERUlxWlZfc1dFdGh6a3hvM1hmbGhjSjM3Q2VTejVDV21KRUZ1QV94UHFPUDA1ZjBTQUZTRUh6a2VhZVZSdmIxdzBHZWFfY0UzQkg4N3dreDRkQTBkWnhIRDVhOHl4NmpQYWMzTVdrSW0yZUZ2bXZZZDJzRFp3NDh5V0pmRnZzZHNHOXRQWXE3enpjYzlwZFBjUFowV2ZxX3FOQWZEN05kaDMwalZWWTNQZGJvdHR1VGZsbjJrYkRjddIByAFBVV95cUxQaGNkcVJHZFdERUlxWlZfc1dFdGh6a3hvM1hmbGhjSjM3Q2VTejVDV21KRUZ1QV94UHFPUDA1ZjBTQUZTRUh6a2VhZVZSdmIxdzBHZWFfY0UzQkg4N3dreDRkQTBkWnhIRDVhOHl4NmpQYWMzTVdrSW0yZUZ2bXZZZDJzRFp3NDh5V0pmRnZzZHNHOXRQWXE3enpjYzlwZFBjUFowV2ZxX3FOQWZEN05kaDMwalZWWTNQZGJvdHR1VGZsbjJrYkRjdQ?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield dip | Treasury yield dip economists forecast",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "The question is still open, which implies the 30-year yield has stayed at or above 5.20% since September. Yields are easing on weak data ahead of the Fed decision, but crossing below the threshold in about three weeks requires a meaningful move from an unknown but elevated level."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.355,
+        "best_bid": 0.34,
+        "best_ask": 0.37,
+        "volume": 41521,
+        "liquidity": 2074,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 4.0 points; counting only part of it (cautious sizing) leaves 1.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7001285",
+      "event_id": "1375477",
+      "event_title": "November Inflation US - Monthly",
+      "option": "-0.2%",
+      "question": "Will November 2026 CPI MoM be -0.2%?",
+      "rules": "This is a market about the one-month percent change in the seasonally adjusted Consumer Price Index for All Urban Consumers (CPI-U) published by the Bureau of Labor Statistics (BLS).\n\nThis market will resolve to the one-month percent change in the seasonally adjusted Consumer Price Index for All Urban Consumers (CPI-U) in November 2026 according to the monthly BLS report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for November 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on December 10, 2026, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly Consumer Price Index for All Urban Consumers (CPI-U) which BLS reports to one decimal point (e.g. 0.4%). Thus, this is the level of precision that will be used when resolving the market.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2026-12-11T04:59:00Z",
+      "url": "https://polymarket.com/event/november-inflation-us-monthly",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.25,
+        "best_bid": 0.24,
+        "best_ask": 0.26,
+        "volume": 11404,
+        "liquidity": 5464,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD",
+          "source": "StoneX",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVU9udW4zVTZTNm54ckFhX2lDT09PemRIMEZveFpOaEtQQTZjRktIMGNlblNBd05Rcmg2aTVoRGdOdXJxcjdBSm5ZY0dwUVhfcHdma1Z4cTA2Z1B0el9JeVhnQ0xfUFlfU1hNOHhFSEFuVHdGOE9xdVlNWElJd0NKZlY4S3E2cnVnNG5xcjFEVGNLNHEtMk1uanRSNWYtNE5RcEt6Y0otTk5HX0M3RHU1TXRCUHhDMnVBcGZBQVNCeVBLMTZrU0ZoN0FJMEk?oc=5"
+        },
+        {
+          "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+          "source": "CoinDesk",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5"
+        },
+        {
+          "title": "CPI, jobless claims, and bond auction among key data due Thursday",
+          "source": "Investing.com",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVHVEdXZ6bE1TdFZlVEZXLVNiY0hRaGRLYXl3c3JyNDdHZnZ0R3FKNUcycm1lU0NJT2xFZ01keVBVX0tOdGVOWjZKLW9Wd2g3Vl9pWEJFS0czUFU4SS1nc2pwNm5WZi1Kam9kQ1RjeUtiUEdWTWc0d24tc2Q4UTJTS0ZTZHdITFp2V25zeEh1RDRoU1hKeHQxMS1UU3ZBbkFrLVF4QUR5dGdEaElWbXBCZFhxTE8yc1R1N21pUEZnbWhmYjg?oc=5"
+        },
+        {
+          "title": "German November CPI Slows to 2.6% Increase, Below Forecasts; Euro Dips Temporarily",
+          "source": "BigGo Finance",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaWNxZ2hCMGdqeWg2VTQxUjF0TkpXUVBramlnRWptdTFOZ3E1bGt2VjVrT29VS1RhdzhXdDY4SWRFSHVEVTd5dFJPZUJLa29naXNjaHN6dER6MDFzUnRnZUhrSm5DdGZwV3RCTDl6OThjbWJ2SVE?oc=5"
+        },
+        {
+          "title": "Euro Extends Decline vs. Dollar as Weak French CPI, Downward GDP Revision Weigh; S&P Outlook Cut Pushes It to 1.0931 at One Point",
+          "source": "BigGo Finance",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BU3BOd0xNb1lIVVBKaDRUMjc0UFhpa0RxdnVpWUNGTFBzVUdjekYzT2hVcXpTR3ppQXdEaTlndnI3SHBpeTh1d3Bod3hlaTFuaHZXdEwxVE5QdkVHazMzMVNDeEtKbmRYVHBLLVp1LXkwalRNUmc?oc=5"
+        },
+        {
+          "title": "China's consumer and producer inflation cool in November as energy prices ease",
+          "source": "MLQ.ai",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDF6MGFFM2xtdU5obzU2dGl6aWFUeEZiY0pMLVRyQjg5cEl5c05sQlJjaGpNU1pfVVJ4b1M5UVdlcHRlbmVHaHpLUExwaFlQajExdk5JbDE4QWRJd2VKOG1LbkJobFJNSzZfTVU3OE5EYURfbVZFamI0NThYMW56blpuWTl3T3Fqc1FpQ0dabGJPam0zeU1fRFNhQ25OX0ozWm9xVENuWQ?oc=5"
+        }
+      ],
+      "news_query": "CPI MoM | November CPI MoM economists forecast",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "A -0.2% monthly CPI print is rare, but falling energy prices after a period of hot inflation make a negative reading possible. Still, -0.2% exactly is one narrow outcome among many."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.25,
+        "best_bid": 0.24,
+        "best_ask": 0.26,
+        "volume": 11404,
+        "liquidity": 5504,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 14.0 points; counting only part of it (cautious sizing) leaves 6.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "7134601",
+      "event_id": "1413774",
+      "event_title": "Jensen Huang named NVIDIA CEO & Nvidia above $4T end of 2026?",
+      "option": "Named CEO; Over $4T",
+      "question": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?",
+      "rules": "This market will resolve according to the combined outcome of (1) whether NVIDIA Corporation officially announces Jensen Huang as its next CEO by December 31, 2026, 11:59 PM ET and (2) whether Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is above $4 trillion.\n\nOptions beginning \"Named CEO\" require NVIDIA Corporation to officially announce Jensen Huang as its next CEO by December 31, 2026, 11:59 PM ET. Options beginning \"Not named CEO\" require no such announcement by that time. Each option then names the result of the second component (\"Over $4T\" or \"Under $4T\"), as defined below. The option matching both results will resolve to \"Yes\", and all other options will resolve to \"No\".\n\nJensen Huang named CEO: On November 12, 2026, NVIDIA announced that Jensen Huang had resigned as its President, Chief Executive Officer, and a member of its Board of Directors, effective immediately. This component is \"Named CEO\" if NVIDIA Corporation officially announces Jensen Huang as the successor to the role of CEO of NVIDIA by December 31, 2026, 11:59 PM ET. Otherwise, it is \"Not named CEO\".\n\nAn announcement will be sufficient for \"Named CEO\" regardless of if/when Jensen Huang actually becomes the next CEO of NVIDIA.\n\nInterim CEOs will not qualify.\n\nThe resolution source for this component will be public statements from NVIDIA Corporation, however a consensus of credible reporting may also be used.\n\nNvidia market cap: This component is \"Over $4T\" if Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is $4 trillion or greater. Otherwise, it is \"Under $4T\".\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this component is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-10T04:02:27Z",
+        "crowd": 0.102,
+        "best_bid": 0.096,
+        "best_ask": 0.108,
+        "volume": 34559,
+        "liquidity": 21483,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nvidia stock is still paying the price for the Jensen Huang CEO drama",
+          "source": "Yahoo Finance",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEw1bXM4LW9fQ280Q256NWtHYXowN2YzeGFmb29VZzVZcXZacTNwODZubi1TR2lzSXYtZFUzWVpMS2RPdkdYeVZmd29HMkZNaFZOdXlQRl9vN3czUDNoUFZENUtvQ0ltWUdGUHR4OXNTdFNzMkRLNHJMTUUwYkJobmNTd1R4aExmRjhFTExpaFJhdTJ5MlJOWnZEelltN0QwMzZGbTlmRHYwTnl4amQ0M1VwYkVCcl9zdVVHaVY0UGI4Y3J4WThVOTZlSWxOUQ?oc=5"
+        },
+        {
+          "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5"
+        },
+        {
+          "title": "Women express frustration, concern over Nvidia boss Jensen Huang's return",
+          "source": "AFP.com",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanVRSkhsbmNsZTMzbmVHeWR3d29OQkQ0akMzeHRuMVd6U041bkpVaEhwQXJydllZcjhkVnBKb1BPUnUtYkpUY3JlMTFiZnpYQVd6bG5aeVNQN1B6Xzl2LTRMd3JieWdIMzd4c2c1NTA1cGptZEJiSm5oU25mbEUyOWZTM1NGVWpveklqRUE5WDhsb29WbWJGR21B?oc=5"
+        },
+        {
+          "title": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006",
+          "source": "Fortune",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcTk0a0FpT25nenVfWlFPUmN0UGVVQ1p3REVCWnNPS0FWbndEdFZiUDN6eVZCSlo4emlQOE12Tk16MWtlUTBBQnA4eUtrbjdzYndSVzZlYzJSc3FUN1BHekhLMVd3WGtBVG83QVlzY2NGbkFqajZKYkhBOFF0b1RYLVVVS3RqbTFjZWtmeWpoVzRJMkU0UmxEME9rdEViZkNzWXBmUEd1Vi05Sl94YWtkNE9RbWM5S2FSdWVDUEU3clFLQWpqdXJvUlRTdy0?oc=5"
+        },
+        {
+          "title": "Huang Back at Nvidia: Shares Jump 30%, Near $1T Added",
+          "source": "shattered.io",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzRmNzdZYXVLY3duV240UDhXd2hkc2xaTnlleGR6NUprb2JGQjBYWVJOZGh3dkZ5b19rTnhoM2dWVDVTTUsyMVUzSkNPNUtXM1hJQy1PUC1jNVRtZ2V3dng2U3JWTXlqeVRtYzRldlhIZW41a1BtX0d4VWxCSXRVenJ2WEp0T29yanhidHZJOWRlemVVNzlXRXZPUU9wTHlN?oc=5"
+        },
+        {
+          "title": "'It Would Be Precisely the Wrong Person Today,' Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQQ3NOUU8zTGpGUWJweUR3ZEp6NC1LQjA4elVMQURWZFRDSkRPQVNfWWotMFU4TDA2QXFxZVU2WjJtMWZXS0NraGJxMXh1bmtyZkhMSy1IZGlYTFhOeU9kSDlCQTFYRXg2YWp6dmdxZ3RyaThDeVA1ajlhdlRjXzE5MGtPRVJYVTdEbFVXTkduS2w0TklaX3ZwQi1pT0EzVU9HTmUyVVFaMm9Zb25JdVZJbVIwYmZkM3pGcWxXQ053OEhGdnlhQXE2Q0x5RXhETk1fdFJDNmZEZkdiZ2xkX1Y1N1U1b0RkSkFudXFfU1FCck4wLWJIcXl4MkctejA1WnlPWmdlV1d2U1ZNd3A0Vk14RXpqcWFrXzFoblpCdllHTzZWM01JT2NKRU1TMkdFSUhsekhQLUJVVUNIQlBTNnFIelZSWGQzTm81SVJJZHNoVmtDUQ?oc=5"
+        }
+      ],
+      "news_query": "Jensen Huang named NVIDIA CEO market cap",
+      "forecast": {
+        "probability": 0.65,
+        "reasoning": "Headlines on Huang's 'return' and 'Huang Back at Nvidia: Shares Jump 30%' suggest he has already been reinstated as CEO, which likely satisfies the 'named CEO' component if it isn't an interim role. The rebound of nearly $1T after a $1T+ loss suggests market cap is probably above $4T, but volatility and governance concerns leave real risk on both components."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-10T04:05:05Z",
+        "crowd": 0.102,
+        "best_bid": 0.096,
+        "best_ask": 0.108,
+        "volume": 34559,
+        "liquidity": 21483,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 54.2 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    }
+  ],
+  "batch_id": "msgbatch_01WEVRJzg5v7pqXfBfzNefhf",
+  "forecast_at": "2026-12-10T04:05:05Z",
+  "usage": {
+    "input_tokens": 9555,
+    "output_tokens": 3860
+  },
+  "cost_usd": 0.0577,
+  "budget": 41.84,
+  "account": "phase-1.2"
+}

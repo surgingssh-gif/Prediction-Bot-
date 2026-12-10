@@ -1783,5 +1783,90 @@
     "outcome": 1,
     "resolved_at": "2026-12-09T03:43:32Z",
     "question": "Will China's monthly inflation increase by ≤0.0% in November?"
+  },
+  "4170752": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T21:01:52Z",
+    "question": "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?"
+  },
+  "4713379": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T23:55:28Z",
+    "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?"
+  },
+  "4393418": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T16:46:30Z",
+    "question": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
+  },
+  "3215009": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T21:01:52Z",
+    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  "3215008": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T21:01:52Z",
+    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "3215054": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T21:01:53Z",
+    "question": "Will no one dissent the December Fed decision?"
+  },
+  "4393420": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T16:46:30Z",
+    "question": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
+  },
+  "4713380": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T23:55:28Z",
+    "question": "Will the Bank of Brazil decrease the target for the Selic rate by 25 bps at the December meeting?"
+  },
+  "4620900": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T21:01:24Z",
+    "question": "Another Fed rate hike in 2026?"
+  },
+  "4170753": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T21:01:52Z",
+    "question": "Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?"
+  },
+  "3215055": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T21:01:53Z",
+    "question": "Will one person dissent the December Fed decision?"
+  },
+  "7402469": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T13:02:32Z",
+    "question": "Will there be more than 13 earthquakes of 5.5 or above magnitude worldwide?"
+  },
+  "6619155": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T11:14:32Z",
+    "question": "Will Thomas Aeschi win the Swiss Federal Council by-election?"
+  },
+  "1168141": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T22:06:22Z",
+    "question": "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?"
+  },
+  "6619179": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T11:14:32Z",
+    "question": "Will Pierre Alain Schnegg win the Swiss Federal Council by-election?"
+  },
+  "4425386": {
+    "outcome": 1,
+    "resolved_at": "2026-12-09T10:53:50Z",
+    "question": "Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?"
+  },
+  "6992350": {
+    "outcome": 0,
+    "resolved_at": "2026-12-09T10:46:54Z",
+    "question": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?"
   }
 }
