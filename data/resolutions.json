@@ -1868,5 +1868,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-09T10:46:54Z",
     "question": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?"
+  },
+  "4911209": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T10:32:37Z",
+    "question": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?"
+  },
+  "4911210": {
+    "outcome": 1,
+    "resolved_at": "2026-12-10T10:32:37Z",
+    "question": "Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?"
   }
 }
