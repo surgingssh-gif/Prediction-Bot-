@@ -1918,5 +1918,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-10T15:31:33Z",
     "question": "Will November 2026 CPI MoM be -0.2%?"
+  },
+  "5998043": {
+    "outcome": 1,
+    "resolved_at": "2026-12-11T11:14:29Z",
+    "question": "Will the total domestic gross for \"You Can See Everything\" be between $75M and $100M by November 30?"
+  },
+  "5998044": {
+    "outcome": 0,
+    "resolved_at": "2026-12-11T11:14:29Z",
+    "question": "Will the total domestic gross for \"You Can See Everything\" be between $100M and $125M by November 30?"
   }
 }
