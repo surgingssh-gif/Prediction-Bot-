@@ -1878,5 +1878,45 @@
     "outcome": 1,
     "resolved_at": "2026-12-10T10:32:37Z",
     "question": "Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?"
+  },
+  "682705": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T23:40:55Z",
+    "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?"
+  },
+  "682708": {
+    "outcome": 1,
+    "resolved_at": "2026-12-10T23:40:55Z",
+    "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?"
+  },
+  "7004032": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T15:31:33Z",
+    "question": "Will annual inflation be 3.6% in November?"
+  },
+  "7004034": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T15:31:33Z",
+    "question": "Will annual inflation be 3.8% in November?"
+  },
+  "2750302": {
+    "outcome": 1,
+    "resolved_at": "2026-12-10T22:22:06Z",
+    "question": "Will Benjamin Netanyahu be the next leader out before 2027?"
+  },
+  "2750319": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T22:22:06Z",
+    "question": "Will no listed leader be out before 2027?"
+  },
+  "6971966": {
+    "outcome": 1,
+    "resolved_at": "2026-12-10T15:32:07Z",
+    "question": "Will November 2026 Core CPI YoY be 2.9%?"
+  },
+  "7001285": {
+    "outcome": 0,
+    "resolved_at": "2026-12-10T15:31:33Z",
+    "question": "Will November 2026 CPI MoM be -0.2%?"
   }
 }

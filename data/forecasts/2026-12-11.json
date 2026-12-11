@@ -1,0 +1,823 @@
+{
+  "run_id": "2026-12-11",
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T06:31:56Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 7,
+      "Entertainment": 6,
+      "Politics": 22,
+      "Science": 1,
+      "Tech": 20
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (371 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.238 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 41 times out of 123.\n    30-70%: it happened 77 times out of 157.\n    70-90%: it happened 32 times out of 51.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "666596",
+      "event_id": "73871",
+      "event_title": "Who will Trump meet with in 2026?",
+      "option": "Mohammed bin Salman",
+      "question": "Will Trump meet with Mohammed bin Salman in 2026?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual meets with Donald Trump between January 1, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA meeting is defined as any encounter where both listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-trump-meet-with-in-2026",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.056,
+        "best_bid": 0.046,
+        "best_ask": 0.066,
+        "volume": 149000,
+        "liquidity": 26662,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia",
+          "source": "PBS",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUEo?oc=5"
+        },
+        {
+          "title": "Republicans Vote Against Blocking Trump’s Nuclear Deal With Saudi Arabia",
+          "source": "Truthout",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlNydE1DaHI5R2JVeVVFNXpqSVZ3ZG1lVVBHMVlyQlNFX3FLZ2ExS2FBVXNkR2pjS1EzTXp5Vi0yWmJMVzQ0UnRXb0wwZ2NCZEFLd2M4aFV2QkM4bnREQVZ4QjlycUlVYWdNdHoyY2JNOUdxdFNJLTJNbERuWE84d18yQ1RHTzh6XzBIRm5XbjlhcWx4UHBDemlSbjJUS09hMmM4Qw?oc=5"
+        },
+        {
+          "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia, slated to go into effect later this month",
+          "source": "Bozeman Daily Chronicle",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUUQtNFNfMVliODExbmNuMnh3UDZULXlKLXQ5b1ZBeTV5QVFmQ3FZeEtvUUFRMWdtTS1NWTRQYktsVklsUkdwOW12cnhaZmF1UnV5eWFkSkpFX2hsNG43QmdmWmV5a0NUZXlUaW52Q0R2ejlSQzR2N3I1RU4yQi1MVU51ZldJdVc4YVNCWVZoTEZfWWpUSnZmSTFZUVY0X3lDdzlUdjI5QWFGTlcwMTk3MXMzZGFqUWZ2ekZWWEt5UC1oaHliampNRmZiWHBUWlpoTFhrZUdHSHhNcHI4N0xCRjlhVThVcHJ4Q1ZBRDhteWdsXzAxdThMeXV1NS1wWjg4VlgyUkhaM2pQZVZaUllzZTJkVQ?oc=5"
+        },
+        {
+          "title": "Trump’s Saudi nuclear deal clears Senate hurdle despite fears of regional arms race",
+          "source": "The Times of Israel",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0txd0xNSXM4Zi1kRWh5MGVZbDhPMXdpZFY0dGpoQWRBUWJDb2RjWGZZeHRhV0ltTm9TYlhrY2Z6bm1zN3J5Zzd3SWJOREZ4THNDMHF3VkR4VkMtYnRtcjJ6dWRfZENMSTF0ajRoNjdqR2dBTHNPT2ZBb0NZRXdITktndzZWamhxZlA3c29rR1ZzMTA4ckF5TXhkTTJVRTltbk5ZckhldmNuMGRSVlJPcVR3WdIBuAFBVV95cUxOeXdfVmVLb1ZEUTBxd1dzV29FVkxmSDF1Y0V0YmZCMDNGR1l0dUZ0blNMUHpoNFhCNnlmT0haSEtCSDdiWWhXdk9iT1JBNWZXWnd4Z21ub0FzSjhOYjhpbXRIeGxqOTZVSC1VSUJGclEwOTJmakJTSmFrQmdtMzh0Z0ltcUVtWF94TC10dEc5Y01hMlNXQ0dBTUdNQ0dOcVEwS0VjTGNGdlB5di1vdmhXZzUwRzd4NGQ0?oc=5"
+        },
+        {
+          "title": "Congress Should Reject Donald Trump’s Nuclear Deal with Saudi Arabia. Here’s Why.",
+          "source": "The National Interest",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDNPMWs5LUpFeTB5cWY3TGhEOXdSZV9HZ1NiZThhRS1EZWtCcDNXZUlmbzZnZm05ZlpPMzFCWnJFTVNfNTBwVGM4NlVITXZ4MXJ2Z1N2aVhlUmszcWZtMTZYZ3Q1T3lfZ3JwRWI4U2ExVkVoZ0dUQmRia2Z3VHE5TExxWGRsQ00xWVZOQU5WQm04WXU3c1BwMUdsUzBOUG9rOGQxeThQUUg5LVZrbk9mUmpBQjlOcXdGSFc3dVEyWkxuUQ?oc=5"
+        },
+        {
+          "title": "Saudi Crown Prince Plans to Ditch G20 Summit at Trump Golf Club",
+          "source": "The New Republic",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXJRMGRwSnROOW45MFhCLXlkWXdmVWJRUzNyOC1iRmhmVXJxYXdBVDVST1B3YVMwcjRQYkJBbno2bXM5Qk5QM0RkQm1lbDVGQjlVa3Z6bVE0SFFsbVhQNkZMd25ZeFItQ05tNWoyczdZc25mQmliS0N1dVRGdzY2c3dfSVFPSjhENGlUT183dG5ydTFLWDJMag?oc=5"
+        }
+      ],
+      "news_query": "Trump meet Mohammed bin Salman",
+      "forecast": {
+        "probability": 0.08,
+        "reasoning": "The market is still open, which suggests no in-person meeting has happened so far in 2026. The most obvious chance was the G20 summit at Trump's Doral club, but reporting says the crown prince plans to skip it. With about three weeks left and no announced trip either way, a meeting looks unlikely, though a surprise Gulf visit or White House trip can't be ruled out."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:28Z",
+        "crowd": 0.056,
+        "best_bid": 0.046,
+        "best_ask": 0.066,
+        "volume": 149000,
+        "liquidity": 26662,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.4 points; counting only part of it (cautious sizing) leaves 0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "6317343",
+      "event_id": "1267468",
+      "event_title": "Will Trump meet with Flávio Bolsonaro in 2026?",
+      "option": "",
+      "question": "Will Trump meet with Flávio Bolsonaro in 2026?",
+      "rules": "This market will resolve to \"Yes\" if Donald Trump meets with Flávio Bolsonaro between October 27, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAn exchange of words, handshake, direct conversation, or other clear personal interaction between the named individuals will qualify as a meeting. Merely standing in proximity, making eye contact, or being present in the same room or event without direct interaction will not qualify.\n\nA meeting is defined as any encounter where both listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-trump-meet-with-flavio-bolsonaro-in-2026",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.1015,
+        "best_bid": 0.097,
+        "best_ask": 0.106,
+        "volume": 255384,
+        "liquidity": 7076,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump says Flavio Bolsonaro can stay in US as long as he wants",
+          "source": "Awani International",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2JVZHRRdExsc000b1FtajhkMEFHY1RMTXFzRmJwRXVERVQ1ak5qUWItSFZfRjl1UnI0X2pTR19BUHhTbHU2WVVrZHJCZEd2bThrbTM0bTRMSjRBMFB1eFVlb3lrN2NUYlRXeXJ2RnVaZTVDZ0ZnQnVKX3F5YTRTY0lnS1BiUnJ2SldERXhBNDdVUDBkMXdLLVd5NXBEWDlfNGQ3RWM4UQ?oc=5"
+        },
+        {
+          "title": "What We’re Watching: AfD takes hold of German state, Trump threatens Ukraine aid, & More",
+          "source": "GZERO Media",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW91MkhEaTFZd3JEajFtR2tNTkF0WHdVVFg0eURoc2hNZ0Z1SjNtbVI2VE9oUi1HRXI2by1fSXhOaTB1aHRaNXp6MFZiNnR5ZUo1c21yZTZVcjdVNi1WQmtkcWRYdWdIY3dWX2daLWhSMmwwUW40VHpqQXZ5SFIxR2ZUbERnaHdEYTVvT0ZNM19YUmJ4dFJKTE8wcVBaUUlRY1pQOVU4NHNoMkNJLVZDRGZ6a3RaODFUeVBxVEVPa3ZaYmpHcDEzbWtQcEdnZTFPNF8yR2gxMWt6TlU?oc=5"
+        },
+        {
+          "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+          "source": "BBC",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5"
+        },
+        {
+          "title": "The Trump cancer is only in remission",
+          "source": "Raw Story",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ta2trdmJTMzI4Z2MyTl8waFNwbGpzNFNGcnBrckt6QWVBY2F3TE13VlRoVnpUYWM1ZkJvR2M2MkdUNEp1ZExzQjA0UmgwcmtGNThoenN0VVJ6SmFlWnloMkVxS2ZPbHgtX0tCRVZ4WEVrODDSAW9BVV95cUxQMk9yMmpEdUM5NzJIaUtxQV80b1BGdnNMUUtjQ0NOYlF4VGxZb1p5Tkx1dDkydW4tbDRvWFpnZXl2b05ZTTVJZUMxMnplRl9mTHg5ZnZjSkl2LUpmNld6NERkTEYyUGhGMDRSTWFGWnc?oc=5"
+        },
+        {
+          "title": "BREAKING: In one fell swoop, the US Senate just voted 51-36 to advance a package of 103 Trump nomineesGREAT! Final confirmation soon 🔥US Attorneys, US Marshals, Treasury, HHS, HUD, FEC, and more",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQjJBZmhZVk5ZamtBaUZCMFkxNGdwSnZiaVR4dTVjYjBzTmlfazE2Z1dlMlZkZ1Juc0EyTF85dVlubS11NTRPSVFkWVBibnJuN2FmZDI3Mmxzc3JyZ0RwVGZTb0pjN1lyZHZrcWdmMnZabHBKQWZzRDcyWVgwTlBRU1RVRVFjNVdtR0tCSGJ3enloU3BBalc4cFFJYlNKTWtyU1M2TVJ2dlJFeUV4RkU1LXYxTUNMaFlPWnNZMklHY1N4OV9fYmVsWjcwT0E0SHhIUmphRkZLT2hoSGkzRUVXYzBEMzBZQ2VLeS1HTHUzbjFUbmRsNFA4RVNCcW14dFVQcGM5SnMxbEhxTGc4YVVTYThmd0UtTExZd0JzeklqNEFkc3Rpd3ktNDBnbDBqTE1RU0lrMU1lelVDTXZNa0ZTZVVPWkhTeXQza3lCVEhBbm9ubVZyaWNPQTFqZUNDZw?oc=5"
+        }
+      ],
+      "news_query": "Trump meet Flávio Bolsonaro",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "Flávio Bolsonaro appears to be staying in the US, and Trump has publicly said he can stay as long as he wants. That makes a personal meeting plausible. However, there is no report of a meeting since October 27, and only three weeks remain. Trump may also prefer to keep some distance for diplomatic reasons."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:28Z",
+        "crowd": 0.1015,
+        "best_bid": 0.097,
+        "best_ask": 0.106,
+        "volume": 255384,
+        "liquidity": 6860,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 19.4 points; counting only part of it (cautious sizing) leaves 9.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "7491740",
+      "event_id": "1487211",
+      "event_title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+      "option": "445m-460m",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+      "rules": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-20T12:00:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.23,
+        "best_bid": 0.21,
+        "best_ask": 0.25,
+        "volume": 13288,
+        "liquidity": 4800,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Long Range Forecast: AVENGERS: DOOMSDAY Locks in on Highest All-Time Domestic Debut",
+          "source": "Boxoffice Pro",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWlCNDhCcE9EZnVId180cW5TM0puTDZRVW9fQ2RRUTVtQi1kTWFxcjRTSGJmOWdvVWtieVU4bFhjMTZHT24wNElacjlCWlcyZzRRSUpHVjRDNG5VOWxZSEhicFZTRE42cG9jam03ZVJkQVg5djFGRmF1UURJb3BkU1ctdnkxenZnWEtaZjVpVGZUMkdod3BSUzdaTzJfcnZlRzZ3bXZfTkVHa1oyZGRVYw?oc=5"
+        },
+        {
+          "title": "'Dunesday' box office showdown could smash Hollywood record",
+          "source": "Reuters",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0tkNzZyQm9fUVpYd0FTTXNuZHd4MThCcTY4cjRzalB3N3RkeTVmT3Uzd2V0U3c0RW5DV25lRkdfY21RNXNteDVFVkFZRmp3SmRYcjZDcjNuVDZmdm04am5ranNWbUhOMG05NWZfV2xrRWhIN0RrdU1YYXI5Y09pOE11Um5Rb0tYc3U4MjRvSlc4QWtkUEJ6d3o3UmJYcDQ2VHBJcjJVbEJ2VldselUyVnFiYnlPYnc?oc=5"
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY ($390-404M+) and DUNE: PART THREE ($91-101M+) Still Tracking for Gargantuan Weekend Two Weeks Out as 2026 Box Office Trends Toward $10.6B+",
+          "source": "Box Office Theory",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeERXN0FQREVrOTlEWnZ6N0g2WWl6MEg5dlBGdm0ta2tJd3piR0JxMGhjZ1pmUkc3NU42SUZXeXdOOWhVYTJvRGE5UFJjUkRMa052RzMyelRmbXl3SGd2eGQ5WFR1Y050ZHM3RzdnTVRIWWhORk05bk8tUmxpWkx3QnhTN3NmUHNsVmktWUZuX1ZMaHNlVDRTN1VIRVhsU3E2TnZJUTkxaWZ4dw?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday Box Office Debut Projections Climb $30 Million In A Week",
+          "source": "ScreenRant",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpqckZidW8wNmNfZlFBV0xQRnA4WmhLc29hblhNZDh3MjE3YVBJdWY2aE9KR1lsNW9fNzBMMEVnWlBIN0VCdmE5LW44UnFLdk9NT3lOeUthTWpJQ1NpSFo5R0FkWXlnWXdxV2J6RUlWamd4bXYzOFBzbnR1VFc2UWVIdlNpYk9uMzlFYnlHYVg?oc=5"
+        },
+        {
+          "title": "Spider-Man's 'Avengers: Doomsday' encore makes $5 million, a fifth of 'Endgame's' rerelease",
+          "source": "Fortune",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1drSkN4MFJ6RWcxc1N0WTU3NUlMNWdRZ1JobFhnT09Mb3pXSDVSX3VuUWJxUzIwNDlaanU2M2hWMjNXcDgxOHBXV0pmbUN6bktoUU9sT013OV9RV25fUEtCMEZuNm1PM0hRakVmNUNSV3ZoRndSb2FfeWRibm1vQ2poVFMwN0hrZWtWV2VqTzQycnozR0xWZzFqYw?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday Hits $200M in Domestic Presales as $400M+ Looms",
+          "source": "Murphy's Multiverse",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXpnVkJCQVhPYkdySk9LbFdkSE1tSWlqYUZCb2w3dWxZQVdKR2dMWFRiQnB2NDZseTZET3RpMkhFVVdVTURGc0tKZFhnMkw0OUk1cjZCd2Jyanc0VWpILVVVNFk0SzNCUzB6ZnU4TU10QlFIWTNwTFdwcnNaZG9acW11cFI4bzdERkUxT0p2WGVFRVhxcWhTdnF5QnpXdnBtQkYyLXE3NmNmZkh4U1dr?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday Opening Weekend Box Office",
+      "forecast": {
+        "probability": 0.07,
+        "reasoning": "Tracking a week out centers on roughly $390-404M+, with $200M in presales and talk of '$400M+'. Landing in the $445-460M band would require beating the highest tracking by about 10-15%. That kind of beat is possible for a record-breaking event film but is a tail outcome."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:28Z",
+        "crowd": 0.225,
+        "best_bid": 0.21,
+        "best_ask": 0.24,
+        "volume": 13288,
+        "liquidity": 4855,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 14.0 points; counting only part of it (cautious sizing) leaves 6.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7491736",
+      "event_id": "1487211",
+      "event_title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+      "option": "<400m",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "rules": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-20T12:00:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.085,
+        "best_bid": 0.08,
+        "best_ask": 0.09,
+        "volume": 17763,
+        "liquidity": 10201,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Long Range Forecast: AVENGERS: DOOMSDAY Locks in on Highest All-Time Domestic Debut",
+          "source": "Boxoffice Pro",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWlCNDhCcE9EZnVId180cW5TM0puTDZRVW9fQ2RRUTVtQi1kTWFxcjRTSGJmOWdvVWtieVU4bFhjMTZHT24wNElacjlCWlcyZzRRSUpHVjRDNG5VOWxZSEhicFZTRE42cG9jam03ZVJkQVg5djFGRmF1UURJb3BkU1ctdnkxenZnWEtaZjVpVGZUMkdod3BSUzdaTzJfcnZlRzZ3bXZfTkVHa1oyZGRVYw?oc=5"
+        },
+        {
+          "title": "'Dunesday' box office showdown could smash Hollywood record",
+          "source": "Reuters",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0tkNzZyQm9fUVpYd0FTTXNuZHd4MThCcTY4cjRzalB3N3RkeTVmT3Uzd2V0U3c0RW5DV25lRkdfY21RNXNteDVFVkFZRmp3SmRYcjZDcjNuVDZmdm04am5ranNWbUhOMG05NWZfV2xrRWhIN0RrdU1YYXI5Y09pOE11Um5Rb0tYc3U4MjRvSlc4QWtkUEJ6d3o3UmJYcDQ2VHBJcjJVbEJ2VldselUyVnFiYnlPYnc?oc=5"
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY ($390-404M+) and DUNE: PART THREE ($91-101M+) Still Tracking for Gargantuan Weekend Two Weeks Out as 2026 Box Office Trends Toward $10.6B+",
+          "source": "Box Office Theory",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeERXN0FQREVrOTlEWnZ6N0g2WWl6MEg5dlBGdm0ta2tJd3piR0JxMGhjZ1pmUkc3NU42SUZXeXdOOWhVYTJvRGE5UFJjUkRMa052RzMyelRmbXl3SGd2eGQ5WFR1Y050ZHM3RzdnTVRIWWhORk05bk8tUmxpWkx3QnhTN3NmUHNsVmktWUZuX1ZMaHNlVDRTN1VIRVhsU3E2TnZJUTkxaWZ4dw?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday Box Office Debut Projections Climb $30 Million In A Week",
+          "source": "ScreenRant",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpqckZidW8wNmNfZlFBV0xQRnA4WmhLc29hblhNZDh3MjE3YVBJdWY2aE9KR1lsNW9fNzBMMEVnWlBIN0VCdmE5LW44UnFLdk9NT3lOeUthTWpJQ1NpSFo5R0FkWXlnWXdxV2J6RUlWamd4bXYzOFBzbnR1VFc2UWVIdlNpYk9uMzlFYnlHYVg?oc=5"
+        },
+        {
+          "title": "Spider-Man's 'Avengers: Doomsday' encore makes $5 million, a fifth of 'Endgame's' rerelease",
+          "source": "Fortune",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1drSkN4MFJ6RWcxc1N0WTU3NUlMNWdRZ1JobFhnT09Mb3pXSDVSX3VuUWJxUzIwNDlaanU2M2hWMjNXcDgxOHBXV0pmbUN6bktoUU9sT013OV9RV25fUEtCMEZuNm1PM0hRakVmNUNSV3ZoRndSb2FfeWRibm1vQ2poVFMwN0hrZWtWV2VqTzQycnozR0xWZzFqYw?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday Hits $200M in Domestic Presales as $400M+ Looms",
+          "source": "Murphy's Multiverse",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXpnVkJCQVhPYkdySk9LbFdkSE1tSWlqYUZCb2w3dWxZQVdKR2dMWFRiQnB2NDZseTZET3RpMkhFVVdVTURGc0tKZFhnMkw0OUk1cjZCd2Jyanc0VWpILVVVNFk0SzNCUzB6ZnU4TU10QlFIWTNwTFdwcnNaZG9acW11cFI4bzdERkUxT0p2WGVFRVhxcWhTdnF5QnpXdnBtQkYyLXE3NmNmZkh4U1dr?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday Opening Weekend Box Office",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Tracking ranges straddle $400M ($390-404M+), so this is close to a coin flip. Presales momentum and 'climbing' projections lean slightly toward clearing $400M. Competition from Dune: Part Three on the same weekend and the usual errors in tracking keep a sub-$400M result very plausible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.085,
+        "best_bid": 0.08,
+        "best_ask": 0.09,
+        "volume": 17763,
+        "liquidity": 10459,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 36.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "2824614",
+      "event_id": "634801",
+      "event_title": "Iran charges Hormuz fees by...?",
+      "option": "December 31",
+      "question": "Iran charges Hormuz fees by December 31?",
+      "rules": "This market resolves to “Yes” if the Iranian government officially announces and begins collecting fees, tolls, charges, tariffs, or similar payments from commercial vessels which are mandatory for passage through or access to the Strait of Hormuz between market creation and the specified date, 11:59 PM ET. Otherwise, this market resolves to “No.”\n\nA qualifying fee must be an announced policy which applies generally to all commercial vessels, or a defined subcategory of commercial vessels (e.g., vessels flagged to the US and its allies). Isolated demanded charges will not qualify.\n\nA fee is mandatory if, in practice, affected commercial vessels cannot transit or access the Strait of Hormuz without paying it, regardless of whether Iran characterizes the payment as voluntary or a fee for services. Fees described as tolls, maritime fees, service charges, environmental fees, security fees, insurance charges, etc. will qualify provided they are recognized as mandatory for passage through or access to the Strait of Hormuz by a consensus of credible reporting (e.g., a mandatory insurance fee charged by the Iranian Persian Gulf Strait Authority would qualify).\n\nBoth of the following are required to occur prior to the specified date, 11:59 PM ET to satisfy this market’s resolution criteria:\n1) An official announcement from the Iranian government that such a fee is being, or will be, implemented.\n2) A consensus of credible reporting that collection of the fee has begun.\n\nFees charged by Oman, the United Arab Emirates, shipping insurers, private companies, or other non-Iranian entities do not qualify unless charged jointly with Iran, or if Iran directly receives the fee or controls the charging entity. Normal port fees, customs duties, sanctions-related costs, or shipping surcharges do not alone qualify. \n\nThe resolution sources will be official announcements from the government of Iran and consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/iran-charges-hormuz-fees-byptptpt-20260625175035466",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.056,
+        "best_bid": 0.045,
+        "best_ask": 0.067,
+        "volume": 381766,
+        "liquidity": 27419,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Video: Rubio says only Iranian oil is blocked from Strait of Hormuz",
+          "source": "Iran International",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KQ2VidlFWdWVNd2gtdWpvaDdTM21CS2NidVFRSElGd2ZvSlpDYXZaZ1NKb3NKc1lxSFozVFhRMk10R2dtdmRXV19OLXZteC1rdmc?oc=5"
+        },
+        {
+          "title": "Seven circles of blockade: Iran’s economy will not survive another year of siege",
+          "source": "https://theins.press/en",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNVllHdnI3aWgxdnR0ZUEtc1dxY09jeG5nUExybDJWdnhfZjMxc2NSckZaSTdZNzdhZnRUUFNPWXY0Yk5mTFJ0TWttR1lmU1BQTnc?oc=5"
+        },
+        {
+          "title": "US Says Iran's Oil Income Will Hit Zero, but War Strategy Faces Questions",
+          "source": "Kurdistan24",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43WlhUd05oalhsV1g0akl5d3FjalZReW5kaG43T0M2ZXJRYWZocTdhOXJBbTdWSDM5VWNtMFNRbEZZYXYwSGlJOUtKeVQzYkg0amJYNzF3?oc=5"
+        },
+        {
+          "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
+          "source": "EnergyNow.com",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5"
+        },
+        {
+          "title": "Iran's acting oil minister hits back at US over oil export restrictions, says \"reality different from their fantasies\"",
+          "source": "https://www.irishsun.com/",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOHl2M3g0UUxUX3BvMlY3eDJ4dnE1Y0lKTlhVZi1CYXZpajVPbXU4OE1xbTJ5V3hDMlBjUWF2Vkc5R3VaYktLT3N0bFdqZmZla2xYQVZmWEkzX3Ytb3lBWk0ydmlCTlJRWGthN2ZXRHVXaDA0Wm5GUWc2NUpjQkdhN3N1Yko1Zm41TEdaLTBPc1BuRFVxdzk0UDdZWmNCemc2Q0ozSVVTSUl6VlYzLXZ4dFpUYmIwRUNfN2R0aVVma3BTVFcxeTQtU29VWk91b2dGQ0RPU1R6dl9Gb2hGQW9reE91VVhUUWlf?oc=5"
+        },
+        {
+          "title": "How the Iran War Is Quietly Costing Your Family Thousands of Dollars",
+          "source": "South Florida Reporter",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3Q4UUp3Rm0xb0NwVFdBa3FlXzRubkxMVGRWdEcyOWQ0NWV0bEd1NnYzSlFsazM1cGViUDRMblhBYXVoOWdmOHRjTU1pNF9pb0prRHF1VGk0Ql9jMGpUU1pEYnZqSk9jUUIxa0ZDcTlhN244RXYycnp2Z2xVdHRkN1p1eHhVTkYyQWJfbVRQT2s0UjRIRVVYTC1rVTlmbEZtb250SA?oc=5"
+        }
+      ],
+      "news_query": "Iran charges Hormuz fees | Iran charges Hormuz fees December economists forecast",
+      "forecast": {
+        "probability": 0.08,
+        "reasoning": "Recent news is about a US blockade of Iranian oil, not about Iran announcing a passage toll. Resolution needs both an official Iranian announcement and confirmed, general collection of a mandatory fee within about 20 days. Such a formal regime rarely appears that quickly."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.056,
+        "best_bid": 0.045,
+        "best_ask": 0.067,
+        "volume": 381766,
+        "liquidity": 25594,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.3 points; counting only part of it (cautious sizing) leaves 0.1, under the 10-point minimum."
+    },
+    {
+      "market_id": "4797668",
+      "event_id": "79123",
+      "event_title": "How low will 10-year Treasury yield get before 2027?",
+      "option": "Below 4.7%",
+      "question": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 10-year yield is lower than the listed value for any date between market creation and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 10-year yield is lower than the listed value, or once data is available for all days in the specified period. If data is not available for all days in the specified period within 14 calendar days (ET) of the end of that period, this market will resolve based on the available data at that time.\n\nThe resolution source for this market is the Department of the treasury, specially the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"10 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025).",
+      "topic": "Economy",
+      "end_date": "2026-12-31T00:00:00Z",
+      "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.22,
+        "best_bid": 0.2,
+        "best_ask": 0.24,
+        "volume": 40918,
+        "liquidity": 3592,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "India bonds seen rising as Treasury yields dip on weak US data",
+          "source": "TradingView",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2ZfOXJ2ZmExVG5oQVRhQV9JcmtXLUpicE53NVJ5VDhwNEFSc1RPWDhmQmp2LWNaYjFJRzJPNEZIbWR0S0NhZTd5N01CLV9ScHV4RnhuOWxaTGx6MmZXa2JWVlExeURmWVZFd0FzbU4wVVBLNTUwaGpza0w5bFRyRkg4dTVzdnlwLXdCZ21ZZjJ4dmlWb3U5MUdYNG83Z1B6QXZUV0I0UlQ4ZjNLR2otZmhNMmtPVm9JWHpPX0ZoaG9mbFZaY3VTME93RmY?oc=5"
+        },
+        {
+          "title": "Global stocks rally on AI rebound after bruising month, while Treasuries dip",
+          "source": "Kitco",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3hGMUtrYWJNQ3JETUktX1hzeUlIZjFCUEJLRWpvRlR5d0twR0VkUW51YVJ2WEI4M20zRkpSRGgwbVhlVjZvNHFXd0dnTWVsMmVXX3I3R2VCaHlkczVmRmpydHN5LW1GWmxOWnpJS1pvMF9hd2huU3VqWmFvOUhKVUp0MWlLTk91WlFGR2JQeFNYZEFmenYyZWYzNm12dzB1ei1FTk40MkFIOG1nSVFmQnB5NmNUWnVqTXU4?oc=5"
+        },
+        {
+          "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo00gF0QVVfeXFMT0IwMU9lUjB5RG9NalFJcHBnRXQ2RFh2dkZ4bVIwWHlaX3Y1QUdJemFxODRVcHgwOXBKcGEtZHBna0Q2SEdrZFktWHZEZzBJT2R2Tl82clg1UVVFQW83bnBtU3JGM2o5VzJBMWxXNDhNdGRsejQ?oc=5"
+        },
+        {
+          "title": "INDIA BONDS-Indian bonds rally alongside Treasuries as oil slips",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGNkcVJHZFdERUlxWlZfc1dFdGh6a3hvM1hmbGhjSjM3Q2VTejVDV21KRUZ1QV94UHFPUDA1ZjBTQUZTRUh6a2VhZVZSdmIxdzBHZWFfY0UzQkg4N3dreDRkQTBkWnhIRDVhOHl4NmpQYWMzTVdrSW0yZUZ2bXZZZDJzRFp3NDh5V0pmRnZzZHNHOXRQWXE3enpjYzlwZFBjUFowV2ZxX3FOQWZEN05kaDMwalZWWTNQZGJvdHR1VGZsbjJrYkRjddIByAFBVV95cUxQaGNkcVJHZFdERUlxWlZfc1dFdGh6a3hvM1hmbGhjSjM3Q2VTejVDV21KRUZ1QV94UHFPUDA1ZjBTQUZTRUh6a2VhZVZSdmIxdzBHZWFfY0UzQkg4N3dreDRkQTBkWnhIRDVhOHl4NmpQYWMzTVdrSW0yZUZ2bXZZZDJzRFp3NDh5V0pmRnZzZHNHOXRQWXE3enpjYzlwZFBjUFowV2ZxX3FOQWZEN05kaDMwalZWWTNQZGJvdHR1VGZsbjJrYkRjdQ?oc=5"
+        },
+        {
+          "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
+          "source": "FXEmpire",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5"
+        },
+        {
+          "title": "10-Year Treasury Yield Could Reach 5.5% in 2027",
+          "source": "Wisevoter",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTNpWkNCWVNCVjFMWWVTamJfSHZDWkpJZEpJLV9vRVZvdUxXUFRCVDRoMUtBdmVKZF90MkxXY05KSHpMNjkwR0J1UmxEM1NydFFkWGUzdkIwSVZ2cWRUVnVMcVh3ZzRIMlZaOVZXMVVlNkVfLVoySkdxYXpnYWJIRHpYdEZKa2ZONlkxSVlaeHFFZw?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield dip | Treasury yield dip economists forecast",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "I can't see the current 10-year yield level, but headlines describe yields easing on weak US data and falling oil. Other pressures cut the other way: an inflationary oil shock, foreign central banks hiking, and forecasts of 5.5% next year. About three weeks of trading remain, so a dip is possible but not the base case."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.22,
+        "best_bid": 0.2,
+        "best_ask": 0.24,
+        "volume": 40918,
+        "liquidity": 2648,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 11.0 points; counting only part of it (cautious sizing) leaves 4.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "5426105",
+      "event_id": "1152863",
+      "event_title": "Syrian troops enter Yemen by...?",
+      "option": "December 31",
+      "question": "Syrian troops enter Yemen by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if Syrian troops enter any part of Yemen by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\n\"Syrian troops\" refers to active military personnel officially affiliated with Syria. Only members of the regular armed forces of Syria will qualify. Foreign fighters, private military contractors, mercenaries, or any other personnel recruited, paid, trained, equipped or directed by Syria who are not members of the Syrian armed forces will not qualify, regardless of whether they operate under Syrian command or on Syria’s behalf. Members of the armed forces of any other state, including those operating as part of a Syrian-led coalition, will not qualify.\n\n\"Enter\" means that the Syrian troops, even temporarily, deliberately operate within any part of Yemen, other than as prisoners of war or as emissaries as described below. Bombardment, sabotage, naval presence offshore, or temporary disruption of activity will not qualify on their own. An announcement, threat, or claim of Syrian troop entry will not qualify without actual entry being established.\n\nThe entrance of Syrian emissaries for the purpose of negotiating an agreement or other diplomatic or commercial endeavors will not alone qualify.\n\nIf the occurrence or timing of a potentially qualifying entry cannot be determined on the specified date, 11:59 PM ET, this market may remain open for three calendar days (ET) after the specified date. If Syrian troop entry into the specified territory is not established by this market's resolution sources by the end of the third calendar day, 11:59 PM ET, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be official information from the government of Syria, including the Syrian Ministry of Defense; however, a consensus of credible reporting will also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/syrian-troops-enter-yemen-by",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.14,
+        "best_bid": 0.13,
+        "best_ask": 0.15,
+        "volume": 93471,
+        "liquidity": 18383,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Houthis claim attack that killed Syrian officers at Saudi military camp",
+          "source": "The Times of Israel",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVZVSEo5WjdHZTA4RmV1TjJWTTNsazI5aEsxS21adGNlZTQwS1pEWVVia3VObWVfSFRrV0h4UUF3OTNMeVJBY0ZFSjJGSjNrRXc5ZkpuajlRaVhqcFFZbHBwOUxZUExxTkRJMGhNdGlza1drODlyTkR3Vnk0VnhGRjVtUFRZeE1IcFdRUzNVUnpCRkZEcUNObTlJRFBTbXAyeGxmVzBGc29GMTlVZlhKZHIxUTlKN1Mx?oc=5"
+        },
+        {
+          "title": "Houthis say Saudi, Syrian officers killed in new wave of attacks",
+          "source": "The New Arab",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVlfZDV6cWVqQUwwWENPX1hLMnRVWldtS0VVV0g5VjVPcnJJd19DUFFDbjFKYjhtUUE0UndkV0xFVDlPVHJ5bWRtZk1kTW9oV21nQndjTldJd1Q3SHlEVWV5RUZMTkUzZ0NHX001bnJneTd2Y0hBNklBRnVHNUJTNzg2S3lGam5nS1hmMDRxb9IBlAFBVV95cUxPNFc0U201cXNrM0JOMlZwSzdVc0RaOUc1a1hLRUhlbnowX0hWREhDUVZLOFVySHNXMERLSHI3R2xoMl9NSmk2bnRnMHJ6S0lYUXdTY25hTGozYmZaYmEwOWxWWjRhMFlpakQ4bUxYN05HdXQ1d3ZVWUFiZnJOMHVvQnNGVXllX3BVeGlyQzh0aXJpdUtQ?oc=5"
+        },
+        {
+          "title": "Syrian Civil War - Conflict, Refugees, Destruction",
+          "source": "Britannica",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TUxvU1JLaERMTW9FQWxlcTBxMnA5bWc2MDRZLTNCTkJRb3JQZVJjYmVNbGZpcjIzSV9kWjRvdlVySEtsbUs3dlJOMUVCOXpJdmtOWldVZmdaS3g3RDFfdG5oelY1bjlOajVR?oc=5"
+        },
+        {
+          "title": "Syrian Resistance Fighters Attack Israel as Damascus Focuses on Yemen",
+          "source": "Palestine Chronicle",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUV0UzQzcEZwdkJlTlRGVHhoZVFpUXdXM2xnaFo4RV9DXzVPMEQwNUNvR2hxdWlSQ2V4NFdNbG9mQWVMWGFiZXNqUnMtS0FmNnBvUnVDcF9pckJFRzlTY1JqSzZ4bmdPMjZZUDJEMjRZOEFjNUtDcDFVd3ZTLVJIX3JDY2NfS2t4MnZaTTdaTFdNLXJfZnJDUnNKTEVkY09mM0laZEVJdHM?oc=5"
+        },
+        {
+          "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+          "source": "Audacy",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd05GczRIUzRMeHBLSmQ2ZEVzNmp0UlNuaVh5V2JCUjFtZW9OaW9WOWtEQWtqejFObnZSSUFDUFJhdWNzNzV1R3VaRktQUFZXT1FvY3FJeXZ2ZkZDVDM2cVBuTENYQVdXLTRueXNOeWNjam9SOXVZZU1JWTFGNkZjMjhwMjBuckMyd0J3YjJGSE02cVozX09yZ2QxX1Z2N214WWZ1cVBQZDhPZw?oc=5"
+        },
+        {
+          "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+          "source": "Washington Times",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjN2LXFPVHZ3NEIxTzN6OE42c2xrdjNnY3A3dHhUaUNDbTVKc2RvNzZMTGJ5d00tYWx6VHljXzYwVmc1aGJaRENUZGJqLU14YmxSZEd2dnVVdVVEeDhjekxkbklVNjQtSGhXenVNNFo3X3lGeVlsbkRCcWFQWHpOT2IyclItbC14QW1nSm5aTkxlWTFxOVJSMnVvZFFpUFlfOFlSZS16RlQwN2U4cmVhWE9xbjEwblZJWWc?oc=5"
+        }
+      ],
+      "news_query": "Syrian troops enter Yemen",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "Syrian officers are evidently operating alongside Saudi forces and have been killed in Houthi attacks, and one report says Damascus is 'focusing on Yemen.' That raises the chance of escalation. Still, a confirmed ground entry by regular Syrian forces into Yemen within 20 days requires a major step that hasn't been reported."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.14,
+        "best_bid": 0.13,
+        "best_ask": 0.15,
+        "volume": 93471,
+        "liquidity": 19565,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "7128732",
+      "event_id": "1412731",
+      "event_title": "November Inflation Canada - Annual",
+      "option": "≤2.9%",
+      "question": "Will Canada's annual inflation increase by ≤2.9% in November?",
+      "rules": "This is a market about the variation of consumer prices over the 12-month period ending November 2026 in Canada, before seasonal adjustment, as reported by Statistics Canada.\n\nThis market will resolve according to the 12-month (year-over-year) percentage change in the Consumer Price Index (CPI) for November 2026, not seasonally adjusted, as reported in the monthly Statistics Canada report. This is the headline figure Statistics Canada reports as the CPI change “year over year” (e.g., for October 2026, the CPI rose 3.1% year over year). Any seasonally adjusted figure will not be used.\n\nA reported change of 2.9% or lower will resolve the “≤2.9%” market, and a reported change of 3.3% or higher will resolve the “≥3.3%” market.\n\nThe resolution source for this market will be the Statistics Canada Consumer Price Index monthly report released for November 2026 (https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes), currently scheduled to be released on December 14, 2026. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThis figure is reported in the Statistics Canada CPI release for the relevant month, both in the release headline and in the release’s table of the not seasonally adjusted CPI (“All-items” row, 12-month % change).\n\nNote: the resolution source for this market will be the official monthly Statistics Canada CPI news release which reports inflation change over 12-month periods to only one decimal point (e.g. 3.1%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www150.statcan.gc.ca/n1/dai-quo/cal1-eng.htm?sk=3665",
+      "topic": "Economy",
+      "end_date": "2026-12-15T04:59:00Z",
+      "url": "https://polymarket.com/event/november-inflation-canada-annual-20261214",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.9285,
+        "best_bid": 0.912,
+        "best_ask": 0.945,
+        "volume": 13072,
+        "liquidity": 2056,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Bank of Canada widely expected to lift rates to 2.75%",
+          "source": "Reuters",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXQ2UFU4a3VncG5tUTZ5cm9Fa21XQWY1MVpwRnJTZDBCWS1udWhBNHRMak1kQnFibVhtODV6WFJfMGRISThscEVYN2d2eGJIbi1WcFAtWUZYNWoxS05wbzJla2Y5RTNJX25MaDZNNEdmaHRheURBODB4QUMxZGwySHlneVZYVjBwMUUzaXl4M1ZxUW9zTC1yZA?oc=5"
+        },
+        {
+          "title": "Bank of Canada announces another rate hike",
+          "source": "Mortgage Professional America",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVdzaVBsakZYaXdweXFySzZESjV6OUJ1Q203OTI4LXo0dkNERWJGeng4TGl6NDg1d2RMbm1yVGJrVWFZOThoMGd3Y1FpU25EUjNHbVhqRXJXeGI0UzdvYlBtSVVNMnVQbWxTcEhkQWtQT0MxektEVVdjODNWMTA4cVpOYzN1MkNIYU5GTVZMdGRiTVFnV1JNSkgxZUpBZnFNcFlqWTBOMW9UUTNL?oc=5"
+        },
+        {
+          "title": "Canada Inflation Edges Down to 2.3% as Gasoline Prices Fall",
+          "source": "EnergyNow",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGk5VnliTkRtNldydHRzM0VhZ0x0VGZDUTd5NW5TVmcxZTNFSmwtZTRid0Z0WGJZeXdWcXRtR2dKRmViS3haZDc0eEZONTFUMlhuSXQxX3VxaWhNdm5aVFVNQldpblRvNy1oakFlSlA2em5UZE9hQ3dxVFpPTW1lRnVjMnE2aUNrRjNJQVUyUmFzQQ?oc=5"
+        },
+        {
+          "title": "Bank of Canada raises rate by 0.25 percentage points to 2.75%",
+          "source": "China Labour Bulletin",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3N3RWVjZlVKT1plZ25RVnhqQll0VXpfUDQ0YTlSd0VGTzBxQkVpTFV4Yk00ZnZUc0gzY3B4WmpHZkpkODQ3MlZpZGs2akp4MmtrLXQyN3k5U3c5SWRLVEZLS0FNQ2Z3MHRobmFmYWxIM2FxaXBsRlVBTzE5Z2V3eXF5ZUE0RmhfREFpdmhlQTRjTXc5dklNekxhSzNxNG8?oc=5"
+        },
+        {
+          "title": "After a Second Straight Rate Hike, Will the Bank of Canada Hit Pause?",
+          "source": "Morningstar",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHlReFdUOGR0SHRzMGNBbjJuY3lHcms4MVpUd1ZVNlJQSXlUdGdra0YtaFkyUFdfUDY1dmVUSHZIWi1CLW81UmQ0czZGUGxSZHhnY1htVlJkbE1acW5xNWUtRlg0SVBNa2xjcUQ2UnRqdHZuZnNDU041S0JRV0NfV1lSR1doblBVLXFqQXIzdm9mVjI4UWp6Q3NBM2dVZzcwQVpSUVV3?oc=5"
+        },
+        {
+          "title": "Mexico's headline inflation accelerates again in November, risks persist",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWndJalJ6djhHUUtDNHFISF9ZNHZjYUZiRTZlaHJmSTlfOGhlU1A0cDZsa19PcGVSWEl5Rk9WVjJaUlRzQXNFdG1aVTRWMFJ5LVNDSVg3WmRiR25SVDJzUnZyM1lWZWhoUk90ZUxjNUpQMDdWSTU1cEUtdExsbVBqZy14Y1Bfd0QtVm1neXI4d1F4eGRMSkMxN1ZqUlRQVjJjR093QlBqUU5DZmZWdnc?oc=5"
+        }
+      ],
+      "news_query": "Canada annual inflation increase | Canada annual inflation increase November economists forecast",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "October inflation was 3.1%, so getting to 2.9% or lower needs a meaningful monthly decline. That means roughly -0.1% month over month against last year's +0.1%. Falling gasoline prices help, and one headline mentions a drop to 2.3%, though that seems inconsistent with the release timing. The Bank of Canada hiking rates also suggests inflation remains sticky."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.9285,
+        "best_bid": 0.912,
+        "best_ask": 0.945,
+        "volume": 13072,
+        "liquidity": 2048,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 56.2 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7371819",
+      "event_id": "1464214",
+      "event_title": "\"The Hunger Games: Sunrise on the Reaping\" total domestic gross by December 31?",
+      "option": "300-320M",
+      "question": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
+      "rules": "This market will resolve according to how much \"The Hunger Games: Sunrise on the Reaping\" box office will gross domestically from its opening (November 20, 2026) through December 31, 2026.\n\nThis market will resolve as soon as a final (i.e., not studio estimates) cumulative figure through December 31, 2026 is available, and no later than January 30, 2027, 11:59 PM ET. The primary resolution source is the \"Total Gross\" figure for December 31, 2026 in the \"Daily Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the \"To Date\" figure for December 31, 2026 on the \"Domestic Daily\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page. If a source lists no figure for December 31, 2026, its figure for the most recent listed date before December 31, 2026 will be used.\n\nIf neither source has a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 30, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the cumulative domestic gross until and including December 31, 2026, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/the-hunger-games-sunrise-on-the-reaping-total-domestic-gross-by-december-31",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 27190,
+        "liquidity": 2673,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Box Office: Hunger Games: Sunrise on Reaping Rules Thanksgiving",
+          "source": "Variety",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3dBZWtoWVkwSktSa0piaUVCN1BKMXhubk9Rck9vSlM0aVVUUWxGYmFfTTlTSERUdkRIRWZCcm93dG9Vc3RWaHRrLWVfUURCbDljS2VoQ1Y1aFN5YVkwMXY2RVgxRmlKOXBCQlk1QlFEdTByYzY2VXVGSzlGa0RwU19ibXRxcnp2UDI1S2pYNFZuMHU4Y05HZDljLTJFUW01SkFqS21FUVQ?oc=5"
+        },
+        {
+          "title": "'The Hunger Games: Sunrise on the Reaping' Crosses $500 Million",
+          "source": "IndieWire",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOam1ZdW1ZTGYxcEt0cS05ejVnMjdfSHV4NmU4WXlOX1VZZmZrY1c1eXBuVTFGZXNTcGRLVmRPcFhUSlhiejVGX0N5UmQ4Skt5a1pFd2xvV0txN1hxQUYyVTNqZlQ0RU55R1dYc2MyUWlfSXpTOUpvaEFTUzhqWjljbUJucDZiTlJQenRGRzg0Z0xuOFFGUzZEVDZKcWVPU3ZYQ01RRXFqRGFETFU?oc=5"
+        },
+        {
+          "title": "Box Office: 'Sunrise on Reaping' No. 1 Over Thanksgiving, 'Hexed' Bombs",
+          "source": "Deadline",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlFQM056RTF2OVY2RkFUU0RYZ2RTYmtyRWE4bi0zS3JjV1JySFFjbEhKb3c5Um9LZWZUNDFhN2NvRXRtQXRoZUFYVC1VUmg5XzhySllaNDRSeE9KYTlac09RWnlGUmZ5cmxrMVdoREpTNUJ1d1Q4c3hkUS1iUTFsUnRab2FqX2lZLVVJMlBLM2doN3E2WFFxdXRqNU1jQQ?oc=5"
+        },
+        {
+          "title": "‘Hunger Games: Sunrise on the Reaping’ Officially Claims Victory at the Box Office",
+          "source": "Collider",
+          "published": "2026-11-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2FVT2NQTUtCOWpfZkpGcU9qek1jQjJtVDFZeDV4Wnhoc0NSRXN0RlpVQkdxblFYNnhGdDZtWEFwOTJaYWNQRG5Tbzl0dUVuMm1pTVUxSm1kdllTWDRCMEFzdDJRTTh5eWhhRHk3Mk5zVW5UZHA4ZmRsWFFFLXJNbTU1ZWd6YTFrUjZuWg?oc=5"
+        },
+        {
+          "title": "Weekend Box Office: The Hunger Games Keep Winning",
+          "source": "Rotten Tomatoes",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2JBSlRjTW5PZnd6NjhNamd1anMyRS1kSFlsa0R3VDJYNWZRMkpmWjlWc3hpTlZseUxDSXFzbTJIaXVHXzlmcU9HcDlrUWEwYnlUQmxTd3pNSTNkNGJDREhsR25PZ1NidXVUUVd2dktRZERJdE0taFJuXzBXTk9PSFdGOEY0UHotR1BXaDBCSjBJMXJjZldRN1dpNXhtTERhU2dWVVlBUjlfYXVUQXlxag?oc=5"
+        },
+        {
+          "title": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
+          "source": "The Hollywood Reporter",
+          "published": "2026-11-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEZSRUxVaFRwNTdQOWU0UkFYOERzU2h6SFhWNE1TNTNtVzRsQWRPdlB1aFgxb01fWFMxUlpPR1d6SHVkMEJWdjV1OWRjcDlYNkRMRExSbG1ieHVDLTZObVRKRS1SeDNrUGRiVVBzdF85T3dVSDdZUW4zdGFxazU0cXRBQzZmZXp6TjAzVGd1U0plcDIwanQzdG9GSno0bUNVdGlPc2hjb1BzdS15NGEyNnctaldNMmhraFZKV1JCMA?oc=5"
+        }
+      ],
+      "news_query": "total domestic gross Hunger Games Sunrise Reaping",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "The film made $83M over its Thanksgiving weekend and passed $500M worldwide by December 6. Rough projections put the domestic total through December 31 somewhere around $290-350M, with Avengers and Dune taking screens from December 18. The $300-320M band sits near the middle of that uncertain range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 27190,
+        "liquidity": 2938,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 67.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "2873443",
+      "event_id": "333737",
+      "event_title": "Will a Chinese company have a top ___ AI model by December 31?",
+      "option": "#3",
+      "question": "Will a Chinese company have one of the top 3 AI models by December 31?",
+      "rules": "This market will resolve to \"Yes\" if a Chinese company owns a model that ranks within the top 3, based on the Chatbot Arena LLM Leaderboard (https://arena.ai/) when the table under the \"Leaderboard\" tab is checked at any point between market creation and December 31, 2026, 11:59 PM ET.\n\nResults from the \"Rank\" section under the \"Text Arena | Overall\" Leaderboard tab at https://arena.ai/leaderboard/text/overall-no-style-control with style control off will be used to resolve this market.\n\nChinese Companies include but are not limited to Alibaba, ByteDance, Baidu, Moonshot, Z.ai, DeepSeek, Meituan, Xiaomi, StepFun, Tencent, and MiniMax. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.\n\nModels will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie remains, alphabetical order of company names will be used as a final tiebreaker. This market resolves to “Yes” only if a Chinese company’s model occupies one of the top three positions under this ranking system.\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://arena.ai/leaderboard/text/overall-no-style-control. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-a-chinese-company-have-the-best-ai-model-by-december-31",
+      "snapshot": {
+        "time": "2026-12-11T06:31:52Z",
+        "crowd": 0.063,
+        "best_bid": 0.05,
+        "best_ask": 0.076,
+        "volume": 107923,
+        "liquidity": 3676,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+          "source": "CNBC",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5"
+        },
+        {
+          "title": "Winter Is Coming: The Diminishing Edge of Chinese AI Models",
+          "source": "Rhodium Group",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQejJhekZaZjZiUVliZWo5a1ZJeFJjNGdsTndndlJtdWJYLUdCWGYxME0zR3Q4aFVmb2tHUkJ6UGFKaWZSQ3lYMnRBdWd1OTJWZTktS3U4dXFYcHd2YkY0UU1xVXcyblU4STVxVHQ3cEhpTWlzSjlfcUgyRXZpUlFzVHpYU0tYZ08zZ3M0MA?oc=5"
+        },
+        {
+          "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+          "source": "The Guardian",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
+        },
+        {
+          "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+          "source": "The Decoder",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5"
+        },
+        {
+          "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+          "source": "Yahoo Finance",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkFJOGNUekNrTG1fcXNIOXo5Sm1qQ0ZYTDU4cFJTd2ZiWlpxOGNBU1JtdXZ3NUtVaV9oTnl6cnZOWTU4MWdNcUQ1Si1FbUF3QlVGZjQ0QjBxUnFpeW5od2J2bFFPZ2dxR2w5TVowUTMwTnoxSThoT3ktTFpvNkZydHYwUDNNaTYzdmNqQ0RvRjl3NU9IUDBOT2JQdw?oc=5"
+        },
+        {
+          "title": "U.S. AI Models Pull Ahead of China",
+          "source": "Briefs Finance",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOME9iUW9nOElEME1lMlVLT3JON0xmb0hkQ20wNFN4N1cyVFUtekxGQlVzYUo3UUlrUFdKSDU3NTB5d2kxMnVaQkFNc0UzbVpEQVVUWlBVOWFNaFpidUc4a2tib2ZGajZvYndBUExYc1RTS0dWYloyZEttWE1yekJlYndDQURUaWlybzlvaFFPQjdHZw?oc=5"
+        }
+      ],
+      "news_query": "Chinese company one top AI models",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "Recent coverage consistently says US models are pulling ahead of Chinese rivals. The top Chinese models are described as leading among open-weight models, not overall. A Chinese model breaking into the overall Arena top 3 within three weeks would require a surprise release, which is possible but unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-11T06:33:29Z",
+        "crowd": 0.063,
+        "best_bid": 0.05,
+        "best_ask": 0.076,
+        "volume": 107923,
+        "liquidity": 3676,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -0.7, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01T3J9nQYomTyM31hF4HJBib",
+  "forecast_at": "2026-12-11T06:33:28Z",
+  "usage": {
+    "input_tokens": 9999,
+    "output_tokens": 3350
+  },
+  "cost_usd": 0.0535,
+  "budget": 41.84,
+  "account": "phase-1.2"
+}
