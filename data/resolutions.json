@@ -1948,5 +1948,10 @@
     "outcome": 0,
     "resolved_at": "2026-12-12T10:26:46Z",
     "question": "Will voter turnout be between 68% and 70% in the 2026 Spanish general election?"
+  },
+  "5622719": {
+    "outcome": 1,
+    "resolved_at": "2026-12-12T10:26:46Z",
+    "question": "Will voter turnout be 70% or higher in the 2026 Spanish general election?"
   }
 }
