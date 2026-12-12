@@ -1928,5 +1928,20 @@
     "outcome": 0,
     "resolved_at": "2026-12-11T11:14:29Z",
     "question": "Will the total domestic gross for \"You Can See Everything\" be between $100M and $125M by November 30?"
+  },
+  "6029656": {
+    "outcome": 1,
+    "resolved_at": "2026-12-11T19:21:38Z",
+    "question": "Will PSOE win the most seats in Cáceres in the 2026 Spanish general election?"
+  },
+  "6029653": {
+    "outcome": 0,
+    "resolved_at": "2026-12-11T19:21:18Z",
+    "question": "Will PP win the most seats in Cáceres in the 2026 Spanish general election?"
+  },
+  "1250830": {
+    "outcome": 1,
+    "resolved_at": "2026-12-11T19:28:06Z",
+    "question": "Will there be at least 7500 measles cases in the U.S. in 2026?"
   }
 }

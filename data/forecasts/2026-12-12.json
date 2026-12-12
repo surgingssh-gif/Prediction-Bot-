@@ -1,0 +1,802 @@
+{
+  "run_id": "2026-12-12",
+  "date": "2026-12-12",
+  "created_at": "2026-12-12T06:29:19Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Business": 1,
+      "Economy": 9,
+      "Entertainment": 5,
+      "Politics": 26,
+      "Tech": 17
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (375 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 42 times out of 125.\n    30-70%: it happened 77 times out of 157.\n    70-90%: it happened 33 times out of 53.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "1117222",
+      "event_id": "143567",
+      "event_title": "Miguel Díaz-Canel out as leader of Cuba by...?",
+      "option": "December 31",
+      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+      "rules": "This market will resolve to “Yes” if Miguel Díaz-Canel ceases to be President of Cuba for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.\n\nAn announcement of Miguel Díaz-Canel's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nIf the specified individual is detained, effectively removed from the specified position, or otherwise permanently prevented from fulfilling the duties of the specified position within this market’s timeframe, it will qualify for a “Yes” resolution.\n\nThe resolution source for this market will be official information from Miguel Díaz-Canel and the government of Cuba; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.0935,
+        "best_bid": 0.09,
+        "best_ask": 0.097,
+        "volume": 898404,
+        "liquidity": 59836,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+          "source": "The New York Times",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
+        },
+        {
+          "title": "Trump administration reportedly offered Cuban leaders exile in Turkey if they give up power",
+          "source": "CBS News",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3pBci1jM2ZvcjRlNWNoWVBCWnEwUzd4dktGOGVET1BZbjdHbDlzeVJjR2w1QXVody1uRXpKa0hONXZpcFQ4U0hEVW5BSk90aXlxcm1PSWZudFItY0NhbWdwVEliSVVTMzZ4dERITV83Yzh2X1E0Q1JwWDJQdVh3R1NRSmhMVGlkaHY3MnBjYl85RUlBUkplNVlEdGk1VVpjZEVBbWhwOFU3SjBxV0M5TEc0REtqMWYtNVZxUnBoLWZNUQ?oc=5"
+        },
+        {
+          "title": "US pressures Cuba’s leaders to accept exile or risk an invasion",
+          "source": "EL PAÍS English",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUtSOVZmTFNuZmhMRU1QaVhpVWtwVHZUT0g0eHUyS0h0QkFyWjhiLTlidGFQa2Uybl80ZUJOTzZvaHlySFJ4T25WZUVpTllGOFYzZ2NHenduLUpNVFhHTmRDQVJISHNiUmF6YXlmbEdBNEZWU3AwdjdwT09vM1YxSDRBYl9VcVBMN2pnamFlcDczNlVSVmJ0V3VMdWV2ZWFsTHlmci00V2oxbGNOUFNoNlJGU1ZZV1JseDBN0gHPAUFVX3lxTFBuMktvSTJjTmNqakZPUFpxVTNTZjRXejlmajlNdkFJckFvOXd0aVZsc3BvdUVvWC1uU3dzcllEWTNSTVVyVWdNbmc4Vzd5OHRpR2g3NjJzOUgzNXg2RVBMTi14NnctOVhuVHpBZlM2ZDFubmJnRll3TVJ0M3lRWTVYWmdvZzItR3ZKTnhtODRaZ3FCQXA0RkhxZ3cwbWNKM3hNRkhyeVJGZjR4LU1WTHBZa1BGZGlQczhlU1FnMUV5UWUyOVlJYkVVeUc5aENTRQ?oc=5"
+        },
+        {
+          "title": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana",
+          "source": "Bloomberg",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOam1JbzR0b2Q0RmVfUlNnZlpxUnJLdjQ2RHJjRDBhZ3BDT1NtZVh4YkZ6WHZ5Q0lYVUI1V0xSNE9kbkRnOHMyaFpYSGVSTkg4eUVZVENUbXh6UVZ0X09VT01ES0c3RWZxOExrWnViamRheldvejJnbV83ZGM5Z2Z1aDFpZG9tVlVRSWk0WVBWSzV4YjJJdEFTRnBUSzFZZjRqLTZDUEktS3puelNPRHc?oc=5"
+        },
+        {
+          "title": "As Trump pushes for change in Cuba, Havana’s international isolation grows",
+          "source": "Miami Herald",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGxOWXRZcWo1Uk51b2NzNFFudzRrelpkaFZvVHFTZFhkTndwbDQxUjAteThCbDR1dEV0OEdYb1NBU1h2N3FKbjZjNWVmbk5vSGxkODFaTFZCZkNUMDdyTkFJQk9INDlJTDEtbDVSVTBBUmtJdXF0N2dQVUJIc1BZZXdBSVhsaEpoenR4WHBZUmfSAZABQVVfeXFMUC1MVk5mOUR0aE1XNi1Ubm14R1pueUxuOUphWVVqX01IV25sRVF5c3Zua2JaOHpVUGdhLWV6cjZWOTVVMTdTYTZlSGI0c2RQa1diUElVUC1jZGItMXUxUjYxb1VjS0xtV25IQ0lRcEhuak15SEZVVHpKZVRmMXFBdk9YZ2h4algycU1RQjRJX0Iz?oc=5"
+        },
+        {
+          "title": "Members of Cuban regime turn to Trump for ‘safe passage’ amid US intervention threat, official says",
+          "source": "WFIW",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNem1HYjY5cXJhd0RjZTdoMTNoaG1URUFsREJBbF9FUXp5Y0JfY25tZDVCNHlaR3FtWFFGTFdQWjJmcVF1RUp3b1hBLUswMGZ1THZxQ3dzYThUbTBYbUN3Qko2Q19qX2k3QkZSaGJoZGJIZjBiQ0ZtS0JkM1Z4bUhfZUZTZkxxVUQtQlpPOGRZZmxEUllkX2lnX3Y5b0VETTJtTUxBZ2ZWdVI0OHpnNGhvcS0tM3Q3V0xKVGpvb2daeGN0dTdtN2hVaUhLTmMzbGM?oc=5"
+        }
+      ],
+      "news_query": "Miguel Díaz-Canel out as leader Cuba",
+      "forecast": {
+        "probability": 0.12,
+        "reasoning": "Leaders rarely leave power within a three-week window, and Díaz-Canel has survived years of pressure. US pressure is clearly escalating, with reported exile offers and invasion threats, and some regime members are reportedly seeking safe passage. That raises the odds well above normal, but a handover by December 31 still looks unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:51Z",
+        "crowd": 0.0935,
+        "best_bid": 0.09,
+        "best_ask": 0.097,
+        "volume": 898404,
+        "liquidity": 62542,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.3 points; counting only part of it (cautious sizing) leaves 1.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "7373957",
+      "event_id": "1375815",
+      "event_title": "Russia x Ukraine major prisoner exchange by...?",
+      "option": "December 15",
+      "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
+      "rules": "On November 11, 2026, following US-mediated talks in Abu Dhabi, Russia and Ukraine agreed in principle to a large-scale exchange of prisoners of war, with the number of prisoners involved still being finalized.\n\nThis market will resolve to \"Yes\" if a confirmed major prisoner exchange between Russia and Ukraine takes place between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA prisoner exchange refers to a reciprocal transfer in which each country releases to the other at least one living individual held in its custody. Exchanges conducted with the assistance of third parties (e.g., mediation by the United Arab Emirates or the United States, or a handover in Belarus) will qualify.\n\nA prisoner exchange is major if at least 1,000 individuals in total, counting those released by both countries combined, are released as part of it (e.g., an exchange of 500 for 500). The numbers released by each side need not be equal. Military and civilian detainees held by either government who are released as part of the exchange will be counted. Releases on different days count as one prisoner exchange only if the government of Russia, the government of Ukraine, or a consensus of credible reporting describes them as stages of the same agreed exchange (e.g., the 500-for-500 exchange on March 5–6, 2026). Releases held more than 7 calendar days (ET) after the previous release count as a separate exchange regardless of how they are framed by Russia, Ukraine, or credible reporting. Only releases completed between market creation and the listed date count toward the total.\n\nThe following will not qualify as an exchange or count toward the total: the repatriation of bodies or remains; unilateral releases; and transfers of individuals not held in detention, such as family reunifications, humanitarian evacuations, or the return of children. An agreement or announcement of a future exchange will not qualify unless the exchange actually takes place.\n\nThe number of individuals released will be used as communicated by the governments of Russia or Ukraine, including where summed across multiple releases in a single exchange. Where a government reports only the individuals it received or released, the number released by each side will be combined from both governments' communications. If the two governments report conflicting figures for the same side, the lower figure will be used. If the number of released individuals cannot be determined from official government communications, a consensus of credible reporting will be used.\n\nThe resolution sources for this market will be official information from the governments of Russia and Ukraine and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.545,
+        "best_bid": 0.54,
+        "best_ask": 0.55,
+        "volume": 32691,
+        "liquidity": 34611,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "source": "The Guardian",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5"
+        },
+        {
+          "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYl9hal9uSFNYNmdjRlN4Y2IwWm9hZXFSeTFWSkxkMEZIWTgwSnBsUHh5d3FTbHFNaTVVeWRyMzVWU2RwMS1YaENJTWhBZENJcHAwVXlPY3hqbWxCOHpPNmNOMC03ZTlpWjlxUDZWNG1aNnMzSjYzdUhqVVppbGpWbk9mUE5wXzdUUTEwdGdSQzBRSTZGcVgwOQ?oc=5"
+        },
+        {
+          "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+          "source": "Audacy",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGtNdXJYWHBzQVVUTTZHRnRDblZhWGxHVWlydm9UVUtyNEtpRzViLWw4cm82MVhVMTB5SG9MUVp1aE9SRnBJaExQMDFJbk5Vbk8yZDNoSk9WNFROa1lsNDUxajA5NGhLekZfRmRVVEt3Z1VXc2tUYkpFS0tpVlZFT0k3VjdCYjdSTDFmZU5TVUM5MGZOdG9QcWRBY3hvSUVFQjctckdoRzQ3QzZWbWhRSi1oVHdCMTB1LUZVOTNUU1B2c00?oc=5"
+        },
+        {
+          "title": "Ukraine negotiating with Russia to include civilians in major prisoner swap – Lubinets",
+          "source": "Ukrinform",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX05qeEd1RURnblR5Zk1mYnZWVWsyaGJ0bjZPX0V2QXVlal9rWnZMaER6NnFBTXhMaEVPN3BjTGxQS1dmLXAwemk1Q0VOS3ptX09mQTlUNkxkOUZvV3A5UlJHX1VrUUNHOERrVnhub2pGU0NCMFJKTEtfYmZ0ZWhScDllalJETVlmOFhBSTc2a1BzbEtaSlZjVVduZkJXamdqRzdNUU45YzM2d05lQXZlVldjUVUzTTV6VENHTHVoMXpkOEZSVzR5WFR4S1lmOXVSTF9rT9IB2gFBVV95cUxOTWh3eXZ2NTdZLVJUS1dHa1FoWHhzQld5d2dvYVNNSWJTSzFnSjNXM0dMamtvUTRubGd3d3dkam1wTEMtdmR0ZWR1a19kOXVLQ1Bqd2w3N0d0ZjBBY3pFQWVpdm1SQWY1cmNaenE0al9JQWowNl9lUUhHNmttLVAyODZmOXgxZ0hpbzQyTkRORHJfSFhuNW1mZHB3MG9nZ2NvMF9TcndXX2I3eFFpRXdsLVBrTFRxUENfQWszMXhnVWF6Um9rZ0ZMeU02Q1RZZFBYYlVfR3RESGZEUQ?oc=5"
+        },
+        {
+          "title": "Belarus says Ukraine and Russia will hold major prisoner swap next week",
+          "source": "Українська правда",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xOUpYS1dtWG5GeER1S3JRY3hhVUEyekNmZjZYTWE4RXhtY1FQUGRWZGk0dUVQUEhTRENHY2dpMEdaeHRRVWlOdmZQM1BZVk9sb2gzeDBOZWwwSjN5WFJydnpKOULSAXBBVV95cUxPMzl3OFZrQXVRWVh1X1ZVeXZlY21nX2F0dU1sN24wOWlYQ0JCb0h1UURINl90eTBWdXEwT1BqYjhyNzBiQTJxYlNheWxjNVhGLWVnc0drSzY0Wk1XUEZCSmlwS1BmSk5PZk5YZ04wTEZz?oc=5"
+        },
+        {
+          "title": "Major Prisoner Exchange Between Ukraine and Russia Expected Before Christmas — Kushner",
+          "source": "REFORM.news",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2hnUzBYVFRCM2JDNE1YWkcxcllXVDRCd0xxdmZQZFhzQmF4ck9nejZaVkl3eTh1VlJzWmcxdnNIRm91Vm1HSW1tLVN1ZER1S2RzWUxUOUl5Z1RJSUF5Wk9KZElRZXdvMGR3Yml1VjdEVTl5aXBSUlo2Tkh3WUppbVRKT0xwbmQxQTBsNFQtRHFROU5nZEEydFBRRm1JUXVNSVFUSXVlLUlpQWVz0gGyAUFVX3lxTFBEZWhoM0M0RXBMN0pQMVJNanRYQ2paeFcxVlpUY0IxbU9QeF9MR19mQW8xZXhlZDQxdUVyTHpTWExwMlNKOXE5UXNPS1cxYW0wdXd0blFuU2FpbDRMa3JSUDVuWXVCY1BOZHpiaTNtcVkzdmZQTjFTeWViWHltc2lKQ2Q3UUZVcHlPeFVBSEVDc0tVLW5pcmo3N2xOdGI4R2dWQ0pEd2JxOU05TmduV0JsdGc?oc=5"
+        }
+      ],
+      "news_query": "Russia Ukraine major prisoner exchange",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "A swap billed as the 'largest' has been agreed, but Belarus says it will happen 'next week' and US mediators talk of 'by Christmas'. That points to sometime in December 14–20 or later, and the deadline is December 15. Large swaps often take several days or stages, so getting 1,000+ releases done by the 15th is less likely than not."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.4673,
+        "top_price": 0.46,
+        "shares": 69.55,
+        "stake": 32.5,
+        "fee": 0.0,
+        "cost": 32.5,
+        "gap_pts": 29.0,
+        "edge_pts": 14.2,
+        "sized_on": 0.3975,
+        "kelly_full": 0.2639,
+        "fill": "order book",
+        "levels": 2
+      },
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:51Z",
+        "crowd": 0.545,
+        "best_bid": 0.54,
+        "best_ask": 0.55,
+        "volume": 32691,
+        "liquidity": 34293,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Bought NO (AI's gap 29.0 points; 14.2 after cautious sizing)."
+    },
+    {
+      "market_id": "7373971",
+      "event_id": "1373261",
+      "event_title": "Russia x Ukraine prisoner exchange by...?",
+      "option": "December 15",
+      "question": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+      "rules": "On November 11, 2026, following US-mediated talks in Abu Dhabi, Russia and Ukraine agreed in principle to a large-scale exchange of prisoners of war, with the number of prisoners involved still being finalized.\n\nThis market will resolve to \"Yes\" if any confirmed prisoner exchange between Russia and Ukraine takes place between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA prisoner exchange refers to a reciprocal transfer in which each country releases to the other at least one living individual held in its custody. Exchanges conducted with the assistance of third parties (e.g., mediation by the United Arab Emirates or the United States, or a handover in Belarus) will qualify. If an exchange is conducted in multiple stages, the first completed stage will qualify.\n\nThe number of prisoners involved does not matter, and the numbers released by each side need not be equal. Any swap involving military or civilian detainees held by either government will qualify.\n\nThe following will not qualify on their own: the repatriation of bodies or remains; unilateral releases; and transfers of individuals not held in detention, such as family reunifications, humanitarian evacuations, or the return of children. An agreement or announcement of a future exchange will not qualify unless the exchange actually takes place.\n\nThe resolution sources for this market will be official information from the governments of Russia and Ukraine and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.555,
+        "best_bid": 0.55,
+        "best_ask": 0.56,
+        "volume": 29463,
+        "liquidity": 40167,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjNlN2MwUkZSVkJWM0VDamZHRXZNUzM1LXBWOXdnaDJXZmhPUmlOUThDLThsdEdiS1FkTFNPS21ma244VFAzVnF3S2t6Wm5vZFBCN3dEd0FHWjQ0YWRlMjlWV1YyWDhsTGJ6QlRLM3lJMjFMREtCWUVqak8xSnNLLWNKMTUtZDl0a1lvTWpnTHdmTHJjZ0E5cmkyUnIyT0lmRVHSAacBQVVfeXFMTjhoNFYzYmEtRlVPXy1JYTFZelBnOFlIVjBxMV93eEszZFJpYzZuZHZjUHNMcDAtaUEtUTlyX2l6VUhjVVR6OHgtTFR5UW95UDdxWkRrNXZpc3FmR0dOb09DMG51WWV3Skh3UjQ0QnplNnV6bEwwem1jT3BCOXZ6UGd6TW5SXzhEbU44UWdmdnVUcGdIdGFQY0l3NHVGbFVKX1hIOHN1c2s?oc=5"
+        },
+        {
+          "title": "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine",
+          "source": "The Hill",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUZmTXM2NjZjZ0JQRWU5VGRQWFdtX3dCOHlNcmhLNjVkSVVDZmFIRjgwcnZOaUlldmJCeHpmYjlmUHJfS3AzczhKSEE4VnZMTnZic28yalRESy12cnRjb0tNV1J2SmtDZmQ1WE9pVFBkXzExRmV4RlJET1FuTTdrV3o0OGl2UkFaaGxXZk10SdIBlAFBVV95cUxOaDBaVG5KRkZIeHRqNjAxYklEOURBYm1tMFVpRkY0OHV4WXJNanpUMkdJNTVoUEVtRmEyUUszTjVUUVNuSlB3dnpielphUERDc2s2X3dWQU9JbmFmQlhoOVlPVjdzaDNrM3IzcFJ2Ym1mYmJPWFNFOTZseTB0elRNSTNfeE1LSEpFb1BZdHc4YUd2bGdy?oc=5"
+        },
+        {
+          "title": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine",
+          "source": "CBS News",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclRUdDNHYmJ5YjlVUDhOVTNCdHJmR3ZFQVFBYlphX1FSeW14Wk5CSjAzRm1IdjdYbHdkT2diTUxtbHBmcjA5YktCUlZEQV9IcGFPLU1Tem5qRjM4cGFsRFQyNUdIb0xlMFUtUE9ZdFFTcWptaW1HNVVZU2c5VkF3dEV3dDRJMDA?oc=5"
+        },
+        {
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "source": "The Guardian",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5"
+        },
+        {
+          "title": "Trump says Putin agrees to holiday ceasefires, prisoner swap with Ukraine",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDFOTVFJZzVCeGUtVUdQblZIY3p4NDdVaGpiTWxxOXFpZy1iRmZSdnBuSjF5dDFiZHRPLThfSHR6dUpZNHRnZWJucHRmdjVCTDVUWGhyWWFNdzdQREh5SGpkeUZueVBiOGZudGxnSVFNQ0xnOEo2WENHZDQxVEVxaDNkYmlsenRkVXU3b0lDSElDZkktQ0FLcHEyTXE2R3RSbnYtSk9FbWZPOUZueGF2ag?oc=5"
+        },
+        {
+          "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYl9hal9uSFNYNmdjRlN4Y2IwWm9hZXFSeTFWSkxkMEZIWTgwSnBsUHh5d3FTbHFNaTVVeWRyMzVWU2RwMS1YaENJTWhBZENJcHAwVXlPY3hqbWxCOHpPNmNOMC03ZTlpWjlxUDZWNG1aNnMzSjYzdUhqVVppbGpWbk9mUE5wXzdUUTEwdGdSQzBRSTZGcVgwOQ?oc=5"
+        }
+      ],
+      "news_query": "Russia Ukraine prisoner exchange",
+      "forecast": {
+        "probability": 0.29,
+        "reasoning": "This only requires any exchange, or the first stage of one, by December 15. Reported timing ('next week', 'by Christmas') makes a date after the 15th more likely. It is slightly more likely than the major-exchange question because a first stage alone would count."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:51Z",
+        "crowd": 0.555,
+        "best_bid": 0.55,
+        "best_ask": 0.56,
+        "volume": 29463,
+        "liquidity": 40224,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Skipped: already 2 open bets on the same story (limit 2)."
+    },
+    {
+      "market_id": "5730959",
+      "event_id": "1194191",
+      "event_title": "General Mills Q2 organic net sales growth?",
+      "option": "-1.5% to 0%",
+      "question": "Will General Mills Q2 organic net sales growth be between -1.5% and 0%?",
+      "rules": "This market will resolve according to General Mills' announced organic net sales growth for the second fiscal quarter of 2027, as reported in its official company earnings materials.\n\nThe specified metric will be considered as reported in the company's official earnings materials. Subsequent revisions will not be considered.\n\nIf the specified company's official earnings materials for the specified quarter are released, and the specified metric is not included, this market will resolve to the lowest bracket.\n\nIf the specified company does not release quarterly earnings materials for the specified quarter by January 31, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nIf the specified metric is reported as a range rather than a specific number, the midpoint of the range will be used for resolution of this market.\n\nThe resolution source for this market is General Mills' official company earnings materials, including press releases, investor presentations, and regulatory filings. If the specified metric is not reported in these materials, recordings or transcripts of the company's earnings webcast may also be used.\n\nNote: This market will resolve based on the most numerically precise version of the specified metric reported in the company's official earnings materials. Only the specified metric will be considered; alternate versions that differ in definition or scope from the specified metric will not be considered.",
+      "topic": "Business",
+      "end_date": "2026-12-23T14:30:00Z",
+      "url": "https://polymarket.com/event/general-mills-q2-organic-net-sales-growth",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.325,
+        "best_bid": 0.3,
+        "best_ask": 0.35,
+        "volume": 19123,
+        "liquidity": 2308,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "General Mills: Cheap Enough To Hold, Not Cheap Enough To Buy (NYSE:GIS)",
+          "source": "Seeking Alpha",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1VoNEhFVWNjeVhubklUX0JhYURvNVZJMWdUMTdWLXBuN194Z1JPVGFzdjhrZGJ0bGtxVk5FdXZnYUp5SGxqbnZhYzhVOENDdVBNN043akJ1MWtwUnJCc0V4dnNqc1J0QjlPRTF0LVlESFhvUG4wV1BRSkl0QVk0dXg2N3k2cUpZdXliTktpbWQ0ekVkM2FBcWJfbEQ3X2Zr?oc=5"
+        },
+        {
+          "title": "General Mills (NYSE:GIS) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDRvanpEbzNoWVRHRUE2bXQ3NEw3b1FEM01vSC1fS3Z1MTVmUzFROWJKNEFRaGNpekJyTnhMN0J5LUkxTU14ZU9sWThLdS1ITmRSNkhxY0FQMWVLdWRMZnpEX3ZfbzVoaWpyNEprV1FiR3JrdlNYd3E3Mk03cHNkbDE4TS1UUjdaRlRr?oc=5"
+        },
+        {
+          "title": "Hormel Sank 14% on Its Profit Outlook. Hormel, General Mills and McCormick Now All Yield Over 4%",
+          "source": "TIKR.com",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVo3a2RIWVVPRC1hcEZZVjhuWnhWUE9Na0lsZzd5VVpDTjhKaGxFdFFOeGJMMldIVXJjaDdGcWUzeF9RUWhqN2VCeVo1bjZVMS1wby0tUmVvcVc3cUUyZVNWTHJKYnYxUlVJZkJvYjNSS0FmZzBJZFJ0THRDbWl5NXpIdmhKUVh5WXgyNUNFMlJsMEV0Zm5raDZaUWNaeGpNQ0IwWXZPZGljekxkb2gwa19mN2gxYktTTWc?oc=5"
+        },
+        {
+          "title": "General Mills: Earnings Outlook And Watching Deteriorating Fundamentals - Remains A Sell",
+          "source": "Seeking Alpha",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHA1b1FYNXQ4dHdfQ3E2QUhmUXhBUHhYWFFzcWRwVDU2dGZ3ZXJHVjhCTk5FXy1RX3lKMThtc04wZzhrbGNLWm5zcTZSOV9jUlJRM2FZMTI5VzhZcGhsLWRBUDJwVGJwTWhNMXVuODJmcy0zRi0ta2J1QUx4djY5VTdnTEtCTjNtS0Y5TzE3ZnJkRTFTaEs5SDNXSUhXVUNYdm5fWHphUnE4a3hudXFNZURfRk9pYXF6VTdFNXlvU1RZa0pi?oc=5"
+        },
+        {
+          "title": "General Mills vs. PepsiCo: Which Dividend Stock Pays You More in 10 Years?",
+          "source": "TIKR.com",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWS0zZXRCWjVNV2VEV0RvNkFZaTdZdTF1UkJkYjNGTU1XMENsQlI2OUpQcDdzczZ6MzFETnFWUWt3MUFZWTNXci0yMzQtZElzN0JrcDB6aUs3SE9NWTZmSE1GWi1hUE45aW1OS001dDVZMFNiN01JODMwV3V3Zk04YWtnVjRLZVRWaFBGcUN6Qk01NXpCUzFJVU1qa2V4UQ?oc=5"
+        },
+        {
+          "title": "General Mills names Dana McNabb as CEO, effective Jan 1, 2027",
+          "source": "scanx.trade",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0pFeUhYSHFGSy1zS3JZekN2bEVLdnZ0QXZ0WnZ5bXZxeFh3Q2EzQl9SdldTdXFkRklOM3Rnc094aEZHeFpkMUdCLUlSdkNZWFM2aDcyX0Y1bzVqcFZ6QVh4V0lHdWpJTHE0bG9LcHk4WmdBeTRBM1d5cDVDbzMzWFM5VU0tckdfZER2Q2JOTzNXZkJtWWgxQWZXRlVIUVRpaFVabWRkcXcxOEVPOEsxMzlfYw?oc=5"
+        }
+      ],
+      "news_query": "General Mills organic net sales growth",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "General Mills' organic sales have recently hovered between slightly negative and about flat amid weak volumes and price investments. Commentary points to deteriorating fundamentals. The -1.5% to 0% band is a plausible central outcome, but declines worse than -1.5% or slight growth are also quite possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.325,
+        "best_bid": 0.3,
+        "best_ask": 0.35,
+        "volume": 19123,
+        "liquidity": 2302,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -1.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "1132795",
+      "event_id": "150178",
+      "event_title": "China Annual Inflation 2026",
+      "option": "0.6 – 1.0%",
+      "question": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+      "rules": "This is a market about the variation of consumer prices in China over the 12-month period ending December 2026, as reported by the National Bureau of Statistics (NBS) of China.\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) during the 12-month period ending December 2026 according to the monthly NBS report.\n\nThe resolution source for this market will be the NBS Consumer Price Index monthly report released for December 2026 (https://www.stats.gov.cn/english/PressRelease/), currently expected to be released in January 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Press Releases page (see: https://www.stats.gov.cn/english/PressRelease/), locating the table named \"Consumer Price Indexes in December 2026\", and finding the consumer price index figure in the column labeled \"Growth Rate Y/Y (%)\".\n\nNote: the resolution source for this market will be the official monthly NBS CPI news release which reports inflation during 12-month periods to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+      "topic": "Economy",
+      "end_date": "2027-01-10T00:00:00Z",
+      "url": "https://polymarket.com/event/china-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.45,
+        "best_bid": 0.43,
+        "best_ask": 0.47,
+        "volume": 96248,
+        "liquidity": 4631,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+          "source": "Reuters",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5"
+        },
+        {
+          "title": "China's consumer inflation eases to 4-month low of 0.6% in November",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEhfUUF6cm8wOUgzMjcyYVQ4UzJ6TWpQUzNhVmowT3hETVZValhlaWJTMjF0X3pHQ2JVOFhjajI4NUpYOTJYdGZvbGl5U29LTGZnR0NLaHpnUnU2MWNwRzh0MEltQ1ZsNV9IMDkza1VoNWp3QnNGQmNvb1lwMGRRc2xRY3pHc2luWG1TN2JSRmxkM2NsV1BjR3hUejlTQkM3SDlYb1FDdG8?oc=5"
+        },
+        {
+          "title": "Inflation eases in Nov; recovery to pick up in '27",
+          "source": "China Daily Global Edition",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEFGcXNRazduZmZFYTJYU3kwc1BoZkFlOVdTeGxVa0p0NXcxYWwxUms2Z1daMWxHcUZCN2JZcWpLVzNTdGhZSjNTeG1lZTh4bW5Ra1BlS0VHejF1VDltMUlyZmxVQUZvT21IRU9XY2puRUEybEhCSmdHUjhTV1QwQmp3?oc=5"
+        },
+        {
+          "title": "Fed hikes rates; US home sales fall; China inflation softens",
+          "source": "www.equiti.com",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON3BHR2Z6NFB0V1BlUmlkM2daLS1FclRxbWVwQ1dHWDVpRzk5NFltRFB3OVZ6YVh3ZndCYUlQdjFKOEkxNjNYbURndy1zYW9UMmNnVTROVW93YTFfWDZ3ODJNTXNFeVlBcnJjcHRqalhVM0R3VFl4ZkhkWjh2eFUzWWVzVWtlSFFyUjFOOVBueDNiblpWUnR5bjJmWDh1ck9UcUVpY0tLNlA?oc=5"
+        },
+        {
+          "title": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid",
+          "source": "Goldman Sachs",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5"
+        },
+        {
+          "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1FTNThEY0RkaVl3LTJzZDdDVF8wX1NERHNvNlNzTWotU3ptblZtQTJIUm9BZFI0Z0hfMnJEZWNBOE5CREJyTmxuRlFLMHFWcFoyUlgxLTU0QXNJbFBhVnBlUnNnNEdaR2dqaGM5dkZGRl9VTGNZTlZyR1RJTFVmbUFBZ3cxVHRtazZjOXlB?oc=5"
+        }
+      ],
+      "news_query": "China annual inflation | China annual inflation economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "November CPI was 0.6%, a four-month low and right at the bottom edge of this range. December 2025 had a relatively strong monthly rise, a high base that tends to push December 2026's yearly rate lower. Lower oil prices and soft demand add to the downside, so slipping to 0.5% or below is roughly as likely as staying within 0.6–1.0%."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.45,
+        "best_bid": 0.43,
+        "best_ask": 0.47,
+        "volume": 96248,
+        "liquidity": 4566,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -2.0 points, under the 10-point minimum."
+    },
+    {
+      "market_id": "6656724",
+      "event_id": "1310214",
+      "event_title": "GPU rental prices (H200) end of December 2026?",
+      "option": "$6.50+",
+      "question": "Will the Ornn H200 Index be at least $6.50 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn H200 Index price for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically, the H200 Price Index (OCPI-H200) data available at https://data.ornn.com/markets/h200. The specified finalized daily value shown will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-h200-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.41,
+        "best_bid": 0.39,
+        "best_ask": 0.43,
+        "volume": 23498,
+        "liquidity": 5671,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "SpaceX Cuts AI Chip Rental Prices as Anthropic Returns GPUs",
+          "source": "SuaraGarut.ID",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80Vm8zbUg5SVVLQUZmV1BMdnVxMldLNlhfdjJHMS0zbzlwMS1rUXFkbjcyZmxwQUlQbUdfT2YwQ1U3UTVSQ2szUGFBclRRaFlSbU1VR0NISW5lZjdMWHhDcDN6WQ?oc=5"
+        },
+        {
+          "title": "Elon Musk claims ‘high-quality networking’ drives up GPU rental costs for large AI clusters",
+          "source": "SDxCentral",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzhCZl84UFdVX1Y4VWdJbDM2VGRGVWpXUF9BVjVqSXFVeFkyMURub0RVLW9hcGtfMlBKTEkxTkZzQVR4ZkthajFILU9VTnJwWjd4dEtiS05rSzgtTzZZaG9nQmR2LW9BZXNkeEVjbkpyNTRpMllXdnNnQWU0WWlENElUSE9ESUVfb2J5bTl1Q2hfTFg2RGNlNFVrMjVldUZhZmFyUmU0YjdNZHJqcGRhY2dzWU5WNDVUTWI2WmV1Zw?oc=5"
+        },
+        {
+          "title": "Don't Call It A GPU Glut While Nvidia Rental Prices Are Rising",
+          "source": "Forbes",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY092QVZYcDNHUzlpLUFSMklhQzJCS0dDdDRyNk5BRWNPd21MWklzQ2xjNm00U1BhdUpmWEI4NG1OdHhxOFJ2VjJFcGRSUVMycnA0TEI2dFdYSWFhUG15UFEtdDZkeG9mNjF5Rkc4MkNJQmpZMFZJZUxCZkgtQnM4MnJVeGFDVTJkYk9uY2FlZGpRRHNyUkdMWHhybFBBcjRzT3pDSDZOU1lMNXQ1aXEtTVl1Yw?oc=5"
+        },
+        {
+          "title": "SpaceX sees sharp rise in GPU rental prices for large clusters, says Musk",
+          "source": "Crypto Briefing",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDZ1NDdnRVJER1F4d2R0T3dOajFiRngyR0Vtek9aY0o4bExQNEhRU0RlNk5hREdrMG1qMEVWU3B3QTA2MTBnUzJhQzVVdWM3SGcwdUNRU3dZZ3ZCa3Z0ZEJLYmFabzZGSzZFSmN5OA?oc=5"
+        },
+        {
+          "title": "Blackwell GPU rental prices fall 10% in November, the first monthly drop, as new supply frees up short-term contracts, says SemiAnalysis",
+          "source": "Dealroom",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYXVMcC1CV2lHZG0tREFuYjFxUWNIV2RwSTZBcmRtZlZaQ3JPempzX3FvQ3dlcG1IZW5pejNMVWFHMUVtOUFYckJDdkg0eFFxVXJYUWRVc0tjZnhQUDdaSVd5dGQ2eElIVUViSnpFRERBNFJiRmJpQzh5cng2UGlDSTZkSFZwSVQ1dXVEcGdRMFZoQnNxU3QwR3FsU0JwV3g2T1FZUTBoVGdsR1VzdWhVQTlQZ1p6c2ZMNm1XMWtTMExPQVlTTWd1ZElFdERnQUlIRmZ0d051NXZTV3lPTUFMZ2dtRWFiU2ZTdjhSLVZXTXBlTG5NejU3cWlB?oc=5"
+        },
+        {
+          "title": "Musk Says SpaceX Is Seeing GPU Rental Prices Increase Significantly For Large Blocks Of GPUs With High-Quality Networking",
+          "source": "TradingView",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMXVGVTZwd181cTY0WlZFTFdFc2JpYUlKSGxaaEdDQlhYbUFfc0Zpb1NCdkxFSEtZQktEN0dmS0R2ZzR2QjUyM0dHY3RkVlZPdDJaZEl6REtTVndCQ2VaSjQwZEV0M0hBZC1qNUhIay1CN2hRdm1VbXRRZ0tsVFRSUFRuMDA3ajR4Ymx6UDR4MnZSUl9OeTY2TGI4WU5HY2xsYkt5Rl90S3lsUHVyU09vSG1oakRPbmc4YzhGUGxNWWhsOTlPd3dCbkFQd3E3QkJYNWlmVU80bkRlOEwydkJBX1FGdEl3NU1KODdZdWFvMlhLOVBxX3Jzc2VMWm9HbFQ1dG9RY3pvUmdHYThhVFBRelZrUXNVYjZMREZ3?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "The index was at or above $6.50 at the end of November, so it starts near or above the threshold. December news is mixed: Blackwell rental prices fell and SpaceX cut prices as GPUs were returned, while Musk says large well-networked clusters are getting pricier. Roughly a coin flip, leaning slightly lower."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.41,
+        "best_bid": 0.39,
+        "best_ask": 0.43,
+        "volume": 23498,
+        "liquidity": 5731,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.0 points; counting only part of it (cautious sizing) leaves 0.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "6069585",
+      "event_id": "79123",
+      "event_title": "How low will 10-year Treasury yield get before 2027?",
+      "option": "Below 4.8%",
+      "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 10-year yield is lower than the listed value for any date between market creation and December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 10-year yield is lower than the listed value, or once data is available for all days in the specified period. If data is not available for all days in the specified period within 14 calendar days (ET) of the end of that period, this market will resolve based on the available data at that time.\n\nThe resolution source for this market is the Department of the treasury, specially the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"10 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025).",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.41,
+        "best_bid": 0.39,
+        "best_ask": 0.43,
+        "volume": 68360,
+        "liquidity": 2824,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "India bonds seen rising as Treasury yields dip on weak US data",
+          "source": "TradingView",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2ZfOXJ2ZmExVG5oQVRhQV9JcmtXLUpicE53NVJ5VDhwNEFSc1RPWDhmQmp2LWNaYjFJRzJPNEZIbWR0S0NhZTd5N01CLV9ScHV4RnhuOWxaTGx6MmZXa2JWVlExeURmWVZFd0FzbU4wVVBLNTUwaGpza0w5bFRyRkg4dTVzdnlwLXdCZ21ZZjJ4dmlWb3U5MUdYNG83Z1B6QXZUV0I0UlQ4ZjNLR2otZmhNMmtPVm9JWHpPX0ZoaG9mbFZaY3VTME93RmY?oc=5"
+        },
+        {
+          "title": "US dollar index dips below 105, 10-year yield falls under 4.9%",
+          "source": "China Labour Bulletin",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjI2bk4zZkxFSkxoaFZ6a0RDbERsOHhjc1QtQnlIaF9CNlJVTWpUQllvMjhOTzJZZkp2WEtXWXBuZVFXWEdRVmYwR29zQTd5RHhQb1BIOUJ3Si1JaHhjMTZ2NGlNTF80VGVtek0xTzJsLV9ET1pMRTR2TEZuMDBJcUlBVTZ3cEFTMUg4Zy1sNUlfNUdPbDVCTlB6blFNdFk?oc=5"
+        },
+        {
+          "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo00gF0QVVfeXFMT0IwMU9lUjB5RG9NalFJcHBnRXQ2RFh2dkZ4bVIwWHlaX3Y1QUdJemFxODRVcHgwOXBKcGEtZHBna0Q2SEdrZFktWHZEZzBJT2R2Tl82clg1UVVFQW83bnBtU3JGM2o5VzJBMWxXNDhNdGRsejQ?oc=5"
+        },
+        {
+          "title": "Gold rises 0.70% as Treasury yields dip below 5% and the dollar pulls back ahead of the Fed decision.",
+          "source": "Pluang",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVJEVWVrR2d3T05DWTJZaHpXazlIYVR0WmVJUzdZMFhSN1IyOXBNZ29YSlU5VXVqbEE3ZFpVWDJCRVhjRG00ZGlId01lQ0NlS3dRZkdMVU1iV0NESTZfSDJVQVpQM3Vkd1B5TThGTmt3V1p4RkZ4Q3JmUDRSZXh3SEdYYjg0cFhvajVXTjMyQ3dqREpKM1J0X0dB?oc=5"
+        },
+        {
+          "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
+          "source": "FXEmpire",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5"
+        },
+        {
+          "title": "Treasury yields fell as investors sought bonds after an AI-linked stock sell-off, with the 10-year yield at a two-week low.",
+          "source": "Pluang",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNay1ZV19yeUxTcGt6bWZUY0FpVXFGVzUxWGUtdnZWVWw2LTRUbmFxNHhCSkhoa1JYUWg2c3FPQlhjU3RUTENSOWgzSERNc1FTbW1Tdmc1TnpWZUVsbDdrS0NFYUN3U1BoVHZhc25WaERnZWQ4cnl6aWt0TXlvaUNTOTl3VUxqRVVQVVJQREN6b1JpeUpvOFhN?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield dip | Treasury yield dip economists forecast",
+      "forecast": {
+        "probability": 0.55,
+        "reasoning": "The 10-year yield just fell below 4.9% to a two-week low, after weak data and an AI-led stock sell-off. It needs to drop roughly 8–10 more basis points in about 13 trading days, which is well within normal volatility. A Fed hike pushes the other way."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.41,
+        "best_bid": 0.39,
+        "best_ask": 0.43,
+        "volume": 68360,
+        "liquidity": 2541,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 12.0 points; counting only part of it (cautious sizing) leaves 5.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "4412321",
+      "event_id": "994486",
+      "event_title": "How many Millennium solutions will AI labs announce in 2026?",
+      "option": "0",
+      "question": "AI labs announce 0 Millennium solutions in 2026?",
+      "rules": "This market will resolve according to the number of distinct qualifying Millennium Prize Problems for which an eligible AI lab announces a solution by December 31, 2026, 11:59 PM ET.\n\nEach qualifying problem is counted once, regardless of how many eligible AI labs announce a solution to it or how many announcements are made.\n\nThe qualifying problems are, in alphabetical order, the Birch and Swinnerton-Dyer Conjecture, the Hodge Conjecture, P versus NP, the Riemann Hypothesis, and the Yang-Mills existence and mass gap problem (https://www.claymath.org/millennium-problems/). Announcements concerning the Navier-Stokes existence and smoothness problem will not qualify.\n\nA qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem has been solved; announcements of partial results or progress toward a solution will not qualify. The announcement must present the solution as the work of the lab, its researchers, or its models, alone or jointly with outside researchers. An announcement that only credits or congratulates outside researchers, including researchers who used the lab's models, compute, or research credits, will not qualify. No further confirmation from Clay Math Institute or any other organization is required.\n\nThe eligible AI labs are Anthropic, Google, SpaceXAI, Alibaba, OpenAI, Baidu, Z.ai, Xiaomi, Moonshot, Meta, Nvidia, DeepSeek, MiniMax, Meituan, Amazon, ByteDance, Mistral, Tencent, StepFun, Microsoft, Harmonic, Axiom Math, Math Inc, Safe Superintelligence, Thinking Machines Lab, Reflection AI, Periodic Labs, Apple, IBM, Huawei, Samsung, Oracle, Salesforce, Cohere, AI21 Labs, Reka, Sakana AI, Poolside, Magic, Perplexity, Anysphere, Kuaishou, SenseTime, iFlytek, Baichuan, and 01.AI, together with their subsidiaries and research divisions, and any other company with a model listed on the MMLU-pro leaderboard (https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro) at the time of the announcement. Announcements by any other company, organization, or individual will not qualify.\n\nThe primary resolution source for this market will be official information from the eligible AI labs and/or their official representatives; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.778,
+        "best_bid": 0.777,
+        "best_ask": 0.779,
+        "volume": 592036,
+        "liquidity": 3892,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+          "source": "Quanta Magazine",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTBYaWxLcTVJdGpHMzRNQm5Rb3A2SGlHTTBhU0dKbWFXdXc1VXBzNmxyZWRtbmY2V0JEZ2hpZk93WkN2UUpKM2MzTTBQUmhVUDllNWRRSjlIMVgyT2dTTFhuaDVtQTBKOEd3a0JFS3NpcXpzYmYtYVRPQzc3Q1RYTmZ6S183RTVDUzlHcjRGVWpCcU4wWVF0Y3A1bHI2T0w3X2JaUTh5VXltTm1wOVpxVDE5c3BUVzlfSk1qUmRGNA?oc=5"
+        }
+      ],
+      "news_query": "AI labs announce Millennium solutions | many Millennium solutions AI labs announce",
+      "forecast": {
+        "probability": 0.94,
+        "reasoning": "No AI lab has announced a full solution to a qualifying Millennium Problem. The Quanta report describes only a partial Yang-Mills result, which explicitly does not count. A full claimed solution within the remaining 19 days is very unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.778,
+        "best_bid": 0.777,
+        "best_ask": 0.779,
+        "volume": 592036,
+        "liquidity": 3887,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 16.1 points; counting only part of it (cautious sizing) leaves 8.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "5194666",
+      "event_id": "1116431",
+      "event_title": "What will the median home value in New York City be on December 31?",
+      "option": "<$445K",
+      "question": "Will the median home value in NYC be less than $445,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in New York City, New York on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for New York City (Parcl_ID: 5372594). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 1000 square feet, which is the median home size in New York City. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/58)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.185,
+        "best_bid": 0.165,
+        "best_ask": 0.205,
+        "volume": 26080,
+        "liquidity": 3735,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "How much debt does the average person in New York owe?",
+          "source": "USAFacts",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMHYtM2N0X2dIcjI3RUlObS0zUFBoOU5heXJjeDVBUHBhVU1SN3lXQW1vRUJUeEdueTZybkhNdEIyWEE0NGJ2UTE2N3hSbjhYR0YyYmY2aHpldVpRY0RqczV3d0xuSFpnS1A0d1hZOXV2YzQtUV9ubXFEVC1yWkpvUVp2ZHFrdjZhQ1NPa2w2cWRXZw?oc=5"
+        },
+        {
+          "title": "Move Over, Florida: 2 WNY Towns Just Beat Almost All of New York for Retirement",
+          "source": "Step Out Buffalo",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1Rrb3FERXptVEU0eU1TUTh6Wkw2VzBQOXZPWEQ0WHBFOG84bElMT1VTNkZ0WW1NOTdZdllyNk8taWtDcGlMNnVzbVhwY3FvRHlMS2FpNVQ5Z2kya042MkM5UkpYMGI3MFUtZ1JCYVl2NVJPcklDVXQ1Y0J2OEZ5QzNIVmw?oc=5"
+        },
+        {
+          "title": "Taxes: How New York Compares With Other States, 2026",
+          "source": "Empire Center for Public Policy",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFJRQVBHOXBpVnFZSWx4WVFWZmo1YzZJOHZUQ25QZFlMaUZJb0FIRW9IOVBXbFJZM2xRQUZwMlNnVDlVNTdRMmE4ckI5c2sxVl9LbWk4QlVVc0RjNHBremFDd0pCYzNfekNrYTlBNFNQelpqaWNpYkczWkc4ekJxZVM2c25Fa1RSc3FhTGlqNXhQSmxkeFlIVA?oc=5"
+        },
+        {
+          "title": "Report: New York Lags in Housing Construction",
+          "source": "Long Island Life & Politics",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2J2Tlc4anZJa3ZxMlQ2Z092NllOWVkzNWs5Tm1rNWRaSnBTazFEakY3VG1zaTFxdnZYU2RhNVgzc3JVcTNqQW42WWVLdENwNXg3TzZvTzN5bFp5SkxNVUZ6OVVpdXdMNV9aTHR1Z3VHWGRGVm85eTRpYUZaU21ncVlaMmhXQjgtWXZ4cw?oc=5"
+        },
+        {
+          "title": "New York Christmas Tree Prices Average About $126, Up From $116 Last Year",
+          "source": "Wisevoter",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHhVc2plNGFDZFVtS2lSWVV5cDZ3bk1KaC11RUR6UTJMZi1hZVIwaWpvUXNBZGtsNmExakF5bFJlZGNRMWlkYml2emlhN185dG8yQUhpcDVGbW1QRExuSVRJQTl2X0x2a2puQzM1Ym1PcndqSy12QWRObjRCdGp4MXBpdnNDemQ4RnVLYlZIRVZVeEU?oc=5"
+        }
+      ],
+      "news_query": "median home value NYC | median home value NYC December economists forecast",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "I lack the current Parcl NYC index level, so I'm uncertain where it sits relative to $445,000. Home price indices move slowly over a few weeks, and these brackets usually sit near the current value. I lean modestly toward the value staying above the threshold."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.185,
+        "best_bid": 0.165,
+        "best_ask": 0.205,
+        "volume": 26080,
+        "liquidity": 3736,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.5 points; counting only part of it (cautious sizing) leaves 3.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "7029497",
+      "event_id": "1383747",
+      "event_title": "Next Gemini Carbon (4.1+) released on...?",
+      "option": "No release by December 31",
+      "question": "Will there be no next Gemini Carbon model (4.1+) release by December 31, 2026?",
+      "rules": "This market will resolve according to the calendar date (ET) on which Google's next Gemini Carbon model (4.1+) is made available to the general public.\n\nA qualifying model must have a name or model identifier that includes \"Gemini\" and \"Carbon\" and be designated as version 4.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.1 or higher named in the same manner as Gemini 4 Carbon would qualify, including a new whole-number generation such as Gemini 5 Carbon, while models whose name does not include \"Carbon\" or which retain a version designation below 4.1, such as Gemini 4 Carbon (released November 10, 2026), including any rollout, promotion, snapshot, or reasoning setting of it, will not qualify. Specialized modality variants, such as image, TTS, or Live models, will not qualify.\n\nA qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by Google as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.\n\nThe primary resolution source for this market will be official information from Google, with additional verification from a consensus of credible reporting.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-gemini-carbon-4pt1-released-onptptpt-20261113",
+      "snapshot": {
+        "time": "2026-12-12T06:29:13Z",
+        "crowd": 0.9,
+        "best_bid": 0.88,
+        "best_ask": 0.92,
+        "volume": 38491,
+        "liquidity": 2038,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Chinese AI Labs Turn to Gemini 4: 2 Models Targeted",
+          "source": "shattered.io",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHktTDlUWGhFNmlaUE5NZ2FLX2toQWhDb212SnIycnF5NDNwMzBTeVlhdnlWLVB2dmFmeE5PTjc5WkVoVHM0a3Z4aU9STUNqWXQtblpqdEFzU3Vsenlwd0RYbnlNTHU5WExsa1ZJSEFGU0FDWU1qUG91U2czUVF2V3JXbUFleHEzVlpz?oc=5"
+        },
+        {
+          "title": "Google doubles API prices for Gemini coding models",
+          "source": "The Register",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFk4MlFyZTZCOVFlMGo4azBzdkpBWkdHcHAtNEVsUFlkMXBKVjJCWU1OcjFPNGZPTjBmbC1iOTJEWTZtd2thTE9oNHJpOV90YWk2M25OOXVwTXM1T19SWExUckxQZ0lVX0RibjdULVdwbHBhTkFDalJUbVFFcHNwVWptWDNjdG5mdHo1UnpISzNTQlNlc0hRSE40NWtob29FU3J1dXZsbnYwQkU?oc=5"
+        },
+        {
+          "title": "Gemini 4 Neon: Price, Benchmarks and Who Gets It",
+          "source": "Fello AI",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GSkpyblUyMEFCb2NXS0JyeDNSSkNydHBjU29yTnh0a2hYUk9ZejN6NWtGR3d4czlsbE1aRUpERDNzeHhGalhXWnh3?oc=5"
+        },
+        {
+          "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
+          "source": "Mashable",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5"
+        },
+        {
+          "title": "Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end",
+          "source": "The Next Web",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uTjJkQnJBVHF5WF85WmF2dTdIbGdvRXRWMDB3UW51NTdQQkNMQnVROTBOVUVjRktpUDJ1S0M4Qk5pZ2FOYnBicjdfek9tYmZjaDhMZTcyMWVNOFFWc1NQU2tFTnY4WUg4bnVkYnptUFpmVE1WSzVYalJtWQ?oc=5"
+        },
+        {
+          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
+          "source": "The Information",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5"
+        }
+      ],
+      "news_query": "Gemini Carbon model release",
+      "forecast": {
+        "probability": 0.92,
+        "reasoning": "Gemini 4 Carbon only launched on November 10, and Google just ended its launch discounts. A successor version 4.1+ within about seven weeks would be unusually fast by Google's release pace. No news hints at an imminent new Carbon version."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-12T06:30:52Z",
+        "crowd": 0.9,
+        "best_bid": 0.88,
+        "best_ask": 0.92,
+        "volume": 38491,
+        "liquidity": 2039,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.0 points; counting only part of it (cautious sizing) leaves -1.0, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_014Es15hveTet9GxBLSLJsFh",
+  "forecast_at": "2026-12-12T06:30:51Z",
+  "usage": {
+    "input_tokens": 9602,
+    "output_tokens": 2785
+  },
+  "cost_usd": 0.0471,
+  "budget": 41.84,
+  "account": "phase-1.2"
+}
