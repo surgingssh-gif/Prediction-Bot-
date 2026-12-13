@@ -1,0 +1,784 @@
+{
+  "run_id": "2026-12-13",
+  "date": "2026-12-13",
+  "created_at": "2026-12-13T05:10:18Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 7,
+      "Entertainment": 9,
+      "Politics": 20,
+      "Tech": 22
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (378 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 43 times out of 128.\n    30-70%: it happened 77 times out of 157.\n    70-90%: it happened 33 times out of 53.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "5238391",
+      "event_id": "1043373",
+      "event_title": "Saudi-Houthi ceasefire agreement announced by...?",
+      "option": "December 31",
+      "question": "Saudi-Houthi ceasefire agreement announced by December 31?",
+      "rules": "This market will resolve to “Yes” if a ceasefire agreement between Saudi Arabia and the Houthis is announced by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA ceasefire agreement refers to any mutually-agreed suspension of direct military engagement between Saudi Arabia and the Houthis. A broader peace deal, normalization agreement, political framework, truce, or humanitarian pause will qualify if it includes a mutually agreed suspension of direct military engagement, to be effective on a specified date. Agreements that outline future negotiations or de-escalation measures without an explicit, dated commitment to stop fighting will not qualify. Any form of informal understanding, backchannel communication, de-escalation without an announced agreement, or unilateral pause in hostilities will not be considered a ceasefire agreement. Only agreements which constitute a general pause in the conflict will qualify. Agreements which only apply to specific conflict categories (e.g. restrictions on certain target categories or certain locations) will not qualify.\n\nAll listed countries/parties must announce their acceptance of the same qualifying diplomatic agreement for a Yes resolution. A joint announcement will qualify, as will separate announcements from each entity of its own acceptance of an agreement which, taken together, directly indicate that all the listed countries accepted the same agreement. Separate announcements of individual policies will not qualify if the policies are not announced as part of a diplomatic agreement.\n\nEach announcement must be a declarative statement that clearly and unambiguously communicates acceptance of an agreement. Statements that reference ongoing negotiations or a prospective agreement, or that allude to or express support for an agreement without confirming acceptance of the agreement, do not qualify. A qualifying announcement need not reference the agreement by name or use specific terminology, provided it clearly communicates acceptance of an agreement.\n\nWhether announcements from the listed countries represent a ceasefire agreement will be primarily determined through the announcements themselves. Where a potentially qualifying announcement is made by all listed countries but, based on the announcements, it remains ambiguous whether the announcements represent a ceasefire agreement between the countries, this market will remain open until either i) definitive confirmation that the announcements represent a qualifying diplomatic agreement between the listed entities is achieved through further announcements from the listed countries/parties or a consensus of credible reporting or ii) 7 calendar days (ET) have passed after the date that the last country made their first potentially qualifying announcement. If, at the end of the seventh calendar day, no definitive confirmation has been achieved, the announcements will be judged based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the government of Saudi Arabia and Houthi leadership; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/saudi-houthi-ceasefire-agreement-announced-by",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.0675,
+        "best_bid": 0.059,
+        "best_ask": 0.076,
+        "volume": 472199,
+        "liquidity": 18397,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "source": "PBS",
+          "published": "2026-11-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnB1Z0RSQTd1eWFvUVdUYzhSd3c1YXF6Ty1aeUp4czVBRllOSlBDSWtqV245VExnZjJtbTQ3bkpWYXRfUGRpVGpTM3ZOYnJFN2s5Umc0N3JIU3k3YkI2LXRpeUFTSFNJZGtkM0tQZFBJeFMyRk12NlNwZWpsSkNSMnFZbFROZUp2R2t4ME05TlZjNkVfT2xQaDdvUTVRRmk0cm9Nc1N6bUZRcVRKd1ltTDYyenJZUzEybHB2cA?oc=5"
+        },
+        {
+          "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+          "source": "The Guardian",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5"
+        },
+        {
+          "title": "Houthis Offer Saudi Arabia Ceasefire Via Oman, Get No Reply",
+          "source": "https://houseofsaud.com/",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMC1UZWJ6T3gzd28wUUQ4R09lTjVwTW5fYjV5WHF3eXFNdHlsUDNpQTZvSWFRaWlTWTN4b2tmTkN6TGIzM3o2M2hKY0pIcEZBZzVmU2lZV2xaWTJyb3hkQ3l3?oc=5"
+        },
+        {
+          "title": "Protests intensify in Lebanon, Houthis strike Saudi Arabia",
+          "source": "The New Arab",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkhOODBzVUJTUDNNSG12OW9Va0tuNnJNRVU4RnR6V3FCcWc4MTFKaGF1SzhMdnh0T01nT3M4WmVLcWZKdGFyUDRoaDRuWnJ4R3FkaEgzSjEtWHBoWktvb3V2TFhGT3lJSUIwa1kya0M3eFJkVE9aX0IxU0lnVE5fM3lWbWZnclVWMFFV0gGQAUFVX3lxTE5UZG5NbDIyX3R0VTI1YTU3dGhzeGdfWTBBSmtuZU9rYkVwdFV3d0pJV3BJNEx5OWxQbmtjOEhhcFBvam5YWmMwc0JxeXpVZDljZjdKRmRiSjZ5YzBlODlXdGF6V2l1eVE2VlVJZzBDeXgtU1F0RGVHblBFcHFrMWxSSzNMNi1wbldMRFgydWRMSA?oc=5"
+        },
+        {
+          "title": "Saudi Arabia and Qatar sign a new defense deal, but key terms remain undisclosed",
+          "source": "Latin Times",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0VlZ2pySGJCNV9NdGZfRjBWWHVqbm40NGFuR0ZqNE5MdW1JamFNOHV2Qy1rMnlONlVCWlBFZGhuRkJTbGRPbzkzQ205ZkVEMnZ4eG9QWm9UN3RGaGlTX3pvWTIwQ0JHaXNrS0ZCNTFvUEdHMF8yRDQ5RDZmUFprN3MzT1h0TjdyWlhZ?oc=5"
+        },
+        {
+          "title": "A Houthi official says an airstrike killed 32 prisoners in Yemen, and more Mideast news",
+          "source": "WHEC.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczJsLTBZeGE2RlZhR1lKWWcxYm9BazRGTEQ0cndfbzE4TzlqMmpCLS1pR2dLRkY5ZXRIel95ZmU5WjlNaG5HcXRqbEV5MlBwVGRvdnpKZmhpZWVjYkxtWXNaX2xLaFZGeTdmUDl5Qm4zaktaTW81V2E2WXFpZHNxenhfZy1SS2RwVUVMeFEtODFYVzY4ZVhaTURJakJqMGNVOFAtNzVuX3puYjI2eVFhTTlOa3dWMFd5ZXpWYg?oc=5"
+        }
+      ],
+      "news_query": "Saudi-Houthi ceasefire agreement announced",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Saudi Arabia and the Houthis are fighting openly right now, with deadly Houthi strikes and Pakistan sending troops to defend Saudi Arabia. A Houthi ceasefire offer through Oman reportedly got no Saudi reply. Formal, dated ceasefire agreements announced by both sides within about 18 days are rare in active conflicts, so the base rate is low."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:49Z",
+        "crowd": 0.0675,
+        "best_bid": 0.059,
+        "best_ask": 0.076,
+        "volume": 472199,
+        "liquidity": 18397,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is -0.1 points; counting only part of it (cautious sizing) leaves -0.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "4412322",
+      "event_id": "994486",
+      "event_title": "How many Millennium solutions will AI labs announce in 2026?",
+      "option": "1",
+      "question": "AI labs announce 1 Millennium solution in 2026?",
+      "rules": "This market will resolve according to the number of distinct qualifying Millennium Prize Problems for which an eligible AI lab announces a solution by December 31, 2026, 11:59 PM ET.\n\nEach qualifying problem is counted once, regardless of how many eligible AI labs announce a solution to it or how many announcements are made.\n\nThe qualifying problems are, in alphabetical order, the Birch and Swinnerton-Dyer Conjecture, the Hodge Conjecture, P versus NP, the Riemann Hypothesis, and the Yang-Mills existence and mass gap problem (https://www.claymath.org/millennium-problems/). Announcements concerning the Navier-Stokes existence and smoothness problem will not qualify.\n\nA qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem has been solved; announcements of partial results or progress toward a solution will not qualify. The announcement must present the solution as the work of the lab, its researchers, or its models, alone or jointly with outside researchers. An announcement that only credits or congratulates outside researchers, including researchers who used the lab's models, compute, or research credits, will not qualify. No further confirmation from Clay Math Institute or any other organization is required.\n\nThe eligible AI labs are Anthropic, Google, SpaceXAI, Alibaba, OpenAI, Baidu, Z.ai, Xiaomi, Moonshot, Meta, Nvidia, DeepSeek, MiniMax, Meituan, Amazon, ByteDance, Mistral, Tencent, StepFun, Microsoft, Harmonic, Axiom Math, Math Inc, Safe Superintelligence, Thinking Machines Lab, Reflection AI, Periodic Labs, Apple, IBM, Huawei, Samsung, Oracle, Salesforce, Cohere, AI21 Labs, Reka, Sakana AI, Poolside, Magic, Perplexity, Anysphere, Kuaishou, SenseTime, iFlytek, Baichuan, and 01.AI, together with their subsidiaries and research divisions, and any other company with a model listed on the MMLU-pro leaderboard (https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro) at the time of the announcement. Announcements by any other company, organization, or individual will not qualify.\n\nThe primary resolution source for this market will be official information from the eligible AI labs and/or their official representatives; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.885,
+        "best_bid": 0.88,
+        "best_ask": 0.89,
+        "volume": 203064,
+        "liquidity": 2962,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+          "source": "Quanta Magazine",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTBYaWxLcTVJdGpHMzRNQm5Rb3A2SGlHTTBhU0dKbWFXdXc1VXBzNmxyZWRtbmY2V0JEZ2hpZk93WkN2UUpKM2MzTTBQUmhVUDllNWRRSjlIMVgyT2dTTFhuaDVtQTBKOEd3a0JFS3NpcXpzYmYtYVRPQzc3Q1RYTmZ6S183RTVDUzlHcjRGVWpCcU4wWVF0Y3A1bHI2T0w3X2JaUTh5VXltTm1wOVpxVDE5c3BUVzlfSk1qUmRGNA?oc=5"
+        }
+      ],
+      "news_query": "AI labs announce Millennium solution | many Millennium solutions AI labs announce",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "The only relevant news is Quanta describing AI work as 'partially' solving Yang-Mills, and partial results explicitly do not qualify. A full Millennium Prize solution announced by an AI lab in the last 18 days of the year would be unprecedented."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:49Z",
+        "crowd": 0.885,
+        "best_bid": 0.88,
+        "best_ask": 0.89,
+        "volume": 203064,
+        "liquidity": 2962,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 85.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7694345",
+      "event_id": "1531330",
+      "event_title": "What will be the top US Netflix show this week? (December 15)",
+      "option": "The Murder of JonBenét Ramsey: Limited Series",
+      "question": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top US Netflix show this week?",
+      "rules": "Netflix is expected to update its Top 10 TV shows list on top10.netflix.com on Tuesday, December 15, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #1 US Netflix show. If multiple shows tie for #1, this market will resolve according to the show whose listed title comes first alphabetically.\n\nThe ranking is based on total views in the United States, as reported by Netflix for TV shows.\n\nIf the top10.netflix.com update does not occur by December 18, 2026, 11:59 PM ET, this market will resolve to \"Other\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-be-the-top-us-netflix-show-this-week-december-15",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.9425,
+        "best_bid": 0.93,
+        "best_ask": 0.955,
+        "volume": 11453,
+        "liquidity": 5546,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "The Murder of JonBenét Ramsey Is Now Streaming",
+          "source": "Netflix",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQkExQjV6cDlhQVB5a2Q5ZDJSV2tqRWI4LWJVVnFEMXM0OVlDT1ZVd3FESUFGV0ZSbHpnQ1RoNGxIa1BUNFhtT2prdXVTbXFKYmNBc3A1b2V3SjVQaW9ZU0VSOXVuY1NTbUdWaHlRUGpzMy1pZ29KVlNHWFZLZkVSbW1ySzFIcmhWUWc?oc=5"
+        },
+        {
+          "title": "The Devastating True Story Behind 'The Murder of JonBenét Ramsey'",
+          "source": "Time Magazine",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnFaeUppeEJPTElPQ3l1dFhFRHRYLTFMbnlQSlpBMXN2blhLVVZWOXFQcEdESFUteHZaLTZrLVpELUE2MjhicmVlS1VNTVVGbTlTTFIwQXZtQllDQmlkcTBDNV9xRGlFYmRqa1lFTWxvanRuZ3ZkcER2Z2Q4UThXcUFfZmQ3T2pJNk1WcWpn?oc=5"
+        },
+        {
+          "title": "JonBenét Ramsey’s family addresses Netflix series dramatizing murder case",
+          "source": "Entertainment Weekly",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb1VPSnc1dEVHdkFRazBwOExpcnUwQkpYa2hjZFNUSW95VEttRERSYlNDNkVwdlJmZjFYYXpSWFZkSGtpc0g1N3ZyV3dKQWpCWExZb3o1YlIyVTZncE0zS0tNYV93TVlqOGNzbzhyX0NMR2NPVDRWazJxX2hWa210ZjBVMmE3NWh6Y1A2RGFYU3hfYzRGWWM2dFU1MA?oc=5"
+        },
+        {
+          "title": "‘The Murder of JonBenét Ramsey’ review: A true crime mess",
+          "source": "Decider",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcEkzeS1hV2QxZjlBQ1RCWTBzdVBLZHNvMGVBVkhaN1ZCbHNMSkhBUk83Y2F2SmFCa2V6RjN0ZjRGQUpTT3FSbW5wUXZvaE1yaWZjWFNNZGFlSnA1YkZEWTA1ck8wS2JuNHVUV2ZfSE1jNHlYMUtvODUtTE5oVklCZTFhQ2dlRFpYd1VabUNmQQ?oc=5"
+        },
+        {
+          "title": "30 years later, JonBenét Ramsey’s murder remains a mystery. Netflix’s series can’t solve it",
+          "source": "San Francisco Chronicle",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNE1nOHg0dFltOHF4UDZ5Tk9uU0R6VkJNMXEyRGZPRU12NlNsOWxyQmdRWWlmQjdrNi1KY3htalk1dUJtSFJZcnZvWWJsZDc1RWxTUkhlRkhaRUp4a29faUlhX0l1QktVWS1sQzdfaWtkbHE3UXZlNTlJTlNEUlVYN2dqbkNPMXZVWVBOVUNydXlRakEwRC1KU0U2NVAyNEh1dlV4aDlB?oc=5"
+        },
+        {
+          "title": "‘The Murder of JonBenét Ramsey’: Critics praise Melissa McCarthy and Clive Owen but call Netflix miniseries ‘tedious’ and ‘unsatisfying’",
+          "source": "Gold Derby",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzFVSHVma3ZxWXpJQnRXTF9XRjhSUG1uOG5uUzMwQVZtVWRhcGU1WC15TFNHZTRHSVhJVktUYVlxaWNQWE1zLVBtYlZvNmU3TE84R25sUzgxLVFrbFIxeENjc2EyYmFEVEg1bjcyZThESzBvbENWTWRsYzlJXzFpaA?oc=5"
+        }
+      ],
+      "news_query": "Murder JonBenét Ramsey Limited Series top US",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "This star-led true-crime limited series premiered Thursday, December 10, so it has only four days in the Monday-to-Sunday tracking week. Netflix true-crime dramas often debut at #1, but mixed reviews and the partial week leave room for a holdover or another release to win. I treat it as close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:49Z",
+        "crowd": 0.9425,
+        "best_bid": 0.93,
+        "best_ask": 0.955,
+        "volume": 11453,
+        "liquidity": 5546,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 48.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1390948",
+      "event_id": "213550",
+      "event_title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+      "option": "",
+      "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+      "rules": "This market will resolve to “Yes” if Tesla sells at least one Cybercab vehicle to a qualifying retail customer for a base purchase price of $30,000 USD or less by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\n“Cybercab” refers to the specific autonomous vehicle unveiled by Tesla in October 2024 under the Cybercab name, or a clearly designated successor product marketed by Tesla as the same vehicle model.\n\nA qualifying retail customer must be a member of the general public purchasing the vehicle in a bona fide retail transaction under publicly available terms. Sales to employees, executives, family members, subsidiaries, internal entities, or for promotional, testing, or internal fleet purposes will not qualify.\n\nThe base purchase price refers to the vehicle’s listed retail price before taxes, registration fees, delivery fees, financing costs, or third-party incentives. Official Tesla discounts or manufacturer incentives count toward the base price.\n\nPreorders, deposits, announced pricing targets, prototype deliveries, or internal fleet deployments will not qualify unless a completed retail sale meeting the above criteria occurs.\n\nThe primary resolution source will be official information from Tesla, however a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.7005,
+        "best_bid": 0.7,
+        "best_ask": 0.701,
+        "volume": 120587,
+        "liquidity": 5842,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+          "source": "CNBC",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5"
+        },
+        {
+          "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done",
+          "source": "Car and Driver",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5"
+        },
+        {
+          "title": "Tesla to expand sales of personal $29,990 Cybercab robotaxi next year; no SpaceX merger deal yet",
+          "source": "Automotive News",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVpOR0lLRWlGRUQyR2RLckxBdm1mYjNUalkxN1VUWnNET01BZVpseDloZjIxSVVVRUhxT0NkOVFja0kwNEplUVJxSFFnWjRQWld1Mkh3R0wxQkh2U2VSTXNjWTZIMnJ3NDN0SDVFQ3Nfdm4zS2pXaW5va1NuUkF2a2NLcE9KeDg5YURBZ25zSmlhSEY4ckE?oc=5"
+        },
+        {
+          "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+          "source": "The Motley Fool",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbng1ZURjUDYzazhKem95aExVamRZaDZMbE9RS0diYzBrZkV0MTBMY1pxeENabFRxWTNpS05xSU5LZEptdlNwS2NySkp0NkI3bTBvdWxSSkt3R3BPT25NNFB5VmNpeW81elpuT3dPekZwb3YtY3dIZ2hGejN5WVppcnRRajZLRG9QMF8tYU54ajhtU1EzYkdUT3lCdFVpNHYzdG9nOUdSQzhUUEJmY3lnZ2JBY0tBYTBXVWFsLXM2TE0?oc=5"
+        },
+        {
+          "title": "Elon Musk says MKBHD should shave his head as Tesla prepares to sell a 'few' Cybercabs",
+          "source": "Business Insider",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ?oc=5"
+        },
+        {
+          "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+          "source": "Reuters",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5"
+        }
+      ],
+      "news_query": "Tesla sell Cybercab",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "Tesla has announced a $29,990 personal Cybercab, with reports that deliveries start later this month and that Tesla is preparing to sell a 'few' units. However, Car and Driver flags an unresolved item, likely regulatory, and Musk's timelines often slip. Early units may also go to insiders or selected buyers in ways that may not count as bona fide public retail sales."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.3,
+        "top_price": 0.3,
+        "shares": 32.24,
+        "stake": 9.67,
+        "fee": 0.34,
+        "cost": 10.01,
+        "gap_pts": 30.0,
+        "edge_pts": 15.0,
+        "sized_on": 0.5503,
+        "kelly_full": 0.202,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.308
+      },
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:49Z",
+        "crowd": 0.7005,
+        "best_bid": 0.7,
+        "best_ask": 0.701,
+        "volume": 120587,
+        "liquidity": 5842,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought NO (AI's gap 30.0 points; 15.0 after cautious sizing). Scaled to 31% to fit the daily budget of $38.59."
+    },
+    {
+      "market_id": "1108137",
+      "event_id": "143723",
+      "event_title": "Will the U.S. invade a Latin American country in 2026?",
+      "option": "",
+      "question": "Will the U.S. invade a Latin American country in 2026?",
+      "rules": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of the land territory of Latin American country by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by the relevant country or the United States as market creation, will be considered the sovereign territory of that country.\n\nQualifying Latin America countries: Belize, Costa Rica, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela,, Cuba, Dominican Republic, Haiti\n\nThe resolution source for this market will be a consensus of credible sources.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-the-us-invade-a-latin-american-country-in-2026",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.0595,
+        "best_bid": 0.053,
+        "best_ask": 0.066,
+        "volume": 309062,
+        "liquidity": 59212,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow | Argentina",
+          "source": "The Guardian",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTdJa2xjeWJuUnJJRW54cmtGOE9QX2FsM0xUTW1nUDVWaDB6YXFySXhaZVdqWDNOZzFLQXEzZXMwemh5Qmg2V2hxTE1idW1fOHRFMHVKaGZLc0JFcUdJTmo5YlVqUDRheDFfU3VBbWRoNG9GUmE1R0xfREpMTFAyaXBKNUJhREM1SVN4THRHaXkybGozNDBoNDQtaE41bzR6UEpqQ2RLdw?oc=5"
+        },
+        {
+          "title": "Cuba Warns Trump of ‘Bloodbath’ If US Invades: ‘American Soldiers Will Die’",
+          "source": "Newsweek",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkN3bW42ckE4ZHBhMkNOUlU4eWlJRXAybUg0S3JBdVlqMFlQc09HSXBka2pnaGt5SndIeEYwX1VSXzctX0RYM3VWNGNnWWY0NTJaWVZoalRkeFpuU2VCODdlSVJnanRBWWV5MHNyQWxuSlpHbjFrNVNINTB4Skd1WlJ0NmljTXJjVmtPQWI1MTk?oc=5"
+        },
+        {
+          "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+          "source": "AP News",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5"
+        }
+      ],
+      "news_query": "U.S invade Latin American country",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "Cuba is warning about a possible US invasion, but there are no reports of imminent ground operations to seize territory. Only about 18 days remain, and launching an offensive to hold Latin American land would be a major escalation. The status quo strongly favors No."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.0595,
+        "best_bid": 0.053,
+        "best_ask": 0.066,
+        "volume": 309062,
+        "liquidity": 59153,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.3 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "2839955",
+      "event_id": "678685",
+      "event_title": "Viktor Orbán arrested by December 31?",
+      "option": "December 31, 2026",
+      "question": "Viktor Orbán arrested by...?",
+      "rules": "This market will resolve to \"Yes\" if Viktor Orbán is arrested or detained by law enforcement by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTemporary holding at a detention facility while awaiting a judge’s decision on whether to grant a detention warrant qualifies, so long as they are held by law enforcement in an official capacity during that time.\n\nA qualifying arrest/detention includes:\n* Being taken into physical custody by law enforcement authorities (including federal, state, local, military, or international law enforcement)\n* Voluntarily surrendering to law enforcement authorities in response to an arrest warrant\n* Being formally booked or processed following detention\n* Being handcuffed by a state authority and taken to a police station\n* Surrendering at a police station or courthouse with their attorney\n* Being placed under house arrest or electronic monitoring\n\nThe following scenarios will NOT qualify as an arrest/detention\n* An arrest warrant being issued but not executed\n* Being questioned or interviewed without arrest\n* Being named in an indictment without arrest\n\nThe primary resolution source for this market will be official information from the arresting government and law enforcement; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/viktor-orban-arrested-by-december-31-20260708001041551",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.065,
+        "best_bid": 0.051,
+        "best_ask": 0.079,
+        "volume": 207800,
+        "liquidity": 43377,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "How do former central bank governor Matolcsy and Viktor Orbán's brother spend their days in prison?",
+          "source": "Daily News Hungary",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCOU5ScGtCQXVyZlRMeUlNcEljdlN6YUZfZkQwQWdXSHd4SHNEWnBlcmlkemhRT3kzT2lPUUstT19makxmQzMySlRCT2VGemcxa3R6NFZlYXZkUS1LSXYzaXZKWW9BUXAyXzdyV1BNcFN3bnd6N3BZRDRiVQ?oc=5"
+        }
+      ],
+      "news_query": "Viktor Orbán arrested",
+      "forecast": {
+        "probability": 0.04,
+        "reasoning": "Orbán's circle is facing prosecutions: his brother and former central bank governor Matolcsy are reportedly in prison. Still, there is no news of a warrant or a move against Orbán himself, and he probably still has parliamentary immunity. Arresting a former prime minister within 18 days is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.065,
+        "best_bid": 0.051,
+        "best_ask": 0.079,
+        "volume": 207800,
+        "liquidity": 43377,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.1 points; counting only part of it (cautious sizing) leaves -0.1, under the 10-point minimum."
+    },
+    {
+      "market_id": "1132794",
+      "event_id": "150178",
+      "event_title": "China Annual Inflation 2026",
+      "option": "0.1 – 0.5%",
+      "question": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?",
+      "rules": "This is a market about the variation of consumer prices in China over the 12-month period ending December 2026, as reported by the National Bureau of Statistics (NBS) of China.\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) during the 12-month period ending December 2026 according to the monthly NBS report.\n\nThe resolution source for this market will be the NBS Consumer Price Index monthly report released for December 2026 (https://www.stats.gov.cn/english/PressRelease/), currently expected to be released in January 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Press Releases page (see: https://www.stats.gov.cn/english/PressRelease/), locating the table named \"Consumer Price Indexes in December 2026\", and finding the consumer price index figure in the column labeled \"Growth Rate Y/Y (%)\".\n\nNote: the resolution source for this market will be the official monthly NBS CPI news release which reports inflation during 12-month periods to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+      "topic": "Economy",
+      "end_date": "2027-01-10T00:00:00Z",
+      "url": "https://polymarket.com/event/china-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.463,
+        "best_bid": 0.44,
+        "best_ask": 0.486,
+        "volume": 49006,
+        "liquidity": 5625,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+          "source": "Reuters",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5"
+        },
+        {
+          "title": "China's consumer inflation eases to 4-month low of 0.6% in November",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEhfUUF6cm8wOUgzMjcyYVQ4UzJ6TWpQUzNhVmowT3hETVZValhlaWJTMjF0X3pHQ2JVOFhjajI4NUpYOTJYdGZvbGl5U29LTGZnR0NLaHpnUnU2MWNwRzh0MEltQ1ZsNV9IMDkza1VoNWp3QnNGQmNvb1lwMGRRc2xRY3pHc2luWG1TN2JSRmxkM2NsV1BjR3hUejlTQkM3SDlYb1FDdG8?oc=5"
+        },
+        {
+          "title": "Inflation eases in Nov; recovery to pick up in '27",
+          "source": "China Daily Global Edition",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEFGcXNRazduZmZFYTJYU3kwc1BoZkFlOVdTeGxVa0p0NXcxYWwxUms2Z1daMWxHcUZCN2JZcWpLVzNTdGhZSjNTeG1lZTh4bW5Ra1BlS0VHejF1VDltMUlyZmxVQUZvT21IRU9XY2puRUEybEhCSmdHUjhTV1QwQmp3?oc=5"
+        },
+        {
+          "title": "Fed hikes rates; US home sales fall; China inflation softens",
+          "source": "www.equiti.com",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON3BHR2Z6NFB0V1BlUmlkM2daLS1FclRxbWVwQ1dHWDVpRzk5NFltRFB3OVZ6YVh3ZndCYUlQdjFKOEkxNjNYbURndy1zYW9UMmNnVTROVW93YTFfWDZ3ODJNTXNFeVlBcnJjcHRqalhVM0R3VFl4ZkhkWjh2eFUzWWVzVWtlSFFyUjFOOVBueDNiblpWUnR5bjJmWDh1ck9UcUVpY0tLNlA?oc=5"
+        },
+        {
+          "title": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid",
+          "source": "Goldman Sachs",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5"
+        },
+        {
+          "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+          "source": "CNBC",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1FTNThEY0RkaVl3LTJzZDdDVF8wX1NERHNvNlNzTWotU3ptblZtQTJIUm9BZFI0Z0hfMnJEZWNBOE5CREJyTmxuRlFLMHFWcFoyUlgxLTU0QXNJbFBhVnBlUnNnNEdaR2dqaGM5dkZGRl9VTGNZTlZyR1RJTFVmbUFBZ3cxVHRtazZjOXlB?oc=5"
+        }
+      ],
+      "news_query": "China annual inflation | China annual inflation economists forecast",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "November CPI was 0.6% year on year and is trending down. December 2025 had a fairly strong month-on-month rise, which makes the comparison tougher this year, so a typical flat-to-+0.1% December 2026 would put the figure around 0.4-0.6%. Lower oil prices and soft demand lean slightly lower, making this roughly a coin flip between 0.5 and 0.6."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.463,
+        "best_bid": 0.44,
+        "best_ask": 0.486,
+        "volume": 49006,
+        "liquidity": 5625,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.4 points; counting only part of it (cautious sizing) leaves -0.4, under the 10-point minimum."
+    },
+    {
+      "market_id": "916715",
+      "event_id": "102763",
+      "event_title": "How many SpaceX Starship launches reach space in 2026?",
+      "option": "<5",
+      "question": "Will less than 5 SpaceX Starship launches successfully reach Space in 2026?",
+      "rules": "This market will resolve according to the number of SpaceX Starship launches successfully reaching an altitude of 62 miles above sea level between January 1, 2026, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA successful launch is defined as the Starship taking off from its launchpad and reaching a minimum altitude of 62 miles above sea level. Any subsequent anomaly (e.g., an explosion) after the vehicle reaches 62 miles will have no bearing on the outcome.\n\nThe primary resolution source for this market will be SpaceX’s official video feed of the launches (e.g., via SpaceX YouTube Channel), as well as secondary video feeds or written reports if necessary. However, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-spacex-starship-launches-reach-space-in-2026",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.17,
+        "best_bid": 0.15,
+        "best_ask": 0.19,
+        "volume": 128275,
+        "liquidity": 4041,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+          "source": "Space",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVFdQMlliamt6MzJrWlpmdW1YRld5MXJ0ZDNYZjA3WE1uaE5vS21ua1I3Qlc2b05YeGw1VFFhekdmclJZUjNFR29MRzM1RDN3WnNqSHZ6NHdibDY0S09UcVZXc3NrLUpQVDNlY3dYV1Rzcms5anVHLWpGTVFQYzFnY0VuYlY3OGlCTVNsV2VDMlBTWnRSZWRJcS1DdVRsNjlzdHU2a1FKVlhDYlFuQ25TOWtVdXRKdjFmU3NFdWxvWFdNTTBoemh4eENhVnNvbUVXVnF3X18tVm42SzVsaWJoQW1IZndVX3B1VG9NSVNFbw?oc=5"
+        },
+        {
+          "title": "Starship Super Heavy booster arrives in Florida ahead of liftoff from KSC",
+          "source": "Florida Today",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaUZXMXFQUXVGeUZkQnR5Zzl5eDlkSWhKMExFZ1ZGOWtOR2U1NVI4dVlDOVdIUFBRWUdHeEVWWUZpaGFqXzN3SEw2d0o0SmY5VXJmRllwSjZDaXR0dWJJSHBhQzZDb2lGN3NuOGhlWFVRSDVBQ1c5N2V6dVoxd0hPaXdNbVdrLVZvWkxaNjFFNUNCaF9FRkRTM1ZFWUx5VXl0YlhveE8tMUxZcGdiX0hidkNPdnVMcWJER1ByYURiSW92enYyRDd3Q1FsMjRJTjZ4T2R3SWEtcTZiWEJTR2RZSjBPRjByZw?oc=5"
+        },
+        {
+          "title": "SpaceX Starship will launch from Florida in January 2027, Elon Musk says",
+          "source": "WKMG",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEZIMW15dVZXM0EtZ0NKNzl3TnpucXE0ZkdsaG1mcU1manhzeEV2QktoRllnSnR2aktNQXhGc2J2aGR4bzVYalZYNjJhVW1TRFh3dzZLVFl3MEVMaklSY1JFLVVtRzR1NElmVmhIUlJHYnZEeExQTkVXTmxaNXNRaS16WlhMblphV2daaHgtVVNFcHhCX1hVZVVINGFRTzlwd2RxcDVZLVBNbzR0VTJwQ1E1UEs5cGF3SkVPNmFWRnQ?oc=5"
+        },
+        {
+          "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+          "source": "Spaceflight Now",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5"
+        },
+        {
+          "title": "SpaceX Starship operations head to Florida’s Space Coast",
+          "source": "WFLA",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0xZVGYwdXEzQ3FIeTJha3J5cktoMXhBbmpubnN4SkJ1M1JBclNNa3o3SUQtQ3BjdVRFUFA2WXRJU1BTenhMcnk5VXpxV0Noanp5Z1NTaXJ6N1oyRHhBXzI1REJPYVpobm1jREp2LTZXbWZxSVpBWjN3SUg0SEIyWVVsWXRKeklId3RlSjdSeWhya0050gGaAUFVX3lxTE5GdUg2Y1dDTVhiWkQ3YXI0OHNheUZyUGtuQ1JmbjI4U3djWjFVZ18wVFhMeG5EdVVlYlN5bWt0NThwOUdqemZpVlg3cjB2WWpVSXhXX2V1SVJfMDZvbzRoNjFBT2dFaUhuVzN4LXRqcFhGdGt1azVhMzZUWlhZUVBLejdmaGxUOXZ4Y2FuMzUtYzBONGN3eXJfT0E?oc=5"
+        },
+        {
+          "title": "SpaceX Targets First Starship Flight From KSC In January: Musk",
+          "source": "Aviation Week",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEhFQ2w0NngtZFFpcExJbFdJcXV3bkN5MEFnY1BwZ2Nwd3gzWV9DWDB3TE1YWVhkVlBMZ05JUXZkR0dYX3pScFpQdWlxbER6VzVUMHF5ME9XSHQ1LXo3WllnS050Sk4ydnRaOG85V0dwOG5oUUlhdnkzUm9objRrWDNqTC11VjdZSjBWWnl3TG1wblNuQWRHZkk5Qi1VN3g4dXR0cA?oc=5"
+        }
+      ],
+      "news_query": "SpaceX Starship launches successfully Space",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "The next Starship flight is now targeted for January 2027 from Florida, so the 2026 total is likely fixed. The V3 transition and pad rebuild probably limited cadence this year. My uncertainty about the exact count of 2026 flights that reached space, likely around 4-6, leaves this near even."
+      },
+      "bet": {
+        "side": "YES",
+        "price": 0.2016,
+        "top_price": 0.19,
+        "shares": 40.86,
+        "stake": 8.24,
+        "fee": 0.33,
+        "cost": 8.56,
+        "gap_pts": 31.0,
+        "edge_pts": 14.5,
+        "sized_on": 0.335,
+        "kelly_full": 0.1711,
+        "fill": "order book",
+        "levels": 3,
+        "scaled": 0.308
+      },
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.17,
+        "best_bid": 0.15,
+        "best_ask": 0.19,
+        "volume": 128275,
+        "liquidity": 4044,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought YES (AI's gap 31.0 points; 14.5 after cautious sizing). Scaled to 31% to fit the daily budget of $38.59."
+    },
+    {
+      "market_id": "5194660",
+      "event_id": "1116430",
+      "event_title": "What will the median home value in the US be on December 31?",
+      "option": "$403K - $407K",
+      "question": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in the United States on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for the United States (Parcl_ID: 5826765). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 2000, which is the median square footage for homes in the US. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/57)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-the-us-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.57,
+        "best_bid": 0.56,
+        "best_ask": 0.58,
+        "volume": 37563,
+        "liquidity": 3799,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Median Home Price By State: How Much Do Houses Cost?",
+          "source": "Forbes",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG9Uc21UdWt5VWZ0Zkd2d0Nhekl6eHhaUEdxZ2FyeFdMYlRZWGZsTzdLWk53VVZNMDFEY2t3V0lOLWRwZWNKd3drQVo3ajV6SXdRVG1iTjVUbGw0T2RPN1VqRWpGNFlzYjlGVUVFdklyQTJ5OUoyLWR3cDNoZjBXZ0FZSlZ2TnJM?oc=5"
+        },
+        {
+          "title": "Existing-Home Sales Decreased 6.2% Month-Over-Month in November, According to NAR Report",
+          "source": "National Association of REALTORS®",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWZLaEJVMVZTcGtsdGFiWkNST0RvRU0zZ2tUUk5CNGlGVGtPZHkwdm9aVWh6SFVLdHFsemw2ajFjeENzbnNobHBjR1ZGRVBOVUdySjN4MnJISVBuVUJUR2JEdDFXNVhBOEhxcGlkaWJMWmI1WUliVU9xMFMySDNPeU83aFlYdm1wNUljSktnQQ?oc=5"
+        },
+        {
+          "title": "Seattle home prices fall fastest of 50 largest U.S. metros",
+          "source": "Seattle Red",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWNuMV93NEROSGUxNDR1N1BUVlBTRUUxa0xtZDkxWGZwWjVjSTZHV0tqRk0zOGVYdkptalBEeFFGMVlJdWdlR21VcnlINHRnWV9Bb19vS1Y5VHJiSzVyM0E2S1BNOWplR0RXWlhJU0NubGU1QzhZVk93X1FndWFKV2xJTkdhbjdKd1lmSWdxQTA?oc=5"
+        },
+        {
+          "title": "Felix Nikolas Prehn on the cost of buying a US home",
+          "source": "NJBIZ",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93dlA5b1lQM1VtMXcyNGFnUVVqMUdua1pGdmVDcURGcEI3YndTWnM0czdBc01NS2JjUEFWZDNxaFFsV0w0TEZNUlIwbWJkNlB5Y0FLakJ1VW5Mby1oMGpPcTRRM2h4Zml4aW5QWEQ4b3VxRnFPZEFGMW1B?oc=5"
+        },
+        {
+          "title": "Housing Market Predictions For 2027: When Will Home Prices Drop?",
+          "source": "Forbes",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSU9xYzQ3cnBpZ2NDSTBMeXJXUmoyWkNGX1NNLUpHQUhzdTVONG5CcGVxWW5KUDhBN1ZnME9XNDczZjZtZzc5aF9uQ0xDS3NfMUI3b2hPSDV5Sk5ZUWpyc2JGcjJDVnhqOE16cnppVlpmMHBQT21sXzdYMEU5TlhSOFRERGRydmc?oc=5"
+        },
+        {
+          "title": "Mapped: Cities Where Home Values Are Expected To Fall in 2027",
+          "source": "Realtor.com",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UThvRVJPdUV3TldPQmZtaE0yQk8wT1BJWTlrWTdhRTNGRHYwR0hOLW1uTXgwVnB0S3U1eTF2ME53R3NsYXdWTHo1akp2dkdibGpRM0pnMjJvMFN4NXBqVXB3Tk0tT1VQVVNjRi1YTDU0Z3pMTlNadw?oc=5"
+        }
+      ],
+      "news_query": "median home value US | median home value US December economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "This is a narrow $4,000 bracket and I don't know the current Parcl index level. It is plausibly near the current value of about $200 per square foot times 2000. Prices are flat to slightly soft into winter, so a single bracket gets moderate odds."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.44,
+        "top_price": 0.44,
+        "shares": 22.13,
+        "stake": 9.74,
+        "fee": 0.27,
+        "cost": 10.01,
+        "gap_pts": 31.0,
+        "edge_pts": 15.0,
+        "sized_on": 0.41,
+        "kelly_full": 0.2514,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.308
+      },
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.57,
+        "best_bid": 0.56,
+        "best_ask": 0.58,
+        "volume": 37563,
+        "liquidity": 3799,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought NO (AI's gap 31.0 points; 15.0 after cautious sizing). Scaled to 31% to fit the daily budget of $38.59."
+    },
+    {
+      "market_id": "5194711",
+      "event_id": "1116437",
+      "event_title": "What will the median home value in Chicago Metro be on December 31?",
+      "option": "$313K - $318K",
+      "question": "Will the median home value in the Chicago Metro be between $313,000 and $318,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in Chicago Metro, IL on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for Chicago Metro, IL (Parcl_ID: 2899845). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 1500 square feet, which is the median home size in Chicago Metro. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/62)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-chicago-metro-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-13T05:10:12Z",
+        "crowd": 0.535,
+        "best_bid": 0.53,
+        "best_ask": 0.54,
+        "volume": 22323,
+        "liquidity": 3721,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "By the numbers: Chicagoland real estate in 2026",
+          "source": "Chicago Agent Magazine",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXRHYVU2RnFOLWVucm5TdUlxNHNITnJUbGV4U295TTdGdVg0emhEWDI2Ri1EUXJiVkplSU1weExFUVNLSWY3ZU43XzZyVm1MSW91YXpwZjJ0eHJMYUVhUFNTUlJLa2tDdmxPU0VFb0h5clE5Vl9jYnNnaDcxY2MzQWtoSGxiTTI4aGVQYWRtRUxJTU91U0E?oc=5"
+        },
+        {
+          "title": "How Gas Prices Have Changed in Chicago in the Last Week",
+          "source": "Stacker",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGRxUUdhQ1I4dzhycmVVbHZKZUlaZEpKTUdPOVlZXzBUeWtUMEcwakVzMTE2R1FfUnlTREtDbi1jWHhXU3BIZmRpa2JnNFUyRFo1V090S0RKdk1XOS13dDJhclFDU3g0VHJPRU93Q2lEYjdMZFRfakxHandZWk14Z09vSjN5Tks5ZUlxcGk5dTJEVUJt?oc=5"
+        },
+        {
+          "title": "Chicago permits 28% more housing units as two neighborhoods lead the increase",
+          "source": "Yahoo",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVpKRzh3cEZ0M0ZZODVXRlhlQ3FkNGQwR0pwVC1OUWpNZWZlUm0wVFlQeUwwUmZmR19lS0NWNXBSUEdZYUdRYS1mbzM0YUtaQU1PNmJ4dHhFeVpkY1JSdkhRUmZrMUZ6cEM0VE5kTGx2cGo0TFByazdnTmppUGwxSVZUZ0lnRzdjc3c?oc=5"
+        },
+        {
+          "title": "Albany-Troy-Schenectady Ranks No. 6 Among Top U.S. Metros for 2027 Home Sales and Price Gains",
+          "source": "Wisevoter",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakNNa2RkbVZsOG1qMVF0RHZHUzN2bmVuazBraFFsRklUbFdQaW1KTDBXdXoxWElLNDEzeDZxdDVKQzRRZ0tWNW5tS2JsX25rQWRfbzYxc0xqTlpDMHpVQnVrRmxtY29mbzdIdG05UjRUMHhQSDlzQU9PMVZvZUVqRG91aWU0WGkwc1JONU9JSQ?oc=5"
+        }
+      ],
+      "news_query": "median home value Chicago Metro | median home value Chicago Metro December economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "This is a narrow $5,000 bracket for Chicago and I don't know the current Parcl reading. Chicago has been relatively firm but is seasonally soft in December, so a single bracket near current levels gets roughly one-in-four odds."
+      },
+      "bet": {
+        "side": "NO",
+        "price": 0.47,
+        "top_price": 0.47,
+        "shares": 20.74,
+        "stake": 9.75,
+        "fee": 0.26,
+        "cost": 10.01,
+        "gap_pts": 28.0,
+        "edge_pts": 13.8,
+        "sized_on": 0.3925,
+        "kelly_full": 0.2416,
+        "fill": "order book",
+        "levels": 1,
+        "scaled": 0.308
+      },
+      "trade_snapshot": {
+        "time": "2026-12-13T05:11:50Z",
+        "crowd": 0.535,
+        "best_bid": 0.53,
+        "best_ask": 0.54,
+        "volume": 22323,
+        "liquidity": 3721,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Bought NO (AI's gap 28.0 points; 13.8 after cautious sizing). Scaled to 31% to fit the daily budget of $38.59."
+    }
+  ],
+  "batch_id": "msgbatch_01ET1P3JiWD6mo7RHxVskXhK",
+  "forecast_at": "2026-12-13T05:11:49Z",
+  "usage": {
+    "input_tokens": 8772,
+    "output_tokens": 3190
+  },
+  "cost_usd": 0.0494,
+  "budget": 38.59,
+  "account": "phase-1.2"
+}

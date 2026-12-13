@@ -1953,5 +1953,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-12T10:26:46Z",
     "question": "Will voter turnout be 70% or higher in the 2026 Spanish general election?"
+  },
+  "6027363": {
+    "outcome": 0,
+    "resolved_at": "2026-12-12T12:28:46Z",
+    "question": "Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?"
+  },
+  "4412321": {
+    "outcome": 0,
+    "resolved_at": "2026-12-13T01:30:25Z",
+    "question": "AI labs announce 0 Millennium solutions in 2026?"
   }
 }
