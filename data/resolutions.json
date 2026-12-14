@@ -1968,5 +1968,10 @@
     "outcome": 1,
     "resolved_at": "2026-12-13T08:33:43Z",
     "question": "AI lab announces Riemann Hypothesis solution in 2026?"
+  },
+  "3740667": {
+    "outcome": 0,
+    "resolved_at": "2026-12-14T07:51:39Z",
+    "question": "Will One Nation win the third-most seats in the next Victorian state election?"
   }
 }
