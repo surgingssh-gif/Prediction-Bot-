@@ -1,0 +1,780 @@
+{
+  "run_id": "2026-12-14",
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T04:20:36Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 11,
+      "Entertainment": 14,
+      "Politics": 17,
+      "Tech": 21
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (378 questions). They show only what you said and what happened (no market information).\n- On average you said 37%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 43 times out of 128.\n    30-70%: it happened 77 times out of 157.\n    70-90%: it happened 33 times out of 53.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "7404115",
+      "event_id": "1470158",
+      "event_title": "Who will Trump meet with by December 31?",
+      "option": "Gadi Eisenkot",
+      "question": "Will Trump meet with Gadi Eisenkot by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual meets with Donald Trump between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA meeting is defined as any encounter where both the listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-trump-meet-with-by-december-31-2026",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.94,
+        "best_bid": 0.93,
+        "best_ask": 0.95,
+        "volume": 33487,
+        "liquidity": 24967,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+          "source": "Axios",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5"
+        },
+        {
+          "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
+          "source": "NBC News",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUN4c3RtY3BZa0VsSG1VbkFud2FwQVNROTFfY1VwSy1ZQUxrWGQ4cFFORElKblhfenRSREg4TjcwUUhuY2YzZzBPY0JWLUZkZjBxRlpDSU5WTlZua0Z4NjFpeHZkSVp4MWxUWElSak54UWthbXZBMmhnOW04LWEyWWZVdkh5NGUwMFdPQVE2RjFzS3F1a3NoY1dYT3JPQUV4bS12allMMll1Y2tR?oc=5"
+        },
+        {
+          "title": "Trump expected to meet with Israeli Prime Minister Gadi Eisenkot in Florida, sources say",
+          "source": "CBS News",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhGNjQ3aFRJcEFVazQtdWR4LUFYam1EMlRCazdUZ1pwWE9DSG5ZUTRPTGI1eXcxY3NzdmdBdjlXVVhGOXNqcWxwX1hqa0llQTdmcnZXN2NCR0dDV08yRWhuUFZxSE5HcFlkaTZwVnpVc01KaXBhenRPcVp2WG9NaFJrdlgzc2JGTkh3WmstTm8yM18tVGR3VUlzSl9TQQ?oc=5"
+        },
+        {
+          "title": "New Israeli PM Gadi Eisenkot to meet with President Trump next week, officials say",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmhFcWVneFFhUGFTX2N3VkU3MXJFTy05b1FGZzZYbXhNTWYxOXMzZUNzRDF0YjV5VUZIckF3QVhNNHAySE1heEl2UFotMnFOVXZCYjgydUh2ci1kazliSVBad0E0ZnUwWXZhUURFeUp5VnMtUFpFMVdOaFJmeldrcFpJOENkX2VOQzB5NVZvT3p6WGZ4ZzRhclN1cmVSd9IBowFBVV95cUxPeTExa1F3YnRQbURZQWtCMUF2NnE3NUNPdWFuUFNzSFdrX1ppUk1sbHRJVm53c3NaQTFCSUNGOUhfWS1YT2hmMll0Rjdmdnd0UE9aQWlvVjFyeFlCTzZaU21VRG40NXVaZ2FPYzRzWXlxM2RYc1EzcEl3VmNoZlNWVl84OENNU185ZlI4WnFkb2d1bFdKbU5pdUwwOHZiM0pXTk9F?oc=5"
+        },
+        {
+          "title": "Trump to meet with Eisenkot next week",
+          "source": "The Hill",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjFWbURjVnd0X3dOZ2xMQ3BuQm9ld0xBZ210Rldwa2g5YXNDdDIyUGlWZ0VZVGZ3dWFONlNFLVl0aUhqVU1IWlptOFRhNEFVVHlhQ3hhWmhFb3NlcXRVeWJoSEFjNXpSY2dWcGRVLWROcHRSV1N5YTlQdVJYZHJsc29ITHhFMGFoQjk00gGQAUFVX3lxTE9uX2s4SUo1M2RaZ2VrZHVfVXNGZlgtYVN2ZzFMakRzZXRQbXhRWXVzOFlIVjM5ZnpDZWFzcXp4Y1JsTExtR1A1eWFIVWFLSjFoODgyVkJTZUJaNm5yY0lkaDkyUkdNM2lkV0FIYVFHZVgzNDQ2M1VOSTR3bU5WWFp0b1VCMjF0ckE0eW9TZ0M5LQ?oc=5"
+        },
+        {
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "source": "BBC",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5"
+        }
+      ],
+      "news_query": "Trump meet Gadi Eisenkot",
+      "forecast": {
+        "probability": 0.91,
+        "reasoning": "Axios, NBC, CBS, ABC and The Hill all reported on Dec 13 that Trump will meet new Israeli PM Eisenkot at Mar-a-Lago next week. A scheduled meeting between an Israeli PM and a US president usually happens. The main risks are a postponement, for example over an Iran strike or an Israeli domestic crisis, pushing it past Dec 31."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:38Z",
+        "crowd": 0.94,
+        "best_bid": 0.93,
+        "best_ask": 0.95,
+        "volume": 33487,
+        "liquidity": 24967,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 2.0 points; counting only part of it (cautious sizing) leaves 0.5, under the 10-point minimum."
+    },
+    {
+      "market_id": "2487276",
+      "event_id": "265531",
+      "event_title": "US x Cuba economic deal by...?",
+      "option": "December 31",
+      "question": "US x Cuba economic deal by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if an official agreement over trade, tariffs, sanctions, or the US embargo on Cuba, defined as a publicly announced mutual agreement, is reached between the United States and Cuba by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA qualifying agreement may include, but is not limited to, US sanctions relief for Cuba or other easing of U.S. restrictions on Cuban imports, exports, shipping, payments, energy trade, or other trade-related activity.\n\nIf such an agreement is officially reached before the resolution date, this market will resolve to \"Yes\", regardless of if/when the agreement goes into effect.\n\nAgreements that include the United States and Cuba as parties, even if they also involve other countries, will qualify for resolution.\n\nOnly deals which are officially announced by both parties or confirmed by an overwhelming consensus of credible reporting  will qualify. Informal announcements which do not constitute a finalized agreement will not count. \n\nThe primary resolution source for this market will be an official announcement by the United States and Cuba, however an overwhelming consensus of credible reporting confirming an agreement has been reached will also qualify.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/us-x-cuba-economic-deal-by",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.095,
+        "best_bid": 0.08,
+        "best_ask": 0.11,
+        "volume": 40839,
+        "liquidity": 3147,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "A Cuban Coup for the Holidays",
+          "source": "The Atlantic",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORElWVllNWEVrQlBlYldTSldMOHdoMGZSZUtXd1duajlQcjNJSllac3dxal9RNWZla0JUcEw2Zkl5Z0s0YU8xWm1NdGxpbHVSdEdIN3VaRHNnQ2Q0SFV1c1QtZ0JCN2lJLV9jSkNmaDNFbThIc1FWVldQejVmYlZldHUydWRLcHZJLWlSVHlLcDUtU28?oc=5"
+        },
+        {
+          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+          "source": "The New York Times",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
+        },
+        {
+          "title": "U.S. military plans for Cuba await Trump’s approval as talks stall, report says",
+          "source": "Miami Herald",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkllcUFLRDFlRVF4eW1WTVNPVi1UaGpMM3JiYTlRUEMxaW05cWM1WFl3YTRkelo3RF9UM0NZaU8wZWxFMG0xYk8zcDRRY21jTS1qbTB5SHRRNkR4eVdTTzBVc2Q2SmREbTRiRklZazl0Y2ZWLUdRRjhVYjdLMGpfeFVTWEg4NnAyZ21ROWNhRm_SAZABQVVfeXFMUFF4UDAzdlNYanBUYkxxWG1FeWRDbWppUHpoY3ZkS1d4cHI0QXVpelVzUkRKOXd3WnBTSnJ0NDFMcXc0MDV5NzR2S2N4WS16QmFVZWdFQnRwdWszcHVGVnQzYWhTRXoySWJLSV9ockRIcnNGN0J0bVhvY0dwZlhFT2lMckY0NGNYeU1ObWZ5NHlP?oc=5"
+        },
+        {
+          "title": "Strangled by US oil embargo, Cuba spirals into full-blown hunger",
+          "source": "The New Humanitarian",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3pNYkVRVmgzRHM0Ml9YN29aRnhLcmNiMXZQQkNOMnZ0aE9MVkZkNHFKdEIxZUZxbXU1ZC1ER0hxRHdYeThMZGpIMWlvaEVOWW03Rnljc2M0enNfR0RQRnRwWkFvWnpSWDlSd3lZbHU5NTFxZnl0OVRyVkI3T25YTkhxcG0tVjNHaXo3RklMcnFoZ0NLVGlad2pQcmJneWdPQkx3M0ZyRkdLRXBDdEtOZ25JWnE?oc=5"
+        }
+      ],
+      "news_query": "US Cuba economic deal | US Cuba economic deal December economists forecast",
+      "forecast": {
+        "probability": 0.04,
+        "reasoning": "Reporting points to escalation, not a deal. The US is demanding the leadership accept exile or risk invasion, and talks have stalled. A finalized, mutually announced economic agreement within 17 days looks very unlikely. A sudden regime change followed by a rapid deal is the only plausible path."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:38Z",
+        "crowd": 0.095,
+        "best_bid": 0.08,
+        "best_ask": 0.11,
+        "volume": 40839,
+        "liquidity": 3147,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 4.0 points; counting only part of it (cautious sizing) leaves 1.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7547386",
+      "event_id": "1497725",
+      "event_title": "Howard Lutnick publicly testifies before Congress by December 17?",
+      "option": "",
+      "question": "Howard Lutnick publicly testifies before Congress by December 17?",
+      "rules": "This market will resolve to \"Yes\" if Howard Lutnick provides public testimony before either chamber of the United States Congress (House of Representatives or Senate), or any of their official committees or subcommittees, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\n\"Public testimony\" refers to any testimony that is publicly accessible live (in-person or remote) via official livestream, television broadcast, or other live audio/video distribution. Any testimony or deposition that is closed-door or otherwise not publicly accessible will not qualify, even if recordings or transcripts are later released.\n\nThe resolution source for this market will be live video or audio of the testimony; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2026-12-19T04:59:00Z",
+      "url": "https://polymarket.com/event/howard-lutnick-publicly-testifies-before-congress-by-december-17",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 32751,
+        "liquidity": 8533,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Howard Lutnick publicly testifies before Congress by December 17?",
+          "source": "Decrypt",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEUzQ1NVdlVBS1lLdE5MOFlyYVlIZWJ1MWFUbjVBMHJ1cFJ4akZYX3pQQVZVLXZwVUxuLXVQS3dDU21kclJDRTlNYVNDT0poUFFaUGRILTNfRDZrdm9uTU9hcXB4TzMtU2lmazllZEY5UDJVT3ZtTVJPd3daUjZhSjBYNWpyRWVHRnhEM2Nib0lYUnNNWTN0dDVWYmR3SW8?oc=5"
+        },
+        {
+          "title": "Lutnick Says He Is Ready to Testify Publicly About Nvidia After Backlash",
+          "source": "WSJ",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVOangwNFV5eExtZmRLRVVQNXkzUVg4TXR0SUVhUVdqbW9QX1dqOFlFb28zZlhvc1AtQkFGLTdLLUxfTG5wTXdGbkdvbUtaZlhYTDF6YTAzQTFKOVJQLUh1NUhQcnYxZ3ZFbXUzTVJsajFVSV9uNEpPTXk0Qkw4MXJQQ1BEQTBJY2M3ZEJacnFlamY1RE9vcGlGb05VdGxjWnhocW5jOVN4VXpxZjJHUUNvRFNENEE1bnhj?oc=5"
+        },
+        {
+          "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+          "source": "CNBC",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzlIM2p6NTJhczJxSVI1dl9sY0ZjU2pMY0xoWGNRMV82c0FNVURoWktpSVNoM1VlaklhZmlxT3dRU0hwam5BNTlrZDc1aXlRYUlZcTNIS0FickNkWGd4UnUtM0ZoLVNQaHhSQVdkM1duRE9JN2VUM0ljZnhtNWVmWjVINFN6QdIBiwFBVV95cUxPajI3MkQ5M3luVFFtS0l4NjlKMm1FcWgyWl9HdWotY1BoamhIWEwxWkFjcGs3LUwydkpVeXBGcG94SHBHZW01SHQ2Yk9seEg3UXRRZXducW1qRHdzYy1pWUNscHNrN1g2RjFWTG1BeHR1aW1icDM1TzFjWGxzZmdOM1FVd0hYdF9zTFg4?oc=5"
+        },
+        {
+          "title": "Lutnick reschedules Senate testimony after GOP blowback – and it appears the hearing will be public",
+          "source": "CNN",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmd2UUlaeDNiNWNJdXZ1NUxfSkhXdks3V25tcmFETDFfTEMycXJkOTZYX0ZIcDlycXg4TGZKLWpxcnpjejlyYTFldGVhaXNJVW80WmtUVE5UWlJmZHZlWUVIeXRlMFJ2LTdOS1d3Vl9zZThxR3dHdk1TRkhyekkyQ1lKUXk?oc=5"
+        },
+        {
+          "title": "Lutnick reverses decision to pull out of Senate hearing",
+          "source": "The Hill",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2VkQnlEZ0dMZ0tPdjBhalA2Vk1nSDFZMS1TdTdfRVBudXlPeFZLUFZGbU15U2FWdGhsMmVheWdqaFJtMXRTLWEzVUs4YVYxRDZFdVF1cHM0TWVOT3dSZUdJNnVzWUpTdk5PNXdqd3VvZW9DTGdDYWRRMk5rU3dSMlZDSkpDSlpkUkRIY2RJbi1PYkVHcWlfN3lWa3R0THc3VUHSAacBQVVfeXFMT2FhM29IWGFnZzRUMS0zd3lPRVU3X0R5UDdSeDJ5ZV9XTEFURHRkMmQyZ0JwemRiRk5HNkFMUjQ1Q0VSR2tlSjRTTUM0b0RCU21PS1Q3WnE3QWIybC1sZTVsS0FPUDRLLTBXRUl6UkhOQ3pycXo3SnlwemRJVmxwbkpzNjFuRm91cF81VFJOTXpwYWlEcTd6VFQxM0FxUloyMlpBYndUN3M?oc=5"
+        },
+        {
+          "title": "Facing heat on Nvidia, Lutnick agrees to public hearing after backlash",
+          "source": "The Washington Post",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVVJbHBjZ25HNmFGc1VIZk1aZVlrUDBWcVQtMllJSkNfT3p5c1dJWTVtSDhvWEZjdUk5aUVxQ1RoQWo3b0tFRkEyQzl0YV9mbGVId3pMMno4WE9PbW15Y00tRlFxbmJjekVpbGdLcEsyM0otTDBwa2UwaWtUN2FwcEU2R1ZRdnVNUmRJUi1XclBfa3JIY2tIcDlYVVE4eDlRcTNpa25HZw?oc=5"
+        }
+      ],
+      "news_query": "Howard Lutnick publicly testifies Congress",
+      "forecast": {
+        "probability": 0.83,
+        "reasoning": "After GOP backlash, Lutnick reversed course and publicly agreed to a public Senate hearing on Dec 17. Scheduled cabinet hearings usually go ahead. Postponement or a switch to a closed format remain possible risks."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:38Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 32751,
+        "liquidity": 8533,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 9.0 points; counting only part of it (cautious sizing) leaves 4.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "1439093",
+      "event_id": "230885",
+      "event_title": "US x Cuba military clash in 2026?",
+      "option": "",
+      "question": "US x Cuba military clash in 2026?",
+      "rules": "This market will resolve to \"Yes\" if there is a military encounter between the military forces of the United States and Cuba between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA \"military encounter\" is defined as any incident involving the use of force such as missile strikes, artillery fire, exchange of gunfire, or other forms of direct military engagement between US and Cuban military forces. Non-violent actions, such as warning shots, artillery fire into uninhabited areas, or missile launches that land in territorial waters or pass through airspace, will not qualify for a \"Yes\" resolution. Intentional ship ramming that results in significant damage to (e.g., a hole in the hull) or the sinking of a military ship by another will count toward a \"Yes\" resolution, however minor damage (scrapes, dents) will not.\n\nNote: the United States Coast Guard is considered part of the United States military, and the Cuban Border Guard is considered part of the Cuban military.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/us-x-cuba-military-clash-in-2026",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.0865,
+        "best_bid": 0.08,
+        "best_ask": 0.093,
+        "volume": 319084,
+        "liquidity": 7046,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Cuba Warns Trump of ‘Bloodbath’ If US Invades: ‘American Soldiers Will Die’",
+          "source": "Newsweek",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkN3bW42ckE4ZHBhMkNOUlU4eWlJRXAybUg0S3JBdVlqMFlQc09HSXBka2pnaGt5SndIeEYwX1VSXzctX0RYM3VWNGNnWWY0NTJaWVZoalRkeFpuU2VCODdlSVJnanRBWWV5MHNyQWxuSlpHbjFrNVNINTB4Skd1WlJ0NmljTXJjVmtPQWI1MTk?oc=5"
+        },
+        {
+          "title": "Russian Media Tied to Kremlin Claims Diplomatic Relations Between Cuba and U.S. Are Over, Predicts Military Clash",
+          "source": "CubaHeadlines",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBldENaTGFkWWZZQjNXWFh0SmpPLWM0aTVEdjBVS2E3am03d293aHN6WTh6c3FEMkEyazhMX0xCME11dm5SU1FuZER2TDRHLU1zRkRHT0FnRVU?oc=5"
+        },
+        {
+          "title": "Trump says Cuba is in \"dire trouble\" as Havana bolsters defenses against US aggression",
+          "source": "TAG24 NEWS USA INC",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUVDWVhXYUQzX2x0ZGJRMDJhN2pjeEtkUTJIU2o0WkZPeFpJN0N1U3JDWHN1TEdRRTNmYUVFdHA4WHlXYmtObC1ONlo3N1NkVzJzaHNGd1l3ZDRzblZIX3Q1ZW13bGtOQmh2Y2pLdHo0VGw0S1VlVHFtaXNfUEt6N2Vtci12M05UTmY4TFdpX096cE1EV3JqQ19BdFVwR2RuLXRRc0MtbjRUZ0dPM0dxaDU2cm0zaGZsR21xLXZFUk9mUmVoUnZOWEpFYTJHTE3SAdQBQVVfeXFMTkx1ZlNaY3pKaloxR0E3c3h5UEh0akJGU2FWYURodThqY3VwNDhHSEp5UzI5WnpwR2pBUnAzcDZ0OUhobVFZcGNMbU5zd2otcjVBU3pHUHhDVENOSmlydVFIWmI3dkZMcDlhMW5LTmF3clhLdHNhZy1hd2pfUTA5S0hhbkoyOG1KeGMtRnV3YnBwN3JkOF9ocFVjMU9WY2NBMW04UHhaWC0zeVF5YnQza19qN3Z5WFpQaXktSndrR01qV0hNWjZlMkhFaVhjQTdYaVlqWnk?oc=5"
+        },
+        {
+          "title": "US Pressures Cuban Leaders as Military Threats Escalate",
+          "source": "Limapagi",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zbkdoV2FVb3QyUDk3UTJVTXZrNVUxelRzOHViQm1qaVRITkVrVDZFeEEtTlp0RFp3Wnh5OVZUaVp3UVV0VV9LX2ZldFJtSlNKZXhlTzZSMzVQck5HRXQ0Y2NjbVE4T283SkZMYTJpT3RSSDE0WmswN203VWM?oc=5"
+        },
+        {
+          "title": "Cuban Jets Respond as Planes Drop Leaflets Over Havana",
+          "source": "cwibc.co.id",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UFhCOWFlSXNJa3FCQVFGbEZZTWgwVEZoMUlLZzR6eTdlWndPVGVwU2dLYnFEOHhlR2wxVUdkYUJvS2Q1YUJiaDJVM1d2c1JtczJjOTlCN21mV1k0UnkzQ1Vocm1QZw?oc=5"
+        }
+      ],
+      "news_query": "US Cuba military clash",
+      "forecast": {
+        "probability": 0.18,
+        "reasoning": "Tensions are very high: invasion threats, military plans awaiting Trump's approval, and Cuban jets responding to leaflet drops. Still, an actual use of force between the two militaries within about 17 days requires a decision to strike. Trump also appears focused on Iran. The Venezuela precedent shows he can act quickly, so the risk is meaningful."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:38Z",
+        "crowd": 0.0865,
+        "best_bid": 0.079,
+        "best_ask": 0.094,
+        "volume": 319084,
+        "liquidity": 6770,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 8.6 points; counting only part of it (cautious sizing) leaves 3.9, under the 10-point minimum."
+    },
+    {
+      "market_id": "7694343",
+      "event_id": "1531330",
+      "event_title": "What will be the top US Netflix show this week? (December 15)",
+      "option": "Trinity: Season 1",
+      "question": "Will \"Trinity: Season 1\" be the top US Netflix show this week?",
+      "rules": "Netflix is expected to update its Top 10 TV shows list on top10.netflix.com on Tuesday, December 15, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #1 US Netflix show. If multiple shows tie for #1, this market will resolve according to the show whose listed title comes first alphabetically.\n\nThe ranking is based on total views in the United States, as reported by Netflix for TV shows.\n\nIf the top10.netflix.com update does not occur by December 18, 2026, 11:59 PM ET, this market will resolve to \"Other\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-16T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-be-the-top-us-netflix-show-this-week-december-15",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.053,
+        "best_bid": 0.047,
+        "best_ask": 0.059,
+        "volume": 11071,
+        "liquidity": 2387,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Trinity Ending Explained: Can Katherine Decker Trust Webb Preston?",
+          "source": "Netflix",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LTUlCeDFTb1I5ZndyVENHZmJncEFJNnJRLXVlcTlhZUU5YjdSUEViTFEtd1gxMTR5SG1VX21QUDR3Y0hUMFh6RElpTGpUZHUxSWxGZkltZ3NSamlUcUNSZVFoUldyQnlJZFRoaU9HTnA?oc=5"
+        },
+        {
+          "title": "Netflix Top 10s: 'Trinity' Shrugs Off Brutal Reviews to Hit No. 1 as 'Pride and Prejudice' and 'The Hunting Wives' Impress",
+          "source": "What's on Netflix",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUFl1Vm8xTjBKWjNYNjdnOUdwOGRYSU9rV3RlbG1ldTlndGpfS0d5ekNFd2NoakVNZG1udTVtUFk0Uy1iNjZUZnh3XzVFSEMzeHJ3RG1pcTlVT0VfV2dZSEhxV2FzRDNrQy1RUHNvWi11eDVnM0F5aU9zaFBDXzQzV1JLc1FHdmk5M081QXlwZ0hwMGd4YWdxTGw0SzRkZmJ5dGJZdWkxVV8wb3BOZTdwbTFB?oc=5"
+        },
+        {
+          "title": "5 Best TV Shows Like Trinity",
+          "source": "TVLine",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCeG5QRDBLOUlxc3NVSWR4emNjRS1TcFFwUjE1X2xNaTgxVHhPMlZoQjFKOEtpQ2dLVjVkWUZ3cl9RSGdkX1NlVHJkVjAxQjVUeFlQOE8tcE54bFhnTlltTWFsWW5YU0lKVlE?oc=5"
+        },
+        {
+          "title": "The Best Movies and TV Shows Coming to Netflix in December",
+          "source": "The New York Times",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMldMM19waV9XQ3lsSjNyTHhyY1ItRGNhSmxreUp2OGI4NVd0WjBPMkM5LTl2V185M0RSd1QzcTFOME5SbmRudkk3dnVCMmlQSEstNlRvY3dLUklQODlZSDVHaDhBbUM1T0JDVXFQUjJzMlRtTjREdnNQcmJNeUJRajJn?oc=5"
+        },
+        {
+          "title": "3 Elite Netflix Series to Binge This Week (Nov 30-Dec 4)",
+          "source": "Collider",
+          "published": "2026-11-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6VzN1UkE3bzJaNnRXTGxoUE9STVFkVjRrcUswdDJrRXFudEJuaGtIQXN4d2xBUHBmSjdzYmxPVnA4Q1dFR2c0VlRwNnBFYnJjbDFSYkVjZ255MkZvLUgwTzljMWQxTy1GSVdHMVNpRFE?oc=5"
+        },
+        {
+          "title": "3 riveting political conspiracy Netflix shows to watch after Trinity",
+          "source": "Netflix Life",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzY5aHV2dW9hZ2NncnJwM2F4WXBmaEFKWXNpc1lTcUVabWNyR0NYQmJBSUZRY1hRMGNYR2FaMnFXZ0hyMTlZZzByNWhRdTlzTEZrSHBnNFlLQ3VRME0zZ1d1Ni1GVGNRZkRkUlhISmRDYW1ndjQ4WFFrNzNUUkd6cVJDSnRiSFctWlVVc3dfNHA?oc=5"
+        }
+      ],
+      "news_query": "Trinity Season top US Netflix show",
+      "forecast": {
+        "probability": 0.42,
+        "reasoning": "Trinity hit #1 last week despite poor reviews. Hit series often hold #1 in their second full week. However, I don't know which December releases are competing, and big-name new arrivals often take the top spot."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:38Z",
+        "crowd": 0.054,
+        "best_bid": 0.047,
+        "best_ask": 0.061,
+        "volume": 11071,
+        "liquidity": 2159,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 35.9 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1722538",
+      "event_id": "308357",
+      "event_title": "Will France pass a national budget by December 31?",
+      "option": "",
+      "question": "Will France pass a national budget by December 31?",
+      "rules": "This market will resolve to \"Yes\" if the French parliament passes a 2027 national budget (Loi de Finances pour 2027) and it is published in the Official Journal of France (Journal Officiel) by December 31, 2026, 11:59 PM CET (UTC+01:00). Otherwise, this market will resolve to “No.”\n\nA qualifying budget must provide funding for the entire year 2027. Special or emergency funding bills will not qualify.\n\nThe primary resolution source for this market will be official information from the French Government, specifically the Official Journal of France (Journal Officiel) (journal-officiel.gouv.fr). However, a consensus of credible reporting will also be used.",
+      "topic": "Economy",
+      "end_date": "2026-12-31T22:59:00Z",
+      "url": "https://polymarket.com/event/will-france-pass-a-national-budget-by-december-31",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.9385,
+        "best_bid": 0.919,
+        "best_ask": 0.958,
+        "volume": 44334,
+        "liquidity": 3894,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+          "source": "DW.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUQzakFyandFQ1daZ2pyUlg1RVcyS3FMNXVjdW9xanJlM0pkMVk0V1NLeU1JZGI1bTBUd21saGh6SEdCdFNmX3E3eFZJYkZWTkhmQ0lfMkQ1Y0hSSkxGZFQyZTZVeVMwbGZueWU3c0stMmN4d0dFdy1QY3lBZ0l5blFUQzJ2RXc5eVkxSVFyOWFiWE95MmFIWUJBUkVjX1pBU0xj0gGjAUFVX3lxTE5yYkpsTk1kbUFLanliSjVHbGtMNHQyZUhoZDBFdmRFY3RUQzZPNTRmUEt5a1VaSkx2VEN6bHd2MXdSSWJmNzYzTFNTTnJ2SWluTEEwYWVKTExUT1J6ZG93eHdzN0pBZnB0X1JrUlVJdzJsWTlnTUNpak4yaTViMjNDU0VFbW1HdUw4aEdwV0k0UWtYckJTTjZHVWx1R0pHZXItXzQ?oc=5"
+        },
+        {
+          "title": "France rams social security bill through parliament as Le Pen's RN signals backing",
+          "source": "Reuters",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkl5a3dsRHFrWVRkMU51NG1mZjB1YXc4Q01tNXp6WnBsQjRUNjhqTHRlOFltWl9yV241TnNJWkJOUC1IcXBuSGRkSnFETnhYWWdqOWdWNmZlcENKRVJQRTlvcURvTlZLdUY3TmpjSUl0ekNpOUdkaTFXZzFmY19QNTJmY0dZVXI2Z0FxZlpkRkRLcGtrWGpzUXRCV3RBTlZzUDEyZ1F0bmpIZklUWEE?oc=5"
+        },
+        {
+          "title": "France lowers growth forecast, complicating deficit target",
+          "source": "whbl.com",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGdtdWJuaDV2VEU5elQzaEVBeUVQaTNiR1IxTm1HeVQ3eEkxc1F3blFIbnhyRk95ellCOHNrdkg5WDFXZzJHZm1fQWpIdHpZNnZVanFCY3hHRDhOdnJNcFJOQ1lGcndCS2RIUnB6cmxrTV85bzFIOWx1azhvMy1EV1FZT1liZTBDMnpwLWRfbXhleld2U3RqSmlvSDZNbkFmRHhrbDB3?oc=5"
+        },
+        {
+          "title": "France’s National Rally to Reject Left-Wing No-Confidence Motions",
+          "source": "Hungarian Conservative",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVBvdnB5MkNEYlh5LWxhZDV1Nm9JU0toeWlVXzgyS3FSSlY2emtJT2xpZ1BHTDUwd0xHZWVSaUM0SU41eXNZQU1PSXR1cTVEUldTOUJuSFJoTkVWVEp6c25GZkFXeV9BbEItUllXMDZIcDBSdlRidGJRRHV4dGdkbHJTeGMyVmJGNnBBVE8wQlk1X1YtRy00MTl2YzFWVjE1Z205ekZtZ0FYa2Z4ODVudWxFZDlvZWN2YzlXNHB0QTUwQ0dp?oc=5"
+        }
+      ],
+      "news_query": "France pass national budget | France pass national budget December economists forecast",
+      "forecast": {
+        "probability": 0.72,
+        "reasoning": "DW reports the PM survived no-confidence votes and passed the 2027 budget by decree (Article 49.3), which counts as parliamentary adoption. If that was final adoption, Constitutional Council review and publication in the Official Journal typically land by Dec 29-31, as happened in 2023. Some uncertainty remains about whether readings are left and whether the review will finish on time."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:39Z",
+        "crowd": 0.9385,
+        "best_bid": 0.919,
+        "best_ask": 0.958,
+        "volume": 44334,
+        "liquidity": 4024,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 19.9 points; counting only part of it (cautious sizing) leaves 9.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "5194680",
+      "event_id": "1116433",
+      "event_title": "What will the median home value in the Austin Metro area be on December 31?",
+      "option": "<$397K",
+      "question": "Will the median home value in Austin Metro be less than $397,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in the Austin, Texas Metro area on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for the Austin, Texas Metro area (Parcl_ID: 2887289). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 2100 square feet, which is the median home size in the Austin, Texas Metro area. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/59)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-the-austin-metro-area-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 29098,
+        "liquidity": 4592,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Austin home prices haven't been this low in nearly 6 years. Is now a good time to buy?",
+          "source": "Yahoo Finance",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2tWS3ZfWU9vZDUzeGcxcThSazBVeGM2b0hJVXlOQjEzUlh2UG5qQmp1YWJzTnBOSDBFM3dxaG41MmpDeDlsUVg5Y010MER6Tkg2el9OaDFZYklRaTBNZmZxNVp5aG9DUm9ZUjBBbDR0MmpvR2lmSnIyQm5CbjlCU2ltOVd2dm9tMnBVU3FLWGRXOWpIenc?oc=5"
+        },
+        {
+          "title": "Austin's housing market weathered some wild cards in 2026, experts say",
+          "source": "The Business Journals",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN25wRDVZbXdqV3ZwNWFFV09kNGpfSUhYWW1FbUJsQVdKQ0VmYngyM2trNzBQSHJZcW9GejJ4ZDNEakl3STQzQ25sOHFEY0l0amVLMmFwYWlUc041MEZxMm4tcUtpRzhGLTZFZEdSYnVMaU0zTG45djhJaUU1MGFlV1VDckJRVUwzREo0ZVZ0eGJ5QVZxM05fRnpCTk1UUQ?oc=5"
+        },
+        {
+          "title": "US, Austin housing markets likely to cool down in 2027",
+          "source": "KXAN Austin",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1najBsSVM5clIwR2doX3ZZV2lrWjZ3UERLR1pYVHlrQkRYQ2trNHUzNEduZHEtcmtrVjFJWXp5SVdjemEzUVBHMGdpaEFXOUdhT0pzek96ZHFsS09wQlZGUFc5UHB0Zl82Tk5fSmtfb2pZZ0Mw0gF6QVVfeXFMTmRhVGJPWkd6QnBjYUgtZ215TThDNGhWUm9QWW1LYTVDRC1hTEJxUVNiSXlORjctVU1Hbk5OazVmOVlwcXM1d3FuTmFac1ltTUlUQVIwUXpqZmljUGx3WXhnclRsallzR1E3c2VLSW91Q0E5S1Y5RmZ0blE?oc=5"
+        },
+        {
+          "title": "This California Metro is the State’s Only Major Market Forecast to See Home Prices Fall in 2027",
+          "source": "edhat",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVTd5eXhKOUhLSm5hT1pKeVdWQUV4MldlZ0k4SnkxMVB4ZXFvaVNxdWt4bTRzbnJiV0VDdGxVaDFwWmNDX1JpbWNIOXR0Y3FNbzRiQ1diN2h0bEV1Z1lKdFhfeGM4eHF3MDhOUjU1d2xHbjkzOW1yX1Q5dFhWVlk?oc=5"
+        }
+      ],
+      "news_query": "median home value Austin Metro | median home value Austin Metro December economists forecast",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "Austin prices are at nearly six-year lows and the market is cooling, which pushes values down. But $397K likely sits at or below the current level, as a lower bracket. Values move little over a few weeks, so falling below this threshold is less likely than not."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:39Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 29098,
+        "liquidity": 4592,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 64.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7371820",
+      "event_id": "1464214",
+      "event_title": "\"The Hunger Games: Sunrise on the Reaping\" total domestic gross by December 31?",
+      "option": "320-340M",
+      "question": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $320M and $340M by December 31?",
+      "rules": "This market will resolve according to how much \"The Hunger Games: Sunrise on the Reaping\" box office will gross domestically from its opening (November 20, 2026) through December 31, 2026.\n\nThis market will resolve as soon as a final (i.e., not studio estimates) cumulative figure through December 31, 2026 is available, and no later than January 30, 2027, 11:59 PM ET. The primary resolution source is the \"Total Gross\" figure for December 31, 2026 in the \"Daily Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the \"To Date\" figure for December 31, 2026 on the \"Domestic Daily\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page. If a source lists no figure for December 31, 2026, its figure for the most recent listed date before December 31, 2026 will be used.\n\nIf neither source has a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 30, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the cumulative domestic gross until and including December 31, 2026, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/the-hunger-games-sunrise-on-the-reaping-total-domestic-gross-by-december-31",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.087,
+        "best_bid": 0.08,
+        "best_ask": 0.094,
+        "volume": 22855,
+        "liquidity": 2840,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "'The Hunger Games: Sunrise on the Reaping' Crosses $500 Million",
+          "source": "IndieWire",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOam1ZdW1ZTGYxcEt0cS05ejVnMjdfSHV4NmU4WXlOX1VZZmZrY1c1eXBuVTFGZXNTcGRLVmRPcFhUSlhiejVGX0N5UmQ4Skt5a1pFd2xvV0txN1hxQUYyVTNqZlQ0RU55R1dYc2MyUWlfSXpTOUpvaEFTUzhqWjljbUJucDZiTlJQenRGRzg0Z0xuOFFGUzZEVDZKcWVPU3ZYQ01RRXFqRGFETFU?oc=5"
+        },
+        {
+          "title": "'Sunrise on the Reaping' Holds at No. 1, 'Violent Night 2' Follows",
+          "source": "Variety",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3RDZm50UkNNMW9GdS1xOE1PczhzSDJpeWNBWHpQLS1jQTc0Y2Zjd1VZQXhuY3RQWXRuQU9FR3puMUpzVDNNTW91Wm5iXzFIN2ZyTnhEV2JjcXhxakJSN2VhUnFnUVVpUVUzMWpxR25JaE4wblluWjZaQVlCaXBZNzcwX0xXNEhHVVk5YWFQMDFwbXhLSEFKdF95VFlDLWt4NlZCajNuYXNUd2FRbWFxUg?oc=5"
+        },
+        {
+          "title": "‘Sunrise on the Reaping’ Officially Overtakes 2026's Most Surprising Hit at the Box Office",
+          "source": "Collider",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORC1ad2tSZzAyaWdEMENCZm5YRzBJclNTOEZXZ3dXSVNUM3FIZU5pUHl3RlNlUXB3Q3NmUldwMGt0VVh5N05LMGh6ekpCMXFReGZYdzZqR3l4c2hfNGRGRFI0SHVaX3dpblpxS3ZmQlBPT2wzMGtBOGNCZGl2Uko4WlRBVmRiMGhCSEpQNkY4R3FneXJXU0xOSTVWOGpvbkk0ckE?oc=5"
+        },
+        {
+          "title": "The Hunger Games: Sunrise On The Reaping Removed From 187 Theaters As Dunesday Approaches",
+          "source": "ScreenRant",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHZZWFMzOHhxQ044MGJWcXRzN1JBWnVRdGtHby04WldQMXZUYlVrMmRWZ0NkSUlSampaSmc0dDFYV19rOWtrTHBKSjB3WmNmQmJsbHRVNThaSFI5R3FzcmY5U0J0YW94ckhhZmVRVXRMNmNPcTBnQ2lraWJfZVZ1RV9zcVJnN21yTkl5M0YwaFJvVE0xMlZLVA?oc=5"
+        },
+        {
+          "title": "Weekend Preview: HUNGER GAMES Angling for Fourth Straight Win",
+          "source": "Boxoffice Pro",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlFmYWg5bkdEcnJJMGFBd19NYURlVXk3TkVJWlU1ZzR0aG9IU2ZHYVZwckhYeUI0clNlaG5LUXJMRVFON3FtV1N0THhHNDRwU21mSjN1WlNOQWdxSUFpbG5OMVhiejdCU0I0T003ZTZSZHdFVmZVSjlqMDlOMnFMZDEwbE8tNWRxaVVfM2J5cUlxcjlh?oc=5"
+        },
+        {
+          "title": "'Hunger Games' Leads Slow Box Office Weekend as 'Hexed,' 'Focker-in-Law' Take Steep Drops",
+          "source": "TheWrap",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObVV1TmZHbnlNZHdxLUVMaGVMa2hxZnR2LXVQTVBLWjFtenlUZHhCUEtWNElMOTdwR25TbV9LbE8xelFxMkFETXdYa0FXMVpvV0IwdFB1dUhhMjVyYThsRFh1blAyR05jYTFCSWduenF3TFlOcXVBYnVqVkZMX2E3a3JCVGVIQy1EOFlqOHRoUTlGaHpJXzhjbVU1T29ENE1iM082ZXdiNEc5SENWZGhmZHd6VGNiZ1JKWWJtbHRhQkVRZDdGVWtrTGVNYw?oc=5"
+        }
+      ],
+      "news_query": "total domestic gross Hunger Games Sunrise Reaping",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "The film crossed $500M worldwide by Dec 6, which suggests a domestic total perhaps in the low-to-mid $200Ms at that point. It now faces the Dune and Avengers: Doomsday openings plus theater losses. Reaching $320-340M domestic by Dec 31 is plausible but only one of several ranges, given my uncertainty about the domestic split."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:39Z",
+        "crowd": 0.087,
+        "best_bid": 0.08,
+        "best_ask": 0.094,
+        "volume": 22855,
+        "liquidity": 2543,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 15.6 points; counting only part of it (cautious sizing) leaves 7.4, under the 10-point minimum."
+    },
+    {
+      "market_id": "5176831",
+      "event_id": "1113957",
+      "event_title": "Best Chinese AI Company end of December?",
+      "option": "Alibaba",
+      "question": "Will Alibaba have the best Chinese AI model at the end of December 2026?",
+      "rules": "This market will resolve according to the company that owns the model that has the highest arena rank among primarily Chinese companies, based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nChinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.\n\nResults from the \"Rank\" column under the \"Text Arena | Overall\" Leaderboard tab at https://arena.ai/leaderboard/text/overall-no-style-control with style control off (Adjustments: None) and filtered for \"Models\" will be used to resolve this market.\n\nNote: Models marked “AutoEval” at the applicable check time will not be considered, regardless of whether they display a rank or score.\n\nQualifying Chinese Models will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Meituan” would be ranked ahead of “Xiaomi”). This market will resolve based on the company that occupies first place under this ranking.\n\nThe resolution source for this market is the arena.ai Text Arena (Overall). If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to \"Other\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.265,
+        "best_bid": 0.25,
+        "best_ask": 0.28,
+        "volume": 16649,
+        "liquidity": 8292,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+          "source": "Reuters",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5"
+        },
+        {
+          "title": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+          "source": "Yahoo Finance",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzF6d2FUWGpldFVvUEVkaGRNWldCbW5Sb0poME8xWjM0SUVPak5oVVN5SVJaNC1lQjg1azJxTE9ic3NEYTNTX2dxeGNLeVlIV0pmSG1nVWk0X3FHcFB3bFctMTJtODVXU1RQbXBLRV82MFlvejQ5LXotRkV3STEzYjlkZ2t4R3FsS29IWnRYenA4MnlLUmZaWHh0anpjckc1ZE5jOGxQeWI?oc=5"
+        },
+        {
+          "title": "Why Is Alibaba Stock Falling Despite Its Booming AI Business?",
+          "source": "Nasdaq",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzZZX0kzd1hKQUljOXpnc1BTT3hGMXRjVnhOTTJjQmpMazkyZEN2RENRWlpNQmRuc2I5QmpOTXFfNWtZWWU3NFhiVER6LWhJUGN5cEJRSFlIaG13dzJCM3l3aG0wXzRLWWtueHgtZzZfWlhBSUN6MVhMQUdpeFJPd0xzXzVpRUpmblVndUxXYk9WOUk?oc=5"
+        },
+        {
+          "title": "Alibaba Trains Next Qwen on Own Chips, Eyes 2027 Shift",
+          "source": "shattered.io",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUm9hTGFpeHdXS1gwU2NrSGItT1BYNUJSZ0dMS1hmSjMtQVBoTE9NamdmZkRIVjNvamRkMllja21pSWZhQklITlJjMHlISFdpSDFiaVphYjVrS0NyZ0ozdG8zcGRGQmktS2Q2dy1DNnowaVRtYWZYdkp5d1JTSW1yQ0NvOFJVT2c2UXc3cElVZmk?oc=5"
+        },
+        {
+          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+          "source": "The Decoder",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+        },
+        {
+          "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+          "source": "Yahoo Finance",
+          "published": "2026-12-01",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzNWazdnLUZKX18yQUUzT29aMXNuZHVoTXhUUGR4SU9zM2xrZ2lBcXRST3JEY2E0UG1iSkVPUElGSjJPNVhrZUNQY1RyM0stb01FVWkzY216RURrZl9Od0pPTTRkc2hXZnRrekh0T2lFOWtJdTEtaFV0Ny0zMjJpTVpEMkpSTExPYmRQZUY3elJDME1SZXd0NUx5RDA4dlgzMTMxNA?oc=5"
+        }
+      ],
+      "news_query": "Alibaba best Chinese AI model",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "Alibaba's Qwen has often been the top Chinese model on Arena. But Xiaomi led at end of October, and DeepSeek, Moonshot, Z.ai and others release frequently. With no specific news of a new top Qwen text model, I give a modest share among several contenders."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:39Z",
+        "crowd": 0.265,
+        "best_bid": 0.25,
+        "best_ask": 0.28,
+        "volume": 16649,
+        "liquidity": 8271,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 3.0 points; counting only part of it (cautious sizing) leaves 0.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "5176871",
+      "event_id": "1113957",
+      "event_title": "Best Chinese AI Company end of December?",
+      "option": "Xiaomi",
+      "question": "Will Xiaomi have the best Chinese AI model at the end of December 2026?",
+      "rules": "This market will resolve according to the company that owns the model that has the highest arena rank among primarily Chinese companies, based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nChinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.\n\nResults from the \"Rank\" column under the \"Text Arena | Overall\" Leaderboard tab at https://arena.ai/leaderboard/text/overall-no-style-control with style control off (Adjustments: None) and filtered for \"Models\" will be used to resolve this market.\n\nNote: Models marked “AutoEval” at the applicable check time will not be considered, regardless of whether they display a rank or score.\n\nQualifying Chinese Models will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Meituan” would be ranked ahead of “Xiaomi”). This market will resolve based on the company that occupies first place under this ranking.\n\nThe resolution source for this market is the arena.ai Text Arena (Overall). If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to \"Other\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-14T04:20:30Z",
+        "crowd": 0.63,
+        "best_bid": 0.61,
+        "best_ask": 0.65,
+        "volume": 18642,
+        "liquidity": 7728,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Xiaomi AI Glasses Pro: 2,799 Yuan, 4K Video and Eye Tracking in the Nose Pads",
+          "source": "https://vr.org/",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEVLYnY2dEJKNHhLbTVEcnZLUzdncUNzQmpiRnVsYWRwQjZnOHFrbE9GTkpZOVpJT3hqNF9jVUNqMUhWTDNXU2tLcHRYYXNYWFo1ZnhjaHRwY2Z4akw1QkRTRHpuQUJOWWpFY3B3cE8yY3hFSU9EV214T2NQa0tjUDI5Q2R3aC1NQkVCZW9ZYndWNkRfaDRn?oc=5"
+        },
+        {
+          "title": "Xiaomi Launches Watch 6 and AI Glasses in China",
+          "source": "Gadget Review",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXE2c243YmpydUhTak9UdEhLdVc0YXlzckNYMmt5OHQ4VzBiLWRpZzl2SG95RlRRUEdUSFE1cHVBTHNmNE41Q2VhaXN2U3QxU1BKUFo3aFl0MVdKV2FBaThmNEdUenNxQnUxY0NrV3RhUnExcjFYRjlvYzdvakFMSG5R?oc=5"
+        },
+        {
+          "title": "Xiaomi 18 Price and the Potentially Shrinking Gap Below the 18 Pro",
+          "source": "Memeburn",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlpXMVFpdlJ4U01jeHRTeHNBaWZkQlVuVmEwMEluU2YybW9PeE95NXN0cTZxdWt5REE1R1hEeXRxVlZaUkJycUpONDdscnZsVzlkWXFacExYeWJsbzdkcEF4UlhhcXNhVTg3NVMwOE9qMXNCMjlSZENWaEFTQ2hfYmFFZFJhSTlNLUZlMmtaMFlxZw?oc=5"
+        },
+        {
+          "title": "Xiaomi 18 debuts in China with a 7,250 mAh battery, Snapdragon 8 Elite Gen 6 and Pro-level cameras",
+          "source": "KarloBag.eu",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRGxTUG91Y3Y5eVRud3JiVXNfSERDS0tkQUE1MmVNNURELU5zNTNmb1hKU0JxQkk4NTgxcE83YVh4VzZmZ0ItSmRGZjdES1UwTkRlUHFWVnV3YnV6dU1yVmQ5THJiYmhrcXZISlRJb2NHSzdHOENkamw3NllEZW1iVVg3andsaXZLVE9UWFY0MDE4UklBT0R1NlotNVdCSjlZUXRqc2dQekdWazd1U1Jmb3JHYlhHbi1SMk1WeA?oc=5"
+        },
+        {
+          "title": "Xiaomi Hybrid Review - Cheap Hybrids With Great Sound",
+          "source": "MyChooz.com",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10bXI4SDFBUW5BR3JTR3RLUWtaTUVTakxRWnpicXU2VGdqMndTZGVNdTY2ZUJfRjVDSURUbGNwVGdlMDdzdlFiMHotX3lzY3BLTEQtN09hdHItbmZuM0I4UU5pNkJ4a2pldV9yN0pzVTdhdw?oc=5"
+        },
+        {
+          "title": "Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone",
+          "source": "Android Authority",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xNHZ5Z3hjS0ZQdlVlcEo5Ry1lZjJiZkJ6Vjh5Zm5nYW5PUF9wY251MWZ3RXFTNlozNTRrR0ZFUWIxMF9nQkNKb094T0xpMWREX28xNzE1TEQtWGhNTWxmTkVYWjN2NGp6MFE?oc=5"
+        }
+      ],
+      "news_query": "Xiaomi best Chinese AI model",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "Xiaomi's MiMo held the top Chinese spot at end of October, so it has shown it can lead. Over two months, competitors like DeepSeek, Moonshot, Z.ai and Alibaba may have released stronger models, and recent Xiaomi news is about hardware only. I give it a share similar to Alibaba's."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-14T04:22:39Z",
+        "crowd": 0.63,
+        "best_bid": 0.61,
+        "best_ask": 0.65,
+        "volume": 18642,
+        "liquidity": 7773,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 39.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    }
+  ],
+  "batch_id": "msgbatch_01LfS5xmM5hD9XiSAGbCAnrr",
+  "forecast_at": "2026-12-14T04:22:38Z",
+  "usage": {
+    "input_tokens": 8449,
+    "output_tokens": 2813
+  },
+  "cost_usd": 0.045,
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
