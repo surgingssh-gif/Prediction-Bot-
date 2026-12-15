@@ -1,0 +1,575 @@
+{
+  "run_id": "2026-12-15",
+  "date": "2026-12-15",
+  "created_at": "2026-12-15T10:45:02Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 11,
+      "Entertainment": 6,
+      "Politics": 11,
+      "Tech": 16
+    },
+    "picked": 7
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (382 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 7 times out of 36.\n    10-30%: it happened 43 times out of 129.\n    30-70%: it happened 78 times out of 159.\n    70-90%: it happened 34 times out of 54.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.\n    \"Will monthly inflation increase by 0.6% in September?\" You said 7%; it happened.",
+  "questions": [
+    {
+      "market_id": "3212220",
+      "event_id": "770108",
+      "event_title": "James Comey charges dropped by December 31?",
+      "option": "",
+      "question": "James Comey charges dropped by December 31?",
+      "rules": "Former FBI director James Comey was indicted on April 28 (see: https://edition.cnn.com/2026/04/28/politics/justice-department-indicts-ex-fbi-director-james-comey-again).\n\nThis market will resolve to \"Yes\" if all charges against James Comey stemming from this indictment are officially dropped, dismissed, withdrawn, or reduced to a non-felony charge by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be official information from the department of Justice, any relevant court, or an official statement from Comey or his legal representatives. However, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/james-comey-charges-dropped-by-december-31-20260729183700711",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.09,
+        "best_bid": 0.08,
+        "best_ask": 0.1,
+        "volume": 27627,
+        "liquidity": 12507,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Judge tosses another Trump administration effort to charge James Comey",
+          "source": "NBC News",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5"
+        },
+        {
+          "title": "Judge dismisses Trump officials’ classified leak charges against James Comey",
+          "source": "The Guardian",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk5wR2wxY2ZnVXhuYzVKemE3dTRmLUwxZHBDYUZfMnh1b0x5Qk9rNGtoUEZWQ0lzMzdKbEhycFFhNUVqaTY4NlFGTkdNbVFHY01BU0E5M0E5UGFiZlljeXlwdlY3RlAzTEoxU1dYOVdwcEFyajJtUDFqbUxBVnlRQ0dpR2hiaGxqeXlXMUEwOGtldG9qanIw?oc=5"
+        },
+        {
+          "title": "Judge dismisses DOJ classified leak case against ex-FBI director James Comey",
+          "source": "ABC11 News",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjVFcm9QSGFBTTNyZmxhZWpCNkdlRGNxc19LcDBJQklRWTM3R3BpQk90b2xaOGVkNW5wWURENDBzU2NHOXd6NWxYUlFnWU1zVXAzNXNFb0E2LThWXzJjbzFBRUQ3dDRXOWE3cU44V0ZxOUlIWjRfTmhZd21XZ2Z6V2tOMjBrelY2NE9Wc1pNSGJaUVJmbFowbWFnZnpEcjFJLXQw0gGoAUFVX3lxTFBMenBreWJaVXp0Y2xiNFZIV2ZpS2ZFWHNtX0djN0J3eWZQSzI0ek9DRzRrTG9ydVI2cjd5N21JbkpJdWFjYnR2aEF6OE1oM2pwYjJDRFF4VTRzal9ROVplQ0xvWDd5ZzBGVjVrdzFJUkdsMENtU1FoNl9IZW5lV01yZGhLT09QRjA4eldUazlRaFpfVG9iblN6U1lYcmxzbGlaelFneTZuUg?oc=5"
+        },
+        {
+          "title": "Judge throws out charges accusing former FBI director James Comey of leaking sensitive information",
+          "source": "WSVN",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xTkFHbXY1Y2J0QjNlZ25rNUNrQVhnaU85TGJodkxmNUgxSWFBVWRWWjdnRnNYcFJBNGY3V2VpNFdIVUIzZFBFZFlkY3o0cUFLRk5CMWp4UU5jTzB4RzB0MUtPRHFXVEpKX0dEa19B?oc=5"
+        },
+        {
+          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5"
+        },
+        {
+          "title": "Judge dismisses classified information case against James Comey",
+          "source": "upi",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0UxcFJlV1l4Z3Q3Smx2dVRvVlBTLVBNYUdKTUd6cUxxdTZqZW9RelBESkJnSkVMd2szWnVHRllDS2l6bjZVczhneG1hNEw3UmFLY05oVXh1dWlkVDN6eEg0Tk1Cb2tERzl1dHlycEVMYjFLazFkT3ZMV3dNd3B4bFNRdTlHYzdNSU5JVGlFQ0FNaldLTW1R0gGcAUFVX3lxTE1kTlA2akwzcnlaakpyZ3U0Z1k3X0JsTXAzS0YwZVZKM2NOUVhmcEttWGRNb0I0b1N3NWpxb3Rwa3R3WXFhTkU5VWlJNnJSSFctQkRsNFBKZEptdzk4MmZPX1ZmUzRUZ0dHdUV5bFZuVThMRk5hVF9QS0FPclpIVjNIX3kzTGY0c0d5WjZDUGpBVUh3T2VsYXZkWGZNcg?oc=5"
+        }
+      ],
+      "news_query": "James Comey charges dropped",
+      "forecast": {
+        "probability": 0.62,
+        "reasoning": "On December 14 several outlets reported that a judge dismissed the classified-leak charges against Comey. If that case is the April 28 indictment, the question has effectively resolved Yes. I'm not sure the April indictment is that case rather than a separate one, such as charges over the '86 47' post, and that uncertainty keeps me well short of certain."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:04Z",
+        "crowd": 0.09,
+        "best_bid": 0.08,
+        "best_ask": 0.1,
+        "volume": 27627,
+        "liquidity": 10521,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 52.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7404111",
+      "event_id": "1470158",
+      "event_title": "Who will Trump meet with by December 31?",
+      "option": "Jensen Huang",
+      "question": "Will Trump meet with Jensen Huang by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if the listed individual meets with Donald Trump between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA meeting is defined as any encounter where both the listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-trump-meet-with-by-december-31-2026",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.08,
+        "best_bid": 0.07,
+        "best_ask": 0.09,
+        "volume": 15378,
+        "liquidity": 7676,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
+          "source": "Fox News",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHJselpBaFBsRFp2YmRIVWhOcm5wY2dpV2ZKZDE3R2l0U1VJaElkLXdjM3lLUzljc2cxUjlWei1DdVYxTDhaNHVrcGRxcFBkdWtwbURtaEF3aXpibTUzbGRHR2N4M2E4T3d3MDBQMTc5NFMwM1VycndMcDdUMWZzejNtekY1VTk4Q0N1cWdaQ2RDZEs4cEViWWtoVlNFVm43clp1YW1idzhUaHI3by1vckVXWE4?oc=5"
+        },
+        {
+          "title": "3 takeaways from Nvidia CEO Jensen Huang’s Senate testimony",
+          "source": "PBS",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWM?oc=5"
+        },
+        {
+          "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny",
+          "source": "MS NOW",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5"
+        },
+        {
+          "title": "Jensen Huang Won’t Attend Trump’s G20 Dinner",
+          "source": "Forbes",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzBsdFVOZG9PR0xGR0paa2M2b0VDRFhSVmo0dDBmLWpvaXptYlJxZm1VLXJULTc4VGpjZWxBbGJsYXVqbWFWZ19WaktVdHdZNG84eVhlaVQyV1NtUkJBamZsZElTOGZSU01kMkR6Y0hEVFNNQ050RWxTTzdDaHpxMnFvQVhHaHo1NkZlMHpGY25UdUpZOUN3bHloVQ?oc=5"
+        },
+        {
+          "title": "Nvidia’s leaders testimony before Congress shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Our White House correspondent Maggie Haberman walks through the most significant revelations from these timelines.",
+          "source": "Facebook",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdElnV2RiLXhqVkEtcG51ZmdUTW84SklSNDRpemN0S2VSaFRfaXJrcy1BVkEtY0pnZ1VoeGdnUHBKeVl5dFFScTBIekJ2anZkcUxLZ2tmV3Noa1FhVUU4RmVpb081TXo1UW1nTEZpWmt3UWw0N3VJeG5tUkRUaFN2dEFDTzNtTER3c09tSGtNaU5YVEdoMXpoRndpREJQRVpwUGpqTmNoWk1WMlc1VFZpcFpYM3lNQ2FVem1ETm5qYk9SOHFtNHN4MWpBZGczVHU5MHVF?oc=5"
+        },
+        {
+          "title": "The Chip Cloud Over Trump and Xi",
+          "source": "Foreign Policy",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOU5kY0hJTlhRNk1ERUdfZmxHVld3Z1M1b3RlNWw4WXBuMVptdmRrdEtFNWRQdk1OOE5VN0FBUV9LcEFDMThPSl9QZW1pY3R2S2hzSzcyclJWaU9FZGxnZTY0UFpYMHJMZy11Mnk1bU01b1oyZjFrT05rZjlxLU1zY0ZXeGRadG5LUF9Vbnc4a2RMQ1NBTkNpYUJ0bDM?oc=5"
+        }
+      ],
+      "news_query": "Trump meet Jensen Huang",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "Huang and Trump have met often, and on December 2 a joint appearance was reported to be under consideration. But Huang was notably absent from Trump's Mar-a-Lago dinner and is skipping the G20 dinner, amid congressional scrutiny and a personal scandal. With about two holiday weeks left, an in-person meeting looks fairly unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:04Z",
+        "crowd": 0.08,
+        "best_bid": 0.07,
+        "best_ask": 0.09,
+        "volume": 15378,
+        "liquidity": 7679,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 13.0 points; counting only part of it (cautious sizing) leaves 6.0, under the 10-point minimum."
+    },
+    {
+      "market_id": "2747434",
+      "event_id": "34889",
+      "event_title": "Will Hamas agree to disarm by...?",
+      "option": "December 31, 2026",
+      "question": "Will Hamas agree to disarm by December 31?",
+      "rules": "This market will resolve to \"Yes\" if Hamas officially announces it will disarm in the Gaza Strip by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nOnly credible announcements, for example by the widely acknowledged leadership of Hamas, will qualify.\n\nFor the purposes of this market, \"disarm\" refers to a public commitment to relinquish or dismantle its military, whether partially or completely, in the Gaza Strip.\n\nAnnouncements of partial disarmament (e.g., surrendering a class of weapons or agreeing to disarm in stages or a certain region) will qualify as long as it is part of an acknowledged disarmament process.\n\nOnly official announcements will qualify. Informal statements, plans contingent on future conditions, statements of intent without a formal policy directive, or any other statements that do not constitute a formal policy announcement will not be considered.\n\nPrimary resolution sources will include official statements from Hamas leadership; however, a wide consensus of credible reporting confirming a policy of disarmament has been instituted will also qualify.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-hamaz-disarm-by-december-31",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.0855,
+        "best_bid": 0.08,
+        "best_ask": 0.091,
+        "volume": 1896541,
+        "liquidity": 44814,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "'Voluntarily or by force': Hamas boxed in on disarmament as Gaza plan takes shape",
+          "source": "Ynetnews",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tbFZrX3NKc21KaWdtal9jUnlQOFVvQjRGMUNvVFpmalZKZk1FZm5aV0NMNmFNMnJlbWFFRklFSndMNTdNVkxtckNiQkIydS1vRHdPTGtvaw?oc=5"
+        },
+        {
+          "title": "US-backed peacekeeping force to deploy in Gaza with goal of disarming Hamas as part of Trumo’s Board of Peace plan",
+          "source": "New York Post",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWUtZXZUMjNsbGk1ekhUUkU0WG1WT1VHTERPNTdOMm5CN3lZY05qTzBhdThSci1Wc0NKNENpNUo3amEyZldYV1JudzI0UmxNYmhPZjU5VjZXY2V1d013S2FjWDhUREVvdEJ2SUdmNk10M2RBZHZnUDk3bmwwdEtZUFE1Sk5pWTlMbV9TWTVHd3F3d09acGJlUVVxcUo2d2x0TDFSZmFDNFdQOXM0VkgxTkhzbDd2aGplNW1RWTJEMEdxWHBJMXhDeGNhQQ?oc=5"
+        },
+        {
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "source": "Oregon Public Broadcasting - OPB",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTlvOEdSbkhtei14Mjd1Vnk5YkRqN1daWFRUMUVUMU5oZFpEQ053T0lOMllxUzZ5NVY5YnZIZ2NIQkFGVzlNajZTQVlYVWZVQWRpWDd6WEltTmdvOXBfM21UZk9KMmIxYkw5MHdXQnFNcE9VSHl5enNyRmMycFdUbG8wVk1hVnJ6MldKQ3RhTDUyc3M?oc=5"
+        },
+        {
+          "title": "Mladenov: Multinational Gaza peacekeeping force will prepare Palestinian technocrats to disarm Hamas",
+          "source": "The Times of Israel",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUlVaUhDdFQxX2hiWFJqVjc2bl9TYV85amMxQjNMc3F5UzZVM3EtWHg0dmRVamNGZDByanBHMTBVd0RweGY2RFlhTG5EclN5TkdlVmxmdkxjUmZkYzlhSTVDanVGZThVOTM1ZkVXQ0RMMVhScHY5S3dYek41T3pCdkdnM1JIYy1ZbXYtTEl1S2FNTzJtdDAtOEFvalFqSlBNUGEwRHB6YTNZczVhaUEzUTlLRFdFSHEzTVU2bm5ERXJReF93MkNuUXppTUgzTzBsVEhtZ2JVekdZQzJXQ2c?oc=5"
+        },
+        {
+          "title": "Israeli strike kills Hamas' military chief in Gaza",
+          "source": "Scripps News",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjctQ1pveWhSYm1QeGgwbFBma0lnYU1NOVlCYTd6NUxQVi1uQkZEbGNzNm1uUC1HWWpScnlmUEFEUWE4a2NOUVg3eFRUVGV5MU00THJBTXFESElKQk9kbW1hbHQxa05yVzFqVnIwa2c0d2JYcUJ2VU51OFBRUzdWa1Y4RndRYWtacE1fdHJ1ZnpvSDJFcUdHbVluaw?oc=5"
+        },
+        {
+          "title": "Hamas in Gaza: How strong is the group after years of war?",
+          "source": "DW.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGVMcVJNcE94TEg0T2tZOUh0bmEzVnphbFhJUnFQekV1NHRQNnlCMG5tTTI5WG5sUkRuSF8yV1EyczY5eXY3RUtyLUtrOUxLYnFFOG9HM3F2UjJJNTdMSTdRS3BwWDEySHlWMWdJWjMzYVhFcXRoS05hbWxsUjZiNVFRYVRKZ9IBhgFBVV95cUxNNVBTeVZ3ODlxSl82VzMzTTZBaFBuR3p2aWVGR1ZyTzFJLWttUmwxVE1sWUhWMUVnR3hxNVEzUTFfZnhTS0YtcEhLa1NXWDQtaURTMzVpOFFsWjlmOVVjeHItVTQ1U0VBcHVPZjRpSjVyN3RhWDRUZkRPOWM4MVdITVYybTd1dw?oc=5"
+        }
+      ],
+      "news_query": "Hamas agree disarm",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "Hamas has consistently refused to make any formal disarmament commitment, and Israel just killed its military chief. Disarmament is being framed as something an international force would impose. A formal official announcement within two weeks is very unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:04Z",
+        "crowd": 0.0855,
+        "best_bid": 0.08,
+        "best_ask": 0.091,
+        "volume": 1896541,
+        "liquidity": 44551,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 5.0 points; counting only part of it (cautious sizing) leaves 2.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "3392758",
+      "event_id": "808669",
+      "event_title": "3rd Largest Company end of December 2026?",
+      "option": "Microsoft",
+      "question": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
+      "rules": "This market will resolve to the third-largest company in the world by market cap on December 31, 2026, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/3rd-largest-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.425,
+        "best_bid": 0.41,
+        "best_ask": 0.44,
+        "volume": 49402,
+        "liquidity": 34690,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Microsoft Stocks Rise 1.94% and Retake the World's Third-Largest Company Spot",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3RQMFBMSUhjRDBHRk1EMTRjN29tUE5sWTV3RTM2aElqRnkzSWdzdUJEZmttVGh1V2FMdlZRQUYzSFktamxXSmVFdVdJbUNpMFRJeTZZWGZjZ05iZmV2UFhZeWxJSDJqU0ZrQlliZjV0RHpGSkdKTmZDOUFXUzFXZzZKdHRCOVRGLS1jWElpVTY4aUtJT1E?oc=5"
+        },
+        {
+          "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkstUUdMT2RIU1BLMXZ3SWx2N2t1UThqbVZJRWh3c0xjcmRTTmlrYzZuLVJERGx5WElicGxyeTJEMS1HejlCd0NZSEQ2MVc0SnNpRWlKZVZmbjNVWlAtV2lOdVVZdGFwODdCS2dMTzJXeVdZNHplYkhGNWVnc1pLaDhJVi1JUVhmZ25kSFlJaUwtWVJHWmZqQldwcGpTWEFYcGtRMjNZSTNoVllnT0E?oc=5"
+        },
+        {
+          "title": "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTFKbXF6WlZOemdJbW5yZmFMelU5YmJ4T0pRRnBkTG5qM0pHQUZuOEpub3c4bWpVT3VxRkdrQXZ5QmhiQ1J5UHNIS09oVS1XalRRUmt5RnFRdHVfdVZZNlczdHZiWUNPV3dGeGwya25iQ2s0ellUcXNUMXhXaU90QTV4RFlLNV9MM2NfR0kyYVJ0aHY5WlNBeGFmeTdzX240NjNlWE5ZbGE0QQ?oc=5"
+        },
+        {
+          "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+          "source": "The Globe and Mail",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZFVfMm5sX0FFMWlrcHFXbFRyZ213RUlrdXd0aU5aVzBLNlo2Y3E2S2ZjQWVwLTlPX3Q0Zkt3aWZpWlBtRHBSVUZWdHZvLTlJSUdtcFBpNGpvblJWLWNLLUJHWnpZcnBmZ0lWNHRVRzJPUUhJbXhNODQ1aHM4cEI3OHRFTUlvMW5mN2c1OXZEYnJkWmFJOTd3MWRaR1A1YmdHTGlqYzlZZWdlZWx6X1hGSGZ0ZlBZQTNCQU5YamlxTjRUdmctNHhMY09ZMlVJWFdJVldsR05oQ1lJSDlUTDc5OUZldWxJY2dNaVVIY1lQd0loUm9zWVZsUzE0VFdHZGJyY1NMTWpzeGR2LVE?oc=5"
+        }
+      ],
+      "news_query": "Microsoft third-largest company world market cap | Microsoft third-largest company world market cap economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Microsoft retook the No. 3 spot from Nvidia on December 8, but the two are trading places, and Microsoft lost $320 billion in market value the week before. With the gap narrow and markets volatile, this is close to a coin flip, with a slight edge to change."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:05Z",
+        "crowd": 0.425,
+        "best_bid": 0.41,
+        "best_ask": 0.44,
+        "volume": 49402,
+        "liquidity": 34642,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 1.0 points; counting only part of it (cautious sizing) leaves -0.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "7300032",
+      "event_id": "1450713",
+      "event_title": "Critics Choice Awards 2027: Best Picture Winner",
+      "option": "You Can See Everything",
+      "question": "Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?",
+      "rules": "The Critics Choice Awards are presented annually by the Critics Choice Association. For the 32nd Annual Critics Choice Awards, nominations are scheduled for December 4, 2026, and the ceremony for January 3, 2027.\n\nThis market will resolve according to the listed film that wins Best Picture at the 32nd Annual Critics Choice Awards.\n\nIn case of a tie for the winner, this market will resolve in favor of the nominated film whose listed title comes first in alphabetical order.\n\nIf, for any reason, no winner is declared by April 30, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThe resolution source will be the television broadcast of the Critics Choice Awards and the official Critics Choice Association website (https://www.criticschoice.com/); however, a consensus of credible reporting may also be used.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-04T04:59:00Z",
+      "url": "https://polymarket.com/event/critics-choice-awards-2027-best-picture-winner",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.74,
+        "best_bid": 0.73,
+        "best_ask": 0.75,
+        "volume": 11828,
+        "liquidity": 3340,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Nathan Fielder’s ‘You Can See Everything’ Oscar chances, by the numbers",
+          "source": "Los Angeles Times",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXFnX2FrczdQdzlnWlRqRFhSZmlrTUFvajRWdlFqb21nSzhwZWp4WC1kT1BvSURuWFduUnl5Qi1vV2Z4RzE5R19IZ0JYbFM0ZTVzRDhQckVDVjVFS1RfdU5mVzFoQVkwaDEzMFZISzFGbGlweFpRMGVhcVNQSVZfakNYXzIyYmVXNG9iNW00ei11bWlNMTRyWDl4eHctVXU2anVVU28xeHlEb0VJVVhpX2M5Mk1XTVZEeVp0QmtoU193enREcElCZHlodUY?oc=5"
+        },
+        {
+          "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+          "source": "The Guardian",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmhYaWNsU2JUOEJrRlNBX0ZNbXprQzRIRTRJeVZhQlB5U2p5MklGN01wMUpNR0xlSFg1dDV5VXc1T0tfekh3cmx2M1RnTkZwcHc2WGQ5UmUwOTd3d3FVQXdPUW85U3FxNDRDSHZpTUtUZUx0Tm1QdUk2cjc3VGpNaQ?oc=5"
+        },
+        {
+          "title": "Supporting Actress: Is Amanda Seyfried Really Acting in You Can See Everything?",
+          "source": "Awards Daily",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0kyY3Fsc2I2cERNOE9iaWtwb0x3WXdfOC05bDNmMjRMZzhTeW9lSWRsdElVd1Z4RHlmdV90ZGxSLUtXZzY3b0pZNUJFS2VpVVBKVnlOb21QZmhrajgxOFhMUW5fZnhuM0tyc1dJT0NBLVJLZWRwTE5IZ25paG94bUhlMnJFRzVrcWpmVVRGTENTMFhndHVQeER0RG5mOG52SnY1aXBwSmlzVVA3cFl0Wk1jbjJEeUk3?oc=5"
+        },
+        {
+          "title": "What LAFCA’s top picks of ‘Possible Love’ and ‘You Can See Everything’ may tell us about Best Picture at the Oscars",
+          "source": "Gold Derby",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVk2dkY0LTB0eEZUTGxTQ0taZmhRZEQ3eEZpbXFRQmNPUHB3V2VuRG83Sm5YaUtIUUozTEJzX2hiZ0JqaDhaY2c2dzNkeXdkSWd3TWdPalNxUWlIUGNseXlnWHRUSjY4V19TTlJUbE9oTUFqblU0NWIwUG84ejdGeHVjZUQ0VGZEZkNXWUFuNjBEZUhHTlJ0bjNiQWRhTVZD?oc=5"
+        },
+        {
+          "title": "Is Amanda Seyfried Awards Season Eligible for ‘You Can See Everything’? An Expert Explains",
+          "source": "TODAY.com",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzhta1dtQlVvcDNqTl9tVHNZOFA3VloyRm96cWp3eUUwckpCR2wzNDNRSjV2ZHVPQkdEdVY0T3J0X2E0cnlHNjhqa1d2RC1Mb2d4bGNhVV9McG9TWmlLYW9KbV9sSUtnaDlxRUJLcVJQQ3Y1Z3MtNGtSZHZFMlkxQ3JtV0tJWURoLV9pZmVIMHNYcGpwU2o4LXdiSk1scE80d25NWVNWTjBmVjZtZGd0QjdfbkpVZw?oc=5"
+        },
+        {
+          "title": "'You Can See Everything' Faces Stiff Competition At Oscars",
+          "source": "Deadline",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVo1NE10U2xGX2dLSjdqZUdfdnNYUk5mY1RxTjBxRGVQZTV3dnFuSHJmRHZES3JfUFFJN0MxZjNSRUc0X19sNVFKR0k4M04ydHdEclBpd0JVSmVIZS1ndUVSeHhNMEY2WkJGZWJVV3JJN3NfUGdwSzFibUc1QlhkT1VsRlZjTkxRcFJia1hWTDFvb1hseElBNXhKVG9CamtEWmVCcWNJTlA?oc=5"
+        }
+      ],
+      "news_query": "You Can See Everything win Best Picture",
+      "forecast": {
+        "probability": 0.32,
+        "reasoning": "'You Can See Everything' is an early awards-season leader, with LAFCA recognition and wide frontrunner coverage. It faces strong competition from 'The Invite' and 'Possible Love,' and Critics Choice Best Picture fields are large, so a frontrunner wins only around a third of the time at this stage."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:05Z",
+        "crowd": 0.74,
+        "best_bid": 0.73,
+        "best_ask": 0.75,
+        "volume": 11828,
+        "liquidity": 3404,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 41.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "1243902",
+      "event_id": "181671",
+      "event_title": "Brazil Annual Inflation 2026",
+      "option": "5.50-5.99%",
+      "question": "Will Brazil’s Annual Inflation in 2026 be between 5.50% and 5.99%?",
+      "rules": "This is a market about the variation of consumer prices in Brazil over the 12-month period ending December 2026, as reported by the Brazilian Institute of Geography and Statistics (IBGE).\n\nThis market will resolve according to the percentage change in the Extended National Consumer Price Index (IPCA) during the 12-month period ending December 2026 according to the monthly IBGE report.\n\nThe resolution source for this market will be the IBGE Extended National Consumer Price Index monthly report released for December 2026, currently scheduled to be released on January 12, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Press Releases page (https://agenciadenoticias.ibge.gov.br/en/agencia-press-room.html), locating the Period-Rate table and finding the IPCA growth rate figure in the column labeled \"Rate\" and the Row labeled “Cumulative in the year / 12 Months”. Changes in the IBGE’s reporting format will not disqualify a published relevant figure from counting.\n\nNote: the resolution source for this market will be the official monthly IBGE IPCA news release which reports inflation during 12-month periods to two decimal points (e.g. 4.26%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.ibge.gov.br/en/calendar.html",
+      "topic": "Economy",
+      "end_date": "2027-01-13T04:59:00Z",
+      "url": "https://polymarket.com/event/brazil-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.105,
+        "best_bid": 0.091,
+        "best_ask": 0.119,
+        "volume": 56975,
+        "liquidity": 4913,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Brazil's annual inflation hits highest level in over a year",
+          "source": "Reuters",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpkLWJGTG8zUlAzSlRWRjM2MnpzX0VDSXpqWjEyQ1o4eW84dnlCV1NjTWk4Q3J0MVh2eWVxTW0ya3hqZDR6SldYYjNKZHY5YlZMbXh4dVJCRlNKSzQ4R1RCeWpEbTVhaktGRVp0SEl2cGZHVUtPWmhlTEJDaG5iblM5dklUSFB4QU5tOXA0TC1sLTdKd3FJNDlVSTVJWm44Um1hLXVFZw?oc=5"
+        },
+        {
+          "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+          "source": "Bloomberg.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVU1bkRNRXpucDFldW5TQmpDUlFuWFVnZ1RQRlZKMWlkWk1JcHdMUTRsR2pkR2lFRFhQUEJGblRLbzJnWEVLWHE1cWVPdV9ZYzdxWVBNRC1vcjYtNEo4a3puYWQ4cW9kS3hYWTNwLUpRdWZ2a0ZueW44QnQ3RkNGTFVlQi13c3hycXc2U0stWEpodndERFlBNndmU2h0bnB1YXRyQ0loUnB2U3dpOFpNUHA4c24xUQ?oc=5"
+        },
+        {
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "source": "NPR",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI0Q1pUMjBxWmZScWxrUTJyR25INWZsTUQ2aXE4ZHhVMTJZNWpVV24tZmZTNW1xZXNmbkFNOXVReGpvbHk2VkdWblVQVG15Qlpfa3FLTEdSZVF4UXJoTmptQ1ZPS3NQVHctbGFTMlRIVV9RLUg3Z1JpTlBNVWc5UzVTOWtocnRTX1JzSk1tMEQyeFB2SnB2WC1n?oc=5"
+        },
+        {
+          "title": "Colombia’s inflation climbs to 6.62%, a 2026 high, as stagflation squeeze deepens",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUsxWmRrMkRkSzl3VEVNRFNWUGRQc29kVzF4UGRuQ3dleFpwNXJRNUJEVENLOExTUlNpcHcxZEhMejFNOFcxa2o0eTRubmNpUkhWd2VoblpnaUNoMTVNdlRQWHVVVXVmbHZZenhiSXM2ckRsazZGWE1XdVlFT3k4ZHVKekNhR0FZakZncnlnVDRvUQ?oc=5"
+        },
+        {
+          "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+          "source": "Yahoo Finance",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUm9uSWNQTGtHdEhzNVc2aHRkcmJYbTQyOTZsNmduc3JMZk9mdEN5ZFdyRXF3SjhqSERDcVJwZVlyaXV3Rko4RUFVR2lacGJnQUlrZkVWVEtGb0ZRRFVoN0JVR3hzN1RaQl9ESGNCbWxiLVJlaEVSZ3lIVnRHOFkyLWtlTGQzNnI1ZE8tUTJzdUpmeC1FTldYVg?oc=5"
+        },
+        {
+          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "source": "BBC",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV05ZV0ZYV2dLRzZGSGd6VE1FSGJmcmJVYV80Z1gtWDZoWTZzR3YzdDE3WUp1dDBaUy02RFY2aU1CM3VSbTh6VU05WXpDZmRtVUl6bWRneDlvNUE?oc=5"
+        }
+      ],
+      "news_query": "Brazil Annual Inflation | Brazil Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.09,
+        "reasoning": "November's 12-month inflation was described as the highest in over a year, which points to roughly 4.7-5.2%; a higher figure would likely have been reported as highest since mid-2025. Reaching 5.50-5.99% by December would need a very large monthly jump compared with December 2025's 0.33%. That makes this range unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:05Z",
+        "crowd": 0.105,
+        "best_bid": 0.091,
+        "best_ask": 0.119,
+        "volume": 56975,
+        "liquidity": 4875,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 0.1 points; counting only part of it (cautious sizing) leaves -0.7, under the 10-point minimum."
+    },
+    {
+      "market_id": "1243901",
+      "event_id": "181671",
+      "event_title": "Brazil Annual Inflation 2026",
+      "option": "5.00-5.49%",
+      "question": "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+      "rules": "This is a market about the variation of consumer prices in Brazil over the 12-month period ending December 2026, as reported by the Brazilian Institute of Geography and Statistics (IBGE).\n\nThis market will resolve according to the percentage change in the Extended National Consumer Price Index (IPCA) during the 12-month period ending December 2026 according to the monthly IBGE report.\n\nThe resolution source for this market will be the IBGE Extended National Consumer Price Index monthly report released for December 2026, currently scheduled to be released on January 12, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Press Releases page (https://agenciadenoticias.ibge.gov.br/en/agencia-press-room.html), locating the Period-Rate table and finding the IPCA growth rate figure in the column labeled \"Rate\" and the Row labeled “Cumulative in the year / 12 Months”. Changes in the IBGE’s reporting format will not disqualify a published relevant figure from counting.\n\nNote: the resolution source for this market will be the official monthly IBGE IPCA news release which reports inflation during 12-month periods to two decimal points (e.g. 4.26%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.ibge.gov.br/en/calendar.html",
+      "topic": "Economy",
+      "end_date": "2027-01-13T04:59:00Z",
+      "url": "https://polymarket.com/event/brazil-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-15T10:44:58Z",
+        "crowd": 0.8435,
+        "best_bid": 0.832,
+        "best_ask": 0.855,
+        "volume": 66487,
+        "liquidity": 2344,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Brazil's annual inflation hits highest level in over a year",
+          "source": "Reuters",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpkLWJGTG8zUlAzSlRWRjM2MnpzX0VDSXpqWjEyQ1o4eW84dnlCV1NjTWk4Q3J0MVh2eWVxTW0ya3hqZDR6SldYYjNKZHY5YlZMbXh4dVJCRlNKSzQ4R1RCeWpEbTVhaktGRVp0SEl2cGZHVUtPWmhlTEJDaG5iblM5dklUSFB4QU5tOXA0TC1sLTdKd3FJNDlVSTVJWm44Um1hLXVFZw?oc=5"
+        },
+        {
+          "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+          "source": "Bloomberg.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVU1bkRNRXpucDFldW5TQmpDUlFuWFVnZ1RQRlZKMWlkWk1JcHdMUTRsR2pkR2lFRFhQUEJGblRLbzJnWEVLWHE1cWVPdV9ZYzdxWVBNRC1vcjYtNEo4a3puYWQ4cW9kS3hYWTNwLUpRdWZ2a0ZueW44QnQ3RkNGTFVlQi13c3hycXc2U0stWEpodndERFlBNndmU2h0bnB1YXRyQ0loUnB2U3dpOFpNUHA4c24xUQ?oc=5"
+        },
+        {
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "source": "NPR",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI0Q1pUMjBxWmZScWxrUTJyR25INWZsTUQ2aXE4ZHhVMTJZNWpVV24tZmZTNW1xZXNmbkFNOXVReGpvbHk2VkdWblVQVG15Qlpfa3FLTEdSZVF4UXJoTmptQ1ZPS3NQVHctbGFTMlRIVV9RLUg3Z1JpTlBNVWc5UzVTOWtocnRTX1JzSk1tMEQyeFB2SnB2WC1n?oc=5"
+        },
+        {
+          "title": "Colombia’s inflation climbs to 6.62%, a 2026 high, as stagflation squeeze deepens",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUsxWmRrMkRkSzl3VEVNRFNWUGRQc29kVzF4UGRuQ3dleFpwNXJRNUJEVENLOExTUlNpcHcxZEhMejFNOFcxa2o0eTRubmNpUkhWd2VoblpnaUNoMTVNdlRQWHVVVXVmbHZZenhiSXM2ckRsazZGWE1XdVlFT3k4ZHVKekNhR0FZakZncnlnVDRvUQ?oc=5"
+        },
+        {
+          "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+          "source": "Yahoo Finance",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUm9uSWNQTGtHdEhzNVc2aHRkcmJYbTQyOTZsNmduc3JMZk9mdEN5ZFdyRXF3SjhqSERDcVJwZVlyaXV3Rko4RUFVR2lacGJnQUlrZkVWVEtGb0ZRRFVoN0JVR3hzN1RaQl9ESGNCbWxiLVJlaEVSZ3lIVnRHOFkyLWtlTGQzNnI1ZE8tUTJzdUpmeC1FTldYVg?oc=5"
+        },
+        {
+          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "source": "BBC",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV05ZV0ZYV2dLRzZGSGd6VE1FSGJmcmJVYV80Z1gtWDZoWTZzR3YzdDE3WUp1dDBaUy02RFY2aU1CM3VSbTh6VU05WXpDZmRtVUl6bWRneDlvNUE?oc=5"
+        }
+      ],
+      "news_query": "Brazil Annual Inflation | Brazil Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "With November likely somewhere around 4.7-5.2%, the December 2026 figure plausibly lands near 5%, so this bin is a meaningful possibility. The range just below, 4.50-4.99%, is roughly equally likely given the uncertainty."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-15T10:47:05Z",
+        "crowd": 0.8435,
+        "best_bid": 0.832,
+        "best_ask": 0.855,
+        "volume": 66487,
+        "liquidity": 2323,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 48.2 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    }
+  ],
+  "batch_id": "msgbatch_01WcR9kiWBHyyaywGkoDMzrr",
+  "forecast_at": "2026-12-15T10:47:04Z",
+  "usage": {
+    "input_tokens": 5994,
+    "output_tokens": 2667
+  },
+  "cost_usd": 0.0387,
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
