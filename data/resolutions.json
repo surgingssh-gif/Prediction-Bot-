@@ -1993,5 +1993,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-14T15:32:09Z",
     "question": "Will Canada's annual inflation increase by ≤2.9% in November?"
+  },
+  "7374009": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T14:10:48Z",
+    "question": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?"
+  },
+  "6991847": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T14:10:48Z",
+    "question": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?"
   }
 }
