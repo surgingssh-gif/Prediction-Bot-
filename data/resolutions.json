@@ -2043,5 +2043,20 @@
     "outcome": 0,
     "resolved_at": "2026-12-15T21:59:49Z",
     "question": "Will \"Trinity: Season 1\" be the top US Netflix show this week?"
+  },
+  "6031068": {
+    "outcome": 1,
+    "resolved_at": "2026-12-16T16:47:42Z",
+    "question": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?"
+  },
+  "6031067": {
+    "outcome": 0,
+    "resolved_at": "2026-12-16T16:47:42Z",
+    "question": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?"
+  },
+  "5684938": {
+    "outcome": 0,
+    "resolved_at": "2026-12-16T16:40:50Z",
+    "question": "Spain General Election: PP + Vox get 50%+ of Vote?"
   }
 }
