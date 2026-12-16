@@ -1,0 +1,634 @@
+{
+  "run_id": "2026-12-16",
+  "date": "2026-12-16",
+  "created_at": "2026-12-16T06:27:49Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "1.3",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 4,
+      "Entertainment": 10,
+      "Politics": 12,
+      "Tech": 23
+    },
+    "picked": 8
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (390 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.244 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 46 times out of 132.\n    30-70%: it happened 79 times out of 161.\n    70-90%: it happened 35 times out of 56.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "2772252",
+      "event_id": "659673",
+      "event_title": "Who will die in Avengers: Doomsday?",
+      "option": "Loki",
+      "question": "Will Loki die in Avengers: Doomsday?",
+      "rules": "Avengers: Doomsday is scheduled to premiere on December 18, 2026.\n\nThis market will resolve to “Yes” if the specified character dies during \"Avengers: Doomsday\". Otherwise, this market will resolve to “No”.\n\nA qualifying death must show the specified character dead on screen, or otherwise that character’s death must clearly be stated to have occurred, even if offscreen (e.g., characters confirm their death in conversation, the funeral of a character occurs, etc.). \n\nIf a death is reversed through a revival, resurrection, or reanimation that occurs after the character has died, that death will still qualify. Deaths occurring in any timeline or dimension depicted in \"Avengers: Doomsday\" will count toward resolution.\n\nFlashback scenes showing a character alive before their death, as well as dream sequences, hallucinations, or visions of dead characters, will not affect resolution. Characters who are confirmed dead before \"Avengers: Doomsday\" begins during the film will not count toward this market’s resolution..\n\nIf a character’s fate is deliberately left ambiguous, it will not qualify toward the resolution of this market. Only deaths confirmed by the end of \"Avengers: Doomsday\" will qualify.\n\nOnly events depicted in the official \"Avengers: Doomsday\" film will count toward resolution. Post-credits scenes count if they are part of the official film, but supplementary materials such as podcasts, comics, books, or other media do not count unless they are explicitly referenced within the film itself. The market will resolve according to the initial theatrical release of \"Avengers: Doomsday\".\n\nIf no theatrical release occurs by January 31, 2027, 11:59PM ET, this market will resolve to \"No\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-19T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 32844,
+        "liquidity": 9681,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "The 7 Characters Most Likely To Die in 'Avengers: Doomsday,' Ranked",
+          "source": "Collider",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16d1VNUFZCSXdjZy1lZDVTSVdXQUdlZi1LVzJjMmR3cXdVZ3FVT01ZbmtYT0lvOHlyOWJ3SEd2VDgtdFdtbWJZM3I1NXdKcjVSMHk5V2x3aDBtaE9zUnVIUkdGdlBRR0ExeFBoSA?oc=5"
+        },
+        {
+          "title": "Loki Is Officially Restoring Original MCU Element In Avengers: Doomsday",
+          "source": "ScreenRant",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWi0xNGpZUkNXcFRLbThWX0ZRQ2loUWlBYUU3bHhtRzFtTFk1QU5rNVdvSGtrUUNNWUhhMjdNNlpmZGp1ODZ5MzhTUnpGaDg3SWVZRjMxQ3l6R29PTTNIdzZMMnJ0dHJUMmplNHR0TWYwNmJrZE11UUh2YXMxeUVZTWx5dWZKaHR3WFdaVXE0Snhxek5XQ09fbk5SVQ?oc=5"
+        },
+        {
+          "title": "Here Is Your Cheat Sheet For What You Need To Know Before Seeing 'Avengers: Doomsday'",
+          "source": "Pajiba",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmM0TW1IcW5yZkJoYjc0YmlTMl9jN01fa3R0MmxNeHVfNUlWZFAwX2xtNnBZNW9HNGMtNkx1aHlfU0Z1XzY2ZTNTbkNNcFBlYWxPc1N1cnh4MVA1YnlWdXZJZzFDd0NtR1JLN3IwbkdRU2dFNGtsdjN4OUswWEFsUzNTU01EXzIydU5KbUhZR0FXcUg5VkxvX1B5dE9iRG1FSDBLQUhycE5rcUd3MjlaVzNGWC1BQQ?oc=5"
+        },
+        {
+          "title": "Deadline Hollywood. sombr · 12 to 12. A ‘Loki’ reunion on the carpet with Tom Hiddleston and Owen Wilson at the #AvengersDoomsday LA premiere",
+          "source": "Facebook",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSjg4c2ZoODRTUzlHNFJuNjd1ME92ZG82U0tSQ3JpM3lIRFBnV29pNmRlQU5QOHA2cVJ1c2VDQVFuR3p4bmtJVzJUTmJnbWwxSlpiWllHcnZ4WWxGeHBJdllwVWtsWjZWSl8yVm9UMHJYUERGUDAtN1ptcXRiMWNJdDBKRTVlLVVBUjZUTVNJeXViTkM4Y3B1cFl3Q3YxNGR1N0Q0X05RcHRwOWZmcEVjUHhxdzdRLVl0R2lRVWpzaHF4UEc2SEhFNU9oa05ycE5OUlo4MQ?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday Confirms Return of Loki Fan Favorite After 3 Years",
+          "source": "Comic Book Resources",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BNGlXNmFIOWlLcVVZNndsSUQ2azZPRWwxTUsyY2pIMkM0aUp6RENLV091X2RVSVdmNUpmZjlMbWNxZEh2RFdPcmhZUFZHQ0ZrcjBObmUwQUVEc09XdS0wWWlvNzhuWmJN?oc=5"
+        },
+        {
+          "title": "5 Characters Most Likely to Die in Avengers: Doomsday, Ranked",
+          "source": "FandomWire",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnA2ZjQzV094Sml0SWtnYWZVTWdBLXJEUjBOeVZSS0hQRDBEazFzOE9UdER5b2Zjdzh6VXFhdG92ZHphSTYzY2JFWWdpZ0RzRnpVQ3BMZTFxQnF0aEd3REtyN1FPcm5xckFNNDRFRXJQZTFybU5ja3M5Rk5xOUx3UG9oRHE4cjBx?oc=5"
+        }
+      ],
+      "news_query": "Loki die Avengers Doomsday",
+      "forecast": {
+        "probability": 0.17,
+        "reasoning": "Loki now holds the multiverse together as the 'god of stories', so killing him is risky for the story but not unthinkable, and he has died on screen before. He does not appear near the top of most 'most likely to die' lists, and he seems set up to play a key role in the next film, Secret Wars. The base rate for any one returning hero dying in a big crossover film is low."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:51Z",
+        "crowd": 0.92,
+        "best_bid": 0.91,
+        "best_ask": 0.93,
+        "volume": 32844,
+        "liquidity": 10709,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 74.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "7657955",
+      "event_id": "1523151",
+      "event_title": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+      "option": "",
+      "question": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+      "rules": "Spotify curates a playlist of the most streamed songs globally per day.\n\nThis market will resolve to \"Yes\" if Mariah Carey's 'All I Want For Christmas Is You' is the most-streamed song globally on Spotify for the day labeled December 25.\n\nIf Spotify does not release its top song for December 25 by December 26, 2026, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market will be official information from Spotify. The daily top songs chart can be found on open.spotify.com under the \"Charts\" heading.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-26T04:59:00Z",
+      "url": "https://polymarket.com/event/will-spotifys-top-song-on-december-25-2026-be-all-i-want-for-christmas-is-you",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.39,
+        "best_bid": 0.37,
+        "best_ask": 0.41,
+        "volume": 18825,
+        "liquidity": 9292,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+          "source": "Decrypt",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEJKRVRMSk9IVXBEZHo0NXRUY3FTMUZaQS1pU1gzdU5TMm96dVhWQlJzVURkM2I5eG1PQzJPenZtaEN3NmxINlhvbk5Nb0liaDR3N2NtbWpYMGZQcG5ZcURLYzJHWmRBbDJOV0hqS1NjZWZTTEtfcFpINGtCMHBxMl9PNG81M0dqdFgwbzBYSi02Qm9OejctdXlKZFJuRTFyUlpKMVBrN0tHZ3VmSzRv?oc=5"
+        },
+        {
+          "title": "The Christmas Music Playlist Never Seems to Change",
+          "source": "The New York Times",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZfS0Vxaks3ZU0zV0g5d2pVT0Q0WGlpY293bVMzTm5nREllTkU5Q2VEZndFY0NUUFFMM05FdDVsU2hVVWpxVXVQampuQ3p0OWpKV3hVaHY2aXpZdTVXOEI2dkp0WWVkeklLRDdXaGdYLUd6dW10UnI1M2F6UktfX1BFQXBMUQ?oc=5"
+        },
+        {
+          "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+          "source": "The Guardian",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPek0wdVU5SjVZSDdsSDdIVUNDUllEYUdsRGR4VTVqNlJkSjl5NHRNSGpHWjRfT2VLU05MaUoxYlRYckxJdXV4dXdVN25VT2N5VmY1UmgwYUxDS2g3SGxuMVQxNUplZ0tXSzdyci1xYmJZMktTQW8zREFTbjdXZlR4REl4WVhGMTZqRnVoVUhkVUtVcGpNRlVhZktCcUVaLU5oREE?oc=5"
+        },
+        {
+          "title": "The Mariah Carey effect: How Christmas reshapes her Spotify audience",
+          "source": "News Channel 3-12",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGYyM1lhNldlel80VWozaEJyalRHQkI1cFNOMmZXMm9uOHBtdWZsdjd2OGhMV190cldvR1hkbHVxZGJHaW11NjVwaGdRWFQtcTBRb2pJek1pZXlqbUpkd0QxREU5aDlWN1h4TUYzbjFFZS1Kei1lbTZySGF0TUZhNUEwSVl5ZW5RTUY2OVhwQzk4TlhfSmhfd1VNcDF6NUJTX0loc0hqQmpNckFEcUhr?oc=5"
+        },
+        {
+          "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+          "source": "BBC",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16eWNHTzVmT1BjMVZJUG9NUGF0NFhLX3pEWUh3LXUzY2RsTmF2LURJS2cxUXh5ZDBWMVRfcUQyc3JhY0FBVTNNeW9nRV9HTHg4ZGY3eTVmYmNDMUk?oc=5"
+        },
+        {
+          "title": "Christmas Songs and New Artists: What Spotify Users Listened to in the First Week of Winter",
+          "source": "detalks.media",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVAwZkhVREhUeS14Wmk1Q3BJVDR4ZjFPTUlTNm41STJLSFhwR2h1MDB5d3h1Q0s0akZvUU5xYWVCdmxjNTdJYllXc0p0RWVIZmQ3SHNGdlRDUkhuT0I0eUVJcHJ5U0tUZWl6Mm1JU3VFVjJ5amJLanZmMXRaMVAwUDFtVzJiRFpMREtXeVMwelNDbE5kTENXSDJmV0dySVpfQkUtWkJVTHFlTjYzclJzbWZB?oc=5"
+        }
+      ],
+      "news_query": "Spotify top song Christmas All Want You'",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "Mariah Carey's song has topped Spotify's global daily chart on Christmas Day in most recent years, often with record streaming totals. Only Wham!'s 'Last Christmas' or an extraordinary new release could realistically beat it. The main risk is a rare upset or a delay in publishing the chart."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:51Z",
+        "crowd": 0.39,
+        "best_bid": 0.37,
+        "best_ask": 0.41,
+        "volume": 18825,
+        "liquidity": 9276,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 44.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "2749430",
+      "event_id": "84590",
+      "event_title": "Miguel Díaz-Canel out as President of Cuba by...?",
+      "option": "December 31",
+      "question": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+      "rules": "This market will resolve to “Yes” if Miguel Díaz-Canel ceases to be the President of Cuba for any period of time between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Miguel Díaz-Canel's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be the government of Cuba, however a consensus of credible reporting will also suffice.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/miguel-daz-canel-out-as-president-of-cuba-by-june-30",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.0655,
+        "best_bid": 0.055,
+        "best_ask": 0.076,
+        "volume": 16787,
+        "liquidity": 47463,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+          "source": "The New York Times",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
+        },
+        {
+          "title": "Trump plays down reports of possible US military action against Cuba",
+          "source": "DW.com",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0daeEhfTXpJUExZMGFRUEpXRG80TVRFTDRaSzg1M3NZY1RmWFEwX2JUaVVLcWZneVhGN2NJVTNSYTBFeUVFU3daV2p0Qkt2OWd5VGRRU3NPWWR6R1dRd2Q4dFltMzJkWndYSTg4RVZoWnB1RXhlcVp0RHlGZWdVY0tIU0pKM0Qzd2VGUUFmMmsyOEw3aXg1Q2dBbFk0b2toenlJ0gGjAUFVX3lxTFBzYjhCQmo4R1NHa3RpWmw5ZWJLbXJOZERSckw2T2o2VVhFSmloV2N3TVljZkozVldUaW9lZ2x5VHBRWDRqakpLNU55Vng5QURtLVJOLU1sTFBSU2x1M2ctcWZBYzkybnpLM0VJblYxZmdUUXNWNHMwcmFIVmkxZm9QQWxCelQ3VXFiUWhIVHNfTFR1V21wamVVNEUyeTZNazBJNG8?oc=5"
+        },
+        {
+          "title": "Trump administration reportedly offered Cuban leaders exile in Turkey if they give up power",
+          "source": "CBS News",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3pBci1jM2ZvcjRlNWNoWVBCWnEwUzd4dktGOGVET1BZbjdHbDlzeVJjR2w1QXVody1uRXpKa0hONXZpcFQ4U0hEVW5BSk90aXlxcm1PSWZudFItY0NhbWdwVEliSVVTMzZ4dERITV83Yzh2X1E0Q1JwWDJQdVh3R1NRSmhMVGlkaHY3MnBjYl85RUlBUkplNVlEdGk1VVpjZEVBbWhwOFU3SjBxV0M5TEc0REtqMWYtNVZxUnBoLWZNUQ?oc=5"
+        },
+        {
+          "title": "NBC 6. . Could Turkey become a destination for Cuban regime officials in a potential exile scenario? President Donald Trump was asked about that possibility following his meeting with Turkish President Recep Tayyip Erdogan. Trump did not confirm any agreement involving Cuban regime officials. Instead, he highlighted Turkey's interest in purchasing American F-35 and F-16 fighter jets and praised his relationship with Erdogan. #Turkey #Cuba #EEUU #Trump",
+          "source": "Facebook",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcUZiVnU1UDc1aVhQYUlxZ2gwZUhqckNTcXM2V2Q2UVJndjN5c0Y1cmFPSlEtbzR4UTAyYzB4aS1HQXhBd0Q5X05rQlluY2Z0V0NkVzQxWkgyY1B4a19zeHdaNWhtcGxGZWtGTDgyUExNV2lHTmQ1OFNIeUhrazBGS2wzLThuY1JERVNvS3RldnZNTGFuX21NSmFKUXR4XzFwNk9MOWVuZzQ3aElkLTVmQkNudFFNT2NSRG5YTXVWdlJnUmc4MThLRE1SN1NFZXF6TmVsZE5ld0E2RG5MLUdrSw?oc=5"
+        },
+        {
+          "title": "Cuba announces the release of 709 prisoners as Trump appears to back off military strike threat",
+          "source": "WLRN",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT1ZxTTlVRTk2QTdmeEdYZkltX093cURIdmNoSDFtbURsM1owT2RJbWlIRldILUZMbi1pS0lKX0ZpazJhM1B0Zmg3YndZSnl1LW9ZVzdwRFhkc0lXekZoc2lSeHZ3QXBvRHdUMHN2Y2JsRkJFU3NQNWxoYkdYU0o0Mk5yWmFud2JXUTZKcExDWFE2TGtiT3dHNmFLb1dNVTZtNU1uYlE4VzB4RGpPT2RqTF9lLTY4TnA0V0NKSWxYRHJybTRaQjBhQm53NlpzVjJkVnc?oc=5"
+        },
+        {
+          "title": "Trump discusses Cuba amid rumors of invasion, removal of leaders; Díaz-Canel responds",
+          "source": "WSVN",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtcFZfdGF2c3hnM200THFNaV9Ka2tRcnJmc2FUbHlFM1VRSjFMMHo3RWZRc2Jqc084b2Y4MGJIY1ZXQXktck5TLWhNcEhZcHJoTmk0SE5vdThkdHlORkV5SHo0YzVPdUo3MHRsSg?oc=5"
+        }
+      ],
+      "news_query": "Miguel Díaz-Canel out as President Cuba",
+      "forecast": {
+        "probability": 0.07,
+        "reasoning": "The US is pushing hard, with reported exile offers and invasion threats. But Trump appears to be backing off military action, and Cuba is making concessions instead, such as releasing 709 prisoners. Long-entrenched leaders rarely leave within a two-week window, though the unusual pressure adds some tail risk."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:51Z",
+        "crowd": 0.0665,
+        "best_bid": 0.056,
+        "best_ask": 0.077,
+        "volume": 16787,
+        "liquidity": 45082,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is -0.7 points; counting only part of it (cautious sizing) leaves -0.9, under the 10-point minimum."
+    },
+    {
+      "market_id": "7575408",
+      "event_id": "1505941",
+      "event_title": "Top Spotify Artist in December?",
+      "option": "Justin Bieber",
+      "question": "Will Justin Bieber have the greatest number of monthly Spotify listeners this month?",
+      "rules": "This market will resolve according to the listed artist with the greatest number of monthly listeners according to Spotify on December 31, 2026, 12:00 PM ET.\n\nThe monthly listener count is listed on each artist's public Spotify profile. Only primary artist profiles will qualify; features or collaborations under another artist profile will not count towards the featured artist's total.\n\nIn the event of an exact tie for the number of monthly listeners, this market will resolve in favor of the listed artist whose name comes first in alphabetical order.\n\nIf Spotify is down at the listed time on the listed date, this market will resolve based on the most recent available data.\n\nThe resolution source for this market will be Spotify.\n\nThis market and these products have not been endorsed by Spotify. Any references to Spotify, Spotify charts, streaming data, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Spotify and Polymarket. Spotify and related marks are the property of Spotify AB and its group companies.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-31T17:00:00Z",
+      "url": "https://polymarket.com/event/top-spotify-artist-in-december-20261231",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.915,
+        "best_bid": 0.91,
+        "best_ask": 0.92,
+        "volume": 16247,
+        "liquidity": 2937,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnhTMXp2VkR2RDVfanNMVGR2M3ZUTEZDdDZIcmN4SWhhTmlWeXdNdmVIdGJQN3hhbUJ4b09PU3hyNGdIMU5BbjYzaENoNlRSRVNobU8wUzFYNUFYbHU4Z0xnVXJBVTBvUFBHdGVoMHV1bE10eklJdWtjN0EwQmpnanlEc2JsVWZZaUhZRnExelRNVGZPb0MwYlo1bFhQeGdDVHhRa3FTNHhDQknSAbABQVVfeXFMUDlqOHpkWXJ6S1BYM0FwbGZzem9DM2lnNkFkcmUyYkoxMkoyX2FjZ0ZyTnpndnNGTFhiSEJMSUFyMXI3ZWRhNkNCNmdkNmxBN3JXSko4TUZoQmVqUDgxaU1LeXg3RzV4aTJ5d1FKR3hBT24wdHVRZVBsc0xEYUJrZGxXTURYSS1pTHNvc0VpVVZRRkZlME1Xd3JxdmlXZk8wdkZvRkNXZUxUZWh2VnFyc20?oc=5"
+        },
+        {
+          "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+          "source": "BBC",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16eWNHTzVmT1BjMVZJUG9NUGF0NFhLX3pEWUh3LXUzY2RsTmF2LURJS2cxUXh5ZDBWMVRfcUQyc3JhY0FBVTNNeW9nRV9HTHg4ZGY3eTVmYmNDMUk?oc=5"
+        },
+        {
+          "title": "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
+          "source": "Spotify",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZrVGFrdnZYS1BVZHRTWTBvcXphMVQ0djBlSnNPdnRPa2tGWVFOVlhUaHZyN09oQVYxdzZobDBOTG4zQ2d2Sk5WX29keGhocmMwb2VRRW1NRUdxcWowZHFxTHRHVExhSTZYYXVtQ1JjbzNPS3BkQlFOVkZ6YmJMbkk2VnNLa2YyRU5FNTI2RkpSckl0SFpaNG1PLThtZlE?oc=5"
+        },
+        {
+          "title": "The 25 Most Popular R&B Artists in 2027 (According to Spotify)",
+          "source": "The Metalverse",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHcTh6cUtkTnBRRnhMQjJqZktSRG54ZU5Tb3BfNTczWW5WZ3diU2lTZm80TllPcHpOT3Nja0taVWtzYXN0X0RCb1FkNnVIV1RlX2I2TFZxTWMzdTU2bk4xcjdCUm9yQQ?oc=5"
+        },
+        {
+          "title": "Spotify Wrapped 2026: Bad Bunny wins a record fifth time as the recap doubles as a marketing engine",
+          "source": "Fortune",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81WFltTDFqLUtaVUhqa0dxejBlLWlrdGs2Q3Vra3ZrcjdWQnhxaVpEbnpGVTZSN21ueGtubkU0UHJoUFlDb0c1THdWT3Z1MnU1d0pReDgxY01LVXFka0drcFhLTDMtdTAzeFNzblJMdGVjZmtjVFVXUEVBUjE?oc=5"
+        },
+        {
+          "title": "Spotify Wrapped 2026 Top Lists: The most streamed music, podcasts and audiobooks globally",
+          "source": "RouteNote",
+          "published": "2026-12-02",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0pNcENwQVU3Sng4ZGlEME01QmxvY1M4OEp1SFJ6WWE2Z0daNFlqZ3hhV1VXVFM2TjJPX1ptN3pyV2RLaFhoZThPSHp3dWFBYXJMcEg1eGJLb1J6ZjR5czdBeHpMWjhkSzZkNm9QeDZtaG5jajI4NTFQanF4V1RiU1E1U2JJaGRwMHRMQno5dVZkODhLQ3lkX0t2YlFrZl9VdTlvUUQyak5MaWx3QWtsZDd1dlhiZw?oc=5"
+        }
+      ],
+      "news_query": "Justin Bieber greatest number monthly Spotify listeners",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "Spotify's monthly listener lead has recently belonged to artists like Bruno Mars, The Weeknd and Bad Bunny. December is also boosted by holiday artists, and I have no evidence that Bieber has a December surge big enough to take first place. Without a major new release, he is unlikely to lead on December 31."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:52Z",
+        "crowd": 0.915,
+        "best_bid": 0.91,
+        "best_ask": 0.92,
+        "volume": 16247,
+        "liquidity": 2924,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Gap vs. the price we'd pay is 85.0 points, over the 35-point limit: disagreements this big have usually meant the AI missed something, so no bet."
+    },
+    {
+      "market_id": "4487265",
+      "event_id": "1007039",
+      "event_title": "Houthis enter Saudi Arabia by...?",
+      "option": "December 31",
+      "question": "Will the Houthis enter Saudi Arabia by December 31?",
+      "rules": "This market will resolve to \"Yes\" if Houthi military forces enter any part of the Kingdom of Saudi Arabia by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\n\"Houthi military forces\" refers to the military forces of the Houthi movement (Ansar Allah), including any armed force operating under its direction or on its behalf.\n\n\"Enter\" means that the Houthi military forces, even temporarily, deliberately operate within any part of Saudi Arabia, other than as prisoners of war or as emissaries as described below. Bombardment, sabotage, naval presence offshore, or temporary disruption of activity will not qualify on their own. An announcement, threat, or claim of Houthi entry will not qualify without actual entry being established.\n\nThe entrance of Houthi emissaries for the purpose of negotiating an agreement or other diplomatic or commercial endeavors will not alone qualify.\n\nIn the event of genuine ambiguity, this market may remain open for three days after the specified date. If Houthi entry into Saudi Arabia is not established by the end of the third calendar day, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/houthis-enter-saudi-arabia-byptptpt",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.0505,
+        "best_bid": 0.04,
+        "best_ask": 0.061,
+        "volume": 126921,
+        "liquidity": 19776,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+          "source": "PBS",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSURoSGMxSm56OUliS19sRE5hTE43VzJxLXhHUXB6MTVUOXZmS29HTFdRamY1R3ZNazdtRXB0NUJON1FJTEhUVVh3RkVGWjJqRjM5UHZjUnpGYjZLWUNNc0prS0dfejlYVVROeUdQUlI2dzA5SzVjcUotRk1pWE5WOFhqNS1jdVRaOW9SRlF2UF9nVWVJemRKM0ozeWtReEtYRU8yVUdBS0M5T0ZFMG9SMA?oc=5"
+        },
+        {
+          "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+          "source": "AP News",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
+        },
+        {
+          "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
+          "source": "Spectrum News NY1",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNERtWGJsTmdVTWcxWmI2UHNMYXB4Y01EdHdCQTAwWTRyaTB3TVlRNzh6WVBiaDZHZ2xodU9PV1dLdzdJUnktMDJrVzZjdF9YZmg0ZVBwLUg4eFdMelRyYXV1QkdjcVpJWi00S2NaR0RnYUtmWWhDd0IzdUdmdHlDaVhsWmNUbnpQNkJFQlE2Q0t5OFdnTmljbDlKTjMycERYMWp4eXpEMWc2eWM1NFM0LXdvcjBxaW01MGE3cGZmVGtfRzR0S3dVUzZYQTdQWHJjb01V?oc=5"
+        },
+        {
+          "title": "Houthi strikes have ruined Saudi Arabia’s grand plans, and put its very future in jeopardy | Nesrine Malik",
+          "source": "The Guardian",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV29Kd1hlMDJqNFJLODNqcWNHcW5vUGcyUmF4WjA3TEZFUTlhOXkwQXRvOFNqZmh6U2pJc2NDekkyVE5ZWnZjdVRROVF6enlBTWRjZnhObnZSWjJqbDRuRWhPWGRTNVMyTkY4Q1Fjd0NWR1BlTjVjRmlhdTFsTWoxTE5sUVVCNlh1anRtZm5tbmNhbzRkazJRSGowX19WR1VTVTVJa1ZXdGx4ME9maVE?oc=5"
+        },
+        {
+          "title": "What South Korea should learn from Houthi strikes on Saudi Arabia",
+          "source": "Asia Times",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVE4TlEtNDNZeld4bVM0YUF4RUNtMFhXcHQyWFhYRU12OGdSRC05b3Zra3lybERzdUVVbmNOY2JORXk4Vkg1cEhsaGpFOV9rUG1KUTdrbTM3WTk0bkVzbVpIUE40YzlPc3hReUw0LXdjQmZTZktrVjZTOFNKS2tKZkoyWVE3b2tCRUZoOXZ2bEdNak13bzhPVEhBX1g?oc=5"
+        },
+        {
+          "title": "The Houthis Are Winning by Not Losing",
+          "source": "The Dispatch",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkpQQl9LZEowTGNXM1lmS2J2QVczZ2VXODZoQnRxZFhWQ2FWNjREVHI0cVpEdnRWckZvc29vNHo2cFhMb2ozRXBVNW80Qm5CVnJZaEE3ZkQ3eFZ0cEVNNlNDdU1XWHJoeWkyTEQza1N1WmR2TE1sVFBlcXZDb0JMTDc4ZThCRmY5R3VaSUVtWVh0Y244SzM5VUxTbnNKcDhxUm9rZw?oc=5"
+        }
+      ],
+      "news_query": "Houthis enter Saudi Arabia",
+      "forecast": {
+        "probability": 0.13,
+        "reasoning": "The Houthis are in an active missile campaign against Saudi Arabia, including hits on Riyadh, which raises the chance of escalation. However, the reporting is about missile strikes, which do not count, rather than ground incursions. Only about two weeks remain, and ground entry must be confirmed by credible reporting, though past Houthi incursions into Jizan and Najran show it is possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:52Z",
+        "crowd": 0.0505,
+        "best_bid": 0.04,
+        "best_ask": 0.061,
+        "volume": 126921,
+        "liquidity": 19684,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 6.9 points; counting only part of it (cautious sizing) leaves 2.9, under the 10-point minimum."
+    },
+    {
+      "market_id": "2749311",
+      "event_id": "73339",
+      "event_title": "Foreign intervention in Gaza by..?",
+      "option": "December 31",
+      "question": "Foreign intervention in Gaza by December 31?",
+      "rules": "This market will resolve to \"Yes\" if police officers, security forces, or military personnel belonging to neither Israel nor a Palestinian entity begin an officially acknowledged police, military, peacekeeping, and/or security operation on the ground within Gaza by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe foreign personnel must physically enter the terrestrial territory of the Gaza Strip to qualify. Entering the maritime territory, as occurred during the US’s attempt to construct a floating pier in 2024, or entering the airspace will not qualify. \n\nEntering Israeli controlled buffer zones will not qualify.  \n\nEgyptian or other forces operating solely along the Egyptian/Gaza border will not qualify regardless of if they cross the border. \n\nForeign personnel carrying out individual special operations, diplomatic missions, or solely humanitarian operations will not qualify.\n\nQualifying deployments must involve active-duty personnel of at least one foreign state or international institution (e.g., the UN or multinational missions) who are officially sent to Gaza for an operational role (e.g., peacekeeping, convoy escort, detention, logistical support). To qualify, the deployment must occur within the specified timeframe; mere announcements will not suffice.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/foreign-intervention-in-gaza-by",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.0865,
+        "best_bid": 0.077,
+        "best_ask": 0.096,
+        "volume": 337469,
+        "liquidity": 39450,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Here's why Morocco is taking part in Gaza's stabilization force — and what it means for ties with Israel",
+          "source": "DW.com",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWt4cVVIbW9wUFNWTVdnM3B2NXVBVHRZdEl4b2JyRUN5aGF5Vjh0eC0xdzVNNkNRZFVtTzlBWnlKUlJCOThrM0dPRHdkdTZBQVVzaTN2WlF0LTJlMTRUOGhDbEhtV1JHTGgxN2diTUdxMmxuZlNpLUJLRWpxMWY1YTJYMW80N3NGTHhqZXlDNXJ0ZGJ3RTdON016ejd1TFBI0gGgAUFVX3lxTFBMX1RTY3BRWWdGZ2c5ZkdvV1ZXSlYtVU1XbDFKeTg5SWNfNE5KM2lEclh2T1JsZElGQldaajFhV0JPNnRSOFJoaEVyYVk0dUZiZGlXemFGMUgwLWJPeWRwNHJFVEFsQ1pEZUIzZUxsd0xrRzFxWjIxc1BlSFZPZmZyMllhY0psX3hjZW9fTmtjVDdRV0RfLWJ2WDhZd2dHTE4?oc=5"
+        },
+        {
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "source": "The Guardian",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnFkZVJncVg3Z3U1QzVMMl9GWlZJS1Boa0FSUUQ0dDgtRkY3cXgyUUNBU1MwVjg5YkM5c1J6NXp2Qkd3djc3YUh0bERoUU8tWlQyLVk5RWpBbG9ELVFBbm9jNWFySVVWMkJQSkNwdmh6WDJweF9yQ0tRYW9VWTRMUXdZcl9YQi1mM1lqQ3VxMUpfc2FoTWZvX3l4Q2lHWFlqOW5qX0xDLS03RDA?oc=5"
+        },
+        {
+          "title": "Gaza declares all displacement camps ‘disaster-stricken,’ calls for urgent international aid amid severe weather",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdlIzOEROSWRKNl9oTmFNZU5NMWtKZThXX2hpNEhmcUlSaUZ4MHlhaFNOUGg4UmRocGY4YnkxVFdDSlVveWpwck1DYURxVk90bnVObVkzUm1Xckdrc0JIRzVWOGtEaHhJX3ZGSVFob05rTnE1N1o0TFlfNE9rMEFfUWZoQl9jeGdObE1fTnJfZnpjX1pLWkdLNGFJMzF1LURZdnB6NFJGOHQ1MXpYUXowcklGTEdVaFljTmJzNEFJNTdialkwd0F0b3d6QTB4WmhmTHZTbWJidW5reXg3UzI5eTZ5d2gybFh2LUE?oc=5"
+        },
+        {
+          "title": "Liberia weighs joining Gaza’s International Stabilization Force",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xc2RYOXFTLTZDczdTS1gtOU1jVHpXMWVjaWdlVWR6X0p2dDBqVEg0Ym5tUC03M1JSVThYcy02V1dkbjI0MXNLR0lhRDNnd1R4a1F1NG45c0ZyNmRE?oc=5"
+        },
+        {
+          "title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
+          "source": "The European Sting",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1dOVEcxanR5dTl6dms4bE81SXlaWmJfY3N1TUhHQXR5LURTZms2S2ZxU0d2ZERRczJXSzUxd3ByWnUxb1R2d1VEajliazRRZURESk5NUVZnVmcxalV0U0hZZFFTYm9UYzV3ZHFPVjFNRlU4Yi1RSjVxUzJsSWNLWTBYbFpzaTQ2ZjI0QWs1bXdNdW5QZUp4MEdYZnptREQwSWc4SW5OUmUtczNRMjNabzRtc2FJM3hCWGMyMmdwUmRSYzFrMEd0WG1SS3RYRnRsNXU3TFN1andEam5TNFdEa0xhaEF4dw?oc=5"
+        },
+        {
+          "title": "Gaza declares 'disaster zones' as storms flood thousands of tents | Daily Sabah",
+          "source": "Daily Sabah",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRy1DU0JZNDdMbEEyVjVLSjV1eG1yREx3QlFBVzdhb2h0ZFFhMVNHYlF6WDZka1JfMzhVRUdXUnI1SlJrcUhQQnZTdm5VZENMMEh1WHktZHFOZDZyaUNrc1d0ZFZsdUlZWVBMVk1iTmh0ZnZ6RW5pdmtKR25wRlZVRFlnLWFYZEcyRWl6RWpiM1R4R1ZoUHVLUk5pTXdvS3FrRTBRUkhhTWnSAa4BQVVfeXFMT3MzVHBCdWlRZk4zc0tRd0xzS3k0OFlKUW01Ui1SdVpwSzRZdE13dXNjaFItby1TX0hxNXlBdjI4M29TSlJTeGVIaGR5U2ZOLTUyc0VjcUx3Uk9NYWRhY3VYVjFmNXlNbkVOSjVMeU5UZlg4Q3RscjN5MzFrRXRUWUNrVldiVEItc1V1VU92M2tNTWRWOGJNUFpiU0NZNnVWTDhtX3BZT1lQZDdoZVBn?oc=5"
+        }
+      ],
+      "news_query": "Foreign intervention Gaza",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "The International Stabilization Force is forming, with Morocco participating and Liberia considering joining, but no reported ground deployment into qualifying Gaza territory has appeared yet. Early deployments may sit in Israeli-controlled areas, which are excluded by the rules. Deployment timelines usually slip, but some movement before year-end is plausible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:52Z",
+        "crowd": 0.0865,
+        "best_bid": 0.077,
+        "best_ask": 0.096,
+        "volume": 337469,
+        "liquidity": 38851,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Gap vs. the price we'd pay is 15.4 points; counting only part of it (cautious sizing) leaves 7.2, under the 10-point minimum."
+    },
+    {
+      "market_id": "3392719",
+      "event_id": "808659",
+      "event_title": "2nd Largest Company end of December 2026?",
+      "option": "NVIDIA",
+      "question": "Will NVIDIA be the second-largest company in the world by market cap on December 31?",
+      "rules": "This market will resolve to the second-largest company in the world by market cap on December 31, 2026, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/2nd-largest-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.165,
+        "best_bid": 0.14,
+        "best_ask": 0.19,
+        "volume": 69431,
+        "liquidity": 37849,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkstUUdMT2RIU1BLMXZ3SWx2N2t1UThqbVZJRWh3c0xjcmRTTmlrYzZuLVJERGx5WElicGxyeTJEMS1HejlCd0NZSEQ2MVc0SnNpRWlKZVZmbjNVWlAtV2lOdVVZdGFwODdCS2dMTzJXeVdZNHplYkhGNWVnc1pLaDhJVi1JUVhmZ25kSFlJaUwtWVJHWmZqQldwcGpTWEFYcGtRMjNZSTNoVllnT0E?oc=5"
+        },
+        {
+          "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+          "source": "The Motley Fool",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTGVWZXB0cGk0bENHb1UwVjV3NjFDSFRwaGd2YU5rYV94cTByQ3QydTV0SkdZeVoydzJ2UGNSbzZlRnRTWGxmSzk5M0NFNHVBVHU2X1VnSmxSaGdjQU5mSjNHY3ZING16Sk9WcHFNVmVSQlI5cE5OU2Q1NGREUU42cE1CU3NzQ3hiX3l1R09HdVVmRkpUcFQ4bXhuLXpNa3FvX1NZdE5KNXp2azNDNDVZYmJ4dnBNWnAwNXZJcGNjOFRtdzFUQ2Q5VU1Ubm53Sm1DUFFnSGotbFE?oc=5"
+        },
+        {
+          "title": "5 Things to Know About Nvidia’s Relationship With Santa Clara",
+          "source": "KQED",
+          "published": "2026-12-03",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHVCYTRsUlhvVlhOM09QTk9SVTd2Z3I2WkxnTXU2RTY4VkJzNHV6d2t5aXNWbVRTYkNHTi1tY002LVFDMjVOY3BUTDZ0a25qSUpaS2wtaWZFVzZZUnRrUzE2cTJxcG5KOWE5ZG1VV0lOOTl1QXIwMnZTZFI5NjhKYjJ6M0RIbjIwQm1Lc0x1WklyU21EdEZrcEx3RQ?oc=5"
+        },
+        {
+          "title": "Nvidia Got Cut in Half. The S&P 500 Barely Flinched",
+          "source": "ETF.com",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXpvY1ZsX1ZTd2I1ZjItQWZSV29Yclc1UHVKZ21tTWh0WUt0Y1BhZ294NEp2VmxPbkRUa1BlMU9KRXlHM190YjNURGlMOC01UXozaS1lX1hSVTdJUW9Ib0hWalFkSEtyYjFUVl9yRmhING9SRzhkUDdkd0tlWnN1WEFFTVNyQmM?oc=5"
+        },
+        {
+          "title": "Why are Nvidia chips important to the global economy? Experts explain",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0F6UlhKQUhXM0xfNDZ4WXk5VGFTdTdva29iNXRTS3dyVHdVUWQ1bER0bDd1bnBYMG9NazRwdUdZTFdGVUFQUHZtSDBIbHlybHZsdDhrLU1Ra0Y1V0w3ZURWR3lxZWd3cEFuSk9MMjA0UHZGTG9mZF9uNG1HSGhhbTVwbzF4NWlwUFJ2eWxBNXdaTk1nYW1oNkNNa2xXTWhTWlpR0gGoAUFVX3lxTFB5RUNHQkgyRUZfOENmNmRWdHQ4U1Joc0Vad0JORmFVQzlnZUZJcVZwLU1DWFlZeVRkWnA1NFFGdXVuZm5pTVNBVUZ3ZHB1UkJIWkFNYjVxNEY0MGJMNEE4bE9xbnV5b3U3TG4wT3hfLUVQXzdtZmFjUnFqNTU5V2t2M29hbDB2c0lTV0hqQWwzQXY5QjhRRF8yNlVkZEFaVkRrRF9QV1lvdQ?oc=5"
+        },
+        {
+          "title": "U.S. tech scene is less dependent on Nvidia than some people think, says Economist Sebastian Mallaby",
+          "source": "Seeking Alpha",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3AzdlR0WG1QdGdZamZBVmg5d0NxbWNqWHBvWTdYNmRBb04yS2ZoQmZ4cF9Dd2xfa1IwQ0ltVDA0bHN6REp6V05FalljMnVOREV3c3NIV0R5b2laRDJsc0VaWnYyY0RFX1FzeWNVMktiN0NGYU9KQkFEenVFQjJCRVljRkRXM1ZsMElSQ3NEek9LcElGSFZ6aUxXQTl1dzkxTS1wREZScThwMUtYTHlaRjhGQmtZR2p2WW4wdW5CYlYyREcyUENj?oc=5"
+        }
+      ],
+      "news_query": "NVIDIA second-largest company world market cap | NVIDIA second-largest company world market cap economists forecast",
+      "forecast": {
+        "probability": 0.04,
+        "reasoning": "Recent reports say Nvidia's stock was roughly cut in half and that it has fallen out of the top three, with Microsoft passing it. Climbing back to second place within two weeks would take an extraordinary rebound relative to its peers."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:52Z",
+        "crowd": 0.165,
+        "best_bid": 0.14,
+        "best_ask": 0.19,
+        "volume": 69431,
+        "liquidity": 38112,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 10.0 points; counting only part of it (cautious sizing) leaves 3.8, under the 10-point minimum."
+    },
+    {
+      "market_id": "5194643",
+      "event_id": "1116420",
+      "event_title": "What will the median home value in Miami be on December 31?",
+      "option": "$870K+",
+      "question": "Will the median home value in Miami be at least $870,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in Miami, Florida on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for Miami City. The settlement price will be calculated by multiplying the published price index value (price per square foot) by 2100, which is the median square footage in Miami. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/55)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-miami-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-16T06:27:45Z",
+        "crowd": 0.303,
+        "best_bid": 0.281,
+        "best_ask": 0.325,
+        "volume": 10713,
+        "liquidity": 5820,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "This week’s Haute 50: a $65 million Miami Beach arrival, a $15 million Delray Beach price cut",
+          "source": "Haute Living",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGRUdXdDQlpsQ2tKWnVycnYza256SS14d0c2OGE5bnF1allJSkJDd3V0TXk5NU1jVnNrZ3VwQVJRUXFySDNvQTdVUjFHYUk5SnYwYTkwWmZuRHRTS2RCRmIwTjFpNlJwUUVFY1FOWXptb0gxS3JhTFFIaXNPSFIzWTJ2cjREQQ?oc=5"
+        }
+      ],
+      "news_query": "median home value Miami | median home value Miami December economists forecast",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "The threshold requires Parcl's Miami price per square foot to be at least about $414. I do not know the current index level, and these brackets are usually set near the prevailing value. The Miami market softened through 2026, which tilts me slightly toward No."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-16T06:29:52Z",
+        "crowd": 0.31,
+        "best_bid": 0.295,
+        "best_ask": 0.325,
+        "volume": 10713,
+        "liquidity": 5961,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Gap vs. the price we'd pay is 7.5 points; counting only part of it (cautious sizing) leaves 3.0, under the 10-point minimum."
+    }
+  ],
+  "batch_id": "msgbatch_01GcchAWtur2ttufL5LVJMU4",
+  "forecast_at": "2026-12-16T06:29:51Z",
+  "usage": {
+    "input_tokens": 6725,
+    "output_tokens": 2286
+  },
+  "cost_usd": 0.0363,
+  "budget": 34.74,
+  "account": "phase-1.2"
+}

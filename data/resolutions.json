@@ -2003,5 +2003,45 @@
     "outcome": 1,
     "resolved_at": "2026-12-15T14:10:48Z",
     "question": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?"
+  },
+  "5673503": {
+    "outcome": 0,
+    "resolved_at": "2026-12-15T23:02:58Z",
+    "question": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+  },
+  "5673504": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T23:02:58Z",
+    "question": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?"
+  },
+  "6367369": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T22:50:51Z",
+    "question": "Israel x Iran ceasefire continues through December 15?"
+  },
+  "6831497": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T23:11:50Z",
+    "question": "US x Iran Effective Ceasefire by December 31?"
+  },
+  "7373957": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T17:01:03Z",
+    "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?"
+  },
+  "7373971": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T17:02:04Z",
+    "question": "Russia x Ukraine prisoner exchange by December 15, 2026?"
+  },
+  "7694345": {
+    "outcome": 1,
+    "resolved_at": "2026-12-15T21:59:51Z",
+    "question": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top US Netflix show this week?"
+  },
+  "7694343": {
+    "outcome": 0,
+    "resolved_at": "2026-12-15T21:59:49Z",
+    "question": "Will \"Trinity: Season 1\" be the top US Netflix show this week?"
   }
 }
