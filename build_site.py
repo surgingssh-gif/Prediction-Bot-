@@ -219,6 +219,7 @@ PHASE_NAMES = {
     "1.1": "New rules (after the Oct 9 review)",
     "1.2": "Learning AI, high effort, cautious bets",
     "1.3": "No bets on huge disagreements",
+    "2.0": "Live web research, no betting",
 }
 
 
@@ -357,6 +358,8 @@ def build_data(days, resolutions, pending=None, prices=None, now=None):
             "per_story": config.MAX_BETS_PER_STORY,
             "shrink": config.SIZING_SHRINK,
             "max_edge": config.MAX_EDGE,
+            "betting": config.BETTING,
+            "web_search": config.WEB_SEARCH,
         },
         "stats": scoring.summary(rows),
         "phase": config.PHASE,
@@ -389,7 +392,9 @@ def build_data(days, resolutions, pending=None, prices=None, now=None):
             {"run": d["run_id"], "asked": d.get("created_at"), "answered": d.get("forecast_at"),
              "n": len(d.get("questions", [])), "cost": d.get("cost_usd"), "error": d.get("error"),
              "phase": d.get("phase", "1.0"), "eligible": (d.get("pick_stats") or {}).get("eligible"),
-             "answered_n": sum(1 for q in d.get("questions", []) if q.get("forecast"))}
+             "answered_n": sum(1 for q in d.get("questions", []) if q.get("forecast")),
+             "searches": len((d.get("research") or {}).get("searches") or []) if d.get("research") else None,
+             "flagged": len((d.get("research") or {}).get("flagged") or []) if d.get("research") else None}
             for d in days
         ],
         "pending": [{"run": d["run_id"], "asked": d.get("created_at"), "n": len(d.get("questions", []))}

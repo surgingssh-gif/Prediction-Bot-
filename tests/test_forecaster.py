@@ -240,7 +240,7 @@ def test_collect_results_reads_answers_and_cost():
     client = fake_client(answer={"forecasts": [{"id": "Q1", "probability_pct": 70, "reasoning": "R"}]})
     forecasts, info = forecaster.collect_results(client, "batch_1", questions)
     assert forecasts["a"]["probability"] == 0.70
-    assert info["usage"] == {"input_tokens": 8000, "output_tokens": 5000}
+    assert info["usage"] == {"input_tokens": 8000, "output_tokens": 5000, "web_searches": 0}
     assert info["cost_usd"] > 0
 
 
@@ -249,10 +249,12 @@ def test_collect_results_reports_refusal():
         forecaster.collect_results(fake_client(stop_reason="refusal"), "b", [fake_question()])
 
 
-def test_request_uses_frozen_model_and_json_schema():
+def test_request_uses_frozen_model_and_json_schema(monkeypatch):
+    monkeypatch.setattr(config, "WEB_SEARCH", False)   # how requests looked before Phase 2.0
     request = forecaster.make_request([fake_question()], "2026-10-02", "2026-10-02")
     assert request["params"]["model"] == config.MODEL
     assert request["params"]["output_config"]["format"]["type"] == "json_schema"
+    assert "tools" not in request["params"]
 
 
 # ---------------------------------------------------------------------------
@@ -414,6 +416,7 @@ ANSWER = {"forecasts": [
 
 
 def test_daily_run_saves_forecasts_and_bets(workspace, monkeypatch):
+    monkeypatch.setattr(config, "BETTING", True)   # tests the betting rules (off since Phase 2.0)
     run_main(monkeypatch, fake_client(answer=ANSWER))
     files = list((workspace / "data" / "forecasts").glob("*.json"))
     assert len(files) == 1
@@ -624,6 +627,7 @@ def test_fit_to_budget_leaves_small_days_alone_and_drops_with_no_cash():
 
 
 def test_daily_run_respects_the_budget(workspace, monkeypatch):
+    monkeypatch.setattr(config, "BETTING", True)   # tests the betting rules (off since Phase 2.0)
     run_main(monkeypatch, fake_client(answer=ANSWER))
     day = json.loads(next((workspace / "data" / "forecasts").glob("*.json")).read_text())
     spent = sum(q["bet"]["cost"] for q in day["questions"] if q["bet"])
@@ -650,6 +654,7 @@ def test_related_questions_share_a_name():
 
 
 def test_bets_capped_per_story(workspace, monkeypatch):
+    monkeypatch.setattr(config, "BETTING", True)   # tests the betting rules (off since Phase 2.0)
     # Three markets about the same story ("Gemini"); the AI disagrees with all three.
     events = [fake_event(f"e{i}", ["tech"], [live_market(str(i))], title="Next Google Gemini model released by...?")
               for i in range(1, 4)]
@@ -907,6 +912,7 @@ def test_phases_use_their_own_paper_account():
 
 
 def test_new_phase_bets_from_a_fresh_account(workspace, monkeypatch):
+    monkeypatch.setattr(config, "BETTING", True)   # tests the betting rules (off since Phase 2.0)
     # The original account has spent everything; the new phase still has $1,000.
     spent = fake_question("x")
     spent["forecast"] = {"probability": 0.9, "reasoning": "R"}
@@ -1038,3 +1044,113 @@ def test_run_is_green_when_only_minor_things_fail(workspace, monkeypatch):
     monkeypatch.setattr(news, "fetch_news", lambda q: (_ for _ in ()).throw(RuntimeError("Google down")))
     run_main(monkeypatch, fake_client(answer=ANSWER))   # no SystemExit: news is optional
     assert len(list((workspace / "data" / "forecasts").glob("*.json"))) == 1
+
+
+# ---------------------------------------------------------------------------
+# Phase 2.0 changes (2026-12-16): web research, betting off
+# ---------------------------------------------------------------------------
+
+def test_request_lets_the_ai_search_the_web_but_not_betting_sites():
+    questions = [fake_question(str(i)) for i in range(7)]
+    for q in questions:
+        q["snapshot"]["crowd"] = 0.4321
+    params = forecaster.make_request(questions, "2026-12-17", "2026-12-17")["params"]
+    tool = params["tools"][0]
+    assert tool["type"] == "web_search_20260318" and tool["name"] == "web_search"
+    assert tool["max_uses"] == 11                                    # 1.5 per question, rounded up
+    assert {"polymarket.com", "kalshi.com", "metaculus.com"} <= set(tool["blocked_domains"])
+    assert "format" not in params["output_config"]                   # JSON at the end of the reply instead
+    assert "Never search for, use or mention prediction-market prices" in params["system"]
+    prompt = params["messages"][0]["content"]
+    assert "up to 11 web searches" in prompt and "43" not in prompt  # still blind to the price
+
+
+def text(t, **extra):
+    return SimpleNamespace(type="text", text=t, **extra)
+
+
+def research_reply(stop_reason="end_turn", answer_parts=None, searches=2):
+    """A fake reply with two searches, their results, and the JSON answer
+    split over several text pieces (as citations do)."""
+    answer_parts = answer_parts if answer_parts is not None else [
+        'Notes first. {"forecasts": [{"id": "Q1", "probability_pct": 64, ',
+        '"reasoning": "The October data came in hot."}]}',
+    ]
+    content = [
+        SimpleNamespace(type="server_tool_use", name="web_search", id="s1", input={"query": "October CPI release"}),
+        SimpleNamespace(type="web_search_tool_result", tool_use_id="s1", content=[
+            SimpleNamespace(url="https://www.bls.gov/cpi", title="CPI News Release", page_age="Dec 10, 2026"),
+            SimpleNamespace(url="https://news.example.com/a", title="Traders now see a 70% chance of a hike", page_age=None),
+        ]),
+        text("I found the release. "),
+    ] + [text(p, citations=[]) for p in answer_parts]
+    return SimpleNamespace(stop_reason=stop_reason, model=config.MODEL, content=content,
+                           usage=SimpleNamespace(input_tokens=20000, output_tokens=3000,
+                                                 server_tool_use=SimpleNamespace(web_search_requests=searches)))
+
+
+def research_client(first, after=None):
+    """A fake client whose batch returns `first`; a paused reply continues with `after`."""
+    batches = FakeBatches()
+    batches.results = lambda batch_id: iter([SimpleNamespace(custom_id="x", result=SimpleNamespace(type="succeeded", message=first))])
+    resumed = []
+
+    class Stream:
+        def __init__(self, **params):
+            resumed.append(params)
+        def __enter__(self):
+            return self
+        def __exit__(self, *exc):
+            return False
+        def get_final_message(self):
+            return after
+
+    return SimpleNamespace(messages=SimpleNamespace(batches=batches, stream=Stream)), resumed
+
+
+def test_reply_with_web_research_is_read_and_recorded():
+    client, _ = research_client(research_reply())
+    forecasts, info = forecaster.collect_results(client, "b", [fake_question("a")], params={})
+    assert forecasts["a"] == {"probability": 0.64, "reasoning": "The October data came in hot."}
+    assert info["usage"]["web_searches"] == 2
+    tokens_only = forecaster.estimate_cost({"input_tokens": 20000, "output_tokens": 3000})
+    assert info["cost_usd"] == pytest.approx(tokens_only + 0.02)    # plus $10 per 1,000 searches
+    research = info["research"]
+    assert research["searches"] == ["October CPI release"]
+    assert [s["url"] for s in research["sources"]] == ["https://www.bls.gov/cpi", "https://news.example.com/a"]
+    assert research["flagged"] == ["Traders now see a 70% chance of a hike"]   # possible odds leak, logged
+
+
+def test_paused_research_is_continued():
+    paused = research_reply(stop_reason="pause_turn", answer_parts=[])
+    done = SimpleNamespace(stop_reason="end_turn", model=config.MODEL,
+                           content=[text('{"forecasts": [{"id": "Q1", "probability_pct": 30, "reasoning": "R"}]}')],
+                           usage=SimpleNamespace(input_tokens=1000, output_tokens=500, server_tool_use=None))
+    client, resumed = research_client(paused, done)
+    params = {"model": config.MODEL, "messages": [{"role": "user", "content": "Q"}]}
+    forecasts, info = forecaster.collect_results(client, "b", [fake_question("a")], params=params)
+    assert forecasts["a"]["probability"] == 0.30
+    # The paused reply was sent back unchanged so Claude could carry on.
+    assert resumed[0]["messages"][-1] == {"role": "assistant", "content": paused.content}
+    assert info["usage_resumed"]["input_tokens"] == 1000
+
+
+def test_pause_without_the_request_fails_cleanly():
+    client, _ = research_client(research_reply(stop_reason="pause_turn", answer_parts=[]))
+    with pytest.raises(forecaster.ForecastFailed, match="paused"):
+        forecaster.collect_results(client, "b", [fake_question("a")])
+
+
+def test_json_answer_is_found_after_research_notes():
+    text_ = 'Example {"x": 1}. Final: {"forecasts": [{"id": "Q1", "probability_pct": 5, "reasoning": "R"}]}'
+    assert forecaster.extract_json(text_)["forecasts"][0]["probability_pct"] == 5
+    with pytest.raises(ValueError):
+        forecaster.extract_json("I could not decide.")
+
+
+def test_no_paper_bets_while_betting_is_off(workspace, monkeypatch):
+    run_main(monkeypatch, fake_client(answer=ANSWER))
+    day = json.loads(next((workspace / "data" / "forecasts").glob("*.json")).read_text())
+    assert all(q["forecast"] for q in day["questions"])               # still forecast and scored
+    assert not any(q["bet"] for q in day["questions"])
+    assert all("switched off" in q["bet_note"] for q in day["questions"])

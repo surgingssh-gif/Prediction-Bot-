@@ -73,9 +73,33 @@ MAX_RULES_CHARS = 8000
 #         forecasts in the prompt ("learning"), new forecasting rules,
 #         searches for economists' forecasts, cautious bet sizing and a
 #         fresh $1,000 paper account
-#   1.3 - from Nov 6, 2026: no bets when the AI disagrees by more than
-#         35 points (MAX_EDGE); still the Phase 1.2 paper account
-PHASE = "1.3"
+#   1.3 - Nov 6 - Dec 16, 2026: no bets when the AI disagrees by more
+#         than 35 points (MAX_EDGE); still the Phase 1.2 paper account
+#   2.0 - from Dec 17, 2026: the AI does its own web research (with
+#         betting and prediction-market sites blocked); paper betting off
+PHASE = "2.0"
+
+# ---------------------------------------------------------------------------
+# Web research (Phase 2.0, FROZEN)
+# ---------------------------------------------------------------------------
+# The AI can search the web itself, on top of the news headlines. Over the
+# first 390 questions it trailed the market, mostly (it seems) because six
+# headlines are much less than traders know. This tests that idea.
+WEB_SEARCH = True
+SEARCHES_PER_QUESTION = 1.5     # the day's total search allowance, per question
+PRICE_PER_SEARCH = 0.01         # $10 per 1,000 searches (same in batches)
+# Sites that show market prices, betting odds or crowd forecasts. The AI
+# can't search them, so its forecasts stay as blind as possible. (Articles
+# elsewhere can still mention odds; the searches and sources are saved in
+# each day's file so that can be checked.)
+BLOCKED_DOMAINS = [
+    "polymarket.com", "kalshi.com", "manifold.markets", "predictit.org", "metaculus.com",
+    "polymarketanalytics.com", "electionbettingodds.com", "insightprediction.com",
+    "gjopen.com", "goodjudgment.com", "cmegroup.com",
+    "betfair.com", "smarkets.com", "oddschecker.com", "oddsshark.com", "actionnetwork.com",
+    "covers.com", "sportsbookreview.com", "bet365.com", "williamhill.com", "paddypower.com",
+    "ladbrokes.com", "draftkings.com", "fanduel.com", "betmgm.com",
+]
 
 # ---------------------------------------------------------------------------
 # Paper trading (FROZEN) - no real money, ever
@@ -106,6 +130,11 @@ SIZING_SHRINK = 0.5
 # 4 times in 16: a huge gap usually meant it had missed or misread
 # something. The forecast is still made and scored; only betting is skipped.
 MAX_EDGE = 0.35
+
+# Paper betting on or off. Switched off on 2026-12-16 (Phase 2.0): over
+# 390 questions, bets (made only when the AI disagreed with the market)
+# lost in every phase and taught nothing new. Open bets still settle.
+BETTING = False
 
 # Separate paper accounts. Each starts with STARTING_BANKROLL, and bets
 # made under a phase use that phase's account. Phase 1.2 got a fresh

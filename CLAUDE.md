@@ -15,7 +15,8 @@ something myself, and keep the code simple and well-commented.
 ## Tech stack
 - Python 3, requests, python-dotenv
 - Polymarket Gamma API (public, no key) for questions, prices and results
-- Google News RSS (free) for research
+- Google News RSS (free) for research, plus Claude's web search tool from
+  Phase 2.0 (prediction-market and betting sites blocked)
 - Claude API via the Message Batches API (one request per day, half price)
 - Discord webhook (optional) for a daily summary
 - GitHub Actions for scheduling, GitHub Pages (docs/) for the website

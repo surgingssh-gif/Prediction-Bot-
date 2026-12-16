@@ -549,7 +549,12 @@
     var A = currentAccount();
     var phases = (A.phases || []).length ? "Phase " + A.phases.join(" and ") : "";
     note.hidden = false;
-    note.textContent = A.id === DATA.current_account
+    var bettingOff = DATA.settings && DATA.settings.betting === false;
+    note.textContent = bettingOff
+      ? (A.id === DATA.current_account ? "Paper betting was switched off on Dec 16, 2026: in every phase, bets (made only when the AI " +
+          "disagreed with the market) lost money. Open bets still settle, and the AI keeps forecasting every day."
+        : "Bets from " + phases + ". No new bets go in here; its open bets stay until they settle. All its results stay on the record.")
+      : A.id === DATA.current_account
       ? "New bets go into this account. It started with a fresh " + money(A.portfolio.start || 1000) + " when Phase 1.2 began" +
         (A.first ? " (" + shortDate(A.first) + ")" : "") + ", so the new rules aren't weighed down by the original account's losses."
       : "Bets from " + phases + ". No new bets go in here; its open bets stay until they settle. All its results stay on the record.";
@@ -892,8 +897,9 @@
         li("The questions came from Polymarket's most-traded markets, which may be the hardest ones to beat."),
       ]),
       h("What's next"),
-      p("The bot keeps running every day, so these numbers keep growing. A possible next test is giving the AI real web research " +
-        "instead of headlines, as a clearly separate phase."),
+      p("The bot keeps running every day, so these numbers keep growing. From Dec 17, 2026 (Phase 2.0), the AI does its own web " +
+        "research instead of relying on a few headlines, with betting and prediction-market sites blocked. If the information gap " +
+        "is the real problem, Phase 2.0 should close some of the distance to the market. Paper betting is switched off."),
       p("Research only. Paper trading with fake money: no real bets are placed, ever. Nothing here is financial or betting advice."),
     ]);
   }
@@ -1235,7 +1241,8 @@
         li("Open bets are also valued at today's market midpoint (\u201cAt today's prices\u201d). That figure isn't profit until the question settles."),
       ]),
       h("Paper trading (fake money)"),
-      p("Each paper account starts with $" + (s.start || 1000).toLocaleString() + " of pretend money. Phase 1.2 started a fresh account " +
+      p((s.betting === false ? "Paper betting was switched off on Dec 16, 2026; this is how bets worked until then. " : "") +
+        "Each paper account starts with $" + (s.start || 1000).toLocaleString() + " of pretend money. Phase 1.2 started a fresh account " +
         "(the original one keeps its open bets until they settle; switch between them at the top of the Portfolio tab). " +
         (s.shrink && s.shrink < 1
           ? "Bets are cautious: they're based on a probability only " + Math.round(s.shrink * 100) + "% of the way from the market's midpoint " +
@@ -1276,6 +1283,11 @@
       p("Phase 1.3 started with the Nov 6 forecasts: no bets when the AI disagrees with the price by more than 35 points. " +
         "Over the first 177 settled questions, when the AI was 40+ points away from the market it was on the right side only 4 times " +
         "in 16. Those forecasts are still made and scored; only the betting is skipped. It keeps using the Phase 1.2+ account."),
+      p("Phase 2.0 started with the Dec 17 forecasts. After 390 questions the market was clearly ahead, apparently because the AI only " +
+        "saw a few headlines. Now the AI can search the web itself (about 1.5 searches per question per day), with prediction-market, " +
+        "betting and crowd-forecast sites blocked and an instruction to ignore any odds it comes across. Every search and every source " +
+        "it saw is saved in that day's record, and sources that look like they mention odds are flagged. Paper betting is switched off: " +
+        "it had lost money in every phase."),
       h("Cost"),
       p("One request a day through Anthropic's Message Batches API, which is half price. Total so far: $" +
         (DATA.total_cost || 0).toFixed(2) + "."),
@@ -1290,7 +1302,7 @@
     }
     rc.appendChild(el("div", { class: "table-scroll" }, el("table", { class: "data" },
       el("thead", null, el("tr", null, el("th", { text: "Run" }), el("th", { text: "Phase" }), el("th", { text: "Questions sent" }), el("th", { text: "Answered" }),
-        el("th", { class: "r", text: "Questions" }), el("th", { class: "r", text: "Cost" }))),
+        el("th", { class: "r", text: "Questions" }), el("th", { class: "r", text: "Web searches" }), el("th", { class: "r", text: "Cost" }))),
       el("tbody", null, runs.slice().reverse().map(function (r) {
         return el("tr", null,
           el("td", null, el("a", { href: recordUrl(r.run), target: "_blank", rel: "noopener", text: r.run })),
@@ -1299,6 +1311,8 @@
           el("td", { text: r.error ? "Failed: " + r.error : r.answered ? r.answered.replace("T", " ").replace("Z", " UTC") : "" }),
           el("td", { class: "r", text: r.answered_n !== undefined && r.answered_n !== r.n ? r.answered_n + " of " + r.n + " answered" : String(r.n),
             title: r.eligible ? "Eligible that day: " + Object.keys(r.eligible).map(function (k) { return k + " " + r.eligible[k]; }).join(", ") : null }),
+          el("td", { class: "r", text: r.searches === null || r.searches === undefined ? "–" : String(r.searches),
+            title: r.flagged ? r.flagged + " source(s) flagged as possibly mentioning odds (see the day's record)" : null }),
           el("td", { class: "r", text: r.cost === null || r.cost === undefined ? "–" : "$" + r.cost.toFixed(3) }));
       })))));
   }

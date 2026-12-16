@@ -100,6 +100,9 @@ def place_bets(day, forecasts, fetch=None, asks_for=None):
             print(f"Couldn't get live prices for {q['market_id']} ({e}); using the earlier prices.")
             live = q["snapshot"]
         q["trade_snapshot"] = live
+        if not config.BETTING:
+            q["bet_note"] = "Paper betting is switched off (since Dec 16, 2026)."
+            continue
         args = (q["forecast"]["probability"], live["best_bid"], live["best_ask"], live["fee_rate"], equity, cash)
         bet, note = trading.decide_bet(*args)
         if bet:
@@ -153,7 +156,10 @@ def finish_batch(client, day, problems, wait_minutes=0):
         if not forecaster.wait_for_batch(client, day["batch_id"], minutes=wait_minutes):
             print(f"Batch for {day['run_id']} is still processing; the next run will check again.")
             return None
-        forecasts, info = forecaster.collect_results(client, day["batch_id"], day["questions"])
+        # The same request that was sent, in case a paused reply needs continuing.
+        params = forecaster.request_params(day["questions"], day.get("date") or day["run_id"][:10],
+                                           day.get("track_record"))
+        forecasts, info = forecaster.collect_results(client, day["batch_id"], day["questions"], params)
     except forecaster.ForecastFailed as e:
         # Keep an honest record: the questions are saved with no forecasts
         # and are never retried (a retry wouldn't be a first, blind guess).
