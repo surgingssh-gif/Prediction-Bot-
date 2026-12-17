@@ -2063,5 +2063,35 @@
     "outcome": 0,
     "resolved_at": "2026-12-17T02:32:59Z",
     "question": "Iran full airspace closure by December 15, 2026?"
+  },
+  "5727013": {
+    "outcome": 1,
+    "resolved_at": "2026-12-17T14:01:46Z",
+    "question": "No change in Bank of England’s interest rates after December 2026 meeting?"
+  },
+  "5727014": {
+    "outcome": 0,
+    "resolved_at": "2026-12-17T14:01:46Z",
+    "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
+  },
+  "7549986": {
+    "outcome": 0,
+    "resolved_at": "2026-12-17T07:06:52Z",
+    "question": "Will Trump and Xi hug at the G20?"
+  },
+  "5730959": {
+    "outcome": 0,
+    "resolved_at": "2026-12-17T14:03:17Z",
+    "question": "Will General Mills Q2 organic net sales growth be between -1.5% and 0%?"
+  },
+  "7547386": {
+    "outcome": 1,
+    "resolved_at": "2026-12-17T16:27:16Z",
+    "question": "Howard Lutnick publicly testifies before Congress by December 17?"
+  },
+  "2321401": {
+    "outcome": 1,
+    "resolved_at": "2026-12-17T11:00:01Z",
+    "question": "Will the Philippine Senate convict Sara Duterte?"
   }
 }
