@@ -2093,5 +2093,10 @@
     "outcome": 1,
     "resolved_at": "2026-12-17T11:00:01Z",
     "question": "Will the Philippine Senate convict Sara Duterte?"
+  },
+  "7366995": {
+    "outcome": 0,
+    "resolved_at": "2026-12-17T20:01:58Z",
+    "question": "Will Sheikh Hasina return to Bangladesh by December 17?"
   }
 }
