@@ -1154,3 +1154,15 @@ def test_no_paper_bets_while_betting_is_off(workspace, monkeypatch):
     assert all(q["forecast"] for q in day["questions"])               # still forecast and scored
     assert not any(q["bet"] for q in day["questions"])
     assert all("switched off" in q["bet_note"] for q in day["questions"])
+
+
+def test_research_requests_use_caching_and_cache_costs_count():
+    params = forecaster.make_request([fake_question()], "2026-12-18", "2026-12-18")["params"]
+    assert params["cache_control"] == {"type": "ephemeral"}
+    plain = forecaster.estimate_cost({"input_tokens": 100_000, "output_tokens": 0})
+    cached = forecaster.estimate_cost({"input_tokens": 0, "output_tokens": 0, "cache_read_tokens": 100_000})
+    assert cached == pytest.approx(plain * 0.05)                    # re-reading costs 5% on this model
+    reply = SimpleNamespace(usage=SimpleNamespace(input_tokens=10, output_tokens=5, server_tool_use=None,
+                                                  cache_creation_input_tokens=300, cache_read_input_tokens=9000))
+    assert forecaster._usage(reply) == {"input_tokens": 10, "output_tokens": 5, "web_searches": 0,
+                                        "cache_write_tokens": 300, "cache_read_tokens": 9000}

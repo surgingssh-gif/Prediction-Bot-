@@ -184,6 +184,12 @@ def request_params(questions, today, track_record=None):
         },
     }
     if config.WEB_SEARCH:
+        # Caching: during research Claude re-reads everything so far before
+        # each new search. Cached, that re-reading costs about 5% of the
+        # normal price. (Added Dec 17, 2026: the first day without it cost
+        # $0.78, mostly from re-reading search results.) It doesn't change
+        # what Claude sees, only what it costs.
+        params["cache_control"] = {"type": "ephemeral"}
         params["system"] = SYSTEM_PROMPT + RESEARCH_RULES
         params["output_config"] = {"effort": config.EFFORT}
         params["tools"] = [{
@@ -235,7 +241,10 @@ def estimate_cost(usage, full_price_usage=None):
         return None
 
     def tokens(u):
-        return (u.get("input_tokens", 0) * prices["input"] + u.get("output_tokens", 0) * prices["output"]) / 1_000_000
+        return (u.get("input_tokens", 0) * prices["input"]
+                + u.get("output_tokens", 0) * prices["output"]
+                + u.get("cache_write_tokens", 0) * prices.get("cache_write", prices["input"])
+                + u.get("cache_read_tokens", 0) * prices.get("cache_read", prices["input"])) / 1_000_000
 
     dollars = tokens(usage) * config.BATCH_DISCOUNT
     searches = usage.get("web_searches", 0)
@@ -248,11 +257,16 @@ def estimate_cost(usage, full_price_usage=None):
 def _usage(message):
     """Token and search counts from one reply."""
     server = getattr(message.usage, "server_tool_use", None)
-    return {
+    usage = {
         "input_tokens": message.usage.input_tokens,
         "output_tokens": message.usage.output_tokens,
         "web_searches": getattr(server, "web_search_requests", 0) or 0,
     }
+    # Cached reading, when there is any (these count separately from input_tokens).
+    for key, name in (("cache_write_tokens", "cache_creation_input_tokens"), ("cache_read_tokens", "cache_read_input_tokens")):
+        if getattr(message.usage, name, None):
+            usage[key] = getattr(message.usage, name)
+    return usage
 
 
 def extract_json(text):

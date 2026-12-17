@@ -30,8 +30,10 @@ MAX_TOKENS = 32000
 # Price per million tokens for each model, used to log what each day cost.
 # The Message Batches API charges half of these.
 PRICES_PER_MILLION = {
-    "claude-opus-5-5": {"input": 4.00, "output": 20.00},
-    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00},
+    # cache_write: saving reading material for the next step (1.25x input);
+    # cache_read: re-reading it (much cheaper than reading it fresh)
+    "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cache_write": 5.00, "cache_read": 0.20},
+    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_write": 2.50, "cache_read": 0.10},
 }
 BATCH_DISCOUNT = 0.5
 
