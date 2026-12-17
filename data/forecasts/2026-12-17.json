@@ -1,0 +1,1163 @@
+{
+  "run_id": "2026-12-17",
+  "date": "2026-12-17",
+  "created_at": "2026-12-17T01:22:36Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 9,
+      "Entertainment": 9,
+      "Politics": 12,
+      "Tech": 24
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (393 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.244 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 46 times out of 132.\n    30-70%: it happened 80 times out of 164.\n    70-90%: it happened 35 times out of 56.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "2321401",
+      "event_id": "509848",
+      "event_title": "Will the Philippine Senate convict Sara Duterte? ",
+      "option": "",
+      "question": "Will the Philippine Senate convict Sara Duterte?",
+      "rules": "This market will resolve to \"Yes\" if the Senate of the Philippines convicts Sara Duterte of any of the articles of impeachment passed by the House of Representatives of the Philippines in May, 2026 by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThis market may resolve early in favor of \"No\" if the Senate rejects, remands, or otherwise disposes of all of the relevant articles of impeachment without convicting Duterte.\n\nThe primary resolution source is the Senate of the Philippines and other official information from the government of the Philippines, however other credible reporting may be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-the-philippine-senate-convict-sara-duterte",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.555,
+        "best_bid": 0.54,
+        "best_ask": 0.57,
+        "volume": 49108,
+        "liquidity": 22609,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+          "source": "The New York Times",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTlZteUFxaHFYNk0xaW1PcE9DX0t3bl9DaDNNdFh1anM2OE5rRkxtZEdmaVpJX1BpYzRxNl9ZS053a3hDWHdUTXBtMnVzck1xb3loV3U0dXh6TFZmTkVRNXhfc1JqNTZwbGJrUWZXYW5HUlhJc1NweUpTeG1EY29DMTdmdFFnYVAwUTBaTC16R0tmbXNSZ1ZR?oc=5"
+        },
+        {
+          "title": "Philippine VP Duterte impeachment trial heads to Senate vote",
+          "source": "Reuters",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1d0Z0hGclpNTTdIWWVTRGtDRm5OeTlreWwxd2lUZnh3X1c3MHNvaDN5YUZaZGxkbWE3RlhSaG9Md25xT2ZuR2lRTG5SOU9TbzFQUHc0NnN6dEVSTnZQb2V3S3JtTFNuTEl1TG9Qd0hIeS1fQlpBSnR2YTVfNjJwS1k4QWhpQldNWjZuVl9tOXF0UU9lVXRSOXdPeUJMa21YeFZEeERQNHM4UVdTMVI5ZzUtcHZ3cTJ5OUlmVG5mMjA3Ykx5aTl0cjdzaG8?oc=5"
+        },
+        {
+          "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+          "source": "Al Jazeera",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5"
+        },
+        {
+          "title": "How Will Philippine Senators Decide Sara Duterte’s Impeachment Trial?",
+          "source": "Modern Diplomacy",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFpWVkN2SGJTS2tHcmFNY0NZV2I0M0R6emhHOEhSaDR4bzEzMnA2R1d2MjVOdThoLXhhMjVpNFpSckhaZ3FKSVl6TG5WV2ZfQ2l4TEZwSGNHWDBUYUQzNFgycTNNMF83Z0dxbWM1SjhsRmM0Nk5DZFdrREd3bldtY19IaEdyMHpNR19xXzE1OF81SXNPYXZZdkE3aTZQbU0yWUFsWXBIQ3RWUQ?oc=5"
+        },
+        {
+          "title": "Vice President Sara Duterte will accept the Senate impeachment court’s Dec. 17, 2026 verdict, her spokesman Paolo Panelo said on Monday. https://tinyurl.com/bd88f49x | via ONE News",
+          "source": "Facebook",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1ZWUkd1WHlnZV9KNElWeVBFbHFoOHlfd2o5YktGMVd6NWh5dm1fSUVnWWtHT3VGS1Q3bWNDR0R5RkJWbkR6VF90dHpvY3JCVlIxRlMzQkNsakMzU0gzMThyWkcxdTlZWW9ZYjZNX0NLZk1PeFhYcGJQa3cyaWZwTDR5ZkVJMlZxbWlzSXBjTEJ4TlRvZTJhZV9HOG5fYTBCZEc3cnJYekY2OUVhd0tyYVlFTEptY0p6ZE1PMmgyZkpOZ0RVVW90dG5rUzRYaFYwZjZTV2RPbjFqZ181?oc=5"
+        },
+        {
+          "title": "Explainer: How will judges reach a decision in Philippine VP Duterte's impeachment trial?",
+          "source": "Reuters",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFdMU2RGTmdOb0U0VE5teEJ6bFhOQ1VOY0ZES2R5bFlFcXZnS0ZUblhUd1MtNzdiOVloMHpUd2VJOWVTNXZnOXJQbDhYZGlWV21yYWc2WXF0aUdEX1phTzdhc2c0ZXl5UkVNZ1VDSGk5cWN4OTVXX3BTT0c1alAwMFlOQ0VaU0xpSnltbE04UmNFXzRhZVlnMHhBbDdNMlRDQjJ3bGlTM0JUN3BTaVVpYTFTOTE1X3FfMmt0U1VnT3dXeUI0?oc=5"
+        }
+      ],
+      "news_query": "Philippine Senate convict Sara Duterte",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "The verdict vote is scheduled for Dec 17, but I found no result yet. Conviction needs 14 of 20 votes, so the 14-member majority has to vote guilty with no defections. Several of them, including presiding officer Escudero (who still says 16 votes should be required), have ties to the Duterte family. Seven 'not guilty' votes acquit her, and her camp says it needs only one more."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.565,
+        "best_bid": 0.54,
+        "best_ask": 0.59,
+        "volume": 49153,
+        "liquidity": 26043,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6439046",
+      "event_id": "1285837",
+      "event_title": "\"Dune: Part Three\" Opening Weekend Box Office",
+      "option": "70m-90m",
+      "question": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 70m and 90m?",
+      "rules": "This market will resolve according to how much \"Dune: Part Three\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Dune: Part Three\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-20T12:00:00Z",
+      "url": "https://polymarket.com/event/dune-part-three-opening-weekend-box-office",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.72,
+        "best_bid": 0.71,
+        "best_ask": 0.73,
+        "volume": 14919,
+        "liquidity": 7697,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
+          "source": "Deadline",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hHSzdVcF9kaHM4NTZ4NHRiOVRwbi1pa0RWa2hhN3dFcnR4TlY0VVU3T3NKYkphNkhoRnBYQ0wyVzJVMk1QWFoxU0FjVFhYcEpkNG9DeWl5cDZncl9iQXliQ0Z2amdSMzR0MFI5ZGd3c0tDNTR1Q1VSYUVTdFRub3pyY1FZU1hGZDNvdnRIYw?oc=5"
+        },
+        {
+          "title": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGhIMDFoa3NhazMycmVMelRhNWduUGZmZ1ZtSlB0NTU2Y0lBdmczQVllMzgxQUhYeEpnMl9HMXFidDBsUzgzOWxoLWFLd2pFenFGMnRQVDBwSDlVMWdpLUtBMXdUSmp4N0pNUEUzd1VfYXRCeGlKSndjc1JCZnVhUy0yRmozU0RCeG5VZHRlQk83OU9QMm5NNXdkRHhFRmJfX2JFMWRnMzgtdw?oc=5"
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY ($390-404M+) and DUNE: PART THREE ($91-101M+) Still Tracking for Gargantuan Weekend Two Weeks Out as 2026 Box Office Trends Toward $10.6B+ – Box Office Theory",
+          "source": "Box Office Theory",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeERXN0FQREVrOTlEWnZ6N0g2WWl6MEg5dlBGdm0ta2tJd3piR0JxMGhjZ1pmUkc3NU42SUZXeXdOOWhVYTJvRGE5UFJjUkRMa052RzMyelRmbXl3SGd2eGQ5WFR1Y050ZHM3RzdnTVRIWWhORk05bk8tUmxpWkx3QnhTN3NmUHNsVmktWUZuX1ZMaHNlVDRTN1VIRVhsU3E2TnZJUTkxaWZ4dw?oc=5"
+        },
+        {
+          "title": "‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres",
+          "source": "Variety",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXpFR3JCeHlaLVNqeU9RT0lxV3JOY0ZsZHRzXzdLWUlGOUhDeXlxblNLczdwUXJMOFc4VWZheXR5RlVySk55Y0FheTd3NDJGYTNQVnN5SkVKZVpzUUlqeUg1VmZjLWR3LVU2SzhSaThzczdvOUc1RjhIWmxLMWpSTG5pVkt2QlJYZVhxVDRXRWhZOVFkdWg5ZGJMNzNmYVJsd2tTLVlrWQ?oc=5"
+        },
+        {
+          "title": "‘Dunesday’ Could Blow Away ‘Barbenheimer’ In Historic Box Office Boom",
+          "source": "Forbes",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHNJakhxRnd3LVZfMk5Gc1R2Njh5RjcxLVhaRnZ2Tm52OVBXcUgwb1hKVTdoZHlZQ3NMalBlV2o0eDhvRENHc3pfNmJCNGp6aEtDX1ZOeE1ITUpxU18xclVVU2I1b1pDRDBBT2JHTWNMdm5NMzdIdW5NZER4UFEtel92ZFExUW1pUXFDSzhCdFVRZDNDOHItT0RlRTliRlYxaGs3NHZyM2xwaGlnUjluLWw2WEltRGtONlE?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday and Dune 3 Destined for Biggest Weekend Ever at Box Office",
+          "source": "Polygon.com",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVm4tQW56ZVJCOWRLSDY5QnlqY2FoNzZ3M19EWkJ6cXo0RHlrSTZRTk9OS01RMkxpU2hGclJCcTVDNTJHZHpueE15VHZjYkxILVAyS2x2Zkhpbml2SENzejFOTnNkWG9tVUF3XzUwcm9TVTRXakE?oc=5"
+        }
+      ],
+      "news_query": "Dune Part Three Opening Weekend Box Office",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Final tracking ranges from about $83M to $101M. The studio and Variety say $85-90M, Deadline $90M, and Box Office Theory has an $85M pinpoint on previews of about $14.4M. Others say $93-101M. The 78% Rotten Tomatoes score and competition from Avengers: Doomsday may hold it back, so the outcome sits near the $90M line."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.72,
+        "best_bid": 0.71,
+        "best_ask": 0.73,
+        "volume": 14919,
+        "liquidity": 6960,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2772255",
+      "event_id": "659673",
+      "event_title": "Who will die in Avengers: Doomsday?",
+      "option": "Shang-Chi",
+      "question": "Will Shang-Chi die in Avengers: Doomsday?",
+      "rules": "Avengers: Doomsday is scheduled to premiere on December 18, 2026.\n\nThis market will resolve to “Yes” if the specified character dies during \"Avengers: Doomsday\". Otherwise, this market will resolve to “No”.\n\nA qualifying death must show the specified character dead on screen, or otherwise that character’s death must clearly be stated to have occurred, even if offscreen (e.g., characters confirm their death in conversation, the funeral of a character occurs, etc.). \n\nIf a death is reversed through a revival, resurrection, or reanimation that occurs after the character has died, that death will still qualify. Deaths occurring in any timeline or dimension depicted in \"Avengers: Doomsday\" will count toward resolution.\n\nFlashback scenes showing a character alive before their death, as well as dream sequences, hallucinations, or visions of dead characters, will not affect resolution. Characters who are confirmed dead before \"Avengers: Doomsday\" begins during the film will not count toward this market’s resolution..\n\nIf a character’s fate is deliberately left ambiguous, it will not qualify toward the resolution of this market. Only deaths confirmed by the end of \"Avengers: Doomsday\" will qualify.\n\nOnly events depicted in the official \"Avengers: Doomsday\" film will count toward resolution. Post-credits scenes count if they are part of the official film, but supplementary materials such as podcasts, comics, books, or other media do not count unless they are explicitly referenced within the film itself. The market will resolve according to the initial theatrical release of \"Avengers: Doomsday\".\n\nIf no theatrical release occurs by January 31, 2027, 11:59PM ET, this market will resolve to \"No\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-19T04:59:00Z",
+      "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.062,
+        "best_bid": 0.05,
+        "best_ask": 0.074,
+        "volume": 10320,
+        "liquidity": 3038,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Review: Marvel’s Latest Packs in Fast-Paced Action With Little Emotional Payoff",
+          "source": "CNET",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dWE3dzcwN28yU1B6WEx4UFRqYWVaM1VrdldQeDFMeUg0ZmVpclI1MEVCeTh2RFhlOUlPZExsMzIyT3Q4dnFxTUU4eUJ2dXF3cTBDWTdVYUhHSk9ycTdVT2kxOWtHbkdxUUhjU2xuNWZiTGJMRlV3?oc=5"
+        },
+        {
+          "title": "Who dies in Avengers: Doomsday? Spoiler-filled list of confirmed character deaths",
+          "source": "Cosmopolitan",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb3U1VWlZSG55R0NRaFhJYk5rMDBOTmY4QnNPOHRUM0lPaXNKZkd3OUxWN0dqT2FxYldiSUdTSjhaSzVPMG4zcUtIeUdMZmhvMi0ybFdHSkNXZ2lob1BybjJtb0JYVnpsVjY2eG5fbGtEV2VpdHhYT215NUE4QkdzZW1uOUtsTndmaUcxb1dFdw?oc=5"
+        },
+        {
+          "title": "Who Dies in Avengers: Doomsday? Ending Explained",
+          "source": "Revista Merca2.0",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZ2c4ckYxTzFzSzVNLUZTVzJFX1NrUHM2aHFSNVhuS1g2SXpfRmtXenNlQmRsWkVTMU03OVk2WjBHTE41aVVoaGlkT0NtVnpVZ3VvUmdqZnpIM1hFOUtQVjUtVklQSTlWRWJGTnhrbXdYUk4xajQ4dHZpTQ?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday deaths explained: Which superheroes are killed by Doctor Doom? Who may return in Avenge",
+          "source": "The Economic Times",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSTJ6ZXo5LVpKT2s5bHNJSy1wNlFWdmMwMEtDQ0p5TjRiZ3k0Tk1zTDFyMUtRWU56UFRtUlM3Yk5CZmF5dm9zTjJZdmhRc3MzclJUTGpPdTlnN0dpREpNZlFhaWtHMVJfd0R0QThLbUdsRGlsSFhoaW9CcnRZUjl0M21iMGV4Qzh0SXFjQXJpZ0o2eGdINTdLSVpzbmFPYW1yMUtiZDBmYm9zcGpFMXVQSXl4Qk9wUTRZdVlCeXRyU05DZlh1LUxJalZCQ3M2R3o0N1VTVElfNmdMWlRVSTN1OGVCN05ObUdIUWY5RGVuem5neHZpRzBsYVFqV3UzVlY4UTBHTDVxeTl5VFZlMDBoQUdEdmdtSjBzTmo1U0hGYTTSAaYCQVVfeXFMUGd2UkY5ZFpXS19aMTFLRzlCSk4yN1VyYUcwalJBa0NjR2xvRnFuVUVVU1RhM3RfOVJtb3dVUDZDanVJNGc4NXFncGkzT1dUVUlXUkdXbEZWbUVsWjVxbWV4ZTRFVTJubHdjMUpnOC1xT1g2SHlocWhNRW4zOU5GS0FpSUk5OGZGdHRCVjJnaGNMX1JCYXZVdi1SMjdmSDFEeV9NclhzV3luYlNSc0ZnQkNaVlZNWUh0akhlUV9JQVlEZnRfX1h0NFdtNVlXS3VfX295WEVYRmZ1amJPakhOLTFWa2VSWE9Hd0VwUVVrYjVpWEh6VGpjczlhRUNKVlZYZ09paUV2TEZMNDdXTWFxNXNPc3hOVDhfZjhNR29FOTZ4MDE2RE1n?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday's major deaths have to stay permanent for the MCU's sake",
+          "source": "Digital Spy",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUE1VXZ0WlhZbVhuQTc5WmcwdDFWVUcwNTVCblZkQmlvbTBpUW1ZRDVXTXF6SWRMTEUtamNfVjhtaWlWZHdOUHJkbmdkU1VYa0xJNXcyQlN4Ymx1TjljTy1KSk1aclZ6NXNxSndGNTY4M0pZaEZON3VZd0FZOXFsYk1xTmNrX1RfX3NzQ0l2M1M?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ has a multiverse and nowhere to go",
+          "source": "JoySauce",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JMlY1ckFzd05iTWZMckRKRlVidW9vcDVQX3ZoUm9JbHFqZTJRaGhHaEVQa05KazFvTlR1VURNdFlXUFdsV3JxajY2aE1PbHh6WWNBY3pSdjBpNmlOVm5VamZRMl9FTnZQcUV0ZjFsUnZGZ2RRZUVadzA0QjBWbGc?oc=5"
+        }
+      ],
+      "news_query": "Shang-Chi die Avengers Doomsday",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "Post-release spoiler lists only call Shang-Chi 'presumed dead'. They say it's unclear what happened to heroes Doom didn't collect. The rules exclude deliberately ambiguous fates, and Simu Liu has said he returns in Secret Wars, so a qualifying confirmed death looks unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.0615,
+        "best_bid": 0.05,
+        "best_ask": 0.073,
+        "volume": 10320,
+        "liquidity": 2875,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2232192",
+      "event_id": "474389",
+      "event_title": "Which cities will Russia enter by December 31?",
+      "option": "Druzkhivka",
+      "question": "Will Russia enter Druzkhivka by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if, according to the ISW map, Russia captures any territory of Druzkhivka (48.61631417285371° N, 37.528161462381036° E; https://maps.app.goo.gl/cH9ekgbf9qbxGPUk6) between market creation and the specified date, 11:59 PM ET.\n\nTerritory will be considered captured if any part of the specified territory is shaded under a below specified layer on the ISW map (https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375) by the resolution date. Otherwise, the market will resolve to “No”.\n\nThe boundaries of the municipality are those shown under the “Ukrainian Settlements” layer on the ISW map.\n\nFor any change on the ISW map to qualify for this market’s resolution, the relevant shading must persist through the next full ISW daily update cycle. If ISW skips a day, shading must persist until the next finalized ISW update is published, regardless of the date.\n\nAny continuous shading under the following layers will qualify:\n- Assessed Russian Infiltration Areas\n- Assessed Russian-Controlled Terrain\n- Assessed Russian Advances\n\nShading under the following layers will not qualify:\n- Claimed Russian Territory\n\nOnce a qualifying condition is met, any subsequent loss of control will not be considered towards the resolution of this market.\n\nIf Russia comes into control of the specified territory as a result of a negotiated settlement, this will qualify for a 'Yes' resolution, regardless of whether it is shaded under a qualifying layer on the ISW map. However, an announcement of a negotiated settlement that gives Russia de jure control will not qualify. Actual control must be established.\n\nThe primary resolution source for this market will be the ISW Ukraine map. If the ISW map is rendered unavailable, information from DeepStateMap (https://deepstatemap.live/) may be used. If information from both the ISW and DeepStateMap are rendered permanently unavailable, a consensus of credible reporting may be used.\n\nNote: Any temporary glitches or errors in the map will not be considered.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-cities-will-russia-enter-by-december-31",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.075,
+        "best_bid": 0.07,
+        "best_ask": 0.08,
+        "volume": 517438,
+        "liquidity": 7289,
+        "fee_rate": 0.0
+      },
+      "news": [],
+      "news_query": "Russia enter Druzkhivka | cities Russia enter Druzkhivka",
+      "forecast": {
+        "probability": 0.09,
+        "reasoning": "As of mid-November, ISW listed Druzhkivka as a Russian objective, but attacks around nearby Kostiantynivka were making no gains after more than a year. Russia might be preparing a push, but getting even infiltration shading inside the city boundary within two weeks is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.075,
+        "best_bid": 0.07,
+        "best_ask": 0.08,
+        "volume": 517438,
+        "liquidity": 7197,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5194642",
+      "event_id": "1116420",
+      "event_title": "What will the median home value in Miami be on December 31?",
+      "option": "$851K - $870K",
+      "question": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in Miami, Florida on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for Miami City. The settlement price will be calculated by multiplying the published price index value (price per square foot) by 2100, which is the median square footage in Miami. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/55)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-miami-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.5135,
+        "best_bid": 0.498,
+        "best_ask": 0.529,
+        "volume": 11114,
+        "liquidity": 2408,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "This week’s Haute 50: a $65 million Miami Beach arrival, a $15 million Delray Beach price cut",
+          "source": "Haute Living",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGRUdXdDQlpsQ2tKWnVycnYza256SS14d0c2OGE5bnF1allJSkJDd3V0TXk5NU1jVnNrZ3VwQVJRUXFySDNvQTdVUjFHYUk5SnYwYTkwWmZuRHRTS2RCRmIwTjFpNlJwUUVFY1FOWXptb0gxS3JhTFFIaXNPSFIzWTJ2cjREQQ?oc=5"
+        }
+      ],
+      "news_query": "median home value Miami | median home value Miami December economists forecast",
+      "forecast": {
+        "probability": 0.17,
+        "reasoning": "I couldn't confirm the current Parcl index for Miami. This bracket is narrow, about 2% wide, and the index moves only a little in two weeks. Without knowing where it sits now, any single bracket has a modest chance."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.5135,
+        "best_bid": 0.498,
+        "best_ask": 0.529,
+        "volume": 11114,
+        "liquidity": 2478,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7592464",
+      "event_id": "1508738",
+      "event_title": "FY2027 NDAA becomes law by December 31, 2026?",
+      "option": "",
+      "question": "FY2027 NDAA becomes law by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if legislation becomes law by December 31, 2026, 11:59 PM ET, that authorizes appropriations for fiscal year 2027 for the military activities of the Department of Defense and for military construction (the annual national defense authorization). Otherwise, this market will resolve to \"No\".\n\nAny legislative vehicle containing such an authorization will qualify, regardless of its title or bill number. This includes H.R.8800 and S.4784 (each titled the \"National Defense Authorization Act for Fiscal Year 2027\"), any successor or substitute bill, and enactment as a division or title of a larger legislative package. Legislation that only extends specific expiring authorities, or that appropriates funds without authorizing fiscal year 2027 Department of Defense military activities, will not qualify.\n\nThe legislation must become law by December 31, 2026, 11:59 PM ET, whether by the President's signature, by becoming law without the President's signature pursuant to Article I, Section 7 of the U.S. Constitution, or by a veto override by both chambers. The date the legislation becomes law will govern, regardless of when it is reflected on official trackers.\n\nThe primary resolution source is Congress.gov and other official information from the government of the United States; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/fy2027-ndaa-becomes-law-by-december-31-2026",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.05,
+        "best_bid": 0.03,
+        "best_ask": 0.07,
+        "volume": 10596,
+        "liquidity": 7650,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "NDAA stumbles again in House, jeopardizing 65-year streak",
+          "source": "Roll Call",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenlsUGdzc2JnYzluTnJvdXdDeDVqRHJ0c0k2WnVKMFMtS2tNU2pMNjA2OF9nMmFTY0VFR3d1RVMyamc4SnlXZW00WmZFc2hJZHhuTjZKUF85RUUxejNJeDN5SGdDZHp0c21HNjdETkNSRXhqNm1aMG9KWDEyODJxcDdOcVROZDFOd29ZUEFkODUwdw?oc=5"
+        },
+        {
+          "title": "Legislative Update: Shutdown Deadline, Dueling NDAAs, TCAVA Changes",
+          "source": "MOAA",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSTBqdEdCV2hTcnNRSTFKVnBJYi13ek8wTVQ1TDVyeDJOOGVxUUxfNEszMWE5N2l5dEZxTmVGQl9QNFFyUVJDMDdPcEZWWGxjZWFkcGpLQnVjcFFpRTBfdHpSMGVfVl9sZEIwVmM1Q2VVTnY3elVXTmxEcU5WdzZfMVBLUGpBSEdyVC14VG9BRnp4a2lNQTZGSG5WNnNxZ1RTOHBtVXBiYnFSV0FQUVhoeU1xdVl0VGNYajBsVU1IeEt3UXd2TzZBcWtFUGtPVk8tMmlfM2lZR0gtUmt0V3hrdjBTQWpLYk40aXZZUDQ3Z1hsbTg?oc=5"
+        },
+        {
+          "title": "Combating Organized Retail Crime Act Rides NDAA Into ICE’s HSI",
+          "source": "immigration-analytics.com",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaENsS2Z1em1kNUV1SkUtc3p0T3FCV080akhLRTE5eEJYUTRXalVmWGh2NjBsdU9haWJZbzhoQ2lKaElxdG0zWFRwV0lsZXplSjktYmstVjBYd0NjdDAwVjNTYkY2MkplVEt0ZEZwSDhlVFh0UmlqaTdjLVpjWTc0VW9FOXZ0bE9yRC1IamhDUnlNZ2ZrZWc?oc=5"
+        },
+        {
+          "title": "All the ways the latest NDAA draft attempts to rein in Hegseth",
+          "source": "Defense One",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjNMaTl2V0dGQkxCQ0FId3ZrYkJuQ3dkeERSdVViVzZPbVp0SEVTUmtWbzhZUFpUYkcyOE82QkJFSC1qRDBGMFJJckNocjMwZWpiWFRpXzRoSzNjZDJMTVpkXzZER01DUVFYellVU2Jwai14SExBd2gza0kzMzJqaEEya21UZ2Ezcnc?oc=5"
+        },
+        {
+          "title": "Aviation safety bill passes Senate amid NDAA stall",
+          "source": "Roll Call",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzlWX3hvNlcyU1VJb2xZR0wtTUdlNXNrNWhJMGdPZVJKYVRFSk1MX0x2LUhud053TDRBTmZDWTRMcDJCQkhXM1ZNSWtadDhiaGhpYzluX1EwX3BjWmkwc2dXei1Qd1A4LV84ZWV5OHRzNXJueDY2emFtUXFvNFA3UThWUnVoclhRbFY2SFBwNA?oc=5"
+        },
+        {
+          "title": "Rounds cheers committee passage of 2027 NDAA",
+          "source": "Ripon Advance",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWFuX2t1UVN6RmljcU9mSlJrNWxQc0g4d0Y5aGFxY3hwY081OWNVMHQyaC1hdFZITDYybDhCTjYxQXlMc0lYbDY4NVI0V2t4RmoxVVlkRXl2RHVNYmJZVnIxa1lXbHk1LXNuZzhNRHR3NTZwZk5WRUU2eGVodmo5N1gzNmg?oc=5"
+        }
+      ],
+      "news_query": "NDAA becomes law",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "The House has failed twice in a week to pass the rule needed to start debate on the NDAA (212-216 on Dec 15). Democrats want limits on the Iran war, and the House leaves this week. Reporting says the bill likely slips to next year, ending the 65-year streak."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:40Z",
+        "crowd": 0.05,
+        "best_bid": 0.03,
+        "best_ask": 0.07,
+        "volume": 10596,
+        "liquidity": 8664,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2870572",
+      "event_id": "688041",
+      "event_title": "GPU rental prices (H100) end of 2026?",
+      "option": "$2.50-$3.00",
+      "question": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn H100 Index price for December 31, 2026. \n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornnai.com (ornnai.com), specifically, the H100 Index chart data available at https://dashboard.ornnai.com. The specified finalized daily value shown on the chart will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-h100-end-of-2026-20260709164334623",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.551,
+        "best_bid": 0.529,
+        "best_ask": 0.573,
+        "volume": 27430,
+        "liquidity": 2621,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Don't Call It A GPU Glut While Nvidia Rental Prices Are Rising",
+          "source": "Forbes",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY092QVZYcDNHUzlpLUFSMklhQzJCS0dDdDRyNk5BRWNPd21MWklzQ2xjNm00U1BhdUpmWEI4NG1OdHhxOFJ2VjJFcGRSUVMycnA0TEI2dFdYSWFhUG15UFEtdDZkeG9mNjF5Rkc4MkNJQmpZMFZJZUxCZkgtQnM4MnJVeGFDVTJkYk9uY2FlZGpRRHNyUkdMWHhybFBBcjRzT3pDSDZOU1lMNXQ1aXEtTVl1Yw?oc=5"
+        },
+        {
+          "title": "GPU rental prices (RTX 6000) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG5BSDRmR0FXSFhrUHRFQmxkenA4ZGdISjBBT0MyRUlOVThUbWpqVVJqVzhJNWM0M1d0b1NlMlB4RndDZTNMZFNHNkR5R2xhRWpKdWszWTlTeEtTdHN0TjJoaHdUdWxsZ3dSMlB1QjBSc3B3U19QbmdzRjVJdHNQamxmdHRYLXdU?oc=5"
+        },
+        {
+          "title": "Musk Says SpaceX Is Seeing GPU Rental Prices Increase Significantly For Large Blocks Of GPUs With High-Quality Networking",
+          "source": "TradingView",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMXVGVTZwd181cTY0WlZFTFdFc2JpYUlKSGxaaEdDQlhYbUFfc0Zpb1NCdkxFSEtZQktEN0dmS0R2ZzR2QjUyM0dHY3RkVlZPdDJaZEl6REtTVndCQ2VaSjQwZEV0M0hBZC1qNUhIay1CN2hRdm1VbXRRZ0tsVFRSUFRuMDA3ajR4Ymx6UDR4MnZSUl9OeTY2TGI4WU5HY2xsYkt5Rl90S3lsUHVyU09vSG1oakRPbmc4YzhGUGxNWWhsOTlPd3dCbkFQd3E3QkJYNWlmVU80bkRlOEwydkJBX1FGdEl3NU1KODdZdWFvMlhLOVBxX3Jzc2VMWm9HbFQ1dG9RY3pvUmdHYThhVFBRelZrUXNVYjZMREZ3?oc=5"
+        },
+        {
+          "title": "CoreWeave: Rising GPU Rental Rates Outweigh The Debt Overhang",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWpZb1FNajJNZHdHRzFRS0pmSUljZmR2LTdYODZEMGtuQzlySGdvMllkWW1INVZGQXhiVFNIbHFMb1EzT3lnUDNYa254bFdkZF9BNERtaWw4bGh5ZmdHVG1Oc28yNGNJQldjREdHUEE5aEMwVUI3OGx6eVR2RDZ1UDRidHVzaHBTM0MwTlpKSjZ3NklTTVQyNXh5SkJxZGpILUtj?oc=5"
+        },
+        {
+          "title": "Crusoe GPU Price Hike: H200 $5.40, H100 $4.50 (Dec 2026)",
+          "source": "explainx.ai",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNBWFhMWHJXd2hwUXJFVl9iQnYwSHI2ajJoQ0NHU0xKYTFMb201RFkzWHh4RmxPS3RSTDNCSlRjTWVmYzlkQkVaUEFQZDg1V0dIQkNSVUtrRHJSaWJ5c3B5aWs5dklTbF9fc2JXMF80MmoxR0p1bjZDT1FFSGVjYTA0bkh2VFVKVTJid1NMZW04c3B6cktJQnVVQVZtZnJ4TkE?oc=5"
+        },
+        {
+          "title": "NVIDIA's top-tier GPU rental prices decline for the first time on a month-on-month basis; Musk responds: The computing power market has become severely fragmented",
+          "source": "富途牛牛",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcF9aTkZfdURVS3FNa3ZHV09zWXc1c0JQWHotemZaR1dMaFE3Y0VEeUZ4VzBrOU1wM0lPQjBUUElGaHN0YXFmMzlUU3NxZHVGRHY3T0J5a3F0X0VJVHdVaVNsaDYxUlFCT1VYVEFvTThZX3ZraDVjZTJkQnNXc3I0NGdCOTVLNlJLMXJPUVdMbXgwZk5xZ2tHSjZn?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.64,
+        "reasoning": "The H100 index settled at $2.73 on Dec 15, down from $3.13 at the end of November, with a 30-day range of $2.71-3.20. Daily moves of about 5% make either edge reachable, but the middle of the recent range falls inside $2.50-3.00."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:41Z",
+        "crowd": 0.55,
+        "best_bid": 0.527,
+        "best_ask": 0.573,
+        "volume": 27430,
+        "liquidity": 2560,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6403133",
+      "event_id": "1280273",
+      "event_title": "Bank of Israel Decision in January?",
+      "option": "No Change",
+      "question": "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the January meeting?",
+      "rules": "This market will resolve according to the change in basis points in the Bank of Israel Interest Rate resulting from the January 2027 meeting of the Bank of Israel Monetary Committee, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of Israel, including the statement or release from its January 2027 meeting, scheduled for January 4, 2027, as listed on the official Bank of Israel calendar (https://www.boi.org.il/en/economic-roles/monetary-policy/). This market may resolve as soon as the statement or release of the Bank of Israel Monetary Committee resulting from its January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, this market will resolve to the “No Change” bracket. Emergency changes to the specified rate not resulting from the specified meeting will not be considered.",
+      "topic": "Economy",
+      "end_date": "2027-01-04T23:59:00Z",
+      "url": "https://polymarket.com/event/bank-of-israel-decision-in-january-2027",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.815,
+        "best_bid": 0.8,
+        "best_ask": 0.83,
+        "volume": 17239,
+        "liquidity": 2582,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Despite negative November CPI, Bank of Israel unlikely to cut rates in January",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEoteGoxWDFhbG5fMFZDQ2ZHV0ZhTWw2OW12ckV3dW8zbTZTT2NyQ3M4OEVIM2VCU21pT3psU1dmbU9tTFZma1BDQXdBYTAxLXdROTVnWTJrOUJWbGdxazh2RlA1cXoxLVVmcFU5RDRCNFlYOWxMdlA5MUFrXy1LYThjdGdHbGM?oc=5"
+        },
+        {
+          "title": "COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts",
+          "source": "Reuters",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX0hoVkEwN0l6MGhKelJQV3BJYmdvRHlzZWtrUkNjWDh0azNDNnI5MkkxclZxOXBRT1lmOGFlcnl0cHI3V25zcDNZOTAtVDNGVTFwQm9scXpMOXJUT0tMblBKQ08zVmpyX3VSeHVGTFdBalp2MTJVMkhQVC1hU1VOanNkNmFXWTlJRzdyc1ljWVVmUUhrX3M3N19Jcm1sR3RxVmdnWS1SbGJoWHhBMTNfZXNFbDlZQWpuWUhralMtelpzNkllWlczRU95NnVfWUg5SkNES09wckNReTVs?oc=5"
+        },
+        {
+          "title": "How Israel's change in government could lead to warmer ties with Turkey",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIcEFWZmQwWE9OOFg3S3RLdl9feXJOTmpuM193M25rdkFVdHlWYmltbUxHTFE2STl6YzUxemNjaG12NHNmeU9JMGRST1dhYXdEMXRWRFNvN1ROeU5z?oc=5"
+        },
+        {
+          "title": "Israel PM Eisenkot planning to meet Trump at Florida's Mar-a-Lago next week: Report",
+          "source": "The Times of India",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVmNTWmV0MFZ0R3EteGpGM2Q0czJGcVVjVFJLNHFxcXhzcjFOTDh3X1NpYk9DQ2s1T25zZDQzR0dReUoxdm9UYnR0c1EwRjNzRk91Ri1TUHFQQ0RscW4yTk9nUDhNV2ktWF9rRlBUSFJfcDVROVJ3ck9DaXFTNUlKa1FuUkJtMlRGNXVIMlp0T0lBRmtVUFhsMVg2QmlQZWdJd2FaSHQ1WDROUC11b2taMUZtV0IxVm9JQW1fZHFCVlI1aExlQzFwSFVWNUg0UHlycGl3a0cyWUo0aDFob0hKa3pmUmI1M3BrMkdiekFaNVhDam_SAfgBQVVfeXFMUGVYdktUeVN0SklUQW43d0xNb3VMQWl0WW5KZ1J1R1k4VUxYa1NEN3JaY2xnUFVLa0V3dXRwWUotcFQ5OXRoUDZITUhpRHVjNTM1RjVWYlNtcVdYMGkxenRpR1JvcGVHVmtvZjQ5eXpES29paWhYNzJWR3B2b0lpRXVzdEhQbTFISTJ4Zk9OdzZSYUViZXhMT29nbVY5dEJEeEFMNzQtcTVNMUREZllJSHJPOTVjQlpZaVJHVVVKOGcyQTVRa3Z0bmswdlpxSVNNWXV5VVhfVGZsX1Z4QWJkMk1kVkZ2bklZek92UGM3bUVwSU1qRFY2WGk?oc=5"
+        }
+      ],
+      "news_query": "Bank Israel change Interest Rate meeting | Bank Israel change Interest Rate January economists forecast",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "The Jerusalem Post reports that the Bank of Israel is unlikely to cut in January despite negative November inflation. Central banks usually hold rather than move at any given meeting, and a political transition adds reason for caution."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:41Z",
+        "crowd": 0.815,
+        "best_bid": 0.8,
+        "best_ask": 0.83,
+        "volume": 17239,
+        "liquidity": 2663,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1353324",
+      "event_id": "201624",
+      "event_title": "Mexico Annual Inflation 2026",
+      "option": "3.50% to 3.99%",
+      "question": "Will Mexico’s 2026 Annual Inflation be between 3.50% and 3.99%?",
+      "rules": "This is a market about the variation of consumer prices in Mexico over the 12-month period ending December 2026, as reported by the Mexican National Institute of Statistics and Geography (INEGI).\n\nThis market will resolve according to the percentage change in Mexico’s Consumer Price Index over the 12-month period ending December 2026 (annual inflation for the month of December 2026), according to the monthly INEGI National Consumer Price Index (INPC) report for the specified month.\n\nThe resolution source for this market will be the INEGI INPC report released for December 2026, expected to be released in January 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://en.www.inegi.org.mx/app/saladeprensa/\n\nNote: This market’s resolution source reports percentage change in the Mexican Consumer Price Index to two decimal points (e.g. 2.01%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://en.www.inegi.org.mx/app/saladeprensa/calendario",
+      "topic": "Economy",
+      "end_date": "2027-01-09T04:59:00Z",
+      "url": "https://polymarket.com/event/mexico-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.166,
+        "best_bid": 0.142,
+        "best_ask": 0.19,
+        "volume": 24900,
+        "liquidity": 2291,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Mexico's headline inflation accelerates again in November, risks persist",
+          "source": "Reuters",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5"
+        },
+        {
+          "title": "Mexico’s Inflation Ticks Up Ahead of Expected Banxico Rate Hold",
+          "source": "Bloomberg.com",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjc4MWd5bzhMRFZDQ0pueXVfNnQ0SWF0MVJwTVVGUW5iWi1NVFgwQktYdGt4TkRPOFJDUVhFYkFBZ29UTS1kSWh6NjdQeEw3UXd1QTE0SDJqMnRNNzM1LWlVdEQyeldaNF9WSjRIaHhQQVl2aGpJaTlKQ25QeTh0cTRrUWVzSFU2NXI3dy1rVkZvSTRFMnNBbG9wN09qRlMwS1MxdEZHd1pKZE51TE5hWDR0Z1A?oc=5"
+        },
+        {
+          "title": "Mexico annual inflation rate was 3.88% in November",
+          "source": "TradingView",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnA0WXhpYjlrZ3g5Y3ZYYUFXM2RxVGZxdVZ1UzNycGRaclFTcV9kNzBWNGpoT05mTHlHWmd1X0YtSXg1QVhseXlIbDQ1dEZYUXphcTFESGNYXzhZYmx1cFltVUlYSTc2TEhEVVVZM2VVUFhUbll1MDR3MXlUYTkzQ3JxQ2VleXk1WmljMWZxSjRPWFpLem5IQWdMaG05ZkVidjJ3X1BKeVdoT1BSWDdESnlRVndQQnVheGtjcW5ubXBsS2c?oc=5"
+        },
+        {
+          "title": "Mexico’s November inflation misses estimates, bolstering case for Banxico hold",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHRqV1dyMlhKLU9UQ3FVRWJqYlFUb0RhX21wUDEyclBRNDFqbXBMNF9mODByNF9BMThEbEwxU3VZMWZsbXZyR1NUcnpGNkdReXNQQWo5VHk3RmdQamI1bnJfUEpOX1Eyd3VuRmRRNEtsQzQ0ME50d3lhLTZxSV9kUWFmYmI5a0o3Vk1sVHhSUy1IT09TTUE5MjlhaGpTOHZlZ2t0SFE0dGdvOXc?oc=5"
+        },
+        {
+          "title": "Economic resilience continues as inflation worries grow",
+          "source": "Oxford Economics",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbFdHRk9IVW5pWXVCcjJDTGF4MmFkSHg2alhVSjlfaklHdjZQMFlDT3RmTVJ2N0hVdGRjdkRqeG42TThJSkZhd1BveXo5ZmlGMU9PcEEwUF9UYjhoYUk5WEZHeFFObzZzQkZwdllGeks5X052SXJiUktaTzM2VlE?oc=5"
+        },
+        {
+          "title": "Argentina’s inflation forecast to have moderated in November: Reuters poll By Reuters",
+          "source": "Investing.com",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFZseEpXalktMENhcDg1RWdiREkxRUYzeXN6djRaQkl2bHRncVZlOWhhSEFscWVlNXRWYThSVEcxZDA2OFliZ2VvRmpDOHUxdzFyN1hIZ0JfemFaZFFmMVA0em1BcWMtNnNuYkFOZVpMcHB5bkc3Y2J5SVRXMml2TDZjZElVYTYxeGdlay1KQkViOGJoV0dLd1pkMXBfT1FsSXVkNDVaaU9ZSy1RTWg0elY1THA3WmVWSEJIZUpFM2I3dw?oc=5"
+        }
+      ],
+      "news_query": "Mexico Annual Inflation | Mexico Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "November annual inflation was 3.88%. A typical seasonal December monthly rise would put the annual figure close to the 4.00% line, and inflation has been accelerating with persistent risks, so it's roughly a coin flip around the upper edge."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:41Z",
+        "crowd": 0.166,
+        "best_bid": 0.142,
+        "best_ask": 0.19,
+        "volume": 24900,
+        "liquidity": 2322,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7300009",
+      "event_id": "1450713",
+      "event_title": "Critics Choice Awards 2027: Best Picture Winner",
+      "option": "The Odyssey",
+      "question": "Will The Odyssey win Best Picture at the 32nd Critics Choice Awards?",
+      "rules": "The Critics Choice Awards are presented annually by the Critics Choice Association. For the 32nd Annual Critics Choice Awards, nominations are scheduled for December 4, 2026, and the ceremony for January 3, 2027.\n\nThis market will resolve according to the listed film that wins Best Picture at the 32nd Annual Critics Choice Awards.\n\nIn case of a tie for the winner, this market will resolve in favor of the nominated film whose listed title comes first in alphabetical order.\n\nIf, for any reason, no winner is declared by April 30, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThe resolution source will be the television broadcast of the Critics Choice Awards and the official Critics Choice Association website (https://www.criticschoice.com/); however, a consensus of credible reporting may also be used.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-04T04:59:00Z",
+      "url": "https://polymarket.com/event/critics-choice-awards-2027-best-picture-winner",
+      "snapshot": {
+        "time": "2026-12-17T01:22:30Z",
+        "crowd": 0.265,
+        "best_bid": 0.26,
+        "best_ask": 0.27,
+        "volume": 10522,
+        "liquidity": 7389,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "32nd Critics Choice Awards Nominations: ‘The Odyssey’ Breaks Film Record with 19",
+          "source": "Awards Watch",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0ZtbG1WRThDUktDMGFRNG1sRGEwcEk5bjY4TldNSzcyT0dkTEt3QmRqS3lrQjZRRmZ3S0FyZ1c1UzVTb2R0TzVEZ2poWWdsV01PMVd3VjFILWRMTlRDMVJTVzZDZF94dlUzQ2ZPbnhXc0pVRkxFZGVZTTNYY2pMX3J5MWVRbHNOd2o5a3F3MVNMeC1QaFhnV1E0ZVExei1Jb1l5WA?oc=5"
+        },
+        {
+          "title": "Critics Choice Awards 2027 Nominations List: 'The Odyssey' Leads With Record 19",
+          "source": "Deadline",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWd4LXd4eW82U3dEa250VUdoRUN4OVlwZkdwUzd5S09HSW9INE1MM0E5X0hFejdibGZ6UHFzOTZRazlmMjJPVndUa0JhVWxtUE1idTFEcC1zMGxyRExFZ3pDQzhraFJpaVY3dlJJTmV4TWtVd1Vfdnp4dnpWNjB2R3hlb2F3NnBCbDFv?oc=5"
+        },
+        {
+          "title": "Critics Choice Awards 2027 Nominations: Full List",
+          "source": "Variety",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ18tcmZPRlc1cURkcXZhRlF4dFRZV0tLN1NIc2VZdjhlYnpaMFZ1T1YwLVN4N2lWQVFuS1RobnN6X2E1enZsSlVoVE9vbFBXSEZZa0tEeTJ1aGprSEZPUHprY2hkOE5VVHNMTG11Rk16Q04tX25WR0ZuNHA2NVdRdXRVcWZYc191SFdpOElOdExvYldxWDJZc3FWeC1pZw?oc=5"
+        },
+        {
+          "title": "The Odyssey Breaks Critics Choice All-Time Nominations Record",
+          "source": "Rotten Tomatoes",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeE5nc1dhX2RBOS1iakpGWUI5ckVhTUgxTGpmdDNlaU04NG1pS0NSV0NpMEJ1Z1R6WnpTeGRGOVZsa2FQLVB2cjRHS2dhcDZkUmNja04xbGk5bmVzWGJyN0FCRG5OazBMaUliS2o5Q1pRSl9ramdfdzBpTGVMLUdEa0xwNA?oc=5"
+        },
+        {
+          "title": "The Odyssey Leads with 19 Critics Choice Nominations",
+          "source": "Awards Daily",
+          "published": "2026-12-04",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVBlVkpTQUd1d2VCWWRzNmtNOXozaDhfOUM4MUdjUGRHbkQySW9kUjZkT2hwS09LR1lzY0thbnJvZ3NOVHR6SkdSNDB5Wk5oZ1dXdGloby1LelVfdTV2NmpmMTJUeFc4WEhySERPbHVfRkF0RHl6ZC1FN2ZSVDlUalpGbE5Rdw?oc=5"
+        },
+        {
+          "title": "What LAFCA’s top picks of ‘Possible Love’ and ‘You Can See Everything’ may tell us about Best Picture at the Oscars",
+          "source": "Gold Derby",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVk2dkY0LTB0eEZUTGxTQ0taZmhRZEQ3eEZpbXFRQmNPUHB3V2VuRG83Sm5YaUtIUUozTEJzX2hiZ0JqaDhaY2c2dzNkeXdkSWd3TWdPalNxUWlIUGNseXlnWHRUSjY4V19TTlJUbE9oTUFqblU0NWIwUG84ejdGeHVjZUQ0VGZEZkNXWUFuNjBEZUhHTlJ0bjNiQWRhTVZD?oc=5"
+        }
+      ],
+      "news_query": "Odyssey win Best Picture nd Critics Choice",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "The Odyssey set the all-time Critics Choice record with 19 nominations, a strong sign of broad support among voters. Critics Choice usually rewards the leading contender. But the Los Angeles critics (LAFCA) picked other films, and Best Picture ballots can split."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-17T01:27:41Z",
+        "crowd": 0.265,
+        "best_bid": 0.26,
+        "best_ask": 0.27,
+        "volume": 10522,
+        "liquidity": 6501,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01Hv1scxyMLGmLSoocmS4L2f",
+  "forecast_at": "2026-12-17T01:27:40Z",
+  "usage": {
+    "input_tokens": 284794,
+    "output_tokens": 6317,
+    "web_searches": 15
+  },
+  "cost_usd": 0.7828,
+  "research": {
+    "searches": [
+      "Avengers Doomsday who dies Shang-Chi",
+      "Dune Part Three opening weekend projection",
+      "Druzhkivka Russian forces ISW",
+      "NDAA House vote December 2026",
+      "Sara Duterte Senate impeachment verdict",
+      "Ornn H100 index price",
+      "Shang-Chi fate Avengers Doomsday ending",
+      "Sara Duterte acquitted OR convicted senators vote",
+      "Dune Part Three Thursday previews box office",
+      "Senate impeachment court Duterte vote result December 17",
+      "Duterte impeachment verdict guilty votes senators tally",
+      "Sara Duterte acquitted Senate fails 14 votes",
+      "Sara Duterte convicted removed vice president",
+      "senator-judges likely vote guilty Duterte count bloc",
+      "Duterte verdict senators voted not guilty Escudero announces"
+    ],
+    "sources": [
+      {
+        "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-who-dies/",
+        "title": "Who dies in Avengers: Doomsday? The full list of casualties is here",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://gamerant.com/avengers-doomsday-all-deaths/",
+        "title": "Who Dies in Avengers: Doomsday? Full Spoiler List",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://stylecaster.com/entertainment/tv-movies/1234976879/who-dies-avengers-doomsday/",
+        "title": "Who Dies in Avengers Doomsday?",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://sundayguardianlive.com/entertainment-news/who-dies-in-avengers-doomsday-doctor-dooms-deadly-plan-takes-out-major-marvel-heroes-here-is-the-full-list-of-expected-marvel-character-deaths-doctor-doom-avengers-doomsday-spoilers-336984/",
+        "title": "Who Dies in Avengers Doomsday? Doctor Doom's Deadly Plan Takes Out Major Marvel Heroes - Here Is The Full List Of Expected Marvel Character Deaths",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://x.com/BestMarvelU/status/2133172559025754337",
+        "title": "Best of Marvel on X: \"🚨 MASSIVE AVENGERS: DOOMSDAY SPOILERS 🚨 Every character killed or presumed dead in Avengers: Doomsday, including how they die. Deaths: • Thor: Killed by Doom after recognising Tony Stark’s face beneath his mask. • Loki: Murdered off-screen by Doom, who steals the World He… / X",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://manofmany.com/culture/who-will-die-in-avengers-doomsday",
+        "title": "Who Will Die in 'Avengers Doomsday'? Ranking 15 Major Characters' Survival Chances",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://x.com/Sksj002/status/2133162787241169279",
+        "title": "Marvel Mania on X: \"Avengers: Doomsday Death List ⚠️ Spoilers - Thor: blasted by Doom - Loki: killed by Doom for the World Heart - Ant-Man: incinerated disabling a sabotaged cannon - Cyclops: left behind as the X-Men universe imploded - Nightcrawler: stabbed during the Sentinel attack - Tobey's Sp… / X",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-death-rumor-turns-164511660.html",
+        "title": "Avengers: Doomsday Death Rumor Turns MCU’s Most Hated Hero Into a Tragic Savior",
+        "age": "72 days ago"
+      },
+      {
+        "url": "https://www.forbes.com/sites/timlammers/2026/12/16/battle-dune-part-three-projected-to-open-with-100-million-despite-doomsday-battle/",
+        "title": "‘Dune: Part Three’ Projected To Open With As Much As $100 Million Despite ‘Doomsday’ Battle",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-projected-open-224829948.html",
+        "title": "‘Dune: Part Three’ Projected To Open With As Much As $100 Million Despite ‘Doomsday’ Battle",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-opening-weekend-211202187.html",
+        "title": "Dune: Part Three’s Opening Weekend Box Office Projections Are Nearly Double the First Movie’s",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+        "title": "Theaters Brace for Dunesday: \"It Will Be the Biggest Weekend Ever\"",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://boxofficewatch.com/analysis/week-51",
+        "title": "Week 51 Preview: Dunesday is here: Doomsday aims for the first $400M opening ever, while Dune: Part Three shoots for a series high of $90M+ — Box Office Watch",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://tldrdailynews.com/news/entertainment/entertainment/avengers-doomsday-and-dune-part-three-set-to-open-for-record-breaking-weekend-cjq7cbjaq9",
+        "title": "Avengers: Doomsday and Dune: Part Three Set to Open for Record-Breaking Weekend",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://thequantumsolutions.com/dune-part-three/",
+        "title": "Dune Part Three: Release Date, Cast, Reviews and IMAX",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://boxofficetheory.com/dunesday-scenarios-avengers-doomsday-dune-part-three-marvel-mcu-box-office-weekend-forecast-records-early-reactions-final-models/",
+        "title": "AVENGERS: DOOMSDAY Still Eyes Potential Record $385-401M+ Domestic Launch, DUNE: PART THREE Chasing $83M+ as Early Reactions Influence Final Pre-Release ‘Dunesday’ Scenarios",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://boxofficewatch.com/movies/dune-part-three",
+        "title": "Dune: Part Three Box Office — Opens December 18, 2026",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.worm.wtf/event/dune-part-three-opening-weekend-box-office",
+        "title": "\"Dune: Part Three\" Opening Weekend Box Office Odds & Predictions",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://euromaidanpress.com/2026/11/17/russian-forces-keep-faking-sweeping-advances-with-ai-a-new-clip-claims-a-strike-in-druzhkivka-but-isw-cites-it-as-ai-doctored/",
+        "title": "Russian forces keep faking sweeping advances with AI. A new clip claims a strike in Druzhkivka, but ISW cites it as AI-doctored - Euromaidan Press",
+        "age": "29 days ago"
+      },
+      {
+        "url": "https://dailykos.com/stories/2026/12/15/800142300/community/adaptive-indomitable-ukraine-is-setting-a-huge-trap",
+        "title": "ADAPTIVE INDOMITABLE UKRAINE Setting a Trap for the Russians … the Emerging Dobropiliya-Kostiantynivka Crucible - Daily Kos",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://ndaa.ai/updates/2026-12-15",
+        "title": "NDAA Update Dec 15: House rejects NDAA rule 212-216",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://consortiumnews.com/2026/12/16/us-house-again-blocks-advancement-of-the-ndaa/",
+        "title": "US House Again Blocks Advancement of the NDAA",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak",
+        "title": "NDAA stumbles again in House, jeopardizing 65-year streak",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://dailycaller.com/2026/12/15/rule-vote-ndaa-fails-four-republicans/",
+        "title": "House’s Attempt To Advance Major Defense Bill Fails",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa",
+        "title": "House preps for redo on NDAA, FISA",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/",
+        "title": "House Again Blocks Advancement of $1.15 Trillion NDAA - News From Antiwar.com",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://ndaa.ai/guides/fy2027-ndaa-status",
+        "title": "NDAA 2027 Timeline: What Happens Next",
+        "age": null
+      },
+      {
+        "url": "https://dailycallernewsfoundation.org/2026/12/15/houses-attempt-to-advance-major-defense-bill-fails/",
+        "title": "House’s Attempt To Advance Major Defense Bill Fails |",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.aol.com/articles/house-rules-committee-advances-ndaa-223721000.html",
+        "title": "House Rules Committee advances NDAA, sets up rule for final passage - AOL",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://orbital-wire.com/space-policy-history/house-senate-ndaa-space-force-budget-votes/",
+        "title": "House, Senate vote on FY2027 NDAA Space Force budget",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.gmanetwork.com/news/topstories/nation/1012834/sara-duterte-impeachment-trial-the-verdict/story/",
+        "title": "Sara Duterte Impeachment Trial: The Verdict",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte",
+        "title": "Impeachment trial of Sara Duterte",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://gmanetwork.com/news/topstories/nation/1012866/sara-duterte-conviction-is-betrayal-of-people-s-will-says-lead-defense-sison/story",
+        "title": "Sara Duterte conviction is betrayal of people's will, says lead defense Sison",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://bytewire.news/senate-impeachment-court-to-verdict-vp-sara-duterte-thursday-dec-17/",
+        "title": "Senate Impeachment Court to Verdict VP Sara Duterte Thursday, Dec 17 - ByteWire News",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+        "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Second_impeachment_of_Sara_Duterte",
+        "title": "Second impeachment of Sara Duterte",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial/",
+        "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte's impeachment trial",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://newsinfo.inquirer.net/2358568/could-sara-duterte-lose-her-office-but-still-run-in-2028",
+        "title": "Could Sara Duterte lose her office but still run in 2028?",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rappler.com/newsbreak/fact-check/no-verdict-yet-on-sara-duterte-impeachment-case/",
+        "title": "FACT CHECK: No verdict yet on VP Sara impeachment",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/h100-sxm",
+        "title": "H100 Price: $2.73/hr (Dec 15, 2026)",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: Daily H100, H200, B200 & A100 Rental Prices",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/preview",
+        "title": "H100 Price Index: Live GPU Prices (OCPI)",
+        "age": null
+      },
+      {
+        "url": "https://startpolymarket.com/guides/polymarket-compute-futures/",
+        "title": "Compute Futures: Trade GPU Rental Prices on Polymarket",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://cryptorank.io/price/the-ornn-h-100-compute-derivatives",
+        "title": "The Ornn H100 Compute (Derivatives) Price",
+        "age": "205 days ago"
+      },
+      {
+        "url": "https://www.cloudzero.com/blog/h100-gpu-cost/",
+        "title": "Nvidia H100 price in 2026: buy, rent, and what Blackwell did to the market",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://cryptorank.io/price/the-ornn-h-100-compute-derivatives/analytics",
+        "title": "The Ornn H100 Compute (Derivatives) Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
+        "age": null
+      },
+      {
+        "url": "https://grokipedia.com/page/Ornn_Compute_Price_Index",
+        "title": "Ornn Compute Price Index — Grokipedia",
+        "age": "265 days ago"
+      },
+      {
+        "url": "https://www.okx.com/en-us/price/ornn-compute-index-h100",
+        "title": "ORNN Compute Index Price Today",
+        "age": "75 days ago"
+      },
+      {
+        "url": "https://dashboard.ornnai.com/docs",
+        "title": "Ornn",
+        "age": null
+      },
+      {
+        "url": "https://eksukoon.com/avengers-doomsday-ending-explained/",
+        "title": "Avengers: Doomsday Ending Explained (Spoilers)",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://screenrant.com/avengers-doomsday-shang-chi-return-mcu-absence-simu-liu-explained/",
+        "title": "Shang-Chi’s 5-Year MCU Absence Explained By Simu Liu Ahead Of Avengers: Doomsday Return",
+        "age": "25 days ago"
+      },
+      {
+        "url": "https://collider.com/avengers-doomsday-star-simu-liu-shang-chi-fate-sequel-update/",
+        "title": "'Avengers: Doomsday' Star Might Have Just Spoiled the Fate of Their Character",
+        "age": "345 days ago"
+      },
+      {
+        "url": "https://cutmirchi.com/news/shang-chis-fate-in-avengers-doomsday-could-decide-his-sequels-future",
+        "title": "Shang-Chi's Survival in Avengers: Doomsday May Determine…",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://bamsmackpow.com/marvel-hero-confirmed-survive-events-avengers-doomsday",
+        "title": "Marvel hero confirmed to survive the events of Avengers: Doomsday",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.denofgeek.com/movies/avengers-doomsday-way-too-late-shang-chi-return/",
+        "title": "Avengers: Doomsday Is Way Too Late for Shang-Chi’s Return",
+        "age": "33 days ago"
+      },
+      {
+        "url": "https://heroichollywood.com/shang-chi-role-avengers-doomsday-revealed-rumor-fate-ten-rings/",
+        "title": "Shang-Chi’s Role In ‘Avengers: Doomsday’ Revealed In Rumor - Alongside The Fate Of The Ten Rings",
+        "age": "453 days ago"
+      },
+      {
+        "url": "https://www.greenwichtime.com/news/world/article/cliff-hanger-vote-by-philippine-senators-to-oust-22584939.php",
+        "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial",
+        "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte's impeachment trial",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://theglobalfilipinomagazine.com/what-happens-to-sara-duterte-if-senators-vote-guilty-or-not-guilty-today/",
+        "title": "What happens to Sara Duterte if senators vote guilty or not guilty today",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://infonews.ca/news/8012389/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact/",
+        "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://moderndiplomacy.eu/2026/12/16/how-will-philippine-senators-decide-sara-dutertes-impeachment-trial/",
+        "title": "How Will Philippine Senators Decide Sara Duterte’s Impeachment Trial? - Modern Diplomacy",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://mb.com.ph/2026/12/16/this-is-it-sara-duterte-impeachment-case-submitted-for-voting-senate-to-deliver-verdict",
+        "title": "Manila Bulletin - This is it! Sara Duterte impeachment case submitted for voting; Senate to deliver verdict",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://verafiles.org/articles/case-closed-how-falsehoods-ran-months-ahead-of-sara-dutertes-impeachment-verdict",
+        "title": "'Case closed': How falsehoods ran months ahead of Sara Duterte's impeachment verdict - VERA Files",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-612m-ww-004000780.html",
+        "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/despite-avengers-doomsday-onslaught-dune-part-three-sells-2-60-lakh-tickets-worth-rs-13-82-crores-for-paid-previews-and-extended-opening-weekend-including-a-whopping-1-20-lakh-imax-tickets/",
+        "title": "Despite Avengers: Doomsday onslaught, Dune: Part Three sells 2.60 lakh tickets worth Rs. 13.82 crores for paid previews and extended opening weekend, including a WHOPPING 1.20 lakh IMAX tickets :Bollywood Box Office - Bollywood Hungama",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.cbr.com/avengers-doomsday-dune-part-three-set-to-break-all-time-box-office-record/",
+        "title": "Avengers: Doomsday & Dune: Part Three Set to Break an All-Time Box Office Record",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-worldwide-box-055323377.html",
+        "title": "Dune: Part Three Worldwide Box Office Prediction Is at Least 4X Less Than Doomsday",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292",
+        "title": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.manilatimes.net/2026/12/12/news/senate-impeachment-court-sets-final-week-of-vp-duterte-trial/2488844",
+        "title": "Senate impeachment court sets final week of VP Duterte trial",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://briev.ai/story/senate-set-to-vote-on-vice-president-sara-duterte-1692c63c",
+        "title": "Senate set to vote on Vice President Sara Duterte's impeachment verdict — Briev",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.pna.gov.ph/article/explainer-the-road-to-a-verdict-in-vp-saras-impeachment-trial",
+        "title": "EXPLAINER: The road to a verdict in VP Sara’s impeachment trial",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.philstar.com/headlines/2026/12/11/2576199/ruling-supreme-court-leaves-final-say-impeach-vote-count-senate",
+        "title": "In ruling, Supreme Court leaves final say on impeach vote count to Senate",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://tribune.net.ph/2026/12/16/a-brief-overview-of-vp-sara-dutertes-trial-senators-set-to-vote-on-the-final-verdict",
+        "title": "Senate to Decide on VP Sara Duterte's Impeachment Verdict After 6-Month Trial",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://news-usa.today/philippine-senate-votes-on-vp-sara-duterte-impeachment-14-of-20-senator-judges-needed-to-convict",
+        "title": "Philippine Senate Votes on VP Sara Duterte Impeachment; 14 of 20 Senator-Judges Needed to Convict - News Usa Today",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/reuters-555486/5072994114599-explainer-how-will-judges-reach-a-decision-in-philippine-vp-duterte-s-impeachment-trial",
+        "title": "Explainer-How will judges reach a decision in Philippine VP Duterte's impeachment trial? - NewsBreak",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.philstar.com/headlines/2026/12/12/2576141/what-are-possible-scenarios-vp-sara-dutertes-impeachment-verdict-day",
+        "title": "What are the possible scenarios on VP Sara Duterte's impeachment verdict day?",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.tbsnews.net/explainer/how-will-judges-reach-decision-philippine-vp-dutertes-impeachment-trial-1634821",
+        "title": "How will judges reach a decision in Philippine VP Duterte's impeachment trial?",
+        "age": "0 days ago"
+      },
+      {
+        "url": "http://bworldonline.com/the-nation/2026/12/16/801546/how-will-judges-reach-a-decision-in-philippine-vp-dutertes-impeachment-trial/",
+        "title": "How will judges reach a decision in Philippine VP Duterte’s impeachment trial? - BusinessWorld Online",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.philstar.com/headlines/2026/12/14/2576681/senator-says-14-votes-needed-convict-vp",
+        "title": "Senator says 14 votes needed to convict VP",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://cebudailynews.inquirer.net/793245/1-week-to-sara-dutertes-impeachment-verdict-what-to-expect",
+        "title": "1 week to Sara Duterte’s impeachment verdict: What to expect",
+        "age": "5 days ago"
+      }
+    ],
+    "flagged": [
+      "\"Dune: Part Three\" Opening Weekend Box Office Odds & Predictions",
+      "Compute Futures: Trade GPU Rental Prices on Polymarket"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
