@@ -2098,5 +2098,30 @@
     "outcome": 0,
     "resolved_at": "2026-12-17T20:01:58Z",
     "question": "Will Sheikh Hasina return to Bangladesh by December 17?"
+  },
+  "4713375": {
+    "outcome": 1,
+    "resolved_at": "2026-12-18T04:56:44Z",
+    "question": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?"
+  },
+  "4713374": {
+    "outcome": 0,
+    "resolved_at": "2026-12-18T04:56:44Z",
+    "question": "No change in Bank of Japan’s interest rates after the December 2026 meeting?"
+  },
+  "4570987": {
+    "outcome": 0,
+    "resolved_at": "2026-12-18T12:32:44Z",
+    "question": "Will the Bank of Russia announce a 25 bps decrease at the December 2026 meeting?"
+  },
+  "4570988": {
+    "outcome": 1,
+    "resolved_at": "2026-12-18T12:32:44Z",
+    "question": "Will the Bank of Russia announce no change at the December 2026 meeting?"
+  },
+  "7359730": {
+    "outcome": 0,
+    "resolved_at": "2026-12-18T17:01:44Z",
+    "question": "Will UMich Consumer Sentiment be between 53.0 and 55.9 in December?"
   }
 }
