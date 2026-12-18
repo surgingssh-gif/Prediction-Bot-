@@ -1,0 +1,950 @@
+{
+  "run_id": "2026-12-18",
+  "date": "2026-12-18",
+  "created_at": "2026-12-18T02:07:16Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 9,
+      "Entertainment": 4,
+      "Politics": 10,
+      "Tech": 20
+    },
+    "picked": 7
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (398 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.242 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 46 times out of 134.\n    30-70%: it happened 80 times out of 166.\n    70-90%: it happened 36 times out of 57.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "3860600",
+      "event_id": "906699",
+      "event_title": "Will Russia announce a new forced mobilization by...?",
+      "option": "December 31",
+      "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if, by the specified date, 11:59 PM ET, Russia formally announces either:\n\n(i) a new compulsory military mobilization under the existing September 2022 mobilization framework, or an expansion of the categories of citizen to which that framework applies; or\n\n(ii) the establishment or authorization of a new compulsory military mobilization outside the September 2022 mobilization framework.\nOtherwise, this market will resolve to \"No.\"\n\nA qualifying announcement must communicate such a mobilization as a new policy of the Russian State. A formal legal act (e.g., an executive decree) that establishes or authorizes a qualifying mobilization, or expands the categories of citizens subject to one, will qualify as an announcement. Routine military operations not framed as a new policy, or actions not evidenced by any formal act or announcement, will not qualify.\n\nQualifying actions include, but are not limited to:\nannouncing a new wave or phase of mobilization;\nannouncing the expansion of the categories or ages of citizens subject to compulsory mobilization;\nannouncing the authorization of compulsory mobilization call-ups of citizens not subject to compulsory mobilization prior to the authorization; or\nMandating a specific number of new call-ups.\n\nThe following will not qualify: ordinary conscription decrees; electronic summons or draft-register measures; increases to the authorized size of the Armed Forces; routine draft administration; contract-recruitment measures; or new financial recruitment incentives.\n\nReserve training assemblies conducted within the statutory duration limits of Federal Law No. 53-FZ \"On Military Duty and Military Service\" (Article 54), and special assemblies limited to citizens who have voluntarily contracted into the mobilization human reserve will not qualify. However, a reserve-related measure, whether established through a new legal act or under an existing legal framework, will qualify if it is formally announced by the Russian State or established by a formal legal act and satisfies any of the following criteria: \nauthorizes or requires the deployment of compulsorily called-up reserve citizens to the zone of the \"special military operation\" or their assignment to combat formations;\npermits compulsory retention of called-up citizens beyond the statutory duration limits that would otherwise apply to those citizens;\nextends special-assembly-type compulsory service, or any comparable compulsory service obligation, to citizens of the inactive reserve (zapas) who have not voluntarily contracted into the mobilization human reserve; \nestablishes any further new category of compulsory military service for reserve citizens \n\nThe primary resolution sources will be official legal acts and official announcements published or issued by the Russian State.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.245,
+        "best_bid": 0.238,
+        "best_ask": 0.252,
+        "volume": 325557,
+        "liquidity": 45722,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Without Loans, Business, or Driver’s Licenses: Russia Tightens Covert Mobilization",
+          "source": "Українські Національні Новини (УНН)",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3dJaVRPeEpTRWpoTHhJYlVhdXQ3TXJ0VjBSUHVCdU9ORUZDOFhtQXVVRnExaklCMFZ1dTB2MVljR1Bsejd5dzBjQUFEUmNwV2RFb3BoUGMwTVMzZDc2NU83Tkh5anpDdmtwVzg0ZURLN3U2RHczZkNOajhILWwxYXZZaUtzMGN1bTA5enJjcjZrVHhoXy1QZ3ZHdnNxbGN3UUZz0gGiAUFVX3lxTE9SdkNKV0RHZ2dQREppSzBBNHJ0TlVKNk9DOU5SRGx2U0VaQ2Q5UnpGZDI0MFg3bi1vaFhOVWhlSGVxaWFjWnNlLWc1d1A4d2tINzFnRFFFNzMwUkNXWmlaWktNSFZQQVVOM1JuZEhPVTBsRUp3RXpsZlN4VGhOSW9Fc1lSWWdZZXlPLTE0VHp3WXZfdEtOWm8xZUJtOHlJdDRKdw?oc=5"
+        },
+        {
+          "title": "Russia is stepping up its covert mobilization: those evading it are being denied",
+          "source": "UA.NEWS",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHNwYzU5OFpiNTBzYWx2dkdiR1BQQmhLQkNSTzAyMUdQNmRrcmpEdmNlY1BiYzE1Zno3V0NJMlBHWGRBQUcteWtVbWprZUx2bkZENUNwbGJCZEdyUjF2ODA3dFFjbW4zem1udEVoenJDMXU0V1k5YjNrb1JxOWVvVkJaOWJmRllSUUJjQjNvcFVUa0M1R2syYWt4RmRxS1FqcGVUTHBCNkNvWFJza3QtYVlNRmlJSmRKYlZhdHZFYzM?oc=5"
+        },
+        {
+          "title": "Russians are spreading a fake claim about redeploying Territorial Recruitment and Social Support Center personnel to the border with Poland to mobilize deported Ukrainians",
+          "source": "Українські Національні Новини (УНН)",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTEdqWk1DT1E3aGFTN19CRklLTmJvbWtHeTJUUmxwTVVQcE9TMzlwd2tJMzZLcXZYRkpNb0p5cXNaVGxwOTh0cHdIdjRlbDlQdFJJM01td0tVa1FYNjY1aGJ6T2dpd1M3N1F4eElEa0tHQUJPXzFFYWtYcFZodHdnYVpEbHJDMVVhVTRRY3lvaHl2OTRpM1JIcmVDRkNRZ2hVMFYwUnhGWDVKaVNaV2Y4VTg1T0ZZc2ZXUlVwVzhGQjJQQlVzbkhxZUc3YXNBbEpJZjdoRXVFY0dEbC1TV0ZCX0pHWTJySTJJdTZhZTlCbk9jOHFocjIzWHpvb1F1UGhBLU5WVTJqRmRldlFzc3VZQ3RVV2hIMTJoLWxaclRHONIBngJBVV95cUxQQUZ4a2h3ZDc1TWVKd2k2ZmxlUVdZYWV0bzRPMktqcDVkdC1uc0RhTDlSM2dlR3JvSWxXbzAtSmNPb19qNW9XZGhpNUxRbERMNHZhd2xFR0hmSmROWVNwNlIwVE9oNnBhT0VzSFY4ZTF5djBxWnFncUVxclBOSzF1MWJMNkZTRUYzbnlla2pUeE5JVjNiMlZDdC1PaWt1blZzM1lnWWZ0amJwdGRBejB3TEtTWjQ4clFGYmg0c0hLNU1hdjNMdWZ1V2JqWjNOWHcxNUZWZ1pwUGxwSEpmUkdfNTJEU3JKczVfRTIxcEIzOWZweVFadTU0TG9FQWlzYjU3UTRfd2w3MVA2MVdRS3FDcERXbXRwc3pQcl9reXhR?oc=5"
+        }
+      ],
+      "news_query": "Russia announce forced mobilization",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "Russia relies on covert recruitment: contracts, pressure on people who evade summonses, and yearly reservist-training decrees. The rules explicitly exclude all of these. There's no sign of a formal new mobilization decree, and with under two weeks left the status quo very likely holds."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.245,
+        "best_bid": 0.238,
+        "best_ask": 0.252,
+        "volume": 325557,
+        "liquidity": 45722,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7337258",
+      "event_id": "1456908",
+      "event_title": "Military action against Crimean Bridge by...?",
+      "option": "December 31",
+      "question": "Military action against Crimean Bridge by December 31?",
+      "rules": "This market will resolve to “Yes” if a qualifying military action impacts the Crimean Bridge between market creation and the specified date, 11:59 PM Moscow Time (MSK). Otherwise this market will resolve to “No.”\n\nThe Crimean Bridge (Kerch Bridge) refers to the bridge across the Kerch Strait connecting the Taman Peninsula with the Kerch Peninsula, including its road and rail sections, spans, arches, and supporting piers.\n\nA qualifying military action refers to an air strike, a surface-to-surface missile strike, or a naval drone strike that impacts the Crimean Bridge. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles. A naval drone strike includes uncrewed surface or underwater vessels carrying explosives.\n\nThe following actions do not constitute a qualifying military action: \nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on the Crimean Bridge do not constitute a military action regardless of any damage incurred.\n\nA military action will be considered to impact the Crimean Bridge if it directly impacts any part of the bridge structure, including its road and rail sections, spans, arches, or supporting piers. Impacts on land-based approaches, nearby ferry crossings, or air defense positions around the bridge do not qualify.\n\nThe occurrence and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nUnless a qualifying military action has already been established by a consensus of information available from the resolution sources, this market will remain open until 11:59 PM MSK on the third calendar date following the specified date. If multiple sources conflict regarding the occurrence or timing of a potentially-qualifying incident at 11:59 PM MSK on the third calendar date following the specified date, the incident will be adjudicated based on the totality of information available from the resolution sources at that time.\n\nThe resolution sources for this market will be official information from the governments and militaries of Ukraine and Russia and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/military-action-against-crimean-bridge-byptptpt",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.83,
+        "best_bid": 0.82,
+        "best_ask": 0.84,
+        "volume": 27086,
+        "liquidity": 13312,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Military action against Crimean Bridge by...?",
+          "source": "Decrypt",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnJ2cXFxbmptTUdTNVNibUV4bnBqcnRXQXo5dUV4SUFhcXB1bzNWM21JSFhHMU1oRWFaakdfQl9TbllwMHN5dHdXRHJJLXlyMDY0UDZyNEVoNzFnRjdUcmR2ejVUUDRsajNFcUl3aTBGZnRSODl3X2NPS0s5aWVzbw?oc=5"
+        },
+        {
+          "title": "Russia Is Racing to Repair the Crimean Bridge—but Fears of Another Ukrainian Strike Are Growing",
+          "source": "UNITED24 Media",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMjcxRVcyRzFVRE9zb2FmeV9ueTB5RGZWbEtpMFZjVGhGWjBVMHJiTVluVkx3T3c5c3I2NHFrUzRteXpGb3g5R3VEdHVlaF92SzZIVHN2QlJfMTBQMnlJU1g0Q3J6MHVJZkYxV2JjbGk4WE9RQzVld1FFalRfOHdQYThzMUp5WmxwcVMweUI5OXFOV1l5ZE5IRllBbkxvam1jNWlUNmROTDFDUGl3bkY0N2hWYm5EN2VRWU1zNzFaZFhBRTdoelVtVHFWenpPeHFIT2swV3pKQ1piQQ?oc=5"
+        },
+        {
+          "title": "Russia puts Crimean Bridge repair crews on heightened alert following Ukrainian strikes, partisan group claims",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk1jOWVxampNRXNxY1VGMHU5ZjRZNk9BS0p1Mlg4OFdySWdvRFc3b0lPT1Bqc0hOMFRlajdVNDZRX1BrYW9jV3BtYkhscFRZbzhwRkNqR3RLUzdNVnFfRGxsSnlTLW00bUhPaGlzbVdKUDFrMDZHel83R1ZkRzZwNWtpNlFhZ1BlT0JsZ0ctdWZhYVFEdWQxbkt1QmxSNkJiY3BYMXJEX2g1cU9zWm16bEhsNWU1OHlzY3E5T0ZIeTMwWGR3d3EwSjg1dVNRNTdsM09tbw?oc=5"
+        },
+        {
+          "title": "Putin Says Russia Holds Ukraine War Initiative as He Signals Further Military Advances",
+          "source": "Modern Diplomacy",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ3UtZGcydGNuUEVzNWFhR0tLR3UxbkhTczA4Sjh1TE8zYjRoazFoVU0tZDR3bzNyOV9xQ002aVptT09yLWg2cnA1X2lxeXlkYS1aRzVrRGlsVHAzRnNwb2N4bFpxTXAtSTBiTnBacWg5djdCYW0zT3VXVmVvTzRkV2I5b1ZKWHlNR3QtcHZHZmhsdWdFM2MyUWFBaEZCRGVqVVRHVHV2RnhKY1RjNU92V2FBM0wwYm9HNG03Nm5fb1JYSEk?oc=5"
+        },
+        {
+          "title": "The Crimean Bridge cannot be restored without extensive engineering work — the National Resistance Center",
+          "source": "Українські Національні Новини (УНН)",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzBkOFN2cmFQNUl5T2x4QVZUbERSQkNwTXdETTNSZFAxaV9mOHRVdU5WekNFUXFFZnd2d3d0YXFYZkw3SkRvWFl5Z3VjdWYwb0JJdHVmOTFfbWJMcXNBNGdtWWZEbHhVcEl0dTd5TS0tVGNRM1dsTng3anRXRlVxVFlDM3pneVZYdjdkYUZPSVdNVmRmS2ZoZ1hQYU41N2YwMURLaGJ6WWxXS3dwVlhheW52a1ExWDFtZGZIWUt2ODZyVXpX0gHDAUFVX3lxTFBPMVJUWEZ1R1NRbVR6enZBMnA3Y1FRT0VPclZVdGl3Skx3LVRvN2tZdThIN3VRUmwzTGQ3Sm94bzhna0dPRVViR0lWS0ktcDhHV3pOTHpMcDdKVEFhalptZXJVODhndl9uLVhCZ3ZETWVDZjhreUw5cHA1bWQ5elFOZVpiRnd3UzdDd1Q1T0VaUVVqRUxXdi1KcXhsbkZXNFR1OHZRYm9kZEZNVUM1NVEyUTFvRXFoVDZzYkNaNDd2anMycw?oc=5"
+        },
+        {
+          "title": "You May Not Realize Just How Bad November Was for the Russian Military",
+          "source": "UNITED24 Media",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0p1VzJPMGdvNllCZWVRM1dKZkNWU3R2SVJoVmpHUkxSZ0JLM1NkYU0xbmRPVTgzZXhHb0d5RUlMNGdaYWYzd0dnSjBsaVQtVGoybVlrNE8zbnQwTnFQVU43ZnZRaHpPZXVROGVYT1hUUWgwNXlnTjM5d0Y4aWJGVzNhN0l5dGp1Y2JOODRPQXU1ZU1kMTJFTXUwcWhvSjFlcUZzQ2tBSzI4cHloVFVGV0UwUUJlTE9x?oc=5"
+        }
+      ],
+      "news_query": "Military action against Crimean Bridge",
+      "forecast": {
+        "probability": 0.09,
+        "reasoning": "Ukraine hit the Crimean Bridge on Nov 17, 2026 and brought down a road span, and repair crews were reportedly put on alert in December. However, direct hits on the bridge have happened only a few times in four years, so another confirmed hit in the remaining ~13 days is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.83,
+        "best_bid": 0.82,
+        "best_ask": 0.84,
+        "volume": 27086,
+        "liquidity": 13312,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6617887",
+      "event_id": "1305074",
+      "event_title": "Belgium snap election called by December 31?",
+      "option": "",
+      "question": "Belgium snap election called by December 31?",
+      "rules": "This market will resolve to “Yes” if a snap election is called in Belgium between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\nThe calling of a snap election requires the formal dissolution of the Chamber of Representatives, or another formal scheduling, according to the rules of the jurisdiction, of an election for all members of the Chamber of Representatives prior to their scheduled election at the end of the legislative term.\n\nAn announcement of an intention to call an election, a failed vote of no confidence, or the collapse of the governing coalition will not by itself qualify toward a “Yes” resolution.\n\nThe resolution source for this market will be official information from the government of Belgium and the Chamber of Representatives; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/belgium-snap-election-called-by-december-31",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.0635,
+        "best_bid": 0.04,
+        "best_ask": 0.087,
+        "volume": 50773,
+        "liquidity": 26913,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Belgium coalition crisis raises prospect of snap poll",
+          "source": "Euronews.com",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUVGdjNUQWRtTTNWalhnRWg0Y2lCUjRQX2xxLThUTG9CMmxhVmk3bHE5dW5ka3Y4X0VKUUswQjRWaWV5eHFFa252R1RraS1wX1pHUk9Fb2tNQUhUaWdYS3dIVlpWVnFhYndXSDZON1FmZU92YzBZdjlpVXc3RTZjckRKeTJMTmRKTXl4RzhPaHlpZUtuUUtPYjdDaGZNNmhLMUlMMWNkTQ?oc=5"
+        },
+        {
+          "title": "Belgium’s political crisis puts fiscal reform at risk",
+          "source": "ing think",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEFEcks0VnpKRllkQUFSdGRucmlDR3RhUlhhdXVTc1NsY3FYTl9nUGxLNW9yZlZfemZ3aVZzTy15ejc0d2JMZ3V3bTFZbnFfd0RBbmdseW82MU94SGtoV3I1dHdlRE14Y3FMVGJ0ZEtMNHhJdFV3bHJaX0RMNEZrcXZwSnNJbXREbjVNdw?oc=5"
+        },
+        {
+          "title": "Belgium’s government collapse lays bare Europe’s fiscal bind",
+          "source": "The Parliament Magazine",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEFLUkJlRWVIaURKYkFPYnYtRWRkdkpJdTdrZjhsbDJLV25SZE1rWkw0dVduS0RYYnY4UHhNYldzckZDTERidmxKY2NKeTV3OEI2dzZ4UnBQajhnWGFPeE5pY09rMGVtZEpiUVcxSlNyQmgzTEt1Y3VkUVFrUkdrSGp1YUJkUjNTM0plZS10Ml9FUURCeGkzRDRCcjBCOFhDSjhUYW5xRE1JWG5pSlk0?oc=5"
+        },
+        {
+          "title": "De Wever open to early election. Belgium may join the numerous elections in 2027",
+          "source": "Eunews",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU01ibVAtMFZRS0NDZjFPSjJaU0RhNXBGX3J5XzhuT3J0elVmMms4S3BQdDhFWDNzVE9nSHA0WkxGdm5wNmNfTGdBVXBxcEhzNFRnR0ZsUjFfNm1rYV9vdThJeVh6TWxjbFlwdXdTQlc4eWlmakZ3d09uYU9jcGpTN280QU9zcVhMZ2QxS1Rmak03SnlNV3VwU0UtZVAxTzMyeDhFUzg2ek1DNlE1Zl9iX0JQb2ZoXzQ?oc=5"
+        },
+        {
+          "title": "Belgium's De Wever raises prospect of early election after coalition collapse",
+          "source": "TRT World",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OYi1WaGVYSjBwbTFPXzBWYTdNUnpzaWVmdXRkTEUtaGJuR3ByeTB6TEdzaEdEQ0M0QWhOZTFSSTY2akpvcHJjRklFTDdreHpzRVJpSFBXX2E?oc=5"
+        },
+        {
+          "title": "Belgium Faces Snap Election Risk After De Wever Government Falls",
+          "source": "Mena FN",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjI5UUh0c0RyZkhfMUhhQ2xYUk5wa0xHa1Fyc1M3alpaVUUxb0ljRGcybG8zTE9vT2NtdFNUazFtWE92N0RBTVdlZEtSNnhrNWN0TUdoMG9ZOVJGRjFLdHJRMWVTVWY2Q1l2VWxpVGItazNoRXlreXc0LXhtT0l4eENfUEV1VnhPSWdYYUlKbnRQYm1hMVFfbHJ3?oc=5"
+        }
+      ],
+      "news_query": "Belgium snap election called",
+      "forecast": {
+        "probability": 0.07,
+        "reasoning": "On Dec 17 De Wever chose to dissolve parliament by declaring which constitutional articles are open for revision. That needs the government, Chamber and Senate to agree on the list first. Reports point to a committee meeting on Jan 6, with dissolution in early January and elections in mid-March, so formal dissolution before Dec 31 is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.0635,
+        "best_bid": 0.04,
+        "best_ask": 0.087,
+        "volume": 50773,
+        "liquidity": 26913,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "651395",
+      "event_id": "66118",
+      "event_title": "Will Ari Weinstein leave OpenAI by December 31, 2026?",
+      "option": "",
+      "question": "Will Ari Weinstein leave OpenAI by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if Ari Weinstein ceases any employment or formal contractual involvement with OpenAI, for any length of time by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThis includes any termination, suspension, or withdrawal of his contractual or partnership obligations with OpenAI.\n\nAn official announcement of Ari’s departure from OpenAI (e.g., a statement from OpenAI or Ari indicating he will no longer be engaged with OpenAI) will qualify, regardless of when the announced departure takes effect.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-ari-leave-openai-by-december-31-2026",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.071,
+        "best_bid": 0.055,
+        "best_ask": 0.087,
+        "volume": 16569,
+        "liquidity": 2851,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein",
+          "source": "Yahoo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnBxVTBpOWtxdTd4TXRBTEtjZTZIYjFaT2htZ3pseWFSS21wbWVMakJaR1JjNHVmWjdUNzAwSmdBeHNFb1hsa004OURpbUZTQVhFcmZTSjEtR1lJSWY1UlVXM0pMbFVKbWtwMnNZVS1XWHRRSUk1b01KVW1UX0E3YW55ZE1kSzlqYkdSU01obGlYVGlfZmZHc2o0VQ?oc=5"
+        },
+        {
+          "title": "Who is Ari Weinstein? The Shortcuts co-creator behind OpenAI's Skydive",
+          "source": "Nacionale",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYURIV0FmVnVxTzBtcm16bllvUzNhS3pDVFdJYUg0bFRWZnNlV3BQUzlpeDBzdU41N1JFcVYza2hrWVE0Q1pHSFFwV0I2MHdkb1F1LUt2aHc2eXExckRBZzNzay1WdmY0SEFCS0JBNWl1eWxwNkpRb1Y5NmM0WkZuYXUwWEdoZnBmaU9nUk5VMHU0WVM0aWFkNXJyZDM?oc=5"
+        },
+        {
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "source": "TechCrunch",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5"
+        },
+        {
+          "title": "OpenAI’s Skydive Redefines Computer Use, Again",
+          "source": "MacStories",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGw1YUx6eHFkYnhUbGYyckJnblVxVDBScDRHanYzODQydXVtQ25aRWN6U3NRb2pEVHo4RWl6dlk0RThicGRlc2hZTnJyUGtBQnV2UTNJUVdMdTI1eEtpclVQY3FuV3BXQzloaGVyTGJpZmdmMXhCMGhjQ2xKZEgwelhZc1JqdmM?oc=5"
+        },
+        {
+          "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+          "source": "VentureBeat",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVJRZVJlWWp2SXVVV3p0djJwcnh1UXJ2dXg1b1hZSXpaR2ZuUjdNSTFkczRrOG1aNWIzSzlUTi1hN3VaLWF6X2REZnNtRUNsZFgzRHNhODdIbVpyc3NkZXdJSGdyVnMzcDUzOFhJbjBuTmYyMHJHa25UZ1JNcV81bzd3RkEzc0dKMlY2bXNPamctWGg4RFNKaElKTnZEUG9CVFFEcEtla1N2WlI5TnBQZjVid2h6MGZZZG5yQzhRb1BGUGlXYVFhcXNpeUxDUUhxb1F2OUZRQW1BeVRUOFBoMmFXa1pDcGlw?oc=5"
+        },
+        {
+          "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
+          "source": "Fortune",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5"
+        }
+      ],
+      "news_query": "Ari Weinstein leave OpenAI",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "Weinstein just led OpenAI's high-profile Skydive launch on Dec 14 as head of the Frontier Interfaces team. Nothing suggests he will leave in the next two weeks."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.071,
+        "best_bid": 0.055,
+        "best_ask": 0.087,
+        "volume": 16569,
+        "liquidity": 2851,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5194644",
+      "event_id": "1116421",
+      "event_title": "What will the median home value in the LA Metro area be on December 31?",
+      "option": "<$1.115M",
+      "question": "Will the median home value in Los Angeles Metro be less than $1,115,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in the Los Angeles Metro area on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for the Los Angeles Metro area (Parcl_ID: 2900078). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 1900 square feet, which is the median home size in the Los Angeles Metro area. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/56)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-the-los-angeles-metro-area-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.935,
+        "best_bid": 0.93,
+        "best_ask": 0.94,
+        "volume": 26942,
+        "liquidity": 3480,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "This California Metro is the State’s Only Major Market Forecast to See Home Prices Fall in 2027",
+          "source": "edhat",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVTd5eXhKOUhLSm5hT1pKeVdWQUV4MldlZ0k4SnkxMVB4ZXFvaVNxdWt4bTRzbnJiV0VDdGxVaDFwWmNDX1JpbWNIOXR0Y3FNbzRiQ1diN2h0bEV1Z1lKdFhfeGM4eHF3MDhOUjU1d2xHbjkzOW1yX1Q5dFhWVlk?oc=5"
+        },
+        {
+          "title": "Report: Metro Detroit Home Sales Drop 11.6% in November, Prices Up Slightly",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRTB5Ry1Td25nQm05RTU0RnJhWXJyNXl1TU5sd24tMnhxMUN3TmVrZkZncE04NXFaMEFXOHB6c0Z3TFpGYldRcThfNVBraGh2dmc2eUJ1NFNTRi12UVpVN0lMR0JETXBfN2ZTSmdiRm9aLVBmc1hJREM1UEJqcGRiUUhSWk5Bc1Vpck9qS0h5dkR2enlFaUJ5dnVLdlNnVkx0RlhpY3pSRUc5Z0pwQ2ZTaUwtR204c2JiMDU2VDJBcWo1cG5CaDJNNXN5WFlkcnEtUjRrSFhR?oc=5"
+        },
+        {
+          "title": "Arizona home sales are near record lows, but faring better than many large U.S. metro areas",
+          "source": "ABC15 Arizona",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDVGVHhwX2hJX1pOXzY0bXBudUFRN2xXa0o5enc0T1ExN3pTb0p6VjRjNE1EM3FNNV9hVDVCelBhS0NLSWZSdkVYdkxvTGhmNVJlWl83Y1NpZ3JNV2ZSUGowd0p1RW54SzFGTnBvQy16ZXBPLWtfU2tPenBIZ0pXUlduQ2I4amI1bWZPd09maVlLRXQwbkU5eUltOHhvbktxbFJKSlFEODdjOTg5WGdLeG1tdlp2N2h1WUZxY1pEV2xEX1g0WEE?oc=5"
+        },
+        {
+          "title": "Highest-paying Jobs in Los Angeles",
+          "source": "Stacker",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeVIwNlg0RjA1VnRkb01INTJzU0FVODMwYXpLUXVKMmpINDZIV2NHTFY5Y0M0UHMxQVJ4NThsM3REOHNtTHh5UEJVUjRpQTI1SG1kVndiOEhuUUFGUW53Zkhhbk1iT29DVXUzd090VmNybncwUnJlVXptRzl1RDJ6V3VYRUYzeW8wdVE?oc=5"
+        }
+      ],
+      "news_query": "median home value Los Angeles Metro | median home value Los Angeles Metro economists forecast",
+      "forecast": {
+        "probability": 0.84,
+        "reasoning": "The $1.115M threshold works out to about $587 per square foot. Parcl's City of LA index was about $585 per square foot in November, and LA-area prices are down about 1% year over year. A search result accidentally showed a betting market for this question; I tried to ignore it, but it may have had some influence."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.935,
+        "best_bid": 0.93,
+        "best_ask": 0.94,
+        "volume": 26942,
+        "liquidity": 3480,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7359595",
+      "event_id": "1460857",
+      "event_title": "Core PCE MoM - November 2026",
+      "option": "0.2%",
+      "question": "Will Core PCE MoM be 0.2% in November?",
+      "rules": "This is a market about core inflation (excluding food and energy) over the 1-month period ending November 2026, seasonally adjusted, as reported by the Bureau of Economic Analysis.\n\nThis market will resolve to the percentage change in the Personal Consumption Expenditures Price Index excluding food and energy (Core PCE) over the 1-month period ending in November 2026 according to the monthly Bureau of Economic Analysis (BEA) report.\n\nThe resolution source for this market will be the BEA Personal Income and Outlays report for November 2026 (https://www.bea.gov/data/personal-consumption-expenditures-price-index), currently scheduled to be released on December 23, 2026, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BEA Personal Income and Outlays news release, which reports core inflation (all items less food and energy) over 1-month periods to only one decimal point (e.g., 0.2%). Thus, this is the level of precision that will be used when resolving the market. For the avoidance of doubt, this market resolves on the core PCE figure — the PCE price index excluding food and energy — not the headline all-items (total) PCE price index figure.\n\nIf the BEA does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next Personal Income and Outlays report (https://www.bea.gov/news/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2026-12-23T13:30:00Z",
+      "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.57,
+        "best_bid": 0.56,
+        "best_ask": 0.58,
+        "volume": 11777,
+        "liquidity": 5416,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "US PPI falls, but sticky core will do little to placate the hawks",
+          "source": "ing think",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5"
+        },
+        {
+          "title": "US November PPI Falls 0.1%, but Core Inflation Remains Stubborn",
+          "source": "TradingKey",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkNodW40SnFwS203MERwRzNGS3dheTNrWWxFU0NySWdHRzkyZS14eDNiTG1najIwamN6S3llSDRKSTd5Zmk2OXdrNHhfdFBTVElZR1BtWXRXUGhpbV9hbEViUGdVVW5TSW5yTGpZQzZscXREZWVMYmFHbWtBZ09pVVF5YUFtdm5XWHVrdUM0dGhoRURSOEs5bXZhWVdieTlCUUw4ak92OA?oc=5"
+        }
+      ],
+      "news_query": "Core PCE MoM | Core PCE MoM November economists forecast",
+      "forecast": {
+        "probability": 0.36,
+        "reasoning": "After the CPI and PPI data, forecasts are split. Oxford Economics expects 0.2%, while Pantheon has 0.26% and others 0.25-0.30%. Several economists raised their estimates toward 0.3% because airline fares rose. A 0.2% print is plausible but somewhat less likely than 0.3%."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:19Z",
+        "crowd": 0.57,
+        "best_bid": 0.56,
+        "best_ask": 0.58,
+        "volume": 11777,
+        "liquidity": 5416,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "3392757",
+      "event_id": "808669",
+      "event_title": "3rd Largest Company end of December 2026?",
+      "option": "NVIDIA",
+      "question": "Will NVIDIA be the third-largest company in the world by market cap on December 31?",
+      "rules": "This market will resolve to the third-largest company in the world by market cap on December 31, 2026, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/3rd-largest-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-18T02:07:12Z",
+        "crowd": 0.2535,
+        "best_bid": 0.238,
+        "best_ask": 0.269,
+        "volume": 33727,
+        "liquidity": 22145,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkstUUdMT2RIU1BLMXZ3SWx2N2t1UThqbVZJRWh3c0xjcmRTTmlrYzZuLVJERGx5WElicGxyeTJEMS1HejlCd0NZSEQ2MVc0SnNpRWlKZVZmbjNVWlAtV2lOdVVZdGFwODdCS2dMTzJXeVdZNHplYkhGNWVnc1pLaDhJVi1JUVhmZ25kSFlJaUwtWVJHWmZqQldwcGpTWEFYcGtRMjNZSTNoVllnT0E?oc=5"
+        },
+        {
+          "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+          "source": "Nasdaq",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTA0T1dreDBzTU5wV0s1Szd6WEtoaGZRUWFkbzk1T1pQMVpEemYzQThVaXgxUWFNY28tOHpLTTdQTk44ZXJiNUh6ZEpDOEgxZ3NmblY1S2dySmtLdTFhaWd5aWJNTTJNWVlMVE1NZnF6bFB4LTRiSTJOY0lEVWtLRG5FVF93aENrVjlramdMMlNmUno5blYya0M3ZVZKaVJOWG0yV0UtdnZwUVlsWG5iejI0c1RQMWs?oc=5"
+        },
+        {
+          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+          "source": "Yahoo Finance",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlI0TjBBSGkzdG80Zl9NaVRDUmswaEswNzVsNWhCNFNic0RRN2xuQzgtUDRSc0gtSmdrMU9nSHp3SjdvSWZ3YUZqcHA0QUtqYzU1ZHZ3eDJBb0VNMVRiYlNWaEtycUNDZldzWVJTdW5keHF1bVhTYll0SWZ3Q1NZUGdtaG1URU1YNjdKdWtFODBjdWloOW1nVURKNHczaEJU?oc=5"
+        },
+        {
+          "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+          "source": "CNN",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+        },
+        {
+          "title": "This Schwab ETF Ignores Stock Prices When It Sets Weights. Nvidia Is Not in Its Top Five, and ExxonMobil Is No. 3",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaGFTQUNTdGRMQUdIRVdYRjg2a2JBZllsanNCQkwzQjFYaUxjdGc2X0dBOGZKVmZHaGZ0ZGl5TU84aUI2SkRHZ25jb2cwRlU0UjlBYlNZcGUyM1ZlcU1KWDQ2TG9EZ3Buc3dDb2dUSDVpLTVPMmxfZlY3a1pkMjdsbEhWS3Fyazl4ZWtvTEI3dXB1eV9RbnpXcUp4enctRGpaUWVUQnZycGRvVVFNWF9HN0p4a2NoeTg3aVJ0ZmpEaHBaQjhzZXBfN3hKdlQwZlRWdl9hdW5uSFFQTy05ODB0ZlFabDFmQmhLRVFLckxXdw?oc=5"
+        },
+        {
+          "title": "NVIDIA (NasdaqGS:NVDA) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYnhDTTdpaHRkWTdzSml2dUtCUXA1R1phaFlmdTVhUE5lcW81bnIzZzY4d3Q3R1R1QVJhc2R5MDRULU5fUkk3TUJmWDl1Q2xfc2k4WXo4RlN3aXc5WWRNbjR3Q1VvdE1mVnpmc1Q5dTFJekxWeTJMeWszbXk?oc=5"
+        }
+      ],
+      "news_query": "NVIDIA third-largest company world market cap | NVIDIA third-largest company world market cap economists forecast",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "After the Jensen Huang scandal, NVIDIA has lost about half its value to roughly $2.86-2.88T. It now ranks fourth, with Microsoft and Alphabet well above it and Amazon close behind. Getting back to third by Dec 31 would need a big rally against the trend."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-18T02:09:20Z",
+        "crowd": 0.2535,
+        "best_bid": 0.238,
+        "best_ask": 0.269,
+        "volume": 33727,
+        "liquidity": 22145,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01QZqsfWsqwjhmhRk6vRbPba",
+  "forecast_at": "2026-12-18T02:09:19Z",
+  "usage": {
+    "input_tokens": 16,
+    "output_tokens": 4323,
+    "web_searches": 11,
+    "cache_write_tokens": 36934,
+    "cache_read_tokens": 133231
+  },
+  "cost_usd": 0.2589,
+  "research": {
+    "searches": [
+      "Ari Weinstein OpenAI Skydive",
+      "Crimean Bridge strike December 2026",
+      "Belgium De Wever dissolution Chamber election",
+      "core PCE November 2026 forecast estimate",
+      "Nvidia market cap Microsoft Apple Alphabet ranking December 2026",
+      "Jensen Huang scandal Nvidia stock",
+      "Nvidia market value trillion Microsoft Alphabet Amazon this week",
+      "Belgique dissolution Chambre déclaration de révision De Wever date",
+      "Russia mobilization decree reservists December 2026",
+      "Parcl Labs Los Angeles home price per square foot December 2026",
+      "November core PCE estimate 0.2% 0.3% after CPI PPI economists"
+    ],
+    "sources": [
+      {
+        "url": "https://moneywise.com/news/top-stories/ari-weinstein-openai-skydive-apple-thiel-fellow-career-whiz-kid",
+        "title": "Ari Weinstein: The former 'whiz kid' behind OpenAI's Skydive",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.nacionale.com/en/articles/who-is-ari-weinstein-openai-skydive-shortcuts-workflow-sky",
+        "title": "Who is Ari Weinstein? The Shortcuts co-creator behind OpenAI's Skydive",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/",
+        "title": "OpenAI’s Skydive Redefines Computer Use, Again - MacStories",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+        "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://cryptobriefing.com/openai-skydive-ari-weinstein-computer-interface/",
+        "title": "OpenAI's Ari Weinstein and Frontier Interfaces team launch Skydive",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://au.finance.yahoo.com/news/philadelphia-whiz-kid-took-100k-124000299.html",
+        "title": "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://runtimewire.com/article/openai-skydive-ari-weinstein-workflow-lineage",
+        "title": "OpenAI's Skydive is the third act of Ari Weinstein's 12-year bet that you should tell computers what to do, not how",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://x.com/AriX/status/2132558918383747241",
+        "title": "Ari Weinstein on X: \"So excited to share Skydive, a new way to use your computer.\" / X",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://x.com/a16z/status/2132951399369682990",
+        "title": "a16z on X: \"Ari Weinstein of @OpenAI leads the Frontier Interfaces team behind yesterday's Skydive launch. Back in October, he told us exactly where computer use was headed: \"On the consumer side, there's a lot of things where it's sort of automating drudgery or just doing things you don't want to… / X",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/putin-s-crimea-link-was-historical-mission-and-kyiv-blew-it-up",
+        "title": "Crimean Bridge Strike Deals Blow to Putin, Spurs Russian Reconstruction Plans - Bloomberg",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://unn.ua/en/news/the-crimean-bridge-nearly-a-month-after-being-hit-new-footage-has-emerged",
+        "title": "Crimean Bridge nearly a month after being hit: new footage has emerged",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://kyivindependent.com/russia-puts-crimean-bridge-repair-crews-on-heightened-alert-following-ukrainian-strikes-partisan-group-claims/",
+        "title": "Russia puts Crimean Bridge repair crews on heightened alert following Ukrainian strikes, partisan group claims",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Middle_strike_campaign",
+        "title": "Middle strike campaign",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://wisevoter.com/world/2026/12/10/russia-tightens-security-crimean-bridge-repair-crews",
+        "title": "Russia Tightens Security for Crimean Bridge Repair Crews After Ukrainian Strike, ATESH Reports",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.lvivherald.com/post/crimea-s-winter-of-uncertainty",
+        "title": "Crimea’s winter of uncertainty",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crimean_Bridge",
+        "title": "Crimean Bridge",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.nbcnews.com/world/russia/ukraine-strikes-putins-prized-crimean-bridge-third-time-week-rcna610195",
+        "title": "Ukraine strikes Putin’s prized Crimean bridge for third time in a week",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://tldrdailynews.com/news/world/geopolitics/crimea-faces-deepening-crisis-as-bridge-strikes-cut-supply-lines-bbtse9nihb",
+        "title": "Crimea Faces Deepening Crisis as Bridge Strikes Cut Supply Lines",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://www.europesays.com/ukraine/82056/",
+        "title": "Russia Is Racing to Repair the Crimean Bridge—but Fears of Another Ukrainian Strike Are Growing — UNITED24 Media - Ukraine",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://pollar.news/en/event/belgium-heads-toward-early-elections",
+        "title": "De Wever opens path to early Belgian elections via constitution",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://qncnews.com/2026/12/17/de-wever-misses-first-chamber-sitting-as-belgium-government-crisis-drags-on/",
+        "title": "De Wever Misses First Chamber Sitting As Belgium Government Crisis Drags On",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://menafn.com/1112132205/Belgium-Faces-Snap-Election-Risk-After-De-Wever-Government-Falls",
+        "title": "Belgium Faces Snap Election Risk After De Wever Government Falls",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.archyde.com/belgian-pm-bart-de-wever-resigns-as-coalition-fractures-over-e10-billion-austerity-package/",
+        "title": "Belgian PM Bart De Wever Resigns as Coalition Fractures Over €10 Billion Austerity Package",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/16/une-dissolution-en-janvier-et-des-elections-mi-mars-le-scenario-privilegie-de-bart-de-wever-JF2DX2HMSFB6DOWJJDDT3KWDAE/",
+        "title": "Une dissolution en janvier et des élections mi-mars, le scénario privilégié de Bart De Wever ? - L'Avenir",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.byteseu.com/2586891/",
+        "title": "Belgium: De Wever government falls in budget crisis - Bytes Europe",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://world-today-journal.com/belgium-is-drifting-toward-new-national-elections/",
+        "title": "Belgium Is Drifting Toward New National Élections - World Today Journal",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://us.headtopics.com/news/belgium-tilts-toward-early-elections-as-de-wever-coalition-90836040",
+        "title": "Belgium Tilts Toward Early Elections as De Wever Coalition Collapses Over Budget",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+        "title": "Inflation Nowcasting",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.investing.com/economic-calendar/core-pce-price-index-905",
+        "title": "United States Core PCE Price Index YoY",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://www.newsquawk.com/headlines/pce-forecasts",
+        "title": "US PCE forecasts",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.capitalstreetfx.com/market-outlook/us-pce-inflation-market-outlook-25-nov-2026/",
+        "title": "US PCE Inflation Decides The Size Of The Fed's December Hike As Core Prices Head For 3.2%",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://finobird.com/calendar/economic/us-u-s-core-pce-price-index-mom-2026-11-25/",
+        "title": "U.S. Core PCE Price Index MoM — November 25, 2026: 0.3% (vs 0.3% forecast)",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://tiomarkets.com/article/us-pce-inflation-preview-october-2026",
+        "title": "PCE Inflation Preview: Will Core PCE Rise to 3.2%?",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "title": "Hot Core Producer Prices Give Fed No Reason to Pause",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.xtb.com/cy/market-analysis/news-and-research/economic-calendar-us-pce-data-in-market-focus-25-11-2026",
+        "title": "Economic calendar: US PCE data in market focus (25.11.2026)",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://www.chaincatcher.com/en/article/2313183",
+        "title": "Kaitou Macro raised the core PCE inflation ex... - ChainCatcher",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://economyfacts.us/nowcast/inflation",
+        "title": "Inflation Nowcast: November 2026 CPI 0.00%, 3.79% Over the Year",
+        "age": null
+      },
+      {
+        "url": "https://www.fool.com/research/largest-companies-by-market-cap/",
+        "title": "The Largest Companies by Market Cap in December 2026",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/",
+        "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap - 24/7 Wall St.",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.statista.com/statistics/1350976/leading-tech-companies-worldwide-by-market-cap/",
+        "title": "Leading tech companies worldwide 2026, by market cap",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://ceoworld.biz/2026/12/08/apple-vs-nvidia-the-98-billion-gap-at-the-top-of-american-business/",
+        "title": "Apple vs. Nvidia: The $98 Billion Gap at the Top of American Business - CEOWORLD magazine",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://currentaffairs.adda247.com/top-10-biggest-companies-in-the-world-by-market-capitalisation-december-2026/",
+        "title": "Top 10 Biggest Companies in the World by Market Capitalisation (December 2026)",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://finimpulse.com/articles/top-15-companies-by-market-cap/",
+        "title": "Largest Companies by Market Cap: The Global Top 15",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://x.com/GlobalStatsX/status/2127719073203068948",
+        "title": "GlobalStatsX on X: \"🇺🇸 Largest American Companies by Market Cap (as of December 1, 2026) 1. 🇺🇸 Apple ➜ $5.144 T 2. 🇺🇸 NVIDIA ➜ $3.683 T 3. 🇺🇸 Microsoft ➜ $3.618 T 4. 🇺🇸 Alphabet (Google) ➜ $3.587 T 5. 🇺🇸 Amazon ➜ $2.797 T 6. 🇺🇸 SpaceX ➜ $1.873 T 7. 🇺🇸 Tesla ➜ $1.635 T 8. 🇺🇸 Meta… / X",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.investing.com/academy/stock-picks/largest-market-cap-companies/",
+        "title": "15 Largest Companies By Market Cap (May 2025) - Investing.com",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.petertheil.com/180387/",
+        "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - Peter Theil",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-now-lost-100-215032014.html",
+        "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/live/nvidia-scandal-live-updates-nvidia-stock--board-investigates-ceo-jensen-huang-affair-alleged-chinese-spy-163130372.html",
+        "title": "Nvidia live updates: Following Jensen Huang's resignation as CEO, allegations of a third affair emerge",
+        "age": "36 days ago"
+      },
+      {
+        "url": "https://qz.com/how-jensen-huang-resignation-led-to-nvidia-missed-10-q-in-a-timeline",
+        "title": "Nvidia's stock reacted at each turn of the Jensen Huang scandal",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-affair-170419585.html",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://futurism.com/future-society/nvidia-stock-slaughtered-jensen-huang-disastrous-testimony",
+        "title": "Nvidia Stock Slaughtered After Jensen Huang’s Disastrous Testimony",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://www.kucoin.com/news/flash/nvidia-loses-half-its-market-value-in-50-days-amid-governance-and-export-scrutiny",
+        "title": "Nvidia Loses Half Its Market Value in 50 Days Amid Governance and Export Scrutiny",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/",
+        "title": "Companies ranked by Market Cap - CompaniesMarketCap.com",
+        "age": "2475 days ago"
+      },
+      {
+        "url": "https://financefeeds.com/nvidia-market-cap-second-microsoft-alphabet/",
+        "title": "Nvidia Market Cap Passes Microsoft, Alphabet for No. 2",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://aistockwire.com/blog/nvidia-nvda-falls-below-alphabet-googl-market-value-no-4-november-2026",
+        "title": "Nvidia (NVDA) falls below Alphabet to No. 4 in market value",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://trendingtopics.eu/nvidia-market-value-halved-china",
+        "title": "Nvidia Has Lost Half Its Market Value Since Early October",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.alpha-sense.com/largest-companies-by-market-cap/",
+        "title": "Largest Companies by Market Cap in 2026",
+        "age": "541 days ago"
+      },
+      {
+        "url": "https://finance.biggo.com/news/3f492ee7-0283-4cc4-820c-9d9877d96a62",
+        "title": "Nvidia's Market Value Down $2.9 Trillion From October Peak; New-Generation Fully Domestic Supernode Unveiled — BigGo Finance",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/nvidia-has-lost-29-trillion-in-market-value-as-shares-fall-50-from-record-5088315",
+        "title": "Nvidia has lost $2.9 trillion in market value as shares fall 50% from record By Investing.com",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.parismatch.be/actualites/politique/2026/12/17/chute-du-gouvernement-devant-la-chambre-bart-de-wever-propose-des-elections-anticipees-RY63QOZK6BHZ5LUCTI5BZO66NU/",
+        "title": "Chute du gouvernement: devant la Chambre, Bart De Wever appelle à des élections anticipées - parismatch.be",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rtbf.be/article/chute-du-gouvernement-bart-de-wever-ouvre-la-voie-aux-elections-relisez-notre-direct-11831209",
+        "title": "Chute du gouvernement : Bart De Wever ouvre la voie aux élections (relisez notre direct) - RTBF Actus",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.moustique.be/notre-epoque/les-infos/2026/12/17/chute-du-gouvernement-bart-de-wever-choisit-la-voie-des-elections-anticipees-W7KDZHCRHFC4DAW2HTHZ3OPL6Y/",
+        "title": "Chute du gouvernement : Bart De Wever choisit la voie des élections anticipées - Moustique",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://be.headtopics.com/news/bart-de-wever-ouvre-la-voie-a-des-elections-anticipees-en-90830061",
+        "title": "Bart De Wever ouvre la voie à des élections anticipées en Belgique",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/16/bart-de-wever-sera-bien-devant-la-chambre-ce-jeudi-une-premiere-apparition-depuis-la-demission-de-son-gouvernement-2TW7RX4QTNHKLL7WOI6KAIG5N4/",
+        "title": "Bart De Wever sera bien devant la Chambre ce jeudi : à quoi s'attendre pour sa première apparition depuis la démission de son gouvernement ? - La Libre",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.rtbf.be/article/bart-de-wever-n-exclut-pas-de-nouvelles-elections-quand-pourraient-elles-etre-organisees-11831815",
+        "title": "Bart De Wever ouvre la voie à de nouvelles élections : quand pourraient-elles être organisées ? - RTBF Actus",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.21news.be/bart-de-wever-prepare-la-voie-vers-des-elections-anticipees-sans-exclure-une-nouvelle-majorite/",
+        "title": "Bart De Wever prépare la voie vers des élections anticipées sans exclure une nouvelle majorité - 21 News",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.kyivpost.com/post/65859",
+        "title": "Putin Signs Decree to Call Up Reservists for 2026 Training",
+        "age": "373 days ago"
+      },
+      {
+        "url": "https://tass.com/defense/2067161",
+        "title": "Putin signs decree to call up reservists to protect critical facilities in 2026 - Military & Defense - TASS",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://tass.com/defense/2055491",
+        "title": "Putin signs annual decree to call up reservists for military training - Military & Defense - TASS",
+        "age": "374 days ago"
+      },
+      {
+        "url": "https://united24media.com/latest-news/putin-launches-2026-stage-of-covert-mobilization-to-replace-russias-mounting-war-casualties-14193",
+        "title": "Putin Launches 2026 Stage of Covert Mobilization to Replace Russia’s Mounting War Casualties — UNITED24 Media",
+        "age": "371 days ago"
+      },
+      {
+        "url": "https://cotidianul.md/en/21021/Putin-signed-a-decree-on-calling-up-Russian-reservists-for-military-training-in-2026/",
+        "title": "Putin signed a decree on calling up Russian reservists for military training in 2026",
+        "age": "373 days ago"
+      },
+      {
+        "url": "https://english.nv.ua/nation/russia-ramps-up-reservist-mobilization-amid-heavy-losses-isw-50572415.html",
+        "title": "Russia ramps up reservist mobilization amid heavy losses — ISW / The New Voice of Ukraine",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://newsukraine.rbc.ua/news/putin-starts-year-round-conscription-mobilizes-1767183154.html",
+        "title": "Putin starts year-round conscription, mobilizes reservists - ISW",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://mezha.net/eng/bukvy/putin-signs-decree-on-russian-reservists-protecting-critical-infrastructure-in-2026/",
+        "title": "Putin Signs Decree on Russian Reservists Protecting Critical Infrastructure in 2026",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/news/articles/ukraine-war-latest-live-ukraine-131639925.html",
+        "title": "Ukraine war latest: Putin signs decrees on year-round conscription, deploying reservists to guard critical infrastructure",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://www.pravda.com.ua/eng/news/2025/12/30/8013999/",
+        "title": "Путін підпсав указ про збори резервістів для захисту об'єктів у 2026",
+        "age": "352 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/research",
+        "title": "Housing Market Research - US Home Prices -3.1% YoY, MSI 5.64",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/",
+        "title": "U.S. Housing Market, Live - US Home Prices -1.0% 1Y, MSI 5.66, Price Cuts 44.1%",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/what-will-the-median-home-value-in-the-los-angeles-metro-area-be-on-december-31",
+        "title": "What will the median home value in the LA Metro area be…",
+        "age": null
+      },
+      {
+        "url": "https://www.parcllabs.com/articles/parcl-labs-price-feed-whitepaper",
+        "title": "Parcl Labs Price Feed Whitepaper - Parcl Labs: Real-Time Real Estate Analytics & Intelligence",
+        "age": "1346 days ago"
+      }
+    ],
+    "flagged": [
+      "OpenAI's Skydive is the third act of Ari Weinstein's 12-year bet that you should tell computers what to do, not how",
+      "What will the median home value in the LA Metro area be…"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
