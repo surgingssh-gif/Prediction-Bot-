@@ -2123,5 +2123,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-18T17:01:44Z",
     "question": "Will UMich Consumer Sentiment be between 53.0 and 55.9 in December?"
+  },
+  "5785092": {
+    "outcome": 1,
+    "resolved_at": "2026-12-18T20:31:43Z",
+    "question": "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?"
+  },
+  "5785091": {
+    "outcome": 0,
+    "resolved_at": "2026-12-18T20:31:43Z",
+    "question": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the December meeting?"
   }
 }
