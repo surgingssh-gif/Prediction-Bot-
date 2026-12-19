@@ -1,0 +1,1216 @@
+{
+  "run_id": "2026-12-19",
+  "date": "2026-12-19",
+  "created_at": "2026-12-19T01:59:36Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 8,
+      "Entertainment": 6,
+      "Politics": 5,
+      "Tech": 15
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (405 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 48 times out of 138.\n    30-70%: it happened 80 times out of 168.\n    70-90%: it happened 37 times out of 58.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7511044",
+      "event_id": "1490818",
+      "event_title": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
+      "option": "450m-500m",
+      "question": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?",
+      "rules": "This market will resolve according to how much \"Dune: Part Three\" and \"Avengers: Doomsday\" will gross domestically, combined, on their 3-day opening weekend (December 18 - 20). The combined figure is the sum of the two movies' individual weekend figures for the specified weekend only.\n\nThis market will resolve as soon as a final (i.e., not studio estimates) weekend figure is available for both movies, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source for each movie is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of that movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure for a movie by January 20, 2027, 11:59 PM ET, the \"Weekend\" figure for that movie's first weekend on the \"Domestic Weekend\" tab of that movie's Box Office Mojo (https://www.boxofficemojo.com/) release page will be used for that movie.\n\nIf neither source has a final figure for a movie by January 20, 2027, 11:59 PM ET, the figure The Numbers reports at that time will be used for that movie, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure for one or both movies by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Dune: Part Three\" or \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the combined value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figures for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-20T12:00:00Z",
+      "url": "https://polymarket.com/event/dune-part-three-avengers-doomsday-combined-opening-weekend-box-office",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.376,
+        "best_bid": 0.356,
+        "best_ask": 0.396,
+        "volume": 11815,
+        "liquidity": 2626,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
+          "source": "Deadline",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hHSzdVcF9kaHM4NTZ4NHRiOVRwbi1pa0RWa2hhN3dFcnR4TlY0VVU3T3NKYkphNkhoRnBYQ0wyVzJVMk1QWFoxU0FjVFhYcEpkNG9DeWl5cDZncl9iQXliQ0Z2amdSMzR0MFI5ZGd3c0tDNTR1Q1VSYUVTdFRub3pyY1FZU1hGZDNvdnRIYw?oc=5"
+        },
+        {
+          "title": "'Dunesday': 'Avengers: Doomsday' and 'Dune: Part Three' draw excited fans to Chicago-area theaters for blockbuster opening weekend",
+          "source": "ABC7 Chicago",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTZ1VjJITmc3eF85LWh1M1ZKeDNKaDRrSEhsZHVjUmdZMDM3Z25TVkFuamRzbnVkRnVBTE40M3g0ZGdBeTRTa2lKVkVXZ0FVWXQ5TE9mQW9VUmkwQlh5bWVyZXF4WVdaWktwSW84aFEwbUN4clQ2TW02T3NIYXRYbUc2aXljUDhCRTBOcl9zX3ZYZmlkWHJIaWtpcUNBTjZPNjlEa0dMVVhXVlV6dGx6WGcxZHpzTDBXMWJ4LWJDSElnRDVCRWY0S3M3OE5NRUFOSHY0N2d6bkFTRWfSAeABQVVfeXFMTzNGc3JrclUzVkM0V2tnUjctaGozQkprSXUzTS16dXJRUU1FVVhYMTd2d041X2pQQ3dEYmN3X013YlJ6bUlMZWtDRnZGY1ZqWUJMLTBJbmMybVNDbWRWSWdXQ1I5NXAxQTF5TVFyTTY0VW9mYlNUT0szTF84cFhLd0F6cmc5X0NnSmF5SVliV0VMbTc3clBTLXVvc0QybGNTdThEQjAxbjh0TkNVWTVkVVIzbW5KdXhXWno5YnY4aWZNcS1ZdFplQXBnWjQ3OTFtd0dKWEZ3UVFzM3dMV0lJeC0?oc=5"
+        },
+        {
+          "title": "‘Dunesday’ box office showdown pits ‘Avengers: Doomsday’ against ‘Dune’",
+          "source": "The Journal Record",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnZoS0pZbWVlLTA0bVgxRk52c0NGUWhlbjlLcEI4WU4tb2pNa2ZsUFg5MVB5aHVUSF9GbFM0cmhScEIzdW5Eb1hDcDlHeHNha25pNVdNWmtOMlZucnJvdG9vdVowNU9tdjVqeDFydlREUERFa09mX2pXR3VnYTcxZUJqMFZIb194TjNlS1laaklCWlk?oc=5"
+        },
+        {
+          "title": "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend",
+          "source": "Boxoffice Pro",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUxHMnB0eHhBSzlKUXViUUtfWGw0MlFjYzV0aXJmT1hSYWhxQVFVVjVWdEswVVRpQm4tYXQxMHhTTk00LUJmQzM3TURmLXhEMU04alZUX09IblU3LVM2ZlNRYldMNVhNZFpmNWphRzZTV254Qk5aX2FJai05MU1Nc21YSXluSXlDV2NSUGNtN05OYzRkUkJPMzVqT1BZSk03bnFGSnFEX0xLRVJSSjdjUw?oc=5"
+        },
+        {
+          "title": "‘Dunesday’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres",
+          "source": "Variety",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXpFR3JCeHlaLVNqeU9RT0lxV3JOY0ZsZHRzXzdLWUlGOUhDeXlxblNLczdwUXJMOFc4VWZheXR5RlVySk55Y0FheTd3NDJGYTNQVnN5SkVKZVpzUUlqeUg1VmZjLWR3LVU2SzhSaThzczdvOUc1RjhIWmxLMWpSTG5pVkt2QlJYZVhxVDRXRWhZOVFkdWg5ZGJMNzNmYVJsd2tTLVlrWQ?oc=5"
+        },
+        {
+          "title": "'Dunesday' box office showdown could smash Hollywood record",
+          "source": "Reuters",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0tkNzZyQm9fUVpYd0FTTXNuZHd4MThCcTY4cjRzalB3N3RkeTVmT3Uzd2V0U3c0RW5DV25lRkdfY21RNXNteDVFVkFZRmp3SmRYcjZDcjNuVDZmdm04am5ranNWbUhOMG05NWZfV2xrRWhIN0RrdU1YYXI5Y09pOE11Um5Rb0tYc3U4MjRvSlc4QWtkUEJ6d3o3UmJYcDQ2VHBJcjJVbEJ2VldselUyVnFiYnlPYnc?oc=5"
+        }
+      ],
+      "news_query": "Dune Part Three Avengers Doomsday Combined Opening",
+      "forecast": {
+        "probability": 0.64,
+        "reasoning": "Deadline's Friday update puts Avengers: Doomsday at $360M-$380M (record $75M previews plus about $100M on Friday) and Dune: Part Three at about $85M. That's a combined $445M-$465M, centred inside the bracket. Weak reviews could make Doomsday fall off faster than usual, which leaves a real chance of finishing just under $450M."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:38Z",
+        "crowd": 0.3725,
+        "best_bid": 0.351,
+        "best_ask": 0.394,
+        "volume": 11815,
+        "liquidity": 2624,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2698456",
+      "event_id": "638245",
+      "event_title": "Which cities will Waymo launch in by December 31?",
+      "option": "Las Vegas, NV",
+      "question": "Will Waymo launch in Las Vegas, NV by December 31 2026?",
+      "rules": "This market will resolve to “Yes” if Waymo begins offering its ride-hailing service to the general public within the listed city by December 31, 2026, 11:59 PM ET. Otherwise this market will resolve to \"No\".\n\nAny taxi service available to the general public which operates without a human driver actively controlling the vehicle will count, regardless of membership or other financial restrictions.\n\nA qualifying launch requires the general public be able to hail a Waymo vehicle within the listed city \\ through the Waymo One app or another official Waymo platform (such as a dedicated website or integrated partner app like Uber). \n\nLimited pilot programs, internal employee testing, or invite-only service will not qualify.\n\nThe primary resolution source is official information from Waymo, however a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-cities-will-waymo-launch-in-by-december-31-20260626201631463",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.26,
+        "best_bid": 0.24,
+        "best_ask": 0.28,
+        "volume": 18119,
+        "liquidity": 5176,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
+          "source": "TradingView",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWE9sQk95NlBfYVpXVmpJbVZEV1UtS1lzeWs0U2JNNGVzbVVEUmk1N0NPSnB6V09JS3ROM3djd29weFMwQ01adXozNTdxNzBrVGhVMmM0VXNVT29sMkZzNHpmU083cE8xVm1HQkpxY0hwUWEwYWxPWVZ0OUdpMFNMNzRLSlR3VkxVYkEtX3BESkxQSFg5R2N5Q0JXTjJCSDJZQ3N5enVvSGJ4WnBhb0hpN3VURnJqc3laN1lrb3dkQVJpVG1adnFXOTNkU0JudUxOTFo1WnpTaVJtUGU3Zm1Od2JaQjhHOUtWT1NJTFZlaEtqd2dNM0swSXVZYkZRaGQ4RkVjckxIbDVpRnE4S3ZZRGVYOFlHNUk?oc=5"
+        },
+        {
+          "title": "Waymo Teen Rides Expand to Tampa, Orlando, and More U.S. Cities: Safety, Parent Reactions, and What Comes Next",
+          "source": "News Talk Florida",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalJaZUFLXzdJTE5WQU1QNzl1N0JTd0dFMEVNNkgwZDZLR0ExSUZBYzlTTDRVbllqeVdPOG9Qem5UQzc4SnNPTTYzV20zR0tHX2dKOWJfUlAwZGZBVGlQOWZ4UXNEZEJKZ1BrYmI3ZWNHSVlrdzM1UGVneEhjWHEtc1Nn?oc=5"
+        }
+      ],
+      "news_query": "Waymo launch Las Vegas NV | cities Waymo launch Las Vegas NV",
+      "forecast": {
+        "probability": 0.98,
+        "reasoning": "Several outlets reported that Waymo opened its driverless ride-hailing service to the general public in Las Vegas on September 14, 2026. The condition is already met."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:38Z",
+        "crowd": 0.26,
+        "best_bid": 0.24,
+        "best_ask": 0.28,
+        "volume": 18119,
+        "liquidity": 5246,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1426260",
+      "event_id": "227701",
+      "event_title": "Which bills will become law in 2026?",
+      "option": "AI-chip export licensing",
+      "question": "Will AI-chip export licensing become law this year?",
+      "rules": "This market will resolve to \"Yes\" if legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period is passed by both chambers of the U.S. Congress and signed into law by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nQualifying legislation includes the H.R. 6875 (119th) — “AI OVERWATCH Act.”\n\nQualifying legislation may include joint resolutions and must pass both the House and the Senate, and must be signed by the President, become law without signature while Congress remains in session, or become law through veto override. Presidential pocket vetoes that expire resolve to \"No\".\n\nThe primary resolution sources for this market will be Congress.gov’s legislation tracker (https://www.congress.gov/bill/119th-congress/house-bill/22), the Library of Congress (congress.gov), and other official information from the government of the United States; however, a consensus of credible reporting may also be used.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/which-bills-will-become-law-in-2026",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.105,
+        "best_bid": 0.08,
+        "best_ask": 0.13,
+        "volume": 34139,
+        "liquidity": 9288,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+          "source": "Council on Foreign Relations",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5"
+        },
+        {
+          "title": "Legal Limitations on the Use of Export Controls for AI Models | Center for Security and Emerging Technology",
+          "source": "CSET | Center for Security and Emerging Technology",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFBIaDJja04yUlBMTjJwTEt6aFdoaUlHa2QxN3hxUElkQjdGTVlTMUZqcVJUeGlaTjdUXzlxRS1OdlkzNi1mVGNsaHdTZWxiMkl4WHhfd0FlVmhSd2hxT1N1aE4tWEF5N2lmMzlQcWZDOV9lNGx0ekZ4TEdyOWVWX09VZUp2RlBRa2pqTURoRHVlY1RNZl9veVg2SENZRGZqemNlbA?oc=5"
+        },
+        {
+          "title": "Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute",
+          "source": "Just Security",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUm5TYUNnUjhXQUNLeHBXcWJDLVZtb2pwUUtRSUg4dnpYYUJuWHZ0aGZnTm5zN2tPVFVBQ1JCbmdmcUU3TTBMQ0NpOTV4bC1fc1dTNVd5M0ZxVE1KTkJHcGc4clBtbkFzd3A2bHZUZnBlOWVWaDhuenpaZjJyZ3ZUSTFWUFI?oc=5"
+        },
+        {
+          "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5"
+        },
+        {
+          "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+          "source": "Al Jazeera",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjJXNGlYTV9tUTRKMm03UDFnaHZlVFpybzlmNENMQ0dydkpHcVhBeHM5THpBUnZoVndoU2lPR2RtYlhLU2g4SzI3QWxLXzdjZXZ6SnVzdC00ckNZYlk0emthSXVYTUJ6c2VBbkJlWm5NZG5QZkZudzFGNEdQM2FkOUQwbkFyX0dJeGxwNEJUZzBka195akI5czBGcGVYampTbS1NM0dhR0xlMzZYRi1oSdIBtgFBVV95cUxNS3hucWhOMVVIUGRuVVJ5Wi1ZNEJGWFVsU0VfU2E4NHNoaUdVN3JCVXl4U1JCejNLc0N1WHE2WnFLV01pNGlITXRzUUVpcjl3ZTFOYXJrUDBIWlc4bmhJbEp5b3hHZDFxZHlpVDBjQ0MteXNZWkNZQUVwTUhFZEFIbGF6SzBONWg2eFlXbmZqQnMzQlA4X1hqOVAteHZUZG5ra1dfbmFiM2ZUN2xCSFFqMUJUUjZUdw?oc=5"
+        },
+        {
+          "title": "FY 2027 NDAA restricts exports of advanced semiconductors",
+          "source": "Manufacturing Dive",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3ZvZ1B0V2MzVkVqYldfNDNHcm9yaTlNQS0wdzlmZjFTRXBLaGMySnVNbmhKczB2QlhzeVh0MlBuTXdXVmJEMy1DRHdOd1ZmaGcxVVlHV2NYMjJ3OHpyLS1MZ25DUTBidDlrSlR5MnZrckl0Qm1jb3l6ZFBpY2tNYko4U1FYQlJCNy12Um9OSjM5a0hEVVk1emltM0ZlanNUc1pmZjNwOTlGSURn?oc=5"
+        }
+      ],
+      "news_query": "AI-chip export licensing become law",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "Language from the AI Overwatch Act is in both chambers' versions of the FY2027 defense bill (NDAA), and senators expected passage within weeks. As of about December 9, broader negotiations were still unresolved, and the bill has to pass both chambers and be signed by Dec 31. It's also unclear whether the final text keeps a qualifying congressional review with a blocking period."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:38Z",
+        "crowd": 0.105,
+        "best_bid": 0.08,
+        "best_ask": 0.13,
+        "volume": 34139,
+        "liquidity": 9288,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6656702",
+      "event_id": "1310204",
+      "event_title": "GPU rental prices (A100) end of December 2026?",
+      "option": "$1.00-$1.25",
+      "question": "Will the Ornn A100 Index be between $1.00 and $1.25 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn A100 Index price for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically, the A100 SXM4 Price Index (OCPI-A100) data available at https://data.ornn.com/markets/a100-sxm4. The specified finalized daily value shown will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-a100-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.15,
+        "best_bid": 0.13,
+        "best_ask": 0.17,
+        "volume": 12474,
+        "liquidity": 3514,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "GPU rental prices (RTX 6000) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG5BSDRmR0FXSFhrUHRFQmxkenA4ZGdISjBBT0MyRUlOVThUbWpqVVJqVzhJNWM0M1d0b1NlMlB4RndDZTNMZFNHNkR5R2xhRWpKdWszWTlTeEtTdHN0TjJoaHdUdWxsZ3dSMlB1QjBSc3B3U19QbmdzRjVJdHNQamxmdHRYLXdU?oc=5"
+        },
+        {
+          "title": "DAY 80: IREN’s GPU debt costs 6% with Microsoft and 9% to 9.51% without",
+          "source": "Howl.Link",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OcVBpYzc4YkIzZEhLU01FS1hCaWc5a2xaMTlYVUZtR0ZnS0I4LWJ0dmFJeml5cF9BYzlB?oc=5"
+        },
+        {
+          "title": "Nvidia GPU Rental Rates Drop Up to 40% as Export Controls Disrupt Some China-Linked Capacity",
+          "source": "Yahoo Finance",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHUwLTdHVjZWTE5vcG1La2NTTGZoYWdzb1RhT1dGNkZQZHh3bTV0QWlCREZmNkMzVTJCVW1NOTIzajMyZWtkc1I5Y19xcXZOZHRSRER2X2p1Y1BjTHJjQlpoZmpacmtibm91eklBakJjWXVBNHRsZDBiWHBocFBwS3o0SDRsWHg1Tnh6ZVZIVWd4YWZMdDhJ?oc=5"
+        },
+        {
+          "title": "SpaceX sees sharp rise in GPU rental prices for large clusters, says Musk",
+          "source": "Crypto Briefing",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDZ1NDdnRVJER1F4d2R0T3dOajFiRngyR0Vtek9aY0o4bExQNEhRU0RlNk5hREdrMG1qMEVWU3B3QTA2MTBnUzJhQzVVdWM3SGcwdUNRU3dZZ3ZCa3Z0ZEJLYmFabzZGSzZFSmN5OA?oc=5"
+        },
+        {
+          "title": "Musk Says SpaceX Is Seeing GPU Rental Prices Increase Significantly For Large Blocks Of GPUs With High-Quality Networking",
+          "source": "TradingView",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMXVGVTZwd181cTY0WlZFTFdFc2JpYUlKSGxaaEdDQlhYbUFfc0Zpb1NCdkxFSEtZQktEN0dmS0R2ZzR2QjUyM0dHY3RkVlZPdDJaZEl6REtTVndCQ2VaSjQwZEV0M0hBZC1qNUhIay1CN2hRdm1VbXRRZ0tsVFRSUFRuMDA3ajR4Ymx6UDR4MnZSUl9OeTY2TGI4WU5HY2xsYkt5Rl90S3lsUHVyU09vSG1oakRPbmc4YzhGUGxNWWhsOTlPd3dCbkFQd3E3QkJYNWlmVU80bkRlOEwydkJBX1FGdEl3NU1KODdZdWFvMlhLOVBxX3Jzc2VMWm9HbFQ1dG9RY3pvUmdHYThhVFBRelZrUXNVYjZMREZ3?oc=5"
+        },
+        {
+          "title": "Elon Musk claims ‘high-quality networking’ drives up GPU rental costs for large AI clusters",
+          "source": "SDxCentral",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzhCZl84UFdVX1Y4VWdJbDM2VGRGVWpXUF9BVjVqSXFVeFkyMURub0RVLW9hcGtfMlBKTEkxTkZzQVR4ZkthajFILU9VTnJwWjd4dEtiS05rSzgtTzZZaG9nQmR2LW9BZXNkeEVjbkpyNTRpMllXdnNnQWU0WWlENElUSE9ESUVfb2J5bTl1Q2hfTFg2RGNlNFVrMjVldUZhZmFyUmU0YjdNZHJqcGRhY2dzWU5WNDVUTWI2WmV1Zw?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "Ornn's A100 index has drifted down from $1.01 on Dec 2 to about $0.93-0.94 in mid-December. Returning above $1.00 by Dec 31 would require a reversal of that trend."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.15,
+        "best_bid": 0.13,
+        "best_ask": 0.17,
+        "volume": 12474,
+        "liquidity": 3512,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6656701",
+      "event_id": "1310204",
+      "event_title": "GPU rental prices (A100) end of December 2026?",
+      "option": "$0.75-$1.00",
+      "question": "Will the Ornn A100 Index be between $0.75 and $1.00 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn A100 Index price for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically, the A100 SXM4 Price Index (OCPI-A100) data available at https://data.ornn.com/markets/a100-sxm4. The specified finalized daily value shown will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-a100-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.795,
+        "best_bid": 0.77,
+        "best_ask": 0.82,
+        "volume": 11531,
+        "liquidity": 3832,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "GPU rental prices (RTX 6000) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG5BSDRmR0FXSFhrUHRFQmxkenA4ZGdISjBBT0MyRUlOVThUbWpqVVJqVzhJNWM0M1d0b1NlMlB4RndDZTNMZFNHNkR5R2xhRWpKdWszWTlTeEtTdHN0TjJoaHdUdWxsZ3dSMlB1QjBSc3B3U19QbmdzRjVJdHNQamxmdHRYLXdU?oc=5"
+        },
+        {
+          "title": "DAY 80: IREN’s GPU debt costs 6% with Microsoft and 9% to 9.51% without",
+          "source": "Howl.Link",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OcVBpYzc4YkIzZEhLU01FS1hCaWc5a2xaMTlYVUZtR0ZnS0I4LWJ0dmFJeml5cF9BYzlB?oc=5"
+        },
+        {
+          "title": "Nvidia GPU Rental Rates Drop Up to 40% as Export Controls Disrupt Some China-Linked Capacity",
+          "source": "Yahoo Finance",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHUwLTdHVjZWTE5vcG1La2NTTGZoYWdzb1RhT1dGNkZQZHh3bTV0QWlCREZmNkMzVTJCVW1NOTIzajMyZWtkc1I5Y19xcXZOZHRSRER2X2p1Y1BjTHJjQlpoZmpacmtibm91eklBakJjWXVBNHRsZDBiWHBocFBwS3o0SDRsWHg1Tnh6ZVZIVWd4YWZMdDhJ?oc=5"
+        },
+        {
+          "title": "SpaceX sees sharp rise in GPU rental prices for large clusters, says Musk",
+          "source": "Crypto Briefing",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDZ1NDdnRVJER1F4d2R0T3dOajFiRngyR0Vtek9aY0o4bExQNEhRU0RlNk5hREdrMG1qMEVWU3B3QTA2MTBnUzJhQzVVdWM3SGcwdUNRU3dZZ3ZCa3Z0ZEJLYmFabzZGSzZFSmN5OA?oc=5"
+        },
+        {
+          "title": "Musk Says SpaceX Is Seeing GPU Rental Prices Increase Significantly For Large Blocks Of GPUs With High-Quality Networking",
+          "source": "TradingView",
+          "published": "2026-12-05",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMXVGVTZwd181cTY0WlZFTFdFc2JpYUlKSGxaaEdDQlhYbUFfc0Zpb1NCdkxFSEtZQktEN0dmS0R2ZzR2QjUyM0dHY3RkVlZPdDJaZEl6REtTVndCQ2VaSjQwZEV0M0hBZC1qNUhIay1CN2hRdm1VbXRRZ0tsVFRSUFRuMDA3ajR4Ymx6UDR4MnZSUl9OeTY2TGI4WU5HY2xsYkt5Rl90S3lsUHVyU09vSG1oakRPbmc4YzhGUGxNWWhsOTlPd3dCbkFQd3E3QkJYNWlmVU80bkRlOEwydkJBX1FGdEl3NU1KODdZdWFvMlhLOVBxX3Jzc2VMWm9HbFQ1dG9RY3pvUmdHYThhVFBRelZrUXNVYjZMREZ3?oc=5"
+        },
+        {
+          "title": "Elon Musk claims ‘high-quality networking’ drives up GPU rental costs for large AI clusters",
+          "source": "SDxCentral",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzhCZl84UFdVX1Y4VWdJbDM2VGRGVWpXUF9BVjVqSXFVeFkyMURub0RVLW9hcGtfMlBKTEkxTkZzQVR4ZkthajFILU9VTnJwWjd4dEtiS05rSzgtTzZZaG9nQmR2LW9BZXNkeEVjbkpyNTRpMllXdnNnQWU0WWlENElUSE9ESUVfb2J5bTl1Q2hfTFg2RGNlNFVrMjVldUZhZmFyUmU0YjdNZHJqcGRhY2dzWU5WNDVUTWI2WmV1Zw?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.76,
+        "reasoning": "The A100 index sits around $0.93-0.94 and has been drifting slowly downward, comfortably inside the $0.75-$1.00 range. Twelve days is short for a move big enough to leave the bracket."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.795,
+        "best_bid": 0.77,
+        "best_ask": 0.82,
+        "volume": 11531,
+        "liquidity": 3913,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6070879",
+      "event_id": "956929",
+      "event_title": "How high will 30-year Treasury yield go before 2027?",
+      "option": "5.50%",
+      "question": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+      "rules": "This market will resolve to \"Yes\" if the Treasury 30-year yield reaches or is higher than the listed value for any date from market creation to December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 30-year yield reaches or is higher than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"30 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-high-will-30-year-treasury-yield-go-before-2027",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.21,
+        "best_bid": 0.194,
+        "best_ask": 0.226,
+        "volume": 27751,
+        "liquidity": 5652,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Treasury yields slide as investors seek shelter from stock sell-off",
+          "source": "CNBC",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnhScEY0ZlllbWVBME04OG1wckZYSkNDYkpYdlNjdS0zZ1M0bk9C?oc=5"
+        },
+        {
+          "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+          "source": "WSJ",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5"
+        },
+        {
+          "title": "Treasury Yields Snapshot: December 11, 2026",
+          "source": "Advisor Perspectives",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjV2X1JtZ0FrM3I5Njl2MklWR0F0MXRFVjBrbmRxTDlOYmc4OUhmQ2Y1TG5lTlBSOVlBa21jMkVrc2NiZTlueWlETXh4bENmSy1qWGdEQjY5bUpfRUVxMm1waXZhcGktZmJQUURZZDU0aGp4VVhqSXJXMnRhV0hFeDQwZE43ckVmUkJ3T1dpRTNfcDQtbXFvRzJMdGhoSTZSZFlqX2Vn?oc=5"
+        },
+        {
+          "title": "Ultra 10-Year U.S. Treasury Note Futures",
+          "source": "CME Group",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTlTLTZBYWhkNnRqUEg1VE5pS09SVDZQU3AtQjhzNlh2Sy0tQnYtQzNyVVdtdV9vWHgzU29HZldWTlNudTg1MlN3WVNpSGxYcTktY0lGbkg0OVFOVTRrZzVBOEFNbTBiV1duVE5hTXZ3ZTl1OTdQTmgycTZNdkZUN21ETVBpOENURUJ4My13NHVDNEV0?oc=5"
+        },
+        {
+          "title": "Stocks fall with energy shares, US Treasury yields dip",
+          "source": "Reuters",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5"
+        },
+        {
+          "title": "U.S. Treasury Yields Little Changed, 10-Year Yield Holds Below 5%",
+          "source": "TradingView",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWpyVS0zVDhFc1JndG8wcm1Qa2dvLWI0cFNoLU9XX2xoZFJsUGhvNjVKOWVkeG5Wc1JmV28ybXdzNVpjeTdqU3hLN25WQ2dvRjhENzBQS0VoZW9ZdzVaTU9Yem4yRUVYZW96dFpaTlZTdG5PMG05bUYyWUI4OHY5ZGkxWGhBd195UjZ6WjMzWlBOcXpVMmJ1S0tKdWZpX3FOZ2M4QzBHbFBtTWZZN1BTM3RZTXJtVUZ0OXlhcmg3MlYtck0?oc=5"
+        }
+      ],
+      "news_query": "Treasury yield | Treasury yield economists forecast",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "The 30-year yield was about 5.37-5.38% on Dec 17-18, after peaking at 5.67% in October and getting close to 5.5% in mid-November. Assuming the question opened after that peak, it needs to rise about 12-13 basis points in roughly eight low-volume holiday trading days. That's possible given recent volatility and a Fed hike, but less likely than not."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.2105,
+        "best_bid": 0.194,
+        "best_ask": 0.227,
+        "volume": 27751,
+        "liquidity": 5853,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1353326",
+      "event_id": "201624",
+      "event_title": "Mexico Annual Inflation 2026",
+      "option": "4.50% to 4.99%",
+      "question": "Will Mexico’s 2026 Annual Inflation be between 4.50% and 4.99%?",
+      "rules": "This is a market about the variation of consumer prices in Mexico over the 12-month period ending December 2026, as reported by the Mexican National Institute of Statistics and Geography (INEGI).\n\nThis market will resolve according to the percentage change in Mexico’s Consumer Price Index over the 12-month period ending December 2026 (annual inflation for the month of December 2026), according to the monthly INEGI National Consumer Price Index (INPC) report for the specified month.\n\nThe resolution source for this market will be the INEGI INPC report released for December 2026, expected to be released in January 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://en.www.inegi.org.mx/app/saladeprensa/\n\nNote: This market’s resolution source reports percentage change in the Mexican Consumer Price Index to two decimal points (e.g. 2.01%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://en.www.inegi.org.mx/app/saladeprensa/calendario",
+      "topic": "Economy",
+      "end_date": "2027-01-09T04:59:00Z",
+      "url": "https://polymarket.com/event/mexico-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.1045,
+        "best_bid": 0.081,
+        "best_ask": 0.128,
+        "volume": 13315,
+        "liquidity": 4838,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Mexico's headline inflation accelerates again in November, risks persist",
+          "source": "Reuters",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5"
+        },
+        {
+          "title": "Mexico Inflation Rate Ticks Up Before Expected Banxico Hold",
+          "source": "Bloomberg.com",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjc4MWd5bzhMRFZDQ0pueXVfNnQ0SWF0MVJwTVVGUW5iWi1NVFgwQktYdGt4TkRPOFJDUVhFYkFBZ29UTS1kSWh6NjdQeEw3UXd1QTE0SDJqMnRNNzM1LWlVdEQyeldaNF9WSjRIaHhQQVl2aGpJaTlKQ25QeTh0cTRrUWVzSFU2NXI3dy1rVkZvSTRFMnNBbG9wN09qRlMwS1MxdEZHd1pKZE51TE5hWDR0Z1A?oc=5"
+        },
+        {
+          "title": "Citi Mexico Expectations Survey (December 7, 2026)",
+          "source": "Citigroup",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnhtLTk1eHM1aEt3dXVZaTNQdklqbkthajFIRHdXTXFvMzd2Nlc1S3h0Mi1yd3VSYUs2ZG1BbkNSVnB4cjMwb3Q5a19yTlUwOTg0emJUbWlCU0Z6SWJQRk51RTJsMHg4enNMZF9nNG5WSnFyaWdkTy1VSlhMbXRKRDFaM2ptVy1fTVNOdkhyeUVjRGc?oc=5"
+        },
+        {
+          "title": "Mexico annual inflation rate was 3.88% in November",
+          "source": "TradingView",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnA0WXhpYjlrZ3g5Y3ZYYUFXM2RxVGZxdVZ1UzNycGRaclFTcV9kNzBWNGpoT05mTHlHWmd1X0YtSXg1QVhseXlIbDQ1dEZYUXphcTFESGNYXzhZYmx1cFltVUlYSTc2TEhEVVVZM2VVUFhUbll1MDR3MXlUYTkzQ3JxQ2VleXk1WmljMWZxSjRPWFpLem5IQWdMaG05ZkVidjJ3X1BKeVdoT1BSWDdESnlRVndQQnVheGtjcW5ubXBsS2c?oc=5"
+        },
+        {
+          "title": "Our economic outlook for Mexico",
+          "source": "Vanguard Research",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGRKdkRtaUh2NUtyS3BYeWNRSUMzYzdZMzA3VFB4Zm5SY19wXzRCS1ZFdDVHYl9aYTYtUDBkal9odlN6TEk3YzVHeDJydk1MUUtkYXdZLUhoSm9kUHppaTloM2Rrem0zSGkwYkhfbDdGbXlIdUdWUVdfWlhWM1luUExiV3ktanE4QXBJWVh3?oc=5"
+        },
+        {
+          "title": "Economic resilience continues as inflation worries grow",
+          "source": "Oxford Economics",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbFdHRk9IVW5pWXVCcjJDTGF4MmFkSHg2alhVSjlfaklHdjZQMFlDT3RmTVJ2N0hVdGRjdkRqeG42TThJSkZhd1BveXo5ZmlGMU9PcEEwUF9UYjhoYUk5WEZHeFFObzZzQkZwdllGeks5X052SXJiUktaTzM2VlE?oc=5"
+        }
+      ],
+      "news_query": "Mexico Annual Inflation | Mexico Annual Inflation economists forecast",
+      "forecast": {
+        "probability": 0.02,
+        "reasoning": "Mexico's annual inflation was 3.88% in November. Reaching 4.50% or more in December would need an exceptionally large one-month price jump, which essentially never happens."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.1045,
+        "best_bid": 0.081,
+        "best_ask": 0.128,
+        "volume": 13315,
+        "liquidity": 4821,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "678777",
+      "event_id": "79932",
+      "event_title": "How many different countries will the US conduct military action against in 2026?",
+      "option": "8",
+      "question": "Will the US strike 8 countries in 2026?",
+      "rules": "This market will resolve according to the total number of different countries' soil that the United States initiates a drone, missile, or air strike on between January 1, 2026, 12:00 AM ET and December 31, 2026, 11:59 PM ET.\n\nStrikes on embassies or consulates will count towards the country the embassy or consulate is located in, not towards the country they represent.\n\nStrikes within the territory controlled by the United States as of December 31, 2025, 11:59 PM ET will not be counted towards this market's resolution.\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including cruise or ballistic missiles) launched by US military forces that impact another country's ground territory that is officially acknowledged by the US government or a consensus of credible reporting.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not count towards the resolution of this market, regardless of whether they land on another country's territory or cause damage.\n\nActions such as artillery fire, small arms fire, FPV or ATGM strikes directly, ground incursions, naval shelling, cyberattacks, or other operations conducted by US ground operatives will not qualify.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.8365,
+        "best_bid": 0.829,
+        "best_ask": 0.844,
+        "volume": 332956,
+        "liquidity": 11927,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Israel Strikes Hezbollah in Lebanon as War With Iran Escalates",
+          "source": "The New York Times",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbTNjX0ZCZWN3R3Qzc2RLOGMyeV9GUTdUWUN4S0djNWtrcTFhVS1zWGYwdC1hdjFsSzI3a3lIWFVjRlZGNVYtcVZVMmNVcmpGSmtaaVN4MnR5akhRQlBwVHgyQVBtVkVzdzFlbmdqZG13MHdKMGZPeVhWcFA?oc=5"
+        },
+        {
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "source": "Al Jazeera",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5"
+        },
+        {
+          "title": "New Airstrikes Batter Tehran",
+          "source": "The New York Times",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1g3R1BzbnlTOFhCRmNuWTI3dzBlbXBBMUN1ckN0cjBDNmVPeG5EV21ERzNmLVFUcWVOaG5BUFl4ME11b21DT2ExbUljQlNCdFdTSzBWUHA5UTkzREhmdTFCWnkwQXlkRWowSlNIdzU4b2YzTUVRTk1rS1V0U0J4Sw?oc=5"
+        },
+        {
+          "title": "Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdXYnRzQjhrelUzSGk2YV9CTFJjSm4tU1d5WVI1ZHI3ZHNIUkRVOV9DZU5PSGY0QThIanBjQWV0cDJLSGJqRGVNbmFCeW53a19OQkd5WFBCSmhiNElncFlfbk1QNTFjNUYwOEZJRHVWay1ZSmo3QmkycVZvQW5pYzN2dDZjMlV5cnhyWnhCdEQyREFEVkcyOGlpMHJBckI2ZFM4SVU2d0JaTGJNODhuaHFuSFA4cjjSAbwBQVVfeXFMUEExNGNzZERwWmJQUHFxZ204bVNPSEI2TXp4UEJhcVpkOENMdTVRejQ0SDlLYXVuWVhodnJucHlFUmtKb2liOFJ3Zll1aDlvNE5wSWVheW8zd1dKWXBLcWdtQXZ5M1NZa2lvQVVJczlSTUdZSUtSaGs2MHRJdHJGaXhNQWdMUFV2RnBSU3dFSU9iQWdtaE9MdGk1SXN0T2RkcXFyYXJKdXFmajBWX0xQRS1oZVhqMENFOW0zY00?oc=5"
+        },
+        {
+          "title": "How Countries Donald Trump Has Bombed Are Celebrating Christmas",
+          "source": "Newsweek",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjh2RmQ4T2RQdEhPM003dHVkdUhyNTNMaU1fUTdWVlExZW12UTNjb3AySlJUYUdLTVQ2UWUzdF9wZHZpTEJnNW4xWHhPYXNGdFBTZlB2cjFEcERoMnh5amE2SkJ4bVRJdVFCRzRwSjN3Q1Q0RWlFY1d4RUN5UkxSZi1UeXJMOWZQMDhQWkhwb3dFTTlVWlpnTENxRF9SUQ?oc=5"
+        },
+        {
+          "title": "Iran demands compensation from 5 Arab countries over role in US attacks",
+          "source": "Türkiye Today",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM09adk1qU1VWazA1MjZJWUdTdmRkbnFpMll4UG9XajNuMHhucFpaRDBHcVVtNVNJUDJNUWhVRk1BLUx5cHJSajBUaTItdFl0NHRvN3NZa1gxd1Jhb0pVZWlNZVFaTE1uakk1bktqRXNYOF9TRmkwZUVLMUxObDFZUVFxanREd0l3a1hPenN2aTVXSDBNT3ZKbGlBNXJRaTZHTTAtNDJfR2ItZGowb1FNY1huYUNDQQ?oc=5"
+        }
+      ],
+      "news_query": "US strike countries",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "Newsweek counts seven countries struck in Trump's whole second term (Iran, Iraq, Nigeria, Somalia, Syria, Venezuela, Yemen), and that includes 2025. An eighth country in 2026 would need strikes on a new nation in the last 12 days of the year."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.836,
+        "best_bid": 0.828,
+        "best_ask": 0.844,
+        "volume": 332956,
+        "liquidity": 12594,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2420428",
+      "event_id": "552316",
+      "event_title": "Nigerian Presidential Election Winner",
+      "option": "Bola Tinubu",
+      "question": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?",
+      "rules": "Presidential elections are scheduled to be held in Nigeria on January 16, 2027.\n\nThis market will resolve according to the listed candidate who wins the 2027 Nigerian presidential election. \n\nThis market includes any potential second round. \n\nIf the results are not known definitively by October 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the results of this election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve solely based on official results as reported by Nigerian government sources, including the Independent National Electoral Commission (https://www.inecnigeria.org/).",
+      "topic": "Politics",
+      "end_date": "2027-01-17T04:59:00Z",
+      "url": "https://polymarket.com/event/nigerian-presidential-election-winner-20260602162945585",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.82,
+        "best_bid": 0.81,
+        "best_ask": 0.83,
+        "volume": 158403,
+        "liquidity": 45617,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nigeria Elections: Can Peter Obi win back voters as his movement loses momentum?",
+          "source": "BBC",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMGRzMlI0VS1QcmtRd1BTbTRVZWZwVjdlTS1ZZUx0VGtqNnNmRnBndm16bExaTWVlZFdCX01hc181Y0hqSmZ6M2c0U2tocldUYnhYckxkNHVDWTg?oc=5"
+        },
+        {
+          "title": "As election looms, Nigerians are losing faith in democracy",
+          "source": "Chatham House",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0VXalVOZXZVMVBUQ3Mzc0d3Q1hhXzh1VVBGMldtSjFJeng1OGZNMklSNHVhQXBoakFHaWFVTEZyLThNcmRnLXc4RmJHSzhwelpXZjNSTHVsYXBmby1aLVRZdFppVE40N1VTMUl4bjZkWWhGV1JpS3RwRjBZLU9pSGd0RldmYWR0aW4zV2RxbEphTU9tdFNLR0ctRC1SVnI1VkV1dlk0a0pYY3JhbktNR3VJNV9lOEE2?oc=5"
+        },
+        {
+          "title": "Three Scenarios for Nigeria’s Knife-Edge Presidential Election",
+          "source": "Bloomberg",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWQxU25TRUdxWjJzc2xJdzVpLW9RNi10TTZ4bXdwWjlhX2M0b1FfSzh4VHFLelZwT0RWX3RwNmU1TWxUcTJUai01alNZbjVvcU1aSkNzbGw2eG9RM3RHUjJXRFkwcTF5ZTgtY0ZxYTktdXVLVTk5bTlWVVJLNlVseFpmM0xRNWZ6c3ZjR2p3UVBiaDZ1cTZyWVFLOS1FaDRTQzZQMjNLWF90c24yVk9CYm0tM1MwS3RXR2IyeFBkMDA?oc=5"
+        },
+        {
+          "title": "Bola Tinubu",
+          "source": "Britannica",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zbE41V0pBUWhyRFZLTG9lTjRSTUlDQ3JnRXhWZDNNd01SeUZJOXJreVZLU3FrUk9wZlR5azgyVkk1SFpDa0ZvM1dkNk1jNWRJdmE2OVFMMmRGSkFu?oc=5"
+        },
+        {
+          "title": "We don't need Obasanjo's endorsement; we can win the election comfortably - ADC chieftain Watch full interview: https://youtu.be/SqdmN_yQL24 #trusttvnews #SundayPolitics #Obasanjo #PeterObi #Atiku #Tinubu",
+          "source": "Instagram",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWGl1SXNyMlFNS3NfSWVsSmZvVVJ0dTk2MF81TU9PN1JoeHM2T05rMVgyQ3ZZWnB0UXptLTlRdVZWMFZoTGJERFBLUUhPb0ktNEx5SmpR?oc=5"
+        },
+        {
+          "title": "How Nigeria’s divided opposition could keep Tinubu in power or force a runoff",
+          "source": "PRESS Insider",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRG5oMUwzMURmdS05c01QWk00aV9hN3o2cW8wZEFQSlJrY1RZXzVGMkRFdWlKejF0ZkVCLWlrSVh1YndYNDdwcE9OYzQzaTc4MG05bktQWFFkaGs5dkZfWWd1N0ctSzJrdXhXNnJQOEZ2eHZkQl9LUWhoVXNpNmc3MURVZUM4QWlianc?oc=5"
+        }
+      ],
+      "news_query": "Bola Tinubu win Nigerian Presidential Election",
+      "forecast": {
+        "probability": 0.72,
+        "reasoning": "Tinubu is the incumbent, and a November poll gives him about 40% against roughly 33% for Obi, with Atiku splitting the opposition further. He also clears the 25% threshold in most states in that poll. Low approval and a possible runoff add risk, but he remains the clear favourite."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.82,
+        "best_bid": 0.81,
+        "best_ask": 0.83,
+        "volume": 158403,
+        "liquidity": 45241,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5194667",
+      "event_id": "1116431",
+      "event_title": "What will the median home value in New York City be on December 31?",
+      "option": "$445K - $458K",
+      "question": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in New York City, New York on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for New York City (Parcl_ID: 5372594). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 1000 square feet, which is the median home size in New York City. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/58)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-19T01:59:29Z",
+        "crowd": 0.705,
+        "best_bid": 0.7,
+        "best_ask": 0.71,
+        "volume": 41583,
+        "liquidity": 2410,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Exclusive | Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales",
+          "source": "New York Post",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjhyQjRmVE9Qek8xVmpPZWxfWU9Tc3JiZHhkenNJWGdvNXlmc2oydWJERG1vWFdadGFBZUpNMVpLMGdpMTE2NzFWX2VralFnWGVORl92RUt3VHo3enNBbUJ1dUY2a1lrb1RvanJ5ZHNYMmNObzl4cmZQY0Z5MXZDSEJ1NEw2TW9lYlYtVmhDM0M4dVZQNDhDaQ?oc=5"
+        },
+        {
+          "title": "Move Over, Florida: 2 WNY Towns Just Beat Almost All of New York for Retirement",
+          "source": "Step Out Buffalo",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1Rrb3FERXptVEU0eU1TUTh6Wkw2VzBQOXZPWEQ0WHBFOG84bElMT1VTNkZ0WW1NOTdZdllyNk8taWtDcGlMNnVzbVhwY3FvRHlMS2FpNVQ5Z2kya042MkM5UkpYMGI3MFUtZ1JCYVl2NVJPcklDVXQ1Y0J2OEZ5QzNIVmw?oc=5"
+        },
+        {
+          "title": "The Changing Landscape of New York's Rental Market",
+          "source": "Luxury Travel Magazine",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFdTekJwNnlJZWJPNEh2Wkw4bmJ5MlVlM2pPd1V4WDh6ZzNjaF9QV19IMXp0R2Q0MWhwM3FlMXltXzhLTmhJckJkNlJvSUctQ3A4bjdNNDN5YnNfUHJFNWNGdDhfMzBSTktwbFE3SGVuQ09rbTY3Y0dUS0JCMTNJN0lqQ1RMQUhfMGYwbGdJcEMtc3Zzc1BwZUYxOUZ6UHFkN1E?oc=5"
+        },
+        {
+          "title": "13 Best Small Towns To Retire In New York",
+          "source": "WorldAtlas",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQek51QVNxMzROWFNGMm83UXFuOG1rM09Ca05oUm1VRGh4dnpFM1g3anh2ckFMMG1QZk5WdXQ4VEwyQUNGNThHRXJ6V1NRanBYS0Fha1NST2JObXFGc1E1OEtLNFEyWjI5bjdXXzFJMjFjQWZLamVJNVVsaHBuSTR0azNxb2UzVFBzLWJNNE93?oc=5"
+        }
+      ],
+      "news_query": "median home value NYC | median home value NYC December economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "I couldn't find the current Parcl NYC index value. A roughly 3%-wide bracket is probably set near the current level, and the index usually moves less than that in two weeks, so this is a near coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-19T02:02:39Z",
+        "crowd": 0.705,
+        "best_bid": 0.7,
+        "best_ask": 0.71,
+        "volume": 41583,
+        "liquidity": 2395,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_017dxJ6hJ6PibtxqUZ13cFC9",
+  "forecast_at": "2026-12-19T02:02:38Z",
+  "usage": {
+    "input_tokens": 16,
+    "output_tokens": 7472,
+    "web_searches": 15,
+    "cache_write_tokens": 46759,
+    "cache_read_tokens": 154478
+  },
+  "cost_usd": 0.3571,
+  "research": {
+    "searches": [
+      "Tinubu 2027 election poll January 16",
+      "countries US has bombed 2026 list",
+      "Parcl Labs New York City median price per square foot December 2026",
+      "30-year Treasury yield December 2026",
+      "Ornn A100 index price",
+      "Waymo Las Vegas launch",
+      "AI OVERWATCH Act NDAA congressional review chip exports",
+      "Avengers Doomsday Dune Part Three Friday box office estimate",
+      "NDAA signed into law AI Overwatch Act chip export congressional review",
+      "OCPI A100 SXM4 December 2026",
+      "Newsweek countries Trump has bombed Christmas 2026",
+      "Avengers Doomsday previews Thursday box office record",
+      "Doomsday Friday box office opening day Dune Part Three",
+      "30-year Treasury yield 5.5% November 2026",
+      "Avengers Doomsday opening weekend Saturday update Deadline Dune 3 Friday $"
+    ],
+    "sources": [
+      {
+        "url": "https://www.riotimesonline.com/nigeria-poll-tinubu-leads-774-elections-2027/",
+        "title": "Poll Puts Tinubu Ahead as Opposition Splits",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://streamlinefeed.co.ke/news/tinubu-leads-2027-nigeria-poll-amid-living-cost-strain",
+        "title": "Tinubu Leads 2027 Nigeria Poll Amid Living Cost Strain",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://theeagleonline.com.ng/2027-tinubu-seeks-90-of-votes-in-ekiti-says-atiku-obi-cant-match-his-leadership-credentials/",
+        "title": "2027: Tinubu seeks 90% of votes in Ekiti, says Atiku, Obi can't match his leadership credentials |",
+        "age": "43 days ago"
+      },
+      {
+        "url": "https://kolaking.substack.com/p/2027-the-north-holds-the-ace-tinubu",
+        "title": "2027: The North Holds the Ace, Tinubu Faces the Test",
+        "age": "60 days ago"
+      },
+      {
+        "url": "https://www.channelstv.com/2026/08/19/election-campaigns-for-2027-presidential-race-kick-off-today/",
+        "title": "Election Campaigns For 2027 Presidential Race Kick Off Today • Channels Television",
+        "age": "121 days ago"
+      },
+      {
+        "url": "https://businessday.ng/politics/article/2027-poll-puts-tinubu-ahead-of-obi-atiku-despite-widespread-discontent",
+        "title": "2027: Poll puts Tinubu ahead of Obi, Atiku despite widespread discontent - Businessday NG",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://guardian.ng/politics/poll-shows-tinubu-leads-2027-race-amid-low-performance-ratings/",
+        "title": "Poll shows Tinubu leads 2027 race amid low performance ratings",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.legit.ng/politics/1747314-tinubu-atiku-obi-top-nigerian-poll-predicts-2027-election-winner/",
+        "title": "Tinubu vs Atiku, Obi: Top Nigerian Poll Predicts 2027 Election Winner - Legit.ng",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://worldpopulationreview.com/country-rankings/countries-the-us-has-bombed",
+        "title": "Countries the United States Has Bombed 2026",
+        "age": "1138 days ago"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/2/28/what-countries-has-trump-attacked-since-returning-to-office",
+        "title": "What countries has Trump attacked since returning to office?",
+        "age": "293 days ago"
+      },
+      {
+        "url": "https://www.davemanuel.com/us-military-interventions-invasions-coups-complete-list.php",
+        "title": "Every Country the United States Has Invaded, Bombed, or Staged a Coup In",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
+        "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
+        "age": "290 days ago"
+      },
+      {
+        "url": "https://grokipedia.com/page/List_of_countries_bombed_by_the_United_States_since_1945",
+        "title": "List of countries bombed by the United States since 1945 — Grokipedia",
+        "age": "265 days ago"
+      },
+      {
+        "url": "https://theweek.com/world-news/running-list-countries-trump-military-action",
+        "title": "Running list of countries where Trump has authorized military action",
+        "age": "282 days ago"
+      },
+      {
+        "url": "https://dextrading.com/predictions/what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+        "title": "What will the median home value in New York City be on December…",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/articles/parcl-labs-price-feed-whitepaper",
+        "title": "Parcl Labs Price Feed Whitepaper - Parcl Labs: Real-Time Real Estate Analytics & Intelligence",
+        "age": "1347 days ago"
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+        "title": "What will the median home value in New York City be on …",
+        "age": null
+      },
+      {
+        "url": "https://www.parcllabs.com/research/articles/research/four-key-real-estate-themes-analyzing-150000-deeds-in-data-center-counties-sunset-district-bidding-wars-and-the-manhattan-to-miami-corridor",
+        "title": "Four Key Real Estate Themes: Analyzing 150,000 Deeds in Data Center Counties, Sunset District Bidding Wars, and the Manhattan-to-Miami Corridor",
+        "age": "97 days ago"
+      },
+      {
+        "url": "https://help.parcl.co/getting-started/nxKkvMYVGNLScHEvioJKJe/parcl-labs-price-indexes/gg9BCUiDD5J9zLXzGGyVd3",
+        "title": "Parcl Labs Price Indexes",
+        "age": "883 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/articles/parcl-labs-rental-price-feed-white-paper",
+        "title": "Parcl Labs Rental Price Feed White Paper - Parcl Labs: Real-Time Real Estate Analytics & Intelligence",
+        "age": "940 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/research",
+        "title": "Housing Market Research - US Home Prices -3.1% YoY, MSI 5.64",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.propertyshark.com/mason/market-trends/residential/nyc-all",
+        "title": "New York City Housing Market Prices & Trends",
+        "age": "77 days ago"
+      },
+      {
+        "url": "https://www.propertyshark.com/mason/market-trends/residential/nyc/manhattan",
+        "title": "Manhattan Housing Market Prices & Trends",
+        "age": "497 days ago"
+      },
+      {
+        "url": "https://www.crezly.com/market/",
+        "title": "NYC Commercial Real Estate Market Report 2026",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://www.macrotrends.net/2521/30-year-treasury-bond-rate-yield-chart",
+        "title": "30 Year Treasury Yield (1977-2026)",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://tradingeconomics.com/united-states/30-year-bond-yield",
+        "title": "United States 30 Year Bond Yield - Quote - Chart - Historical Data - News",
+        "age": "988 days ago"
+      },
+      {
+        "url": "https://govspending.org/series/DGS30/",
+        "title": "30-Year Treasury Yield — 5.24% (Dec 15, 2026)",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://stockmarketwatch.com/bonds/30-year-treasury-yield",
+        "title": "30-Year Treasury Yield Today — Live Rate & Chart",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://streetstats.finance/rates/treasuries",
+        "title": "U.S. Treasury Yield Curve - T-Bills, Treasury Notes, Treasury Bonds Interest Rates",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://mali-trw.com/economy/treasury-yields/30-year",
+        "title": "30-Year Treasury Yield: Daily Rate and History",
+        "age": null
+      },
+      {
+        "url": "https://stockmarketwatch.com/bonds/reports/december-2026",
+        "title": "Treasury Yields & Bond Market — Monthly Report December 2026",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.forecasts.org/30yrT.htm",
+        "title": "30-Year Treasury Yield Forecast",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://portfolio-terminal.com/markets/treasury-yields",
+        "title": "Treasury Yields Today: 10Y 4.88%, 2Y 4.74% (Dec 11, 2026)",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.forbes.com/advisor/investing/treasury-rates/",
+        "title": "Treasury Rates Today: December 17, 2026",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: Daily H100, H200, B200 & A100 Rental Prices",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.kineticalpha.com/compute-markets/indices/ornn",
+        "title": "Ornn Compute Price Index (OCPI): methodology and chips",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/preview",
+        "title": "H100 Price Index: Live GPU Prices (OCPI)",
+        "age": null
+      },
+      {
+        "url": "https://signal.quotient.social/signals/7df89e9b-3701-49af-aef9-636eeef25fd7",
+        "title": "A Quotient Signal is available to members. · Quotient Signals",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/analytics",
+        "title": "AI Compute Market Data & Price Indices",
+        "age": null
+      },
+      {
+        "url": "https://ornn.com/product/data",
+        "title": "Ornn Data",
+        "age": null
+      },
+      {
+        "url": "https://dashboard.ornnai.com/docs",
+        "title": "Ornn",
+        "age": null
+      },
+      {
+        "url": "https://signal.quotient.social/signals/c60b3830-4319-481d-a9f2-0e2fc214982d",
+        "title": "A Quotient Signal is available to members. · Quotient Signals",
+        "age": null
+      },
+      {
+        "url": "https://finance.yahoo.com/sectors/technology/articles/ornn-compute-price-index-added-120500818.html",
+        "title": "Ornn Compute Price Index Added to Bloomberg Terminal",
+        "age": "260 days ago"
+      },
+      {
+        "url": "https://news3lv.com/news/local/waymo-public-service-self-driving-cars-las-vegas-autonomous-vehicles-ride-hailing-robotaxi",
+        "title": "Waymo launches public service for self-driving cars in Las Vegas",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/waymo-opens-robotaxi-las-vegas-180237073.html",
+        "title": "Waymo Opens Robotaxi Service in Las Vegas — Here’s What Investors Need To Know",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://techcrunch.com/2026/09/14/waymo-opens-robotaxi-service-in-las-vegas/",
+        "title": "Waymo opens robotaxi service in Las Vegas",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://tech-quire.com/articles/waymo-las-vegas-robotaxi-launch/",
+        "title": "Waymo opens driverless robotaxi service to public in Las Vegas, its 15th metro area — TechQuire Post",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.fox5vegas.com/2026/09/14/waymo-launches-robotaxi-service-las-vegas/",
+        "title": "Waymo launches robotaxi service in Las Vegas",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://vegas.extrasuperbig.com/stories/waymo-launches-driverless-rides-las-vegas-strip",
+        "title": "Waymo Launches Driverless Rides on the Las Vegas Strip",
+        "age": "73 days ago"
+      },
+      {
+        "url": "https://travelhost.com/news/las-vegas-strip-waymo-driverless-taxi-launch",
+        "title": "A Massive Driverless Taxi Fleet Just Hit the Las Vegas Strip - TravelHost",
+        "age": "90 days ago"
+      },
+      {
+        "url": "https://stocktwits.com/news-articles/markets/equity/waymo-opens-robotaxi-service-in-las-vegas-here-s-what-investors-need-to-know/cZtmOJnRBTc",
+        "title": "Waymo Opens Robotaxi Service in Las Vegas — Here’s What Investors Need To Know",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://www.8newsnow.com/news/local-news/waymo-officially-launches-fully-autonomous-rides-in-las-vegas/",
+        "title": "Waymo officially launches fully autonomous rides in Las Vegas",
+        "age": "94 days ago"
+      },
+      {
+        "url": "https://thenevadaglobe.com/702times/waymo-expands-driverless-commercial-robotaxi-operations-to-las-vegas-and-clark-county/",
+        "title": "Waymo Expands Driverless Commercial Robotaxi Operations to Las Vegas and Clark County - Nevada Globe",
+        "age": "95 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
+        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.military.com/ndaa-focus-on-china-chip-exports-under-congressional-microscope-after-nvidia-huang-scandal",
+        "title": "NDAA Focus on China Chip Exports Under Congressional Microscope After Nvidia, Huang Scandal",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html",
+        "title": "Jensen Huang scandal fuels bipartisan push to block AI chip sales to China",
+        "age": "30 days ago"
+      },
+      {
+        "url": "https://chipdispatch.com/articles/congress-weighs-folding-three-china-chip-export-bills-into-ndaa",
+        "title": "Congress Weighs China Chip Export Bills for NDAA — Chip Dispatch",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://tldrdailynews.com/news/business/politics/congress-embeds-new-chip-export-controls-in-draft-defense-bill-amid-nvidia-scrutiny-bw7j6qys8",
+        "title": "Congress Embeds New Chip Export Controls in Draft Defense Bill Amid Nvidia Scrutiny",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://chinaus-icas.org/research/l-e-a-d-legislative-brief-congress-and-china-after-the-2026-midterms/",
+        "title": "L.E.A.D. Legislative Brief: Congress and China After the 2026 Midterms - ICAS",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://www.banks.senate.gov/news/press-releases/banks-secures-ai-overwatch-act-in-senate-ndaa/",
+        "title": "Banks Secures AI OVERWATCH Act in Senate NDAA",
+        "age": "157 days ago"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+        "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://news.ssbcrack.com/house-and-senate-ndaa-drafts-include-measures-to-tighten-us-chip-sales-to-china/",
+        "title": "House and Senate NDAA Drafts Include Measures to Tighten US Chip Sales to China - SSBCrack News",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.goldderby.com/film/2026/avengers-doomsday-weekend-box-office-dune-part-three/",
+        "title": "Box office: Avengers Doomsday eyes record $425M opening",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.sweetyhigh.com/read/dunesday-box-office-doomsday-dune-part-three",
+        "title": "'Avengers: Doomsday' vs. 'Dune: Part Three' Box Office Forecast",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.fastcompany.com/91658694/avengers-doomsday-dune-3-premieres-inside-dunesday-marketing-blitz",
+        "title": "Avengers Doomsday, Dune 3 premieres: Inside the marketing blitz - Fast Company",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
+        "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://littleschmidtproductions.com/avengers-doomsday-box-office/",
+        "title": "Avengers Doomsday Box Office vs Dune: Part Three: Dunesday Record?",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.highonfilms.com/dune-3-vs-avengers-doomsday-box-office-weekend/",
+        "title": "Dune 3 vs. Avengers: Doomsday: Can Dunesday Deliver the Biggest Box Office Weekend in Hollywood History? - High On Films",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://laughingplace.com/disney-entertainment/avengers-doomsday-box-office",
+        "title": "\"Avengers: Doomsday\" Sets Preview Record, Eyes $360 Million–$380 Million Opening",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://extratv.com/2026/12/18/dunesday-is-on-avengers-doomsday-and-dune-3-face-off-at-box-office/",
+        "title": "‘Dunesday’ Is On! ‘Avengers: Doomsday’ & ‘Dune 3’ Face Off at Box Office",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://comicbookco.com/news/avengers-doomsday-dune-part-three-dunesday-box-office-record/",
+        "title": "Doomsday and Dune 3 Box Office Tracking - Comic Book Co",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dunesday-targets-biggest-box-office-163000864.html",
+        "title": "‘Dunesday’ targets biggest box-office weekend ever as ‘Avengers: Doomsday’ eyes a $400M+ debut",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/events/be7d880d-567b-4eef-a9e5-98e60ce4c460/html",
+        "title": "Congress Nears Passage of Stricter Limits on AI Chip Exports to China",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://explainx.ai/blog/tim-scott-clears-ai-overwatch-chip-security-match-acts-ndaa-december-2026",
+        "title": "NDAA Chip Bills: Scott OKs Overwatch, MATCH, Security",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.banks.senate.gov/news/press-releases/banks-secures-inclusion-of-his-overwatch-act-into-ndaa/",
+        "title": "Banks Secures Inclusion of his Overwatch Act into NDAA",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/news/politics/articles/fy-2027-ndaa-restricts-exports-165609950.html",
+        "title": "FY 2027 NDAA restricts exports of advanced semiconductors",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://qz.com/congress-fast-tracking-ai-chip-export-controls-ndaa-120926",
+        "title": "Congress is fast-tracking AI chip export controls in defense bill",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+        "title": "Exclusive: Fate of export control bills unclear after NDAA failure",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.briefs.co/news/congress-hustles-to-lock-in-chip-export-controls-as-shutdown/",
+        "title": "Congress Moves to Tighten AI Chip Exports",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "title": "GPU Cloud Price Comparison 2026: H100, H200, B200 & A100",
+        "age": "16 days ago"
+      }
+    ],
+    "flagged": [
+      "What will the median home value in New York City be on …",
+      "GPU rental prices (A100) end of December 2026?…",
+      "30Y US Treasury yield on Nov 30, 2026? Odds & Predictions - Public.com"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
