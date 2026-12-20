@@ -1,0 +1,1255 @@
+{
+  "run_id": "2026-12-20",
+  "date": "2026-12-20",
+  "created_at": "2026-12-20T01:49:11Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 4,
+      "Entertainment": 6,
+      "Politics": 6,
+      "Science": 1,
+      "Tech": 14
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (406 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.242 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 48 times out of 138.\n    30-70%: it happened 80 times out of 168.\n    70-90%: it happened 38 times out of 59.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7835496",
+      "event_id": "1566032",
+      "event_title": "\"Avengers: Doomsday\" total domestic gross by December 31?",
+      "option": "<800M",
+      "question": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $800M by December 31?",
+      "rules": "This market will resolve according to how much \"Avengers: Doomsday\" box office will gross domestically from its opening through December 31, 2026.\n\nThis market will resolve as soon as a final (i.e., not studio estimates) cumulative figure through December 31, 2026 is available, and no later than January 30, 2027, 11:59 PM ET. The primary resolution source is the \"Total Gross\" figure for December 31, 2026 in the \"Daily Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the \"To Date\" figure for December 31, 2026 on the \"Domestic Daily\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page. If a source lists no figure for December 31, 2026, its figure for the most recent listed date before December 31, 2026 will be used.\n\nIf neither source has a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 30, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the cumulative domestic gross until and including December 31, 2026, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-total-domestic-gross-by-december-31",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.855,
+        "best_bid": 0.84,
+        "best_ask": 0.87,
+        "volume": 21756,
+        "liquidity": 2474,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $370M+",
+          "source": "Deadline",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
+          "source": "Variety",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdW90cmJmTV9xcVo5WGtxbnlKRTd1b2p5T1VuZEl3WUFya1BWNjhxdDlxTC1PaVFTZTFEUWFWNm9hWVltV2trV3NVd2JYMnotODVSeURqNnZPVGVxSlFfcDhOWlcyYVNtbzIyTGc1YnJiZFdHLVRfVFVNZnlCS0xaQ3pWenpKeEdHYXlHTVJJZHpDQzRkSUpwTGUwVDBJZw?oc=5"
+        },
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Tops $125 Million Overseas Amid Signs of Post-Opening Weekend Peril",
+          "source": "The Outside Scoop | Scott Mendelson",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdE9mcVY2WVQ0dTBtTG1vTmhxT192VGVfODg1UkI4ejN4bTdBUTRoTjB6eld2NWRTVkRxVGU2d3F6YURyVklNX3FnVHpYSGJ4dW9VWmJ0X2k1N2RBSnVRM2wwUnFPcGRzbEc5QUpQbExBeDktTnNuSjFSa3h3UnpacWpyTV8wQzdoMVpIdFJUVTk3SXRGZXFN?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+          "source": "The New York Times",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5"
+        },
+        {
+          "title": "Box Office Global: 'Avengers: Doomsday' Currently Counts $533M+ WW",
+          "source": "Deadline",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Breaks Record for Biggest Opening Weekend Pre-Sales in Domestic Box Office History",
+          "source": "Collider",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHdCX1QxMGhPaHduSGNNWHY5aW1JSnBBOGwwSzJ2MGhOQXEyV0tlN2trSlo4aU4zb1lQVEUzZ0lXeHZkeUxQazFBelVnTXFtVENUUzJMXzNpellSZzMyOTg1WmpBOEY5bU1CLXJKandBekpoU0ZlYUFGSWFVXzg5VFlleC1HQlBJR1M2Nmx3UTNHSVI3UVZpVFdaeERiN3VCVEE?oc=5"
+        }
+      ],
+      "news_query": "total domestic gross Avengers Doomsday",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "Doomsday opened to about $370M domestically, but the opening was very front-loaded: $180M of it came on the first day, including a record $75M in previews. Audiences gave it only a B CinemaScore. Reaching $800M by Dec 31 would take about 2.16 times the opening weekend in 14 days. That beats No Way Home's holiday run, and that film had much better word of mouth. Strong Christmas weekdays still leave a real chance."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:44Z",
+        "crowd": 0.855,
+        "best_bid": 0.84,
+        "best_ask": 0.87,
+        "volume": 21756,
+        "liquidity": 2483,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2318183",
+      "event_id": "508335",
+      "event_title": "Will Russia capture all of Chasiv Yar by...?",
+      "option": "December 31",
+      "question": "Will Russia capture all of Chasiv Yar by December 31?",
+      "rules": "This market will resolve to “Yes” if, according to the ISW map, Russia captures the entirety of Chasiv Yar, Donetsk Oblast, (48.589446° N, 37.831430° E) between market creation and the specified date, 11:59 PM ET.\n\nChasiv Yar will be considered captured if the entirety of the municipality is shaded under a below specified layer on the ISW map (https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375) by the resolution date. Otherwise, the market will resolve to “No”.\n\nThe boundaries of the municipality are those shown under the “Ukrainian Settlements” layer on the ISW map. If all area within the municipality is shaded under a qualifying layer, however, the shading does not precisely match up with the border such that there is a tiny amount of unshaded area along the border of the municipality, this will still qualify for a \"Yes\" resolution.\n\nFor any change on the ISW map to qualify for this market’s resolution, the relevant shading must persist through the next full ISW daily update cycle. If ISW skips a day, shading must persist until the next finalized ISW update is published, regardless of the date.\n\nAny continuous shading under the following layers will qualify:\n- Assessed Russian-Controlled Terrain\n- Assessed Russian Advances\n\nShading under the following layers will not qualify:\n- Assessed Russian Infiltration Areas\n- Claimed Russian Territory\n\nOnce a qualifying condition is met, any subsequent loss of control will not be considered towards the resolution of this market.\n\nIf Russia comes into control of the specified territory as a result of a negotiated settlement, this will qualify for a 'Yes' resolution, regardless of whether it is shaded under a qualifying layer on the ISW map. However, an announcement of a negotiated settlement that gives Russia de jure control will not qualify. Actual control must be established.\n\nThe primary resolution source for this market will be the ISW Ukraine map. If the ISW map is rendered unavailable, information from DeepStateMap (https://deepstatemap.live/) may be used. If information from both the ISW and DeepStateMap are rendered permanently unavailable, a consensus of credible reporting may be used.\n\nNote: Any temporary glitches or errors in the map will not be considered.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-russia-capture-all-of-chasiv-yar-by",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.13,
+        "best_bid": 0.12,
+        "best_ask": 0.14,
+        "volume": 149488,
+        "liquidity": 2438,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Russian Offensive Campaign Assessment, December 8, 2026",
+          "source": "Critical Threats",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXpKNDU5a0hBZE1mTXB1RzNRcGt4QXlDSzFDM0VES3JrVG5yTHdiYWx2QjM0bFZ0c1hVQlYxcjJWMXNhUzNMa1VnWGNnRXRwdXIwR2FUc3FYcGJ2MlY5TjlxMEs5cUFWM1lZTXJodTlxWUkxd3ZFdXE1b0x2WGNKY3dsT2tHcDg4WnB4LWhMQW9QYzBhOGstMzdB?oc=5"
+        },
+        {
+          "title": "Russia Switches From Motorcycles to Armored Vehicles—but Fails to Break Through Near Chasiv Yar, Video",
+          "source": "UNITED24 Media",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmxCbUMxSG1vRkZmekhPbHNBT2xMVmNHWENXVzRvbEVWdkhROG92cVdnczl2WDlZcTJSZHNjUERPQXpsNWhfX1htWktvd1l2V0VUcjFKdWs5aE8zYzlMdmFNb0pGTW5XRS05UXZzZV84M3BmNnUzMHJCZ1lCV1VkZDFTand5R09OUlNIVlJnN3MySzV5TkphRHQwc195NmNENWNfR2FsSmNzdDhsWGhsajlWczd0RnJ1X2UyTFlBcDNOWlVLTnpFSlRmeEFmT1BnYzdtQ2hLMUIya1h4RUk3S3dn?oc=5"
+        },
+        {
+          "title": "National Guard commander on battle for Donetsk Oblast: Russians definitely won't break through our defences in 2027",
+          "source": "Українська правда",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RTlk0YXg5VkoxaURtMXBEWFdKUXNRejZWZHlPM2xJWmNMMDd6a1o3djFRUXB4VmhSeEhNenVxbjJCYjVxaWIzVXg4a29PXzFIcFkxdUF0cWZWM095ZGVrTlhKdm7SAXBBVV95cUxOWFg0SFoyMlpzSHM5ZHVReWgtYmJMcGRGTXdmR0t5NmduRWp2MnM5aEZlb3NRdzJTWElGMkwzdXJTaTZrcm9JTzJJdGIyVHdTV09LRlZKeUh6YlhMUHlKbHlLX1Q0dU05QUtrZzBvaGk5?oc=5"
+        },
+        {
+          "title": "Russia Uses TOS-1A ‘Flamethrower’ Thermobaric Artillery to Destroy Ukrainian Personnel Concentration on Donetsk Frontlines",
+          "source": "Military Watch Magazine",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN1V1bVg3WmM1MW9WY2JsMEZzV1dFS1B4NzliY2lXeXIwbzNxRTVqQmpYVHU4UGwxZTRteGJXME5YVDJ6Y0k2YWhUWmJtY0x4UVJwTl9PZ2VwUzdSRzFTelR6SWlqOVNKaUljemliemFBT2NPMFp2SjJ0SkVfbDZvZzdEVDV5OEFXWFJwV1ZvQWhJYjRETHZwTm9wMkRJMGRXYXBWTWFrOFVDRWs?oc=5"
+        },
+        {
+          "title": "Defense Forces stop Russian armored breakthrough near Chasiv Yar",
+          "source": "The New Voice of Ukraine",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2kxcVhqSFZKbm1EOFM5T21DV1FrREF2ZnBIR3BXQzRCV09wNUJzWXRqOG5oTmlhYkhCanEzclZuakY3OXFxYV80N21tRWFhVnFLQ3RvVExHVDJDLWJVSUJfUEJnMkFkYTJtN0dMUEhrdVhCeEdMOWxkRXFzMWktTV83RFpabGxCNnByUnJvZTR3RXBReHdWeFBJUXVTNUIyX1ZfSDZZcmpYM1HSAacBQVVfeXFMUEwxUm9nSU05TUY2cnVpOXo5eUd3Z0RNWTN0TDJRdG4yM1dZalRQNjJnRTVoMlhpYUx4NGtVYVhmUHdpUm1GbkVITFpZTDR5VUo1bmpFbzdPZkZBckUzTFdUMU9sako5V3lZR3N4TGpJMm5vOEhHdHBoNktldll1MnVfRVUxVTZ2UnZVVmtNWGQ5TXE3eUVIcEJETGVTYV9QeEYxVDU3aE0?oc=5"
+        },
+        {
+          "title": "Ukraine Advances Across Three Front-Line Sectors as Russian Forces Face Mounting Tactical Challenges",
+          "source": "UNITED24 Media",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZUl0NW9VVVBxZGRfUzJheEh2TkF5dm9KRXVLc0lsblFtRk5lZnhSWmdBODhfRDhXVkxVdWJKSkx6T2pqRVJNdEZ2MGYzQk0tRFl5b2IyRzZwZ1A0WUJWS0FSdEdSbGE4Tm5zYno5VTlTdWFsOExZbXVVV0JGYnhDcFBFdmRvQllha3V1VEVGa1dpT3haUEs1SElRUnQ2NDExVEgwZlJUMG52V3pmVEZNNlZGUjRNSG5mSkQtaWk1SXIyOUdqcjVjVFkzdFhvRWtKemo2MlFvYW5EYkswY3pwSg?oc=5"
+        }
+      ],
+      "news_query": "Russia capture all Chasiv Yar",
+      "forecast": {
+        "probability": 0.04,
+        "reasoning": "Russia has held most of Chasiv Yar since 2025, but ISW still has not shown the whole town as captured. December reports describe Russian infiltration attempts west of the town and failed armored pushes. With only 11 days left and slow progress in this sector, the situation is unlikely to change."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:44Z",
+        "crowd": 0.13,
+        "best_bid": 0.12,
+        "best_ask": 0.14,
+        "volume": 149488,
+        "liquidity": 3539,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "4424733",
+      "event_id": "996000",
+      "event_title": "Pakistan military action against Yemen by...?",
+      "option": "December 31",
+      "question": "Pakistan military action against Yemen by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Pakistan takes a qualifying military action against Yemen by the specified date, 11:59 PM Yemen Standard Time. Otherwise this market will resolve to “No.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Pakistan, that directly impacts Yemen. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Yemen do not constitute a military action regardless of any damage incurred.\n\n“Yemen” refers to the terrestrial territory of Yemen, including its internal waters. Yemen’s maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of Yemen as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant military action, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the action based on a consensus of information available from the resolution sources or ii) 3 full calendar days (Yemen Standard Time) from the date of the first credibly reported evidence of the action. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. At the end of the third calendar day, if conflicting reports remain, the incident will be adjudicated based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of Pakistan and Yemen and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2026-12-31T20:59:00Z",
+      "url": "https://polymarket.com/event/pakistan-military-action-against-yemen-by-20260909",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.0505,
+        "best_bid": 0.036,
+        "best_ask": 0.065,
+        "volume": 48703,
+        "liquidity": 7406,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Pakistan walks a tightrope in Yemen conflict",
+          "source": "East Asia Forum",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEkxUTRrMG1RdHhKNXBOYlY1SEdWRXowdzFkZWtyQk04VU9UdjNvN3dqbkxsQnFjOWw1dG5CYlIyUVN6Q0FBS19ZY2hpWktvaEg5eWlfMDdsYUlLQ21aTGUzal9yWlFVNTFKa18weDJNWkZ3UWFnRms1U0dTcjNDdlNQckRiQVk0N3c?oc=5"
+        },
+        {
+          "title": "UPDATES: US War on Iran, Day 293 - 400,000+ Displaced in West Yemen Since September",
+          "source": "EA WorldView",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkWFVDbFBDZThWYkN4UUhDSGlZc0ljM0c0YWxXejh0Y1poQ0RlTmZzZUlITWxMWjRCOVBBaXNKUm9zLXFVblhRMWZ6dE5SLWp3REpVdEdOSm1ILUVkNnA0em10c1VRLUsxUUZGRlZhSnNkdGt3WFEzcFRn?oc=5"
+        },
+        {
+          "title": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities",
+          "source": "People's Daily Online",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sQXhPQmV4djhoRmg3amxuRmRCbkQwRHVaTnZCekt6bVFZX1FGckVhYjhPZ2FjZ2ZzdVljb1VEMzFzbElTWFE5WFM3Q3Azd0JZbUVPTGVyYlFnMWpraE1mUHFQTDM?oc=5"
+        },
+        {
+          "title": "Pakistan sending troops to Saudi Arabia amid Houthi attacks",
+          "source": "New Age BD",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wX2dhTHRPcEt1TldaMlhJRHdLMk1hbTJjQnR6eDk1NjJfdG44RmkxOTNLX2xhVGh6UlJzVGw2eEhETGhVb1BqVU4ycDFSNUJ5QXNDYkVHT0hJaVo3NzNsUFhJSjUtUWlXRkE0aU9n?oc=5"
+        },
+        {
+          "title": "Yemen’s Houthi leader threatens Bahrain, warns Turkey and Pakistan over Saudi military ties",
+          "source": "مركز سوث24",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55VFVwOFpqWkx0QWw4alN1bUJnaHo4cEZ4cDFtRkhULTFNa3BaQ0w5aVJNRVp4eTBJRXhZbVZtdE52ZjFjczEzZkxlbWhGNzcwZl9odzNn?oc=5"
+        },
+        {
+          "title": "Yemen Civil War (2011-202?)",
+          "source": "GlobalSecurity.org",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iNGo1SFJvQ1dveTM1aFRiSGIzMlUyeVlqS2ZubklzNnc3anpRVTNSa3VmNXl6dTZZTUprbHY0a3VYa0N5UW9DaURqQk5rZFdfOXpRTVBBOE9nUDk2RWRlVG9mVGdrRWtCT3A0bA?oc=5"
+        }
+      ],
+      "news_query": "Pakistan military action against Yemen",
+      "forecast": {
+        "probability": 0.07,
+        "reasoning": "The Saudi–Houthi war has escalated, Pakistan is sending troops to Saudi Arabia, and one report says Pakistan is considering airstrikes at Saudi request. However, no final decision has been reported, and Pakistan has historically avoided direct strikes in Yemen. Eleven days is a short window for such a large policy shift."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.0505,
+        "best_bid": 0.034,
+        "best_ask": 0.067,
+        "volume": 48703,
+        "liquidity": 7692,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5194659",
+      "event_id": "1116430",
+      "event_title": "What will the median home value in the US be on December 31?",
+      "option": "<$403K",
+      "question": "Will the median home value in the US be less than $403,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in the United States on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for the United States (Parcl_ID: 5826765). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 2000, which is the median square footage for homes in the US. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/57)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-the-us-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.46,
+        "best_bid": 0.451,
+        "best_ask": 0.469,
+        "volume": 31531,
+        "liquidity": 3054,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Median Home Price By State: How Much Do Houses Cost?",
+          "source": "Forbes",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG9Uc21UdWt5VWZ0Zkd2d0Nhekl6eHhaUEdxZ2FyeFdMYlRZWGZsTzdLWk53VVZNMDFEY2t3V0lOLWRwZWNKd3drQVo3ajV6SXdRVG1iTjVUbGw0T2RPN1VqRWpGNFlzYjlGVUVFdklyQTJ5OUoyLWR3cDNoZjBXZ0FZSlZ2TnJM?oc=5"
+        },
+        {
+          "title": "Existing-Home Sales Decreased 6.2% Month-Over-Month in November, According to NAR Report",
+          "source": "National Association of REALTORS®",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWZLaEJVMVZTcGtsdGFiWkNST0RvRU0zZ2tUUk5CNGlGVGtPZHkwdm9aVWh6SFVLdHFsemw2ajFjeENzbnNobHBjR1ZGRVBOVUdySjN4MnJISVBuVUJUR2JEdDFXNVhBOEhxcGlkaWJMWmI1WUliVU9xMFMySDNPeU83aFlYdm1wNUljSktnQQ?oc=5"
+        },
+        {
+          "title": "Felix Nikolas Prehn on the cost of buying a US home",
+          "source": "NJBIZ",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93dlA5b1lQM1VtMXcyNGFnUVVqMUdua1pGdmVDcURGcEI3YndTWnM0czdBc01NS2JjUEFWZDNxaFFsV0w0TEZNUlIwbWJkNlB5Y0FLakJ1VW5Mby1oMGpPcTRRM2h4Zml4aW5QWEQ4b3VxRnFPZEFGMW1B?oc=5"
+        },
+        {
+          "title": "Redfin flags 5 U.S. metros where home prices fall as much as 11.5%",
+          "source": "TheStreet",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlJvMnc1ai1QWXdSY3BULUZxdW5sZkVpbmhNRkJfdkMzY2VHaFZHcGhIUUdqcUhaQmdaaGRhb3BUS3d3NUVEU0FHWU0wQ1VCZGNNWHV3RUdfNXJ6QnpRYTN1MTBDWXBQdjM3b3ptQWJJMkFLZjlWY1BoREZYUV8wYVJhZUFnN1cx?oc=5"
+        },
+        {
+          "title": "Housing Market Predictions For 2027: When Will Home Prices Drop?",
+          "source": "Forbes",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSU9xYzQ3cnBpZ2NDSTBMeXJXUmoyWkNGX1NNLUpHQUhzdTVONG5CcGVxWW5KUDhBN1ZnME9XNDczZjZtZzc5aF9uQ0xDS3NfMUI3b2hPSDV5Sk5ZUWpyc2JGcjJDVnhqOE16cnppVlpmMHBQT21sXzdYMEU5TlhSOFRERGRydmc?oc=5"
+        },
+        {
+          "title": "What 2027 could bring for mortgage rates and home prices",
+          "source": "Axios",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWtaME5wcS15V3VyalpjalN1TmFfVlRheHNKaklPMHN2Zk5CVWN2QmpHWG1DZ0gwMnZKTWFray1DcnBEM3ZUcXN0RWZfYUJaeDQ0b1gxdzVZZXBFT2ZDU1VrQXFrNERvZFZVNWZCbVFTM1BIQnFQaDZPY3F1OXJZdVd3?oc=5"
+        }
+      ],
+      "news_query": "median home value US | median home value US December economists forecast",
+      "forecast": {
+        "probability": 0.2,
+        "reasoning": "Parcl's national index was recently about $204 per sq ft, roughly $408K. Getting below $403K would need a drop of about 1.2% in under two weeks. Prices are falling about 3% a year with some year-end seasonal softness, but a drop that size this quickly is possible rather than likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.46,
+        "best_bid": 0.451,
+        "best_ask": 0.469,
+        "volume": 31531,
+        "liquidity": 3078,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1013244",
+      "event_id": "121853",
+      "event_title": "Which artists will release new albums in 2026?",
+      "option": "Frank Ocean",
+      "question": "Will Frank Ocean release an album in 2026?",
+      "rules": "This market will resolve to “Yes” if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to “No”.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-02T07:59:00Z",
+      "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.2695,
+        "best_bid": 0.252,
+        "best_ask": 0.287,
+        "volume": 17377,
+        "liquidity": 4484,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know",
+          "source": "Complex",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlM2MEU4Z3M3bzJPRkdJbHZCVmwwNW5HS2VvcEhuY1JYM2NKdjJDdGU0TW41ZlVxTWlSQXVtVEY5T09qSF9HMjRUUFFSak5TTkpqV2N3ektvMjhtWWNMSzBmMEpLQ2xRSnp4M1ZDUEJGXy1OekNaNlNfN3ZQS2J4bG83NE9Ycm92cy00NnNxMmtIb2s?oc=5"
+        },
+        {
+          "title": "Frank Ocean's Cryptic Post Fuels Christmas Album & Film Rumors",
+          "source": "HotNewHipHop",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcl9Yb3N4LWVmQjVTMXFvMGJZZ2I2cjdhWW1SMjRZTWk3Y1E2LWJXMER5ZEJBT18xVzdSbHphZmtFQnlMZHh0U0dYRi1wZFZLX0wwQ2c5ZzRCUVl1Zzd0dWlOQ0dLRGxXT3JmazVjcmdQVk1VWDNJZ2huWGRmNDJaSjA0aTNpOEJE?oc=5"
+        },
+        {
+          "title": "Frank Ocean is just a guy, not a god",
+          "source": "The Michigan Daily",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUptT1UweFZSXzdBNVBLdEpOTndMS2xnQkUyUGxZbFZGNzk5U21vT3ZXR2xNWUpwZFd0QWRxRVFDWGpDUUxiTnBnX0huVnE4SHMtYmVnOWw0S2JUNEpOY1pKLTJkRkxxZDBaaElhcGlMMTBYVkpJWi1XaTNyRkwxQnBsVQ?oc=5"
+        },
+        {
+          "title": "He’s Coming? Frank Ocean Fuels Christmas Album Buzz With ‘Remember Me’ Post",
+          "source": "That Grape Juice",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3NJdUVDWUhxb0tWcEd0dWFOV3FQeE5GUTktMmt5cG8zQ0lCektxM2ZwMW5VQ2I2akItTUxOYV9IVG1TSTVyRzZEUGN4MTZ3LUxlR2VwV01RYVNrTW9MLVlCOU5aaW1EeU1vTlRIZ1dRUXQ2ejRBM0xvVHNJMlA5UEZaZ3dkc3dPdGNkU2lrb2tzeTdYSWhBVFVmbjhoeFhCUFduVUNNbzlncTA?oc=5"
+        },
+        {
+          "title": "Did Frank Ocean Just Tease His Comeback With Two Words?",
+          "source": "The Early Registration",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcXpUOW9MUVRpRlpJY3ZmNHJqRDVESzZVTmYtaU9zMmRkUU5oU3RiTzlPVkhwQlplU1pWU004OVh6Qm5WVVlJTWMzUlVaOHBGanpoX0JCZWJXUnJtdWNLY0RqZlhwT3lXMzFxTm5fa01icTExdEdKNk1RcWFic2dPUUdtTG9aYk1IVG9YUQ?oc=5"
+        },
+        {
+          "title": "Frank Sinatra - Singer, Actor, Rat Pack",
+          "source": "Britannica",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BQXBSV216S21nZEFCZ1JUdURZNVFpRmJsbXozV2ZIUmMtNVYyeF9DNFpwVWt4S0cwZlcyU21Da1V6b2dSM0c4cFV5MVZuUThfWkpSMWhQLU5MSnNrSjlkbkd4RElnR1ZWRFl1UVlkWFc4U2Jy?oc=5"
+        }
+      ],
+      "news_query": "Frank Ocean release album",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "A cryptic 'Remember Me' post and unverified claims of a surprise Christmas Day album and film have fueled speculation. Neither Ocean nor Apple has confirmed anything. He has a long history of rumored releases that never happened, though Blonde did arrive as a surprise."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.2695,
+        "best_bid": 0.252,
+        "best_ask": 0.287,
+        "volume": 17377,
+        "liquidity": 4868,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2420427",
+      "event_id": "552316",
+      "event_title": "Nigerian Presidential Election Winner",
+      "option": "Peter Obi",
+      "question": "Will Peter Obi win the 2027 Nigerian Presidential Election?",
+      "rules": "Presidential elections are scheduled to be held in Nigeria on January 16, 2027.\n\nThis market will resolve according to the listed candidate who wins the 2027 Nigerian presidential election. \n\nThis market includes any potential second round. \n\nIf the results are not known definitively by October 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the results of this election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve solely based on official results as reported by Nigerian government sources, including the Independent National Electoral Commission (https://www.inecnigeria.org/).",
+      "topic": "Politics",
+      "end_date": "2027-01-17T04:59:00Z",
+      "url": "https://polymarket.com/event/nigerian-presidential-election-winner-20260602162945585",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.15,
+        "best_bid": 0.14,
+        "best_ask": 0.16,
+        "volume": 57859,
+        "liquidity": 90207,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Nigeria Elections: Can Peter Obi win back voters as his movement loses momentum?",
+          "source": "BBC",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMGRzMlI0VS1QcmtRd1BTbTRVZWZwVjdlTS1ZZUx0VGtqNnNmRnBndm16bExaTWVlZFdCX01hc181Y0hqSmZ6M2c0U2tocldUYnhYckxkNHVDWTg?oc=5"
+        },
+        {
+          "title": "Peter Obi",
+          "source": "Britannica",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xaWstandseTlzdERNOEs1UGFJejJ1NnFSa01wOG5WZ0ZJWVJIeW5yUjlObU5KdUVPelBuekFzaU03UHNRdk5Rdm9mVG5Jbm9qUk93UUpsT0FDUQ?oc=5"
+        },
+        {
+          "title": "We don't need Obasanjo's endorsement; we can win the election comfortably - ADC chieftain Watch full interview: https://youtu.be/SqdmN_yQL24 #trusttvnews #SundayPolitics #Obasanjo #PeterObi #Atiku #Tinubu",
+          "source": "Instagram",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWGl1SXNyMlFNS3NfSWVsSmZvVVJ0dTk2MF81TU9PN1JoeHM2T05rMVgyQ3ZZWnB0UXptLTlRdVZWMFZoTGJERFBLUUhPb0ktNEx5SmpR?oc=5"
+        },
+        {
+          "title": "Three Scenarios for Nigeria’s Knife-Edge Presidential Election",
+          "source": "Bloomberg",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWQxU25TRUdxWjJzc2xJdzVpLW9RNi10TTZ4bXdwWjlhX2M0b1FfSzh4VHFLelZwT0RWX3RwNmU1TWxUcTJUai01alNZbjVvcU1aSkNzbGw2eG9RM3RHUjJXRFkwcTF5ZTgtY0ZxYTktdXVLVTk5bTlWVVJLNlVseFpmM0xRNWZ6c3ZjR2p3UVBiaDZ1cTZyWVFLOS1FaDRTQzZQMjNLWF90c24yVk9CYm0tM1MwS3RXR2IyeFBkMDA?oc=5"
+        },
+        {
+          "title": "Atiku or Obi? Nigeria's opposition struggles to pick a single flagbearer",
+          "source": "BBC",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBalVUWEFIQzNSVk1tbnVmVUIzaUZaMDdJRThSeGxxdjRic2psby1qZFdJQi13ZU9LWkw0czRxN2ZHX3QtSHY0S3RmRWpjT3BHQ01hMUtUQVNOWVk?oc=5"
+        },
+        {
+          "title": "Nigeria 2027: How Obi beat Tinubu in Lagos – and whether he can do it again",
+          "source": "The Africa Report",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanZSUzJ2blVuWjQ3SUZvNjV1aG5zaTc4eDk3eXJ4Z1JVVnM4VEM2NlRSSDF3WW9GcWxjM0J2VzQtUUxnTVlOZFN4TGFpU1RnSGc4M011a3psc25Yd2xjYm5pZFAyLVRUMlA0cGJXTzMwOHRCdGJtQlhHY0dwUGxHVFpnTnZTVXFGSkJMcFVjOFBTYVJYR0hQODFtSEI4a2RVZDFaRy15MA?oc=5"
+        }
+      ],
+      "news_query": "Peter Obi win Nigerian Presidential Election",
+      "forecast": {
+        "probability": 0.18,
+        "reasoning": "An unweighted SBM Intelligence survey shows Obi (NDC) leading, and Tinubu is unpopular. Still, Obi led polls in 2023 and finished third. Bloomberg's scenarios favor Tinubu in a runoff because of the ruling party's ability to mobilize voters, or Atiku if he stays on the ballot."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.15,
+        "best_bid": 0.14,
+        "best_ask": 0.16,
+        "volume": 57859,
+        "liquidity": 90207,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5194712",
+      "event_id": "1116437",
+      "event_title": "What will the median home value in Chicago Metro be on December 31?",
+      "option": "$318K - $323K",
+      "question": "Will the median home value in the Chicago Metro be between $318,000 and $323,000 on December 31?",
+      "rules": "This market will resolve according to the median home value for all property types in Chicago Metro, IL on December 31, 2026.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe resolution source will be official data from the Parcl Labs Sales Price Index for Chicago Metro, IL (Parcl_ID: 2899845). The settlement price will be calculated by multiplying the published price index value (price per square foot) by 1500 square feet, which is the median home size in Chicago Metro. Parcl is set to publish this data on December 31, 2026. If no data for December 31 is released by January 10, 2027, 11:59PM ET, this market will resolve according to the most recently published data. (see: https://app.parcllabs.com/prediction-market-resolutions/62)",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-the-median-home-value-in-chicago-metro-be-on-december-31",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.063,
+        "best_bid": 0.05,
+        "best_ask": 0.076,
+        "volume": 20267,
+        "liquidity": 4008,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "By the numbers: Chicagoland real estate in 2026",
+          "source": "Chicago Agent Magazine",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXRHYVU2RnFOLWVucm5TdUlxNHNITnJUbGV4U295TTdGdVg0emhEWDI2Ri1EUXJiVkplSU1weExFUVNLSWY3ZU43XzZyVm1MSW91YXpwZjJ0eHJMYUVhUFNTUlJLa2tDdmxPU0VFb0h5clE5Vl9jYnNnaDcxY2MzQWtoSGxiTTI4aGVQYWRtRUxJTU91U0E?oc=5"
+        },
+        {
+          "title": "Chicago Housing Affordability a Key Concern as Prices Jump 11% in 1 Year, But Larger Framework at Play",
+          "source": "WTTW News",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeU9ycmEzY2trN3pWU0RRNTZCMXRlZjRPXzRZS1hPeVRwbTNxU18ya0hmZGxDNGdtaFdNT0w3V0dhTkViTlJ3VDJITTBEU0VaNVVTcDY3VG1fSGQzSFV1aDVjcnV4ZEtkaXlJYkdoNG1MZWhsWk9uQTFZajFzRGZ2SHNucUpBaHJUbTNPc2phelNKRzFpUXhpU0dFQXpocTIyNDlLVV82X1ZIZw?oc=5"
+        },
+        {
+          "title": "Why the Hottest Market for Home Sellers Right Now Is Chicago",
+          "source": "WSJ",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd241M3Fqem5CZVZPZXFMTmlKakJpMGlURFVoYjBhRUxIdkw4UlFleXpqUktya0lUQ1FKSm11d3JIMjEwZVRWZHU3NnpkaWl0NGMxY3BPcFlrZGZPSHVaaW83QXd6RlJyNTVROFNGNnNrM3NHQkdfeHc0eng3ZFBSc0FrZTJtYjh6VS1sRzNidTdSeVlTcVItNGV1czVOSjNJMFZQUXdDRVg?oc=5"
+        },
+        {
+          "title": "Chicago home prices shot up 11% in November while the nation’s were flat",
+          "source": "Crain's Chicago Business",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkpQcFczdTF6YjZYbTI3Q09jUmhVVUtIdWFSNVJqakJUeUlDWU9JUXdCNzUwREI2TWZqTWRtaEMtSkFBSjZsclVhTlp0V3RYSnhkUXNnanR0ZkpRLURMa2l0N0YyNU1fdE1wckJRVTE3Z1g5cFR5d3hURTNUUm0yYmpzMkRTcFN6OE1JV1lVSndfbndod00wNUFJRnNvaUk?oc=5"
+        },
+        {
+          "title": "Metro Phoenix Home Sales Fall to 2026 Low in November",
+          "source": "JournalArta",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzVoSDFuRV9qOG1uOThuMDQ3M2xNaGJQbDNBLXo1YkUxSG05UzV3S1JEcm40NFJ6NVNzSVZFTUFGTEJuVVNJMExVSlRnOHI3SnpTS011UmliVGhzYjlyOTF6ajZULUJOMVlfcV9RTVVZTHM5aUFOamhsSXdSVG9DM2R2Zw?oc=5"
+        }
+      ],
+      "news_query": "median home value Chicago Metro | median home value Chicago Metro December economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "Chicago prices are rising faster than the national market. A $5K range is only about 1.6% wide, and I could not confirm Parcl's current Chicago figure. The range is probably near the current value, but daily index swings make landing inside it far from certain."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.0635,
+        "best_bid": 0.05,
+        "best_ask": 0.077,
+        "volume": 20267,
+        "liquidity": 4083,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1686673",
+      "event_id": "121853",
+      "event_title": "Which artists will release new albums in 2026?",
+      "option": "Taylor Swift",
+      "question": "Will Taylor Swift release an album in 2026?",
+      "rules": "This market will resolve to “Yes” if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to “No”.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-02T07:59:00Z",
+      "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.0535,
+        "best_bid": 0.031,
+        "best_ask": 0.076,
+        "volume": 25951,
+        "liquidity": 3811,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Taylor Swift Tops 2026 Billboard Canadian Albums Year-End Chart With ‘The Life of a Showgirl,’ Drake Makes the Top 10",
+          "source": "Billboard",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclNKYklCaGRRc1VzbUJPVy0wcXF1QVJzSFp3NTM0eUdRTHlLb1JhbllhcmlJNmVobVVPVUNaa3FCUFVXUU42R0NaY2h5RVJqZnZTaE45VGxYRENQQmU1VnRRVGhUb0RGa1VRLWp0Wmtia21Bb2RCUVJVVndGcXQ5RA?oc=5"
+        },
+        {
+          "title": "Taylor Swift's 'Life of a Showgirl' Tops Chart With 4 Million Sales: 'I'll Cherish This Feeling Forever'",
+          "source": "Rolling Stone Australia",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTFJQUhsc19HTHo4UEs4Wl9kUmhvak1FVEtORGFPQjk2Qm1tajg1d1c4UVBXOHFWLUVpcTVLMkhBemh1aWdNeHhyZG9jaFpGdlNaUEF4OEh4UThQVlFqWkR0aWJMNkZTa3Z1SlZnT1ZHQTYxMmluQVhIa3hrSk5SRUdFcXlBV0JKY2pic1F1Q1JPRDR0NHJRNWhGZFRBOVdVV0xGdE5zZ3ppQQ?oc=5"
+        },
+        {
+          "title": "‘A new album is coming early next year’: Taylor Swift reportedly has big plans despite pregnancy rumors",
+          "source": "Yahoo",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWxldFM3c1o5TV94RTV5RGlESTR0SkdTRG9fZGFhbE1XQ09VMDJkWjJPdHlnd2hrODRzaFZyR0w2TkFFTEJwUU1kNHlZZzYxVU5uMHE0cllMZ0VIemRqaTgtYmUzQkxGS2Z1dlk0VFBFS21MdkZ2azBVc2FUeUxzRnFxRUVVYlpaeXZUUW1EUWd5eVRjMVd4ZnI5WHhPdDUyMWZXTnZJTzBVRzA?oc=5"
+        },
+        {
+          "title": "Taylor Swift planning new album release in 2027 amid pregnancy rumors, report claims",
+          "source": "The News International",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWpDQkJGeGVQSm80QjJ3eFR2R01NT3owTEN6Y3l4b2ZHWVc1M3VWXzRSVnF3eno5WmMwLUJZb3ZidXUteXdLUlM1dDVkT19FTjB5ODBtTmxTODJlclpBMjBpc1ZSZFRoUmV0UWh5RWx3ZFJxeUhYcWxNZlB5VkRqVkJvaWRfd09ySjJSYjVqaGdzVlJ6T241clZBMUFJb2NTTl9ZODY5dFBGMXp2VHY2RlA0SjJ4bXNzVlpnSU9pOGJsWGvSAb8BQVVfeXFMTmU0NlFZdE1KYnFETWJnVFRkQjlMUXE1QVNEbGFzQTdlRmI4VUV5N3hLcU9zTnVtdjlpXzhVRTIzc1ozR3FrdllDZ0IteWFITG16UTdXMGg4RDN3R3E5enNUN3U4Z2ZXS2piSC1CbnRXTS1hZ21iMHNaVl9UUjlIUkxvYUtaMmJYUU5ySUZDUEVKcHFXUHJkT0xUNWQ0OVlfczRGdUZtMTlXVW1OZWN5bC1rNWxYbVBQbXNabHNvRDg?oc=5"
+        },
+        {
+          "title": "Why Fans Think Taylor Swift’s Birthday Dress Is an Easter Egg for Her Next Taylor’s Version Album",
+          "source": "ELLE",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnQ3TWNndjFQU3BYYmdCcHY2UGdOODZuVk42Wm9kZk9VbDlYSXpYa2M5QlZ3b3pRRFF2RW0xa2ltMFQybS1reUozcEZKclI4bkNjWmRxa1VlMjFnZWUtTzNyc0J6dVVud1ZKRFlmTVBpdXNNNmkxY21GUklvdml1WGx3Z3ZMbnpROWkwNEtBZnIyQjNveVRPQkY4cDFmN2xLdkZHR2VxWW9sMHZURENPY0tB?oc=5"
+        },
+        {
+          "title": "Taylor Swift’s Next Taylor’s Version Album Could Be Closer Than Fans Think",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXFQcjBmN25rcjBKQWxtczlzUTVkSnQ0S1ZaVFNCNklvX3dESlVOTDV3emFBSXVHcS1jbDRwbkdrR3l3RENzZzRweUxxUTVpQTg0aHF1aWpCd2VHLXNWMERTN0VGWUd0cGd6b3pXdXFIMHNieXpYVWZjM1VUS0h3UHhMa180OXRxelRvVkZmcXNBN0FuNlRUal9rMFdvS19ZN2hhaUgzakQ0SkM3QlB2VjdrU3VBTGdVSlFqVGxEb3BhT18xWVJ5SzM1ZzdZZms?oc=5"
+        }
+      ],
+      "news_query": "Taylor Swift release album",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "Her latest album, The Life of a Showgirl, came out in 2025. Recent reports point to a new album in early 2027, and there is no announcement of a 2026 release with 11 days left. Re-recordings mostly made of previously released songs would not count anyway."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.0535,
+        "best_bid": 0.031,
+        "best_ask": 0.076,
+        "volume": 25951,
+        "liquidity": 3811,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "3359139",
+      "event_id": "800948",
+      "event_title": "Apple’s Market Cap end of 2026?",
+      "option": "$4.50-$5.00T",
+      "question": "Will Apple’s market capitalization be between $4.50T and $5.00T at the end of 2026?",
+      "rules": "This market will resolve according to Apple's public market capitalization at the close of regular trading on the final trading day of 2026.\n\nIf the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this market is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/apples-market-cap-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.635,
+        "best_bid": 0.62,
+        "best_ask": 0.65,
+        "volume": 14813,
+        "liquidity": 2394,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+          "source": "Yahoo Finance",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUJvUVFmS0pMbndBSTYyY1ZEOEgtUVMtaUg3d3hDcm80QjNVRFVrUnRHTUxybUtyUHRsRnFZNHpoYWcxUUI1SUpxMGl2aENEZXBTZmZvZHFuaElzS09UYzB6dVZSM2xORFFMQ1RJMnZnNG9KMlVCdm9JODdqa09rVzFocjJRUmw3R084RVdoVjFoUQ?oc=5"
+        },
+        {
+          "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+          "source": "Nasdaq",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2l3R2lDX2RwUVN2QXcxSWE3N2ZlT2U3Q2ZFblBQYk5WOHoxUmxycmhDQjM5ajBsX3lTQWZ6aUN3ZXpUdXdHWkRMWUtlQUxNTFRQMDdoY0JER0FFWDhSWkdxYnVuOEM5UUxoa0FTSVdGWDRaa21CT3BINld5RDR4bFJzVHo2M3hibXNQeHZFd0tFb1NqQnZfM201U2Fzakx1TGRmN3QzZ2d3NzNTdVhGdzFwUXEzbTZwakI0?oc=5"
+        },
+        {
+          "title": "AI Bubble Fears Drive Money Into Apple, Pushing Market Cap Gap Over No. 2 to Record $1.7 Trillion",
+          "source": "BigGo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRDlmUUo5NjItdU9RUUZ1QWR6RUhwXzh0ZkUyaW5ScWlsTzdjMmpqeUU0X2dBNzB3R0ZXVEtIbkJ1cFMzY0xJSUVaVG1XY3FBOVlpWmViZ3BiU2JMajFseXhPMjlpN2IzQ1FJSXVob0xMZ2ZmdlE?oc=5"
+        },
+        {
+          "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+          "source": "The Globe and Mail",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWFM2bXZaWXh2RHVQZE84UXpPUzZrSXZERnpSbk1ZMFhOa2dQWVJNQWV5bG10NU9ORmxoV0FaOXoyY3QxeTd2Um5Hc0FPYVZUSmJZUFBDMmtOaldmblZ6SmNpWDRYNGxmV1BLMi1tdF9qZlNmSXp6TlFiMkxndkFzUXhEY2FWYUhCTlpqWUdjNnlqNlJpdmtjWlpYeHlKX1RYTnFLUV9yQkNwdWdySENnVW0tRXdxZ0VnUXVpbEM4UlFWRTBqVzgydXlfOU9aZGNOQlozdHZyOGpkNURZazFRNQ?oc=5"
+        },
+        {
+          "title": "Apple (AAPL) Holds Top US Market Cap as AI Bubble Fears Shift Investor Money",
+          "source": "GuruFocus",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmI0YkJzMzR6WlRtazVPTkd3YkVnUWZvREduVG1JOE45Y2F0aEN5cDc4Q2RCVWdWZWtGMEUzQmZjVENHaUlWNTE0UjNPVVlKYlFCUUEtOXRZeUdIWmI5SjlCb013YVplWjRFN0JqUmxMSkpSRGtUVWx4dU1mRXRmSV9RUzF4Q0xrUG5VRkk3UE9hZVhIZjJlRjZmY29PSUZMdGVSMWI1SGdsT2JNNXhHbklOcw?oc=5"
+        },
+        {
+          "title": "Is Now a Good Time to Buy Apple (AAPL) Stock?",
+          "source": "Nasdaq",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VjJLdjR2MmVkXzc2UG5sYTRyZ1YwUTJ4S09rcHZ5NjYyYnhJWjJYNlAtVVF5SC1aVHEwMFpLNHFDdmw1SDR3eDdMaTl5V0RIRDZxWWUxeHlXNzU1SUVvR0RHMDBvelVVaE9DZTlCRXdPQVc0?oc=5"
+        }
+      ],
+      "news_query": "Apple market capitalization",
+      "forecast": {
+        "probability": 0.61,
+        "reasoning": "Apple's market cap was $4.908T on Dec 18, inside the $4.5T–$5.0T range and about 1.9% below the top. With 8 trading days left and typical volatility, falling below $4.5T is very unlikely. The main risk to this range is a rise above $5T."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:45Z",
+        "crowd": 0.635,
+        "best_bid": 0.62,
+        "best_ask": 0.65,
+        "volume": 14813,
+        "liquidity": 2279,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "3359140",
+      "event_id": "800948",
+      "event_title": "Apple’s Market Cap end of 2026?",
+      "option": "$5.00-$5.50T",
+      "question": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+      "rules": "This market will resolve according to Apple's public market capitalization at the close of regular trading on the final trading day of 2026.\n\nIf the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this market is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/apples-market-cap-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-20T01:49:06Z",
+        "crowd": 0.335,
+        "best_bid": 0.32,
+        "best_ask": 0.35,
+        "volume": 18174,
+        "liquidity": 2612,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+          "source": "Yahoo Finance",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUJvUVFmS0pMbndBSTYyY1ZEOEgtUVMtaUg3d3hDcm80QjNVRFVrUnRHTUxybUtyUHRsRnFZNHpoYWcxUUI1SUpxMGl2aENEZXBTZmZvZHFuaElzS09UYzB6dVZSM2xORFFMQ1RJMnZnNG9KMlVCdm9JODdqa09rVzFocjJRUmw3R084RVdoVjFoUQ?oc=5"
+        },
+        {
+          "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+          "source": "Nasdaq",
+          "published": "2026-12-06",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2l3R2lDX2RwUVN2QXcxSWE3N2ZlT2U3Q2ZFblBQYk5WOHoxUmxycmhDQjM5ajBsX3lTQWZ6aUN3ZXpUdXdHWkRMWUtlQUxNTFRQMDdoY0JER0FFWDhSWkdxYnVuOEM5UUxoa0FTSVdGWDRaa21CT3BINld5RDR4bFJzVHo2M3hibXNQeHZFd0tFb1NqQnZfM201U2Fzakx1TGRmN3QzZ2d3NzNTdVhGdzFwUXEzbTZwakI0?oc=5"
+        },
+        {
+          "title": "AI Bubble Fears Drive Money Into Apple, Pushing Market Cap Gap Over No. 2 to Record $1.7 Trillion",
+          "source": "BigGo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRDlmUUo5NjItdU9RUUZ1QWR6RUhwXzh0ZkUyaW5ScWlsTzdjMmpqeUU0X2dBNzB3R0ZXVEtIbkJ1cFMzY0xJSUVaVG1XY3FBOVlpWmViZ3BiU2JMajFseXhPMjlpN2IzQ1FJSXVob0xMZ2ZmdlE?oc=5"
+        },
+        {
+          "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+          "source": "The Globe and Mail",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWFM2bXZaWXh2RHVQZE84UXpPUzZrSXZERnpSbk1ZMFhOa2dQWVJNQWV5bG10NU9ORmxoV0FaOXoyY3QxeTd2Um5Hc0FPYVZUSmJZUFBDMmtOaldmblZ6SmNpWDRYNGxmV1BLMi1tdF9qZlNmSXp6TlFiMkxndkFzUXhEY2FWYUhCTlpqWUdjNnlqNlJpdmtjWlpYeHlKX1RYTnFLUV9yQkNwdWdySENnVW0tRXdxZ0VnUXVpbEM4UlFWRTBqVzgydXlfOU9aZGNOQlozdHZyOGpkNURZazFRNQ?oc=5"
+        },
+        {
+          "title": "Apple (AAPL) Holds Top US Market Cap as AI Bubble Fears Shift Investor Money",
+          "source": "GuruFocus",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmI0YkJzMzR6WlRtazVPTkd3YkVnUWZvREduVG1JOE45Y2F0aEN5cDc4Q2RCVWdWZWtGMEUzQmZjVENHaUlWNTE0UjNPVVlKYlFCUUEtOXRZeUdIWmI5SjlCb013YVplWjRFN0JqUmxMSkpSRGtUVWx4dU1mRXRmSV9RUzF4Q0xrUG5VRkk3UE9hZVhIZjJlRjZmY29PSUZMdGVSMWI1SGdsT2JNNXhHbklOcw?oc=5"
+        },
+        {
+          "title": "Is Now a Good Time to Buy Apple (AAPL) Stock?",
+          "source": "Nasdaq",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VjJLdjR2MmVkXzc2UG5sYTRyZ1YwUTJ4S09rcHZ5NjYyYnhJWjJYNlAtVVF5SC1aVHEwMFpLNHFDdmw1SDR3eDdMaTl5V0RIRDZxWWUxeHlXNzU1SUVvR0RHMDBvelVVaE9DZTlCRXdPQVc0?oc=5"
+        }
+      ],
+      "news_query": "Apple market capitalization",
+      "forecast": {
+        "probability": 0.36,
+        "reasoning": "At $4.908T on Dec 18, Apple needs about a 1.9% gain by the last trading day to finish at or above $5T. It traded above $5T earlier in December, and with 8 trading days of normal volatility that gives roughly a one-in-three chance."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-20T01:52:46Z",
+        "crowd": 0.335,
+        "best_bid": 0.32,
+        "best_ask": 0.35,
+        "volume": 18174,
+        "liquidity": 2428,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01XTikoxd9FQ5Fpao3SHc5Kr",
+  "forecast_at": "2026-12-20T01:52:44Z",
+  "usage": {
+    "input_tokens": 18,
+    "output_tokens": 6582,
+    "web_searches": 14,
+    "cache_write_tokens": 38290,
+    "cache_read_tokens": 202059
+  },
+  "cost_usd": 0.3218,
+  "research": {
+    "searches": [
+      "Parcl Labs home price index December 2026",
+      "Frank Ocean album Christmas 2026",
+      "Chasiv Yar ISW December 2026",
+      "Peter Obi ADC presidential candidate January 2027 poll",
+      "Apple stock market cap December 19 2026",
+      "Avengers Doomsday opening weekend box office domestic",
+      "Avengers Doomsday Monday box office",
+      "Pakistan airstrike Houthi Yemen",
+      "Parcl Labs Chicago home prices price per square foot",
+      "Avengers Doomsday second weekend projection Christmas",
+      "Nigeria election Tinubu Obi Atiku Bloomberg scenarios knife-edge",
+      "Chasiv Yar fully captured ISW assesses",
+      "Pakistan Yemen airstrikes Houthis December 2026",
+      "Avengers Doomsday opening weekend $ million Sunday estimate record"
+    ],
+    "sources": [
+      {
+        "url": "https://www.parcllabs.com/research",
+        "title": "Housing Market Research - US Home Prices -3.1% YoY, MSI 5.64",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/",
+        "title": "U.S. Housing Market, Live - US Home Prices -1.1% 1Y, MSI 5.53, Price Cuts 43.4%",
+        "age": null
+      },
+      {
+        "url": "https://leaked.news/article/median-home-value-will-fall-outside-419k-and-423k",
+        "title": "U.S. Median Home Value Will Miss $419,000 to $423,000",
+        "age": null
+      },
+      {
+        "url": "https://www.parcllabs.com/prediction-market-resolutions",
+        "title": "Prediction Market Resolutions",
+        "age": null
+      },
+      {
+        "url": "https://solanacompass.com/projects/parcl",
+        "title": "Parcl on Solana: Project Review, Programs, Token, Metrics",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/polymarket/0xd5734dd2e09b67f3193f5c2d642f40a459a7923d979ed8dd9d50b5aa79e5437c",
+        "title": "Will the median home value in the US be between $403,00…",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/what-will-the-median-home-value-in-the-los-angeles-metro-area-be-on-december-31",
+        "title": "What will the median home value in the LA Metro area be…",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+        "title": "What will the median home value in New York City be on …",
+        "age": null
+      },
+      {
+        "url": "https://www.parcllabs.com/articles/parcl-labs-price-feed-whitepaper",
+        "title": "Parcl Labs Price Feed Whitepaper - Parcl Labs: Real-Time Real Estate Analytics & Intelligence",
+        "age": "1348 days ago"
+      },
+      {
+        "url": "https://www.parcllabs.com/research/articles/methodology/parcl-price-feed-v2-white-paper",
+        "title": "Parcl Price Feed V2 White Paper",
+        "age": "81 days ago"
+      },
+      {
+        "url": "https://www.complex.com/music/a/markelibert/frank-ocean-remember-me-christmas-album-rumor",
+        "title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://thatgrapejuice.net/2026/12/hes-coming-frank-ocean-fuels-christmas-album-buzz-with-remember-me-post/",
+        "title": "He's Coming? Frank Ocean Fuels Christmas Album Buzz With 'Remember Me' Post - That Grape Juice",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://filmdaily.co/news/wait-is-frank-ocean-teasing-a-christmas-comeback/",
+        "title": "Wait, is Frank Ocean teasing a Christmas comeback?",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/complex-312611388/5079154118417-frank-ocean-shares-cryptic-remember-me-post-amid-christmas-album-and-film-rumors-what-we-know",
+        "title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know - NewsBreak",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0S-2hDXzwcE",
+        "title": "NEW FRANK OCEAN ALBUM??? - YouTube",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://tsnvwrld.com/frank-ocean-new-album-rumor/",
+        "title": "Frank Ocean New Album Rumor: 16 Tracks and Rosalía?",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://x.com/thestevieborys/status/2134081892068610177",
+        "title": "El Pepe on X: \"Just got off the phone with a few executives and people within the music industry. Here’s what I’m hearing regarding the potential upcoming Frank Ocean release. The mysterious A24 theatrical release is believed to be Philly, Frank’s directorial debut starring David Jonsson and Taylo… / X",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://x.com/thesourcemzk/status/2133713341470380178",
+        "title": "source on X: \"Frank Ocean has been playing his fully finished album for friends He’s attempting a surprise Christmas Day release Apple exclusively distributed via Apple Music and Apple TV + Feature length film with elaborate sets and costumes. Film set to be extremely “gay friendly”\" / X",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://x.com/blondedhomer/status/1970168753309798867",
+        "title": "you’re listening to blonde on X: \"Frank Ocean confirms his new album will be dropping in 2026. https://t.co/BiPBm385ah\" / X",
+        "age": null
+      },
+      {
+        "url": "https://www.dimers.com/prediction-markets/insights/when-will-frank-ocean-release-a-new-album",
+        "title": "When Will Frank Ocean Release a New Album?",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://newsukraine.rbc.ua/news/russia-targets-ukrainian-supply-routes-as-1796803528.html",
+        "title": "Russian forces seek to disrupt Ukraine’s logistics near Chasiv Yar",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026",
+        "title": "Russian Offensive Campaign Assessment, December 8, 2026",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://newsukraine.rbc.ua/news/ukrainian-troops-crush-russian-breakthrough-1797354861.html",
+        "title": "Ukraine's troops crush Russians' breakthrough attempt near Chasiv Yar",
+        "age": null
+      },
+      {
+        "url": "https://ukrainetoday.org/ukrainian-troops-crush-russian-breakthrough-attempt-near-chasiv-yar/",
+        "title": "Ukrainian troops crush Russian breakthrough attempt near Chasiv Yar",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.dagens.com/war/isw-ukraine-retakes-four-villages-as-christmas-truce-nears",
+        "title": "ISW: Ukraine retakes four villages as Christmas truce nears",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://censor.net/en/news/4038789/24th-brigade-and-neighboring-units-thwarted-russian-armored-breakthrough-near-chasiv-yar",
+        "title": "24th Brigade and neighboring units thwarted Russian armored breakthrough near Chasiv Yar. VIDEO",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067881/",
+        "title": "Ukraine repels Russian mechanised assault near Chasiv Yar, destroys three armoured vehicles",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.tori.ng/news/328802/peter-obi-takes-early-lead-in-new-2027-presidentia.html",
+        "title": "Peter Obi Takes Early Lead In New 2027 Presidential Election Survey",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.pegasusreporters.com/2026/04/27/2027-poll-obis-stuck-in-adcs-cage-battle-cant-return-to-lp-by-ehichioya-ezomon/",
+        "title": "2027 Poll: Obi's Stuck in ADC's Cage-Battle; 'Can't Return' to LP - By Ehichioya Ezomon - Pegasus Reporters",
+        "age": "236 days ago"
+      },
+      {
+        "url": "https://hensardtimes.ng/2026/02/03/obi-declares-2027-bid-rallies-support-in-amac-poll/",
+        "title": "Obi declares 2027 bid, rallies support in AMAC poll",
+        "age": "319 days ago"
+      },
+      {
+        "url": "https://thenews-chronicle.com/obi-leads-2027-presidential-poll-with-49-1-as-atiku-and-tinubu-trail/",
+        "title": "Obi Leads 2027 Presidential Poll With 49.1% as Atiku and Tinubu Trail",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://guardian.ng/politics/obi-signals-intention-to-contest-2027-presidential-election/",
+        "title": "Obi signals intention to contest 2027 presidential election",
+        "age": "320 days ago"
+      },
+      {
+        "url": "https://www.africanews.com/2026/05/31/nigerias-ndc-party-names-peter-obi-as-2027-presidential-candidate/",
+        "title": "Nigeria's NDC party names Peter Obi as 2027 presidential candidate",
+        "age": "203 days ago"
+      },
+      {
+        "url": "https://legit.ng/politics/1747314-tinubu-atiku-obi-top-nigerian-poll-predicts-2027-election-winner",
+        "title": "Tinubu vs Atiku, Obi: Top Nigerian Poll Predicts 2027 Election Winner - Legit.ng",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://riotimesonline.com/nigeria-poll-tinubu-leads-774-elections-2027",
+        "title": "Poll Puts Tinubu Ahead as Opposition Splits",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.osun.life/2025/10/07/2027-disquiet-in-adc-over-obis-moves/",
+        "title": "2027: Disquiet in ADC over Obi’s moves",
+        "age": "438 days ago"
+      },
+      {
+        "url": "https://vanguardngr.com/2026/12/2027-election-only-god-can-stop-obi-kwankwaso-from-winning-galadima",
+        "title": "2027 Election: Only God can stop Obi, Kwankwaso from winning — Galadima - Vanguard News",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/apple/marketcap/",
+        "title": "Apple (AAPL) - Market capitalization",
+        "age": "72 days ago"
+      },
+      {
+        "url": "https://www.fool.com/research/largest-companies-by-market-cap/",
+        "title": "The Largest Companies by Market Cap in December 2026",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://www.indmoney.com/us-stocks/apple-inc-share-price-aapl",
+        "title": "Apple Share Price Today (AAPL)",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/inr/apple/marketcap/",
+        "title": "Apple (AAPL) - Market capitalization",
+        "age": "124 days ago"
+      },
+      {
+        "url": "https://tradingeconomics.com/aapl:us:market-capitalization",
+        "title": "Apple",
+        "age": null
+      },
+      {
+        "url": "https://companiesmarketcap.com/cad/apple/marketcap/",
+        "title": "Apple (AAPL) - Market capitalization",
+        "age": "875 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/aud/apple/marketcap/",
+        "title": "Apple (AAPL) - Market capitalization",
+        "age": "878 days ago"
+      },
+      {
+        "url": "https://www.statmuse.com/money/ask/aapl-stock-cap",
+        "title": "Aapl Stock Cap",
+        "age": null
+      },
+      {
+        "url": "https://companiesmarketcap.com/gbp/apple/marketcap/",
+        "title": "Apple (AAPL) - Market capitalization",
+        "age": "876 days ago"
+      },
+      {
+        "url": "https://www.boxofficemojo.com/title/tt21357150/",
+        "title": "Avengers: Doomsday - Box Office Mojo",
+        "age": null
+      },
+      {
+        "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+        "title": "Box Office: 'Doomsday' Bound for $370M+ All-Time Opening Record",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
+        "title": "'Avengers Doomsday' Box Office: Record $180M Opening Beats Spider-Man",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/",
+        "title": "Avengers Doomsday Box Office: $75M Previews Record Tops Brand New Day",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+        "title": "‘Avengers: Doomsday’ reviews aren't hurting opening weekend box office",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.tvinsider.com/1344681/avengers-doomsday-record-box-office-opening/",
+        "title": "‘Avengers: Doomsday’ Opening Weekend Box Office Headed Toward Record",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
+        "title": "'Avengers Doomsday' Box Office: How Marvel Beat Fatigue for Dunesday",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://boxofficehype.com/avengers-doomsday-2026-box-office-worldwide-domestic-international/",
+        "title": "Avengers: Doomsday (2026) Box Office: Worldwide, Domestic & International",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://scottmendelson.substack.com/p/avengers-doomsday-box-office-friday-record-180m",
+        "title": "Box Office: 'Avengers: Doomsday' Tops 'Spider-Man: Brand New Day' With Record-Breaking $180M Friday",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://tldrdailynews.com/news/entertainment/entertainment/avengers-doomsday-sets-record-dollar180m-opening-day-tops-spider-man-afgukgthgu",
+        "title": "Avengers: Doomsday Sets Record $180M Opening Day, Tops Spider-Man",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://fandomwire.com/avengers-doomsday-beats-marvel-highest-opening-day-box-office-record/",
+        "title": "Avengers: Doomsday Officially Beats Marvel’s Highest Opening Day Box-Office Record",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)",
+        "title": "Avengers: Doomsday (2026) - Box Office and Financial Information",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
+        "title": "Avengers Doomsday Sets Box Office Record With $75 Million in Previews",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+        "title": "Box Office Global: 'Avengers: Doomsday' Currently Counts $533M+ WW",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://yahoo.com/entertainment/movies/article/avengers-doomsday-reviews-movie-gets-lowest-rotten-tomatoes-score-in-mcu-history-110555098.html",
+        "title": "'Avengers: Doomsday' reviews: Movie gets lowest Rotten Tomatoes score in MCU history",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.bbntimes.com/society/avengers-doomsday-box-office-record-180m-opening-day-as-marvel-heads-for-an-all-time-opening-weekend",
+        "title": "Avengers: Doomsday Box Office: Record $180M Opening Day as Marvel Heads for an All-Time Opening Weekend",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://comicbook.com/movies/news/avengers-doomsday-already-breaking-box-office-records-after-just-1-day/",
+        "title": "Avengers: Doomsday Already Breaking Box Office Records After Just 1 Day - ComicBook.com",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.turkiyetoday.com/region/exclusivepakistan-considers-hitting-yemens-houthis-under-mecca-pact-upon-saudi-reques-3227752",
+        "title": "Exclusive—Pakistan considers hitting Yemen's Houthis under Mecca pact upon Saudi request - Türkiye Today",
+        "age": "101 days ago"
+      },
+      {
+        "url": "https://yemen.liveuamap.com/en/2026/8-october-10-a-senior-pakistani-military-official-tells-the",
+        "title": "A senior Pakistani military official tells The New York Times that Pakistani fighter jets are taking part in strikes against the Houthis in Yemen Al Hudaydah Governorate, Yemen - Interactive map of Yemen war - Yemen news live map- yemen.liveuamap.com",
+        "age": "141 days ago"
+      },
+      {
+        "url": "https://ground.news/article/pakistan-joins-saudi-airstrikes-on-yemens-houthis-report",
+        "title": "Pakistan joins Saudi airstrikes on Yemen’s Houthis: report",
+        "age": "72 days ago"
+      },
+      {
+        "url": "https://hamerintel.com/data/articles/20003",
+        "title": "Pakistan’s Secret Air War in Yemen Deepens Regional Stakes…",
+        "age": "72 days ago"
+      },
+      {
+        "url": "https://yemenonline.info/special-reports/13721",
+        "title": "Yemen : Pakistan Weighs Airstrikes on Yemen’s Houthis at Possible Saudi Request in First Test of the ‘Mecca Pact’ Defense Agreement - Yemen Online |",
+        "age": null
+      },
+      {
+        "url": "https://www.republicworld.com/world-news/pakistan-jets-reportedly-strike-houthis-in-yemen-as-mecca-defence-pact-faces-first-major-test-2026-10-08-138533",
+        "title": "Pakistan Jets Reportedly Strike Houthis In Yemen As Mecca Defence Pact Faces First Major Test",
+        "age": "72 days ago"
+      },
+      {
+        "url": "https://www.parcl.co/real-estate/IL-CHI",
+        "title": "Chicago - Long and Short Real Estate Markets on Parcl",
+        "age": null
+      },
+      {
+        "url": "https://www.parcllabs.com/articles/how-housing-stock-composition-and-sales-trends-influence-prices",
+        "title": "How Housing Stock Composition and Sales Trends Influence Prices - Parcl Labs: Real-Time Real Estate Analytics & Intelligence",
+        "age": "928 days ago"
+      },
+      {
+        "url": "https://invest.parcl.co/real-estate/IL-CHI",
+        "title": "Chicago - Long and Short Real Estate Markets on Parcl",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/polymarket/0x47ba29e6d3f59c20daaa51304f771c89bf6c43baf9de5d3dfd8fa8b8e6ea2341",
+        "title": "Will the median home value in the Chicago Metro be betw…",
+        "age": null
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/what-will-the-median-home-value-in-chicago-metro-be-on-december-31",
+        "title": "What will the median home value in Chicago Metro be on …",
+        "age": null
+      },
+      {
+        "url": "https://www.squarefootpricecalculator.com/price-per-square-foot/chicago",
+        "title": "Price Per Square Foot in Chicago, IL (2026)",
+        "age": null
+      },
+      {
+        "url": "https://www.redfin.com/city/29470/IL/Chicago/housing-market",
+        "title": "2026 Chicago Housing Market: House Prices & Trends as of November",
+        "age": "115 days ago"
+      },
+      {
+        "url": "https://prediction.com/news/avengers-doomsday-hits-51-for-2nd-biggest-2026-dec-18-2026",
+        "title": "Will Avengers: Doomsday Have 2026's 2nd-Biggest Opening?",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.9to5marvel.com/avengers-doomsday-tracking-270-million-opening/",
+        "title": "Avengers: Doomsday tracking: $400M+ US opening forecast",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://piratesandprincesses.net/avengers-doomsdays-b-cinemascore-is-the-lowest-avengers-grade/",
+        "title": "Avengers: Doomsday's B CinemaScore is the lowest Avengers grade - Pirates & Princesses",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.hollywoodoutbreak.com/2026/12/19/doomsday-shatters-box-office-records/",
+        "title": "'Doomsday' Shatters Box Office Records - Hollywood Outbreak",
+        "age": "0 days ago"
+      }
+    ],
+    "flagged": [
+      "Prediction Market Resolutions",
+      "Will the median home value in the US be between $403,00…",
+      "What will the median home value in the LA Metro area be…",
+      "What will the median home value in New York City be on …",
+      "Will the median home value in the Chicago Metro be betw…",
+      "What will the median home value in Chicago Metro be on …",
+      "Nigeria: The Odds Against Tinubu, By Wole Olaoye - allAfrica.com"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
