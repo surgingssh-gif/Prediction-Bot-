@@ -2138,5 +2138,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-19T02:19:14Z",
     "question": "Military action against Crimean Bridge by December 31?"
+  },
+  "4412322": {
+    "outcome": 0,
+    "resolved_at": "2026-12-20T03:32:48Z",
+    "question": "AI labs announce 1 Millennium solution in 2026?"
+  },
+  "2772255": {
+    "outcome": 0,
+    "resolved_at": "2026-12-20T07:28:53Z",
+    "question": "Will Shang-Chi die in Avengers: Doomsday?"
   }
 }
