@@ -1,0 +1,889 @@
+{
+  "run_id": "2026-12-21",
+  "date": "2026-12-21",
+  "created_at": "2026-12-21T01:58:21Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 2,
+      "Politics": 5,
+      "Science": 1,
+      "Tech": 22
+    },
+    "picked": 6
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (408 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 37.\n    10-30%: it happened 49 times out of 140.\n    30-70%: it happened 80 times out of 168.\n    70-90%: it happened 38 times out of 59.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "916716",
+      "event_id": "102763",
+      "event_title": "How many SpaceX Starship launches reach space in 2026?",
+      "option": "5-6",
+      "question": "Will 5-6 SpaceX Starship launches successfully reach Space in 2026?",
+      "rules": "This market will resolve according to the number of SpaceX Starship launches successfully reaching an altitude of 62 miles above sea level between January 1, 2026, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA successful launch is defined as the Starship taking off from its launchpad and reaching a minimum altitude of 62 miles above sea level. Any subsequent anomaly (e.g., an explosion) after the vehicle reaches 62 miles will have no bearing on the outcome.\n\nThe primary resolution source for this market will be SpaceX’s official video feed of the launches (e.g., via SpaceX YouTube Channel), as well as secondary video feeds or written reports if necessary. However, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-spacex-starship-launches-reach-space-in-2026",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.85,
+        "best_bid": 0.83,
+        "best_ask": 0.87,
+        "volume": 139812,
+        "liquidity": 4984,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+          "source": "Space",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVFdQMlliamt6MzJrWlpmdW1YRld5MXJ0ZDNYZjA3WE1uaE5vS21ua1I3Qlc2b05YeGw1VFFhekdmclJZUjNFR29MRzM1RDN3WnNqSHZ6NHdibDY0S09UcVZXc3NrLUpQVDNlY3dYV1Rzcms5anVHLWpGTVFQYzFnY0VuYlY3OGlCTVNsV2VDMlBTWnRSZWRJcS1DdVRsNjlzdHU2a1FKVlhDYlFuQ25TOWtVdXRKdjFmU3NFdWxvWFdNTTBoemh4eENhVnNvbUVXVnF3X18tVm42SzVsaWJoQW1IZndVX3B1VG9NSVNFbw?oc=5"
+        },
+        {
+          "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+          "source": "Spaceflight Now",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGQ4dkg5U1NxT2RBblZUajdYX21kMDVNTmg3QmloanBOT0hDNGhpSjV0VFBFMlZmUDlkRHRwSXVmS1RzYnZ2bnZQX1pEM0phYld5ZDJpM0kwUllyTGE4UUR3aE41bXBEUk1RaERXTXZib3VpM014MUdPTjRiNzJDUHMxTnEyNTFHY1dxVlNFLVlkQlFlSkZpOERWQk9KRzVPVWtEUWJETkg2ak4tQlZhYVJnTmJ3ZEwt?oc=5"
+        },
+        {
+          "title": "Starship Super Heavy booster arrives in Florida ahead of liftoff from KSC",
+          "source": "Florida Today",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaUZXMXFQUXVGeUZkQnR5Zzl5eDlkSWhKMExFZ1ZGOWtOR2U1NVI4dVlDOVdIUFBRWUdHeEVWWUZpaGFqXzN3SEw2d0o0SmY5VXJmRllwSjZDaXR0dWJJSHBhQzZDb2lGN3NuOGhlWFVRSDVBQ1c5N2V6dVoxd0hPaXdNbVdrLVZvWkxaNjFFNUNCaF9FRkRTM1ZFWUx5VXl0YlhveE8tMUxZcGdiX0hidkNPdnVMcWJER1ByYURiSW92enYyRDd3Q1FsMjRJTjZ4T2R3SWEtcTZiWEJTR2RZSjBPRjByZw?oc=5"
+        },
+        {
+          "title": "SpaceX Starship Flight 15 could be a major step toward full rocket reusability and cheaper missions",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlA2V0FhTW5kSHowVThrci1aN09VVDVlR2JPUjhkS3JVQUgxLW83ek1HeTlfOUhWUFNib1lkenFxemtsTE5rbk1RSFJrSVExUDFrRndXTk85NU5XNGlHSUxUdEdDUW1iU3dpWUxFYzlITnc3SDVWaDh2R0hST3UtQzRhU1FybnhFeVBJZ1k5SUpuLV9P0gGaAUFVX3lxTE1wTjhWMWZNeHpSTHVqT1Z3RnJqYmZXUWtBM3d6VGlnblFMZmNpeGdjQUhzTVl2RTFPT3FmNFFHSDIyWWRCYkN3UVluRlhmemJRM1NBeXFfWktlTEs5RGZsdEdMbVNORXRFczg1M2lCbkY0Rm8xNFkxMmx5YXFDcmE0Q0RObVlHQjVLWlYxMWF2cnpFVmxhTXAxdHc?oc=5"
+        },
+        {
+          "title": "SpaceX Starship Super Heavy Rocket arrives in Florida",
+          "source": "WKMG",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3h4UGRFdWpCVlFaUkFRejFUY3p5WGNjRXUzUkh2RHRUaFdOcUNRVEZKNWZMaHo4NHN4SzVkVUt1OElkVTI2OGFUaFA2SEIzdEVvWFl5bWViZTMtMzBRZHZQLW1FZWV6N2JURDJOamlQUFNXYkVzcnh5LURVVlJodzdSVUh2SEN5OUdLQ2F0YTBiVGJyQk9obDdnQkpneVg5UTZ4WUh0Zk8?oc=5"
+        },
+        {
+          "title": "SpaceX Starship operations head to Florida’s Space Coast",
+          "source": "WFLA",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0xZVGYwdXEzQ3FIeTJha3J5cktoMXhBbmpubnN4SkJ1M1JBclNNa3o3SUQtQ3BjdVRFUFA2WXRJU1BTenhMcnk5VXpxV0Noanp5Z1NTaXJ6N1oyRHhBXzI1REJPYVpobm1jREp2LTZXbWZxSVpBWjN3SUg0SEIyWVVsWXRKeklId3RlSjdSeWhya0050gGaAUFVX3lxTE5GdUg2Y1dDTVhiWkQ3YXI0OHNheUZyUGtuQ1JmbjI4U3djWjFVZ18wVFhMeG5EdVVlYlN5bWt0NThwOUdqemZpVlg3cjB2WWpVSXhXX2V1SVJfMDZvbzRoNjFBT2dFaUhuVzN4LXRqcFhGdGt1azVhMzZUWlhZUVBLejdmaGxUOXZ4Y2FuMzUtYzBONGN3eXJfT0E?oc=5"
+        }
+      ],
+      "news_query": "SpaceX Starship launches successfully Space",
+      "forecast": {
+        "probability": 0.58,
+        "reasoning": "Four 2026 Starship flights (12, 13, 14 and 15) appear to have reached space, so one more makes five. Flight 16 had a pad abort on Sunday and is targeted for December 21, with a backup on December 22. If it slips past that, SpaceX stands down until January 4. Given the launch-day uncertainty, there's roughly a 60% chance it flies and gets past 62 miles in time."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:54Z",
+        "crowd": 0.85,
+        "best_bid": 0.83,
+        "best_ask": 0.87,
+        "volume": 139812,
+        "liquidity": 4979,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7343731",
+      "event_id": "1458394",
+      "event_title": "How many US aircraft carriers in CENTCOM on December 31?",
+      "option": "2",
+      "question": "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?",
+      "rules": "This market will resolve according to the number of U.S. Navy aircraft carriers physically located within the U.S. Central Command (CENTCOM) area of responsibility at 12:00 PM ET on December 31, 2026.\n\nFor the purposes of this market, “aircraft carriers” refers only to U.S. Navy aircraft carriers designated CVN (e.g., Nimitz-class and Gerald R. Ford-class carriers). Amphibious assault ships (LHA/LHD), other vessels, and ships of any other country will not count.\n\nA carrier will count if it is within the CENTCOM area of responsibility at the specified time, including while making a port call or other stop within the area. A carrier outside the CENTCOM area of responsibility at the specified time (e.g., in transit, or making a port call in the U.S. Indo-Pacific Command or U.S. European Command areas of responsibility) will not count, regardless of whether it is assigned to CENTCOM operations. A carrier that enters the area on December 31, 2026 will count only if it entered at or before 12:00 PM ET; a carrier that departs the area on December 31, 2026 will count only if it departed after 12:00 PM ET.\n\nCarrier locations will be determined by official information from the U.S. Navy, the U.S. Department of Defense, U.S. Central Command, U.S. Indo-Pacific Command, or U.S. European Command, or by a consensus of credible reporting, and may be established by information published after the specified time. In the event of ambiguity as to the number of carriers within the area at the specified time, this market will remain open until the earlier of: (i) confirmation of the relevant carriers' locations at the specified time, or (ii) the end of the seventh calendar day (ET) following December 31, 2026. The market will resolve based on the totality of information available at that time. Any carrier whose presence within the area at the specified time remains materially ambiguous at that point will not be counted.\n\nThe resolution sources for this market will be official information from the United States government and military, including the U.S. Navy, the Department of Defense, U.S. Central Command, U.S. Indo-Pacific Command, and U.S. European Command, and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-us-aircraft-carriers-in-centcom-on-december-31",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.9125,
+        "best_bid": 0.898,
+        "best_ask": 0.927,
+        "volume": 10980,
+        "liquidity": 2683,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "CENTCOM Chief Visits Aircraft Carrier at Center of Crew-Welfare Row",
+          "source": "The SOFX Report",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTJKT2pCQWpWY0gyUTlHSFJoTlpXTWtMQ0wtOC14bnNpWXctQnBYMXI4ZGNkTmpMblFFQmI5R0xDZXVicTk0U2kwZ3hySy1pOUZ6cWJMdVRqZURxeWlEeWtKUU9vYzZZYlhpdDdxUlY1NjNrUk0taHdDMU9ZOGdtVk9nYzI0OXVhZDVfYm9IWC1NZHc?oc=5"
+        },
+        {
+          "title": "CENTCOM: Hormuz F-16 Downed by Another American Aircraft",
+          "source": "MiGFlug",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVkzV24xczlFeVNsMHZsQXlfUDc2ZDFCQ3RYeGhZZzh6ZENsSS1OQ2NJajhWWUpMTTNpbXpiclJJaU1GU0dTaHIzcE1oWXdIZTYyTmFGRU9oT2NTY0NaYk05YmI0TVdRUU9UMndmejJxZTlSVHhPZ2RpYnhmeF9sWjlOVTFRajJTOUFuUDdwd0hhUC0yX2c2QjUzbHlMUQ?oc=5"
+        },
+        {
+          "title": "F-16 Lost Near Hormuz: CENTCOM Blames Incorrect Targeting",
+          "source": "MiGFlug",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckg2ZW43RGRUanRDRjUtOXgzdVlzVEFQYlZCU2hzQWZxVkRRSUE2YUdaTUJ0WFhscUZOaUZaM0dvUnI2ek1LZDkxSGEtSHVyY2dVZy13V1ZfUC1Qb041LTUwMm4yTWFaZ3EzR294YWItQnY1SEtyM3N2NXBRWUQwZFV5MXAzUHNFVjRlOVlhNkpVWGFvTEZoWVU1ZXBpUQ?oc=5"
+        },
+        {
+          "title": "CENTCOM highlights airborne surveillance operations in Arabian Sea",
+          "source": "Iran International",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sd3JtRG9BRndIYzdBdTZRVm1tNkdiUWM2ek1Rc1Z5LXJiOERRRlFmTnhXVUhtSDZBcGJIV014RUM0VDVFd2ZsRGg1dUx2SERJeUE?oc=5"
+        },
+        {
+          "title": "F-16 crash linked to mistaken U.S. targeting, CENTCOM says",
+          "source": "finchannel",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnJUS1BEanpQVXBZcUw4SU9xdXRTakVYQXBlNGhmWjBIV0RGTldXcG5CM2NBVVlLZlA0Zl83cmFQV2hPcTV4clhkM3g0SVA3TnZsVUNTaFVhS2xwRFE5ZWFzZXItaVUzZkFTd1I4QzVVME1ydmZCWFBUa1ZXMHNjSnBEWkZwenBURXpaaUtHNVhIVk5hcVZydTloS3VYYkJOOEk3Xy13?oc=5"
+        },
+        {
+          "title": "CENTCOM Commander Warned Trump That U.S. Was Unprepared for Consequences of War With Iran - NYT",
+          "source": "Мілітарний",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWJwbktIZFFzZkNEdm5CNTdmOGNKWTRucmtnSktUSFpKVVZoNVBLQnNIVVNYRmRQMkJWc0pvQk0tcEE3dUFBYnRpRlBoNjZvSDgzWmJhVk9Cbm9teVY5U3FhWHpMUkxscEVTSTNTakxXS1pCcVp6RGtFLVZqVVRvaA?oc=5"
+        }
+      ],
+      "news_query": "US aircraft carriers CENTCOM",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "Reports from December 14 and today say two carrier strike groups are in CENTCOM, including the George H.W. Bush in the Arabian Sea. The US blockade of Iranian ports and high tensions with Iran make an early withdrawal within 10 days unlikely. The main risks are a carrier leaving the region or unclear reporting on its location."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:54Z",
+        "crowd": 0.912,
+        "best_bid": 0.897,
+        "best_ask": 0.927,
+        "volume": 10980,
+        "liquidity": 2588,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6026026",
+      "event_id": "744725",
+      "event_title": "Will Russia capture Novyi Donbas by...?",
+      "option": "December 31",
+      "question": "Will Russia capture Novyi Donbas by December 31?",
+      "rules": "This market will resolve to “Yes” if, according to the ISW map, Russia captures the intersection at 48.450545° N, 37.181493° E in Novyi Donbas, Donetsk Oblast, between market creation and the specified date, 11:59 PM ET.\n\nThe intersection will be considered captured if any part of the intersection is shaded under a below specified layer on the ISW map (https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375) by the resolution date. Otherwise, the market will resolve to “No”.\n\nFor any change on the ISW map to qualify for this market’s resolution, the relevant shading must persist through the next full ISW daily update cycle. If ISW skips a day, shading must persist until the next finalized ISW update is published, regardless of the date.\n\nAny continuous shading under the following layers will qualify:\n- Assessed Russian-Controlled Terrain\n- Assessed Russian Advances\n\nShading under the following layers will not qualify:\n- Assessed Russian Infiltration Areas\n- Claimed Russian Territory\n\nOnce a qualifying condition is met, any subsequent loss of control will not be considered towards the resolution of this market.\n\nIf Russia comes into control of the specified territory as a result of a negotiated settlement, this will qualify for a 'Yes' resolution, regardless of whether it is shaded under a qualifying layer on the ISW map. However, an announcement of a negotiated settlement that gives Russia de jure control will not qualify. Actual control must be established.\n\nIntersection Location in Novyi Donbas: https://polymarket-upload.s3.us-east-2.amazonaws.com/Novyi+Donbas1.png\n\nNovyi Donbas Location: https://polymarket-upload.s3.us-east-2.amazonaws.com/Novyi+Donbas2.png\n\nLocation on Google Maps: https://maps.app.goo.gl/fsRaQXJ6vikXNKYu9\n\nThe primary resolution source for this market will be the ISW Ukraine map. If the ISW map is rendered unavailable, information from DeepStateMap (https://deepstatemap.live/) may be used. If information from both the ISW and DeepStateMap are rendered permanently unavailable, a consensus of credible reporting may be used.\n\nNote: Any temporary glitches or errors in the map will not be considered.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-russia-capture-novyi-donbas-byptptpt-20260724163321934",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.12,
+        "best_bid": 0.11,
+        "best_ask": 0.13,
+        "volume": 40855,
+        "liquidity": 3265,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Russia targets Ukrainian supply routes as it pushes west of Chasiv Yar – ISW",
+          "source": "RBC-Ukraine",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzlza0VNQ3hoZG9HYTlmNklaWEU4UjQtNjZ6cnNkZFhjeFlNV19DUVZzdHU5U2d1UU5YeG84TWV0dG1EdW5XYlhSQ1JwOXFMRV9jcnQ4a0hVcFJCY3R1VlBOTERIbXdCVHZrRGJRdjdzSkE3M2dYN1A0QWcza1AzRWpPV2tfSzA4a2FKNnRqX1pKVW8?oc=5"
+        }
+      ],
+      "news_query": "Russia capture Novyi Donbas",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "ISW reported around December 9 that Russian units failed to establish positions in Novyi Donbas, and Ukrainian forces are reportedly repelling assaults near Dobropillia. With only 10 days left and ISW needing to shade the exact intersection, capture is unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:54Z",
+        "crowd": 0.12,
+        "best_bid": 0.11,
+        "best_ask": 0.13,
+        "volume": 40855,
+        "liquidity": 3265,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6658644",
+      "event_id": "1310424",
+      "event_title": "GPU rental prices (RTX 6000) end of December 2026?",
+      "option": "$1.25-$1.50",
+      "question": "Will the Ornn RTX 6000 Index be between $1.25 and $1.50 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn RTX 6000 Index price for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically, the RTX PRO 6000 Price Index (OCPI-RTX6K) data available at https://data.ornn.com/markets/rtx-pro-6000. The specified finalized daily value shown will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-rtx-6000-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.645,
+        "best_bid": 0.63,
+        "best_ask": 0.66,
+        "volume": 10097,
+        "liquidity": 6425,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "GPU rental prices (RTX 6000) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG5BSDRmR0FXSFhrUHRFQmxkenA4ZGdISjBBT0MyRUlOVThUbWpqVVJqVzhJNWM0M1d0b1NlMlB4RndDZTNMZFNHNkR5R2xhRWpKdWszWTlTeEtTdHN0TjJoaHdUdWxsZ3dSMlB1QjBSc3B3U19QbmdzRjVJdHNQamxmdHRYLXdU?oc=5"
+        },
+        {
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+          "source": "Tom's Hardware",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5"
+        },
+        {
+          "title": "Hostinger now lets developers rent Nvidia GPUs by the hour",
+          "source": "TechRadar",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYU1qc1dQWjdzX0VxcXhpWUU1TnZmZVZNVXZQTks3Y1ptM1MyYjFNY2FMTGVJQVhXcnd2MHRxOF8xVWVGRTVWQzdITGFKd3BCaFhKNkdhamRIWmZYTDNWSGZnWFVXYlExV2tucHZ5dkdxM3hkdkxTUlRmZjRtVXdUWTE1Nk9BYW9YX2ZKNmthTmF4TWFLMEdldWxLcUJIWnN2cjFvUkVhMDM0UkhkWm1FX1RYRFY0dV8wdmw3VWtWbmVpYzVRbVZCX3dUZVNld3lYazVwVGV4akZ0UFVYNks5VHM4cF85MGo0VFFUV0NXZ1M1VHpLUHlHZDZQaTRWRUN5QkF0QTFxQ0R5ak9sU2Ywa2EzbUVCZm1vV3VR?oc=5"
+        },
+        {
+          "title": "Platts Prices GPU Rental: 16 Daily Assessments",
+          "source": "shattered.io",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS21OZnFZdnA2RXpJTW5BUXhMdnVwbVU4anhUSFRUWUV2WEpqbEpySVM2TWxYMlRuQ08xVmtVQkhNUGVqcGh6N2dsWVBzOUdhMGRjdVI2VzN6enJYdWZrVklHZ0R5bXlRZVRzVUVEZlBpSzY5aEd2aG5VYnVrdS1pdENR?oc=5"
+        },
+        {
+          "title": "Hostinger unveils hourly, pay-as-you-go access to Nvidia’s GPUs for solo developers",
+          "source": "SiliconANGLE",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHNQVEY0WDJpdGloTUJGcXJZOVROSVV5V1dNWVE5M2paRU4tMng0bWlzTVFvc3ptRk12LW14QjVwZTZzQ1kyTTlDRG4wNXdScm1meE9QOEg5RmlKNDl5dG9VNUNkbUt5eEJWYnVvczV5bFdoalBmTGNBbERRTk5qZm1KSGZob1p3WVE2eEFPTnhhamt4ZXlWZTA0RmZyeU50dDQ2YXFCbWhXcFBhZGZYdFhOZ1A3Mmp0Znc?oc=5"
+        },
+        {
+          "title": "GPU and RAM Prices Could Get Worse in 2027 and 2028",
+          "source": "NoobFeed",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4dmFENjlaVWF5Tlc1WklEUzB3czdxN0dWOTdlVF81T0N2ZHNpSU9hLWRReXNBTll5UGJ1NXJQbDZwT2dBNkJFT0V2Yy01LUFDTEJIdUN2Vkh0ZEhpclEtcHpBOG54dnlOWXc?oc=5"
+        }
+      ],
+      "news_query": "Ornn RTX Index | GPU rental prices RTX",
+      "forecast": {
+        "probability": 0.62,
+        "reasoning": "The RTX PRO 6000 index settled at $1.47 on December 19, inside the bracket, and has drifted down from about $1.53 in November. The main risk is a small uptick to $1.50 or more, since an exact $1.50 counts toward the higher bracket. A drop below $1.25 is very unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:54Z",
+        "crowd": 0.645,
+        "best_bid": 0.63,
+        "best_ask": 0.66,
+        "volume": 10097,
+        "liquidity": 6432,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7538222",
+      "event_id": "1496124",
+      "event_title": "Serbia Presidential Election First Round: 2nd Place",
+      "option": "Ivica Dačić",
+      "question": "Will Ivica Dačić win the second-most votes in the first round of the 2026 Serbian presidential election?",
+      "rules": "A presidential election is scheduled to take place in Serbia on December 27, 2026.\n\nThis market will resolve according to the listed candidate who receives the second-most valid votes in the first round of this election.\n\nCandidates will be primarily ranked by order of valid votes won. If two or more candidates are tied for any position, ties will be broken by alphabetical order of the candidates’ listed full names as they appear in this market. This market will resolve to the candidate that occupies the second-highest finishing position after applying this ranking.\n\nIf the result of this election isn't known definitively by March 31, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Serbian government, specifically the Republic Electoral Commission (https://www.rik.parlament.gov.rs/).",
+      "topic": "Politics",
+      "end_date": "2026-12-27T23:59:00Z",
+      "url": "https://polymarket.com/event/serbia-presidential-election-first-round-2nd-place",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.8625,
+        "best_bid": 0.855,
+        "best_ask": 0.87,
+        "volume": 13099,
+        "liquidity": 20023,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Five candidates expected on Serbia’s presidential election ballot as nomination deadline expires",
+          "source": "Qazinform",
+          "published": "2026-12-07",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUGNzRzdIVnZDR2wyZHlXakZpbC1ENE9XS1NXY0hiXzl0bG9ocFpjaDYzQzNTZDJVcW1tR1VQazd4MnZRLWVMcnRDTmdDVEdXbWxGeWlqWnp0cjFmYm5yMzNQR2cxNFpWeGktQk1fWVJpREdrZjEwcTlqQjA2THJ0bWltUW9CbHRvSGwyanNHcGNLLXJGdV8wR0Qya0daVzVwaGctUnU3eVZGVWJpSnVYTU1DNkpscDZtWk9EY1RaRjh1Q3otcVRQRdIByAFBVV95cUxPUmUtR2N2cWxDamZMVkE4M1RVVGYzeXZNWjBkSTF0WVRWQkZEV3B0WVNDYjhkeXZTX3BON0lDc29sZFdWeWRFbTVFTHV2OFNwNWJ3bjFkT2RHUV9UQnZkbFpjS1hvQkhRaTZKQU1sVVQ1MTdWZUZkNGRQUzUwREVUeENpcFlQY3pqS3Uyd3NzVFJKTmx5Sk8tXzUxVkZoRktfOXpJdFlFcXJJS3dud2hJUGJwLWQ4MndVWFFsSHpRbmJCMkVmUk5Eaw?oc=5"
+        },
+        {
+          "title": "FACTBOX - Who are the four candidates in Serbia's Dec. 27 presidential election?",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjhLZm80ZVZocm5BSkNOM0dSd1NreWRlZjV4RlhJR1NKZmpGbThRUzFtcUxuaWEtN2F2ajlrQThZXzNjOGp2SkhNeDBpa0Zzd2czb29Lb053MGVIWG9xQXdIM1RHV2piN1BTVmNrOGNraXRwLXlUSUU2MnVyRWxneDBqWXFybnJncVZOdnhremlPTDhoMjN2YVFSekdBQmRac3BLSkxoRTBXMTVzVVJxNGY3SE1tUQ?oc=5"
+        },
+        {
+          "title": "Presidential elections in Serbia: Five candidacies submitted, three announced, final list by Friday",
+          "source": "KoSSev",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaWRvamhXS2ZWWmtHaXZiRHRQMGR0N1NIaVNEUGYxSFRJa3JXXzZqX21LUjNEVndXcTc1ak1jRVVCdzB4X0lPZmdZSmZqTkxZdl9CQk1XMEdRNXJfTmlwM2NGSUhZdGs3OHdUOUFyWW9NQi1fd05PNlBLV0RwaVlGZjhmTk12bUhvMUQ0MVdNT0M5V1VaSlNrcjNXZTFHR2RLNDdiUFNZcnR0Rkg3T3VLUU5oa0o?oc=5"
+        },
+        {
+          "title": "Who is running in Serbia's snap presidential election on December 27",
+          "source": "Qazinform",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1UxeHh3bktMQkMtZDNjeEhXX3lkd2ktd1RlejlMdmhCQ0lBV3YwLXpSVHMxbHFoWEJobWxTOTZTWGxrYWpCMGZDemF0OUhpRXFyeVJVQ1VKQktaNFo1Q2RxSTJMYlRHNzRhYUh4VzgyR1c5ODZqaGJkVkpoNFNzaGtYd1A4RU1FVy1teDJ3dDJRWlFndlprNFFEd1RCYV8zSlVv0gGjAUFVX3lxTFBYRHdraTh5ME1XSWRQeVhyenQySkxuZ0NVVHpfN1Z1RHNPZDZ2WXhzemt3Z0xzQ2NBNDc2bGlGVkE5VUtmR1dwQUZtZWhZZzI4ektPRmIwWUhLTlpMQXVmLXlkN01rQkdjOEJsUGZ5TnJLREh6Y0RZeUR2ejk3aFBxTEYwSDFJRGY1dUZXS1ZlcXhDaEk2RGUwbFpNUFFEckoyVE0?oc=5"
+        },
+        {
+          "title": "Serbia's Early Presidential Elections A Test Of Student List, Institutional Balance And Political Future - Analysis",
+          "source": "Eurasia Review",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUtwMFlWZXVlR2h1LWJyT3RNbzdKV2FQVFJLUnRjMTBpaVI5STNtc3habnYydDFJN09JMC14X0kxR1Y0S1V6Y0RNTlFXYnVJZVhHdDhuM3JzQXh2WUw3NklqMy1TcW9jczVlOUJfNC1CeGpzMWZiUGhBYnVnRGNwWk5vSlRQaGgyMTFRd0o5MGlLTUw3ZUswYVpUTXJvbUdaa2dMT0h5ZU5QMnNveTltUUR5R3hwU21WaXJEX1FzNHpBSTVZRE8wd3dBbFViQ25seG1aTmlmejVMSWZTcW1IeGRRd0VwUQ?oc=5"
+        }
+      ],
+      "news_query": "Ivica Dačić win second-most votes first round",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "Only three candidates are running: Saičić (student list, favourite for first), Dačić (Socialist Party leader) and Karić. Dačić's party has historically drawn far more votes than Karić's movement. Small online polls showing Karić ahead come from opposition-leaning audiences."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:54Z",
+        "crowd": 0.8625,
+        "best_bid": 0.855,
+        "best_ask": 0.87,
+        "volume": 13099,
+        "liquidity": 20023,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7330443",
+      "event_id": "1455776",
+      "event_title": "Fear & Greed Index on December 24?",
+      "option": "56–65",
+      "question": "Will the Fear & Greed Index be between 56 and 65 on December 24?",
+      "rules": "This market will resolve according to the CNN Fear & Greed Index closing value for December 24, 2026.\n\nThe closing value is the value shown for December 24, 2026 in the \"Timeline\" tab (the historical chart) of the Fear & Greed Index at https://www.cnn.com/markets/fear-and-greed at the time CNN first shows a value for the next trading day after December 24, 2026. Changes CNN makes to the value for December 24, 2026 after that time are not considered, unless the value shown at that time was clearly erroneous, in which case the correction paragraph below applies. Values shown for December 24, 2026 before then, while the index is still updating, and the separate previous-close and other summary figures CNN displays, are not used. If the value is shown with decimals, the decimals are dropped (e.g., 24.9 counts as 24).\n\nThe brackets are whole-number ranges that include both numbers shown (e.g., \"25–34\" includes 25 and 34). They follow CNN's own rating zones: 0–24 Extreme Fear; 25–44 Fear; 45–55 Neutral; 56–75 Greed; 76–100 Extreme Greed.\n\nIf CNN has not shown a value for the next trading day within seven (7) calendar days after December 24, 2026, the value shown for December 24, 2026 at the end of that period will be used. If CNN shows no value for December 24, 2026 within that period, this market will resolve according to the value for December 24, 2026 published by a successor index from CNN under the same or a substantially similar name, if one exists. Otherwise, this market will resolve to the \"45–55\" bracket.\n\nThe resolution source for this market is CNN's Fear & Greed Index, available at https://www.cnn.com/markets/fear-and-greed.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.",
+      "topic": "Economy",
+      "end_date": "2026-12-25T04:59:00Z",
+      "url": "https://polymarket.com/event/fear-greed-index-on-december-24-2026",
+      "snapshot": {
+        "time": "2026-12-21T01:58:18Z",
+        "crowd": 0.0605,
+        "best_bid": 0.039,
+        "best_ask": 0.082,
+        "volume": 13983,
+        "liquidity": 2587,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "The Crypto Fear and Greed Index Just Hit an All-Time Low. Here's the Contrarian Case for Adding Crypto to Your Portfolio Now.",
+          "source": "The Motley Fool",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMloxV2VQc2Vmd0FtckpEVEl5bmdURDNnbkZxeDhIaU83aDNPZGhJQlF2VnhxVmFhYWZfX3JvZHVuLVV6TlQyTldGVnRFR3ZyVUZXa1B4Ul94UFkwTnd5djZzZHowa2Etdk5VaWUtaWxHSGdmYml4RWY3WmJaOXcxWGwzRFQ4bUtHMWc2R1hNcUtTMGNrVHlTQmR5MGpFeWtsNFVxdTY5VFNwd0RPWFFfdGE1YWFPZDlULXBXcjFOZTBQUzhFN09reDd2elNlTktZNTBTZGVCVkVWbUV0dmkzM0ludTVHS0x2YkNxSmExUC1oVGc?oc=5"
+        },
+        {
+          "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
+          "source": "Nasdaq",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUNwQktKc2VaZ3JoQUNlenIwQTg4MnhQSWpjWVZOM1NTWE5wc1p5M2xWcXZaUnJZcUEzeERlOFJydDhVNGk1YXJTZF9Lcl9ERk85eWF1c2x6amVmUW1GaTZmeURPd1dfSndHNkNMWVRTLXNDQnFlRmdxVVR2ZTdlc1QtRUowY1Y2Q19YYkRhN3NyRFFqTjJJZlhrYWVCb3J4SzFlbDBHUjdnQU05QjUwWGRmaExfUQ?oc=5"
+        },
+        {
+          "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
+          "source": "The Daily Hodl",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSkNHTzVsZnl6Q2RlaVhDbDlnZlU1cXdPaklSeFJMMVBrTHJGWGZyNVEyZVY2bTJKZjEyQzhVUU5HS0xySHl5Vkl2VGdTYTUzUGVFSy1SQUNyd2h6S2t1bjg4RWs0bHl4TWNNMXl1WW8wXzZkSDg0WDVzdzFvOUdCaFZVVVJmblRJbnZtOGlJbS1HX3hoaVNUTDl3MFB3b2Z5M3VNUlplMWdRVU1uTlZ2VUxpdmRxX0FFcmfSAb8BQVVfeXFMTlRreDJ0Q0VZbnFXTEpqWGFYdnI4SDB3ZlQ4VzZqTlBBaXNYSDFFdk5sejJkbjVyWnVOUEFUakFTVkxHWGsxbkpPN3p1NUdsZWw5UzhhcDduOWl3aXB5MV9IdGdpY2hrNjYxdWJaMU5rM3Q2a0laY2pQZGRfMlBZNExGQWFGelBLNE1lVGFOQlVweFkwMVlMODdzTER2S1lBbWJOWUFISDJuR0YwdVRDYWgxR2dodXI2MWF4OFc4VzA?oc=5"
+        },
+        {
+          "title": "S&P 500 Settles Mostly Flat As Fed Increases Interest Rates; Fear & Greed Index Remains In ‘Fear’ Zone",
+          "source": "Benzinga",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWxybGZuS2NvWkRnalRaYmYzMlV2UG15TEVaV2lXRUpoVWp1S2dKQTZUUFRIcEVDVVROdWpKVEg2a0NadW5xVEwyc3QzaTNYNEJEbVBqWThWRnBvVHZUS1F4Vnd1VVFJTFBlVG05blhvSFdKRjYwYXUzaVNoa1VCY1JVWjN5dC1mb3AzVlNndnBYM2xvV1Jzdy1udFhyeFVtZlc3VDEtMTJTUG9NT1VlUm9xaW5TZWNhSlBZR0RRUm9uMlFxZTNuLXRGME1oMkNuRU9fQlVZV1JLQk9uRmNYanRlT0tfaVFXT3RKbzFQbHg?oc=5"
+        },
+        {
+          "title": "Dow Dips Almost 800 Points, Turns Negative For 2026: Investor Sentiment Weakens, Greed Index In ‘Extreme",
+          "source": "Benzinga",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRlR6NzFZM3pJY0NHcThoalRJUDlQdUZHQ2UtUFFibm12c2RpbjlUdFYwM01yY2I1Y2tUX0J1Um9RU3pBUkJmbnBhTmljNmF4ZFF6dnBRcURvcEtHNkpiYmRyOV9NRmpsS25SRG5vcGd2VmkyUGFlMHpYRk10QnRvZVI3anQ0a2w5bkhNZU1uMmlnVXF4dFYyalZETVktM1Rmc1E3bXpVcjhvWXF2aVM3bWpBR2Fya3hud2JieEJEYnkzaHhHam5OUEE4UVBtRUhuRzVScGU0NVJzZ0g1aGRnX0JJRkFCZGxqZjFxQTlXVjBuWHd0NFJsXzNUUzZveUV6Z2lF?oc=5"
+        },
+        {
+          "title": "Crypto Fear & Greed Index just hit 5 out of 100: What extreme readings have meant for Bitcoin (BTC USD) an",
+          "source": "The Economic Times",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYXRZTExlMVl4MUdJbUNDa005M2RuVnZGWEtNczVkVmVRLWtVTEs2bkltX00ybXQ2dmdLamx6ZVVHODdKSFFHWm4tTW9DaGVHY3A4ajFKUHBZSWl2aVByaUE0NGdmdERHWWhvUUJLeTRYN2V2YmZ3TVNDczJCR2pBc3NyZlR1MzlTTm1rYkRyLVBhSFlxdjlqZHV6eExsNUEzczBqVUpVbC1ja1VleXZQbGNzZXZESVVlRXcxUEhWTHNBaF94bzhIdGJTY2g0UVk2aUpnQzltOWhGRDQ2dmE1NGZTbUdZQTNtZkxfbDh4Wk1Gak5KQWJaajZVOGpMT191OEtzdDRxNUNCQktUYnc4cUhXWVFseWVpTVVrRDRodF9oRndL0gGqAkFVX3lxTFBkeEJfejdOZ2d3N0IwX1RyQ1ZvVzgxa0NuWEd6YjBOYnNFdnYzd2hIa2xTSDlOeVBkTjhuUHZZNjdVZmhCS2RnMFpSbmhRWUtKQ2RLQ1daRzRzU0lYT1RKM3VNeXg4VDlQZTR2LU10dldnNUdyajdwcG9jSVZseXZMQUdXb19qZXhWRGlSTXFLQ1lkT0NfTWFGcm1fOWc3dk9wS05hSWUzZk9wU3U1S002dE5IaXdrcmFRdW9IQVdjUGR0NTI2eTNIU3UtaTdmUVhSakQyWHg3NWo1REVKVE1mX3FQcEVqaVN0SjhrX0R2QkpMSUtYZ0VBeGFURkpxdlZmUTNMaEp4cHlNc3c5cHVlUktIa1BSUHRiQ0ZscXdlZ1ZyNmN4WERuX1E?oc=5"
+        }
+      ],
+      "news_query": "Fear Greed Index | Fear Greed Index December economists forecast",
+      "forecast": {
+        "probability": 0.09,
+        "reasoning": "CNN's Fear & Greed Index was about 32–40 late last week, recovering from Extreme Fear. Reaching 56–65 by December 24 needs a 16+ point jump in about three holiday-thin trading days, which is possible after a strong rally but unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-21T01:59:55Z",
+        "crowd": 0.0605,
+        "best_bid": 0.039,
+        "best_ask": 0.082,
+        "volume": 13983,
+        "liquidity": 2584,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01Wgt3vjMQcA9Ucyg8cjoi4e",
+  "forecast_at": "2026-12-21T01:59:54Z",
+  "usage": {
+    "input_tokens": 14,
+    "output_tokens": 4786,
+    "web_searches": 9,
+    "cache_write_tokens": 31293,
+    "cache_read_tokens": 104150
+  },
+  "cost_usd": 0.2265,
+  "research": {
+    "searches": [
+      "Starship flight 2026 reached space launches this year",
+      "aircraft carrier CENTCOM December 2026",
+      "Ornn RTX PRO 6000 index price",
+      "Novyi Donbas",
+      "Fear Greed index CNN December 19 2026",
+      "Serbia presidential election poll Dačić",
+      "Starship Flight 16 launch",
+      "ISW Dobropillia Novyi Donbas December 2026",
+      "Saičić Dačić Karić anketa predsednički izbori"
+    ],
+    "sources": [
+      {
+        "url": "https://azmth.space/2026",
+        "title": "2026 in Space: The Year in Launches and Missions",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://keeptrack.space/deep-dive/starship-launch-tracker",
+        "title": "Next Starship Launch 2026, Flight 15 Date and Flight Log - KeepTrack",
+        "age": "60 days ago"
+      },
+      {
+        "url": "https://news.google.com/read/CBMiaEFVX3lxTE1XbVh5LVE5VkZnR2VfUlFRd1dtQndkMEROZDh2Sk1OZnNqaU1HRVBqdVlnSXVTeS1hbVZ4M21hQXVWZDF2YXMwQmI1LUdRd1JKUWttOGJPNmN0RmpvNE1oZFE3RnczbUlx?hl=en-US&gl=US&ceid=US%3Aen",
+        "title": "Next Starship Launch 2026, Flight 15 Date and Flight Log - KeepTrack",
+        "age": "60 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+        "title": "2026 in spaceflight",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://thespaceroad.com/launches/starship/",
+        "title": "Starship tracker, next flight, readiness and every flight so far",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://spacetechchronicles.com/september-2026-in-space/",
+        "title": "September 2026 in space — SpaceTech Chronicles",
+        "age": "59 days ago"
+      },
+      {
+        "url": "https://dataanalyticsystem.com/blog/spacex-autumn-2026-starship-starlink-launch-market",
+        "title": "SpaceX in autumn 2026: Starship, Starlink and the launch market",
+        "age": "59 days ago"
+      },
+      {
+        "url": "https://spacenexus.us/guide/space-launch-schedule-2026",
+        "title": "Rocket Launch Schedule 2026: Every Launch Worldwide",
+        "age": "31 days ago"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-megarocket-flight-14-orbital-launch-success",
+        "title": "SpaceX launches Starship into orbit for 1st time — largest rocket ever built notches key milestone on dramatic Flight 14 test",
+        "age": "83 days ago"
+      },
+      {
+        "url": "https://tech.yahoo.com/science/articles/spacex-starship-booster-heads-florida-145317533.html",
+        "title": "SpaceX Starship booster heads to Florida ahead of 2027 debut",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://presstv.co.uk/Detail/2026/12/21/783688/iran-calls-out-us-carrier-deployment-1-500-miles-from-hormuz",
+        "title": "Iran calls out US carrier deployment 1,500 miles from Hormuz",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
+        "title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://nationalinterest.org/blog/buzz/where-are-americas-aircraft-carriers-now-ps010126",
+        "title": "Where Are America’s Aircraft Carriers Now? - The National Interest",
+        "age": "55 days ago"
+      },
+      {
+        "url": "https://meforum.org/mef-reports/americas-military-buildup-around-iran-what-we-know-and-what-it-means",
+        "title": "America’s Military Buildup Around Iran: What We Know and What It Means",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://chuckyscarnage.tech.blog/2026/12/14/carrier-tracker-december-14/",
+        "title": "Carrier Tracker December 14",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://en.apa.az/america/third-us-aircraft-carrier-enters-centcom-area-of-responsibility-536252",
+        "title": "Third US aircraft carrier enters CENTCOM area of responsibility",
+        "age": "34 days ago"
+      },
+      {
+        "url": "https://www.foxnews.com/politics/third-us-aircraft-carrier-arrives-middle-east-iran-rules-out-un-nuclear-inspections",
+        "title": "3rd American aircraft carrier arrives in CENTCOM's region amid ongoing war",
+        "age": "33 days ago"
+      },
+      {
+        "url": "https://www.jpost.com/middle-east/article-915088",
+        "title": "Three aircraft carriers, 53,000 troops in Middle East as US, Israel prepare for possible Iran war",
+        "age": "34 days ago"
+      },
+      {
+        "url": "https://hamerintel.com/data/articles/23683",
+        "title": "U.S. Carrier Roosevelt Enters CENTCOM Area, Expanding American…",
+        "age": "34 days ago"
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/third-us-aircraft-carrier-said-to-arrive-in-mideast-as-washington-shores-up-troops/",
+        "title": "Third US aircraft carrier said to arrive in Mideast as Washington shores up troops",
+        "age": "34 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: Daily H100, H200, B200 & A100 Rental Prices",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/compare/b200-vs-rtx-pro-6000",
+        "title": "B200 vs RTX PRO 6000 $9.08 vs $1.53/hr (Nov 22, 2026)",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/compare/a100-sxm4-vs-rtx-pro-6000",
+        "title": "A100 SXM4 vs RTX PRO 6000 $0.85 vs $1.47/hr (Dec 19, 2026)",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.kineticalpha.com/compute-markets/indices/ornn",
+        "title": "Ornn Compute Price Index (OCPI): methodology and chips",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/compare/h200-vs-rtx-pro-6000",
+        "title": "H200 vs RTX PRO 6000 $5.79 vs $1.53/hr (Nov 22, 2026)",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "title": "GPU Cloud Price Comparison 2026: H100, H200, B200 & A100",
+        "age": "18 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/analytics",
+        "title": "AI Compute Market Data & Price Indices",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/gb300",
+        "title": "GB300 Price Index: Coming Soon to the OCPI",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/gb200",
+        "title": "GB200 Rental Price Index: Coming Soon to the OCPI",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/docs/data-dictionary",
+        "title": "Data dictionary - Ornn Data",
+        "age": null
+      },
+      {
+        "url": "https://mapcarta.com/30569642",
+        "title": "Novyi Donbas Map - Village - Pokrovsk Raion, Donetsk Oblast, Ukraine",
+        "age": null
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q4326641",
+        "title": "Novyi Donbas - Wikidata",
+        "age": "654 days ago"
+      },
+      {
+        "url": "https://travels.in.ua/en-US/locality/18623/novyi-donbas-settlement",
+        "title": "Settlement Novyi Donbas: travel guide online to Novyi Donbas",
+        "age": null
+      },
+      {
+        "url": "https://southfront.press/ukrainian-army-loses-control-over-novyi-donbas-russian-units-reach-dobropillia/",
+        "title": "Ukrainian Army Loses Control Over Novyi Donbas: Russian Units Reach DobropilliaSouth Front",
+        "age": "333 days ago"
+      },
+      {
+        "url": "https://tt.maptons.com/1740733",
+        "title": "Novyi Donbas on the map of Ukraine, location on the map, exact time",
+        "age": null
+      },
+      {
+        "url": "https://www.vietnam.vn/en/chiem-novyi-donbas-quan-nga-ap-sat-thi-tran-dobropolye-4km",
+        "title": "Having captured Novyi Donbas, Russian troops are now 4km from the town of Dobropolye.",
+        "age": "298 days ago"
+      },
+      {
+        "url": "https://satellites.pro/Novyy_Donbas_map",
+        "title": "Novyy Donbas map satellite // Ukraine, Donetsk region",
+        "age": null
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Category:Novyi_Donbas,_Pokrovsk_Raion",
+        "title": "Category:Novyi Donbas, Pokrovsk Raion - Wikimedia Commons",
+        "age": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/256615379",
+        "title": "Node: ‪Novyi Donbas‬ (‪256615379‬)",
+        "age": null
+      },
+      {
+        "url": "https://en.maps.dokladno.com/map.php?obl=7&raj=124&np=631&s=r",
+        "title": "Novyi Donbas (Novy'j Donbass, Novyj Donbass) - detailed paper map for printing, free download, road maps, topographic map in jpg",
+        "age": null
+      },
+      {
+        "url": "https://kucoin.com/news/flash/crypto-fear-greed-index-hits-10-year-low-market-rebound-history-analyzed",
+        "title": "Crypto Fear & Greed Index Hits 10-Year Low, Market Rebound History Analyzed",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://tokenpost.com/news/investing/78887",
+        "title": "Bitcoin’s Fear Gauge Stands at 12, In the Extreme Fear Zone",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.benzinga.com/markets/market-summary/26/12/64282062/dow-jumps-over-1000-points-nasdaq-jumps-4-investor-sentiment-improves-but-greed-index-remains-in-fear-zone",
+        "title": "Dow Jumps Over 1,000 Points, Nasdaq Jumps 4%; Investor Sentiment Improves, But Greed Index Remains In ‘Fe - Benzinga",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://forbes.com/sites/digital-assets/2026/12/19/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic",
+        "title": "Bitcoin Braced For ‘Devastating’ Crypto Attack As ‘Extreme Fear’ Fuels Price Panic",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.benzinga.com/markets/market-summary/26/12/64236173/nasdaq-surges-over-300-points-as-chip-stocks-gain-greed-index-remains-in-extreme-fear-zone",
+        "title": "Nasdaq Surges Over 300 Points As Chip Stocks Gain: Greed Index Remains In ‘Extreme Fear’ Zone - VanEck Se - Benzinga",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://growthpapa.substack.com/p/letters-from-florence-46",
+        "title": "AI Investing: Who Gets Paid First, CPUs, and the January Fed",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.benzinga.com/markets/market-summary/26/12/64193473/dow-dips-almost-800-points-turns-negative-for-2026-investor-sentiment-weakens-greed-index-in-extreme-fear-zone",
+        "title": "Dow Dips Almost 800 Points, Turns Negative For 2026: Investor Sentiment Weakens, Greed Index In ‘Extreme - Benzinga",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.benzinga.com/markets/market-summary/26/12/64149773/dow-tumbles-almost-500-points-investor-sentiment-weakens-greed-index-in-extreme-fear-zone",
+        "title": "Dow Tumbles Almost 500 Points: Investor Sentiment Weakens, Greed Index In ‘Extreme Fear’ Zone - Zedge (AM - Benzinga",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.worldmonitor.app/tools/fear-and-greed-index/",
+        "title": "Fear & Greed Index Today: CNN 40 (Fear), WM 56",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+        "title": "2026 Serbian presidential election",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Serbian_general_election",
+        "title": "2022 Serbian general election",
+        "age": "46 days ago"
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/event/polymarket/serbia-presidential-election-first-round-2nd-place",
+        "title": "Serbia Presidential Election First Round: 2nd Place…",
+        "age": null
+      },
+      {
+        "url": "https://crta.plus/elections-voting-integrity/elections-2026/presidential-elections/",
+        "title": "Presidential elections 2026 - crta.plus",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.newsminimalist.com/articles/serbia-approves-three-presidential-candidates-for-december-vote-81852fb8",
+        "title": "Serbia approves three presidential candidates for December vote",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://gsmglobalnews.com/article/d20261211-serbiaelectionlist1.html",
+        "title": "Serbia Finalizes Three-Candidate Presidential Ballot for December 27 Election",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://perspecta.news/story/ivica-dacic-officially-confirmed-as-serbian-presidential-4a69ec49-dc98-4cf5-8881-a056f430507b",
+        "title": "Ivica Dačić Officially Confirmed as Serbian Presidential Candidate",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://briev.ai/story/former-sps-chief-ivica-dacic-registers-candidacy-for-serbia-9523aed6",
+        "title": "Former SPS chief Ivica Dacic registers candidacy for Serbia's presidential election — Briev",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.frenzycap.com/predictions/polymarket/0xaf217920e071178fc0070e246913fc6e16bd2afd0c335a7eae095bf41b667ace",
+        "title": "Will Ivica Dačić win the next Serbia presidential elect…",
+        "age": null
+      },
+      {
+        "url": "https://www.spacex.com/launches/starship-flight-16",
+        "title": "SpaceX - Starship Flight 16",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "title": "Starship flight 16",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://visit-starbase.com/flights/16",
+        "title": "Starship Flight 16 Launch Date, Time & Where to Watch",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://starlust.org/is-starship-flight-16-launching-on-december-20-or-21-spacex-ceo-elon-musks-post-sparks-confusion/",
+        "title": "Is Starship Flight 16 launching on December 20 or 21? SpaceX CEO Elon Musk’s post sparks confusion - Starlust",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+        "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.starbaseevents.com/flights/16",
+        "title": "Starship Flight 16 Launch: Dec 20, 3:01 p.m. CT & How to Watch",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/20/spacex-starship-flight-16-when-to-watch-todays-historic-double-catch/",
+        "title": "SpaceX Starship Flight 16: When To Watch Today’s Historic Double Catch",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.whataboutit.space/launches/starship-flight-16",
+        "title": "Starship Flight 16 / WAI Hub",
+        "age": null
+      },
+      {
+        "url": "https://www.spacelaunchschedule.com/launch/starship-starlink-group-31-3-starship-flight-16/",
+        "title": "SpaceX Starlink Group 31-3 (Starship Flight 16) Starship Rocket Launch",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://euromaidanpress.com/2026/12/16/russias-armor-keeps-burning-near-dobropillia-putin-reportedly-still-expects-the-donbas-to-be-his-by-june/",
+        "title": "Russia’s armor keeps burning near Dobropillia. Putin reportedly still expects the Donbas to be his by June",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.world-today-news.com/russia-battled-for-donbas-town-of-dobropillia-as-u-s-brokered-talks-coincided/",
+        "title": "Russia Battled for Donbas Town of Dobropillia as U.S.-Brokered Talks Coincided - World Today News",
+        "age": "18 days ago"
+      },
+      {
+        "url": "https://forecast.agenticlearning.ai/scans/v2/6415",
+        "title": "Will Russia enter Bilozerske by December 31, 2026?",
+        "age": null
+      },
+      {
+        "url": "https://newsukraine.rbc.ua/news/russia-targets-ukrainian-supply-routes-as-1796803528.html",
+        "title": "Russian forces seek to disrupt Ukraine’s logistics near Chasiv Yar",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://nasportal.info/politika/predsednicki-izbori-2026-anketa-buduci-predsednik-srbije/",
+        "title": "Predsednički izbori 2026: Koga vidite kao budućeg predsednika Srbije?",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://slavija-info.com/ko-ce-biti-predsednik-srbije-karic-bolji-od-dacica-evo-kome-je-publika-slavija-info-ukazala-najvece-poverenje/",
+        "title": "Ko će biti predsednik Srbije? Karić bolji od Dačića! Evo kome je publika Slavija info ukazala najveće poverenje! - Slavija-info",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://kossev.info/rik-utvrdio-redosled-predsednickih-kandidata-karic-prvi-dacic-drugi-saicic-treci/",
+        "title": "RIK utvrdio redosled predsedničkih kandidata: Karić prvi, Dačić drugi, Saičić treći. Zbog Bariča otkazani svi predizborni skupovi Saičića - KoSSev",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.b92.net/info/politika/294333/najveca-svetska-berza-izbacila-prognozu-ko-pobedjuje-na-predsednickima-izborima-jedna-brojka-sokira/vest",
+        "title": "Najveća svetska berza izbacila prognozu ko pobeđuje na predsedničkima izborima; Jedna brojka šokira... - B92",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://srpskainfo.com/politika/izbori-u-srbiji-evo-ko-je-favorit/",
+        "title": "Izbori u Srbiji, evo ko je favorit",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://naslovi.net/2026-12-11/bbc-news/vodic-kroz-predsednicke-izbore-u-srbiji-ko-je-ko/42681651",
+        "title": "Vodič kroz predsedničke izbore u Srbiji: Ko je ko - Naslovi.net",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.danas.rs/vesti/politika/utvrdjen-redosled-kandidata-za-predsednicke-izbore/",
+        "title": "RIK utvrdio redosled kandidata za predsedničke izbore - Politika - Dnevni list Danas",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.times.ba/11/12/2026/244789/",
+        "title": "Karić prvi na listiću za predsjedničke izbore, Dačić drugi, Saičić treći - Times.ba",
+        "age": "9 days ago"
+      }
+    ],
+    "flagged": [
+      "Serbia Presidential Election First Round: 2nd Place…",
+      "Will Ivica Dačić win the next Serbia presidential elect…"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
