@@ -1,0 +1,883 @@
+{
+  "run_id": "2026-12-22",
+  "date": "2026-12-22",
+  "created_at": "2026-12-22T02:03:31Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 3,
+      "Politics": 4,
+      "Science": 1,
+      "Tech": 19
+    },
+    "picked": 6
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (414 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 38.\n    10-30%: it happened 49 times out of 141.\n    30-70%: it happened 82 times out of 171.\n    70-90%: it happened 38 times out of 60.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7918202",
+      "event_id": "1585558",
+      "event_title": "PPI YoY - December 2026",
+      "option": "≤5.2%",
+      "question": "Will PPI YoY be 5.2% or less in December?",
+      "rules": "This is a market about the Producer Price Index (PPI) for final demand over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the percentage change in the Producer Price Index (PPI) for final demand over the 12-month period ending in December 2026, before seasonal adjustment, according to the monthly Bureau of Labor Statistics (BLS) report.\n\nThe resolution source for this market will be the BLS Producer Price Index report released for December 2026 (https://www.bls.gov/ppi/), currently scheduled to be released on January 14, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS PPI news release, which reports PPI over 12-month periods to only one decimal point (e.g., 6.0%). Thus, this is the level of precision that will be used when resolving the market. This market resolves on the total PPI for final demand figure, not the core PPI figure excluding food and energy.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next PPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-15T04:59:00Z",
+      "url": "https://polymarket.com/event/ppi-yoy-december-2026",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.45,
+        "best_bid": 0.44,
+        "best_ask": 0.46,
+        "volume": 10521,
+        "liquidity": 2370,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
+          "source": "FXStreet",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmtlMXBJRExJQnJjWHVKOFJrNzZvNVl1WFJ3X1k2b0FyTFBac2NIeFM3QzJqdENDLVF3MUJ6SEY0U0dWRFdCOEt3bGwwelBiWHllRGRoWXNCRzRJYVZlZzVjMHNnb055aDNDSXB5eWJ6YXNSODZwNWtrNWV3bEV1czJ1aE1Lc0xNbEZSR0liMmVUbG51TTU2ZzdjUkVtVFRjSkpwSVFEVU1DQQ?oc=5"
+        },
+        {
+          "title": "PPI Advances Slower, Empire State Stronger",
+          "source": "Nasdaq",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56eXBrOE5qSHpZb2Z6QnB3RV9FTWR0dWM5OFRYY1NXTjhiLUhSeFVXaWczdzBOMWRBcTlMbUZ3VHRiaERNRHdqVkdDbmpQT2RJS0RzVjdvUW1LdG9QWXJ1dEFMWjVjbFVFLUpoN1EyaUdYVkNfalVkZndyMklWdw?oc=5"
+        },
+        {
+          "title": "PPI YoY for Nov in China is 5.3%, lower than the previous value of 5.7%. The forecast was 5.2%.",
+          "source": "AAstocks",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjJ4RVVDblp1NGM2Z1VXWVh0dEhld0FrQVQxMWM5amZUV1Vqc0haQXJjQllLUkhlZUNOUUVfdThNMUxIN0EtSXhYb05uUXFTOWtDZjRncGgxQ1l3NG5wYlJtbC1GMjNLUmQySkVvUVpBTUZxYXJrUlUyMzkxTzZ3YW1zRnBPdkYzcmRHamQ3OU15SFMt?oc=5"
+        },
+        {
+          "title": "S&P 500 Forecast: SPX rises after Oracle earnings & mixed PPI data",
+          "source": "Forex.com",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTXQ2VEc4N1ByLTZRbDRwRTVLUzE1MXNQYWQySFZTSmVCdjhyRDgtbXJ3N0lKcTkxM0RIbDMzUjFndTI1SWdnM3lPakh2RXpqUnUyQTBSU21BelZVX1ktenJzbEZlMG1iNTBQLWNwek90aVZ3aHMyR1hDNGdOV2V5djNSMzFWMWNsbkxHQjVwUThCbUpER21INF9ORjh2V3FRcTQxQ0hQWjE3ZkhWLVI4Zm1nWUVya0E?oc=5"
+        },
+        {
+          "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar By Investing.com",
+          "source": "Investing.com Australia",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEktRUJoZERNUDhKeHozN2JaS1VnYjZSWmVBMlBxN053SmRrQXZYVGVRYzVfSnE5VmxDbmszam1wQlRKRTJYaU1sSzNQVEVLR2lSQ1RTQzhhZllfTEo0TV8wd3plWTBwQTFMX0NmSGE2cGRoZXFYRGtMdGQzem9mN0RzZXkteEJRQ1ZGN3NYa2l5ekpDaVFCalg3Z2dxZG5ZdU5jd2NOZFdBVUNrVTkzSmlSRzdSay16amY2UWJJX0Q4Nmc?oc=5"
+        },
+        {
+          "title": "📅Economic Calendar - Key US PPI Report and ZEW Data from Germany",
+          "source": "XTB.com",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWt2aVFxc3EyeDkxRzlwOU1ZeEVJVUlzN29uSG1mQmtySUVaS3hiZEM3Y2o2OGtpLUk0RXI1WGlpVmlUMWlDZi1QQmkxNVJsUk9Tdko2VDc4WjBrMW5hRFA5M1A5YmNtMkRacTdneWstUlprT013QUhjdjRnbFFpeDJFZXN0RjBUYnAwNnhaNk5GRnFURDQ0WnFaYXNDcjdHbHBjQjVhRW1zYVowR2JDc0pXS29tMWlCR2c?oc=5"
+        }
+      ],
+      "news_query": "PPI YoY | PPI YoY December economists forecast",
+      "forecast": {
+        "probability": 0.22,
+        "reasoning": "November PPI final demand was 5.7% YoY. To fall to 5.2% or below, December would need roughly a 0.2% monthly decline in unadjusted prices, given last December's modest gain. Wholesale fuel prices fell into December after crude dropped sharply from its October high, which helps. However, wider trade margins and services usually offset part of an energy drop, so a 0.5-point fall in one month is possible but not the likely outcome."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:34Z",
+        "crowd": 0.45,
+        "best_bid": 0.44,
+        "best_ask": 0.46,
+        "volume": 10521,
+        "liquidity": 2376,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "678778",
+      "event_id": "79932",
+      "event_title": "How many different countries will the US conduct military action against in 2026?",
+      "option": "9",
+      "question": "Will the US strike 9 countries in 2026?",
+      "rules": "This market will resolve according to the total number of different countries' soil that the United States initiates a drone, missile, or air strike on between January 1, 2026, 12:00 AM ET and December 31, 2026, 11:59 PM ET.\n\nStrikes on embassies or consulates will count towards the country the embassy or consulate is located in, not towards the country they represent.\n\nStrikes within the territory controlled by the United States as of December 31, 2025, 11:59 PM ET will not be counted towards this market's resolution.\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including cruise or ballistic missiles) launched by US military forces that impact another country's ground territory that is officially acknowledged by the US government or a consensus of credible reporting.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not count towards the resolution of this market, regardless of whether they land on another country's territory or cause damage.\n\nActions such as artillery fire, small arms fire, FPV or ATGM strikes directly, ground incursions, naval shelling, cyberattacks, or other operations conducted by US ground operatives will not qualify.\n\nThe resolution source will be a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.067,
+        "best_bid": 0.058,
+        "best_ask": 0.076,
+        "volume": 133036,
+        "liquidity": 42154,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "New Airstrikes Batter Tehran",
+          "source": "The New York Times",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1g3R1BzbnlTOFhCRmNuWTI3dzBlbXBBMUN1ckN0cjBDNmVPeG5EV21ERzNmLVFUcWVOaG5BUFl4ME11b21DT2ExbUljQlNCdFdTSzBWUHA5UTkzREhmdTFCWnkwQXlkRWowSlNIdzU4b2YzTUVRTk1rS1V0U0J4Sw?oc=5"
+        },
+        {
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "source": "Al Jazeera",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5"
+        },
+        {
+          "title": "Trump says he's 'willing to live with' final US report on deadly missile strike near Iranian girls' school",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3h1ZU5xZTdVZkctejZnVk93cGxRX3RqZndScThpVk0xdDlEc1NMX0JKbEJiUE9wbTdOMzJsR2lVOEtrUFA0alIwN0ZZRERDWTUzYm9EalRuM1NLWDkyR2ZJM1ZuamVtV2hIWm9Ib1RweXpveEx5OHpjSnUzUXZVamNVSm1fejlJMmJaWTRFLXR4Ni1EY3RpQ0UzRkbSAaIBQVVfeXFMUFN5MjYxeDVlckhhekM3OWZ6djZOanpPTW1FN3BWNWZITkdqV20tOFJnQkloRFJfVF9mMjRvM1EyNkFNazJwQzhLc00tNUxUYkxsbkhlTVdTc2psb3lvV2xGMWtjSld0bTI0RnNZV2NETmh5YVFrV2hCa3RsZmo2YkJWWXp1ajQxdG5yamNoczUzT1U2eDJRRWxCWkF0OUtTakZB?oc=5"
+        },
+        {
+          "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say",
+          "source": "The New York Times",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5"
+        },
+        {
+          "title": "Rubio orders US diplomats to push countries for swift action against Iran amid 'elevated risk of attack'",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcC15TzQ1NnFqeXZSQzRQVkJ4MkZKeUEzRi1GR2hZbDlSY0FSMG1kcEFTaHFOdXZEMHl4UFptbnRIeEN3YjE2WVl1VmNBdm5iWVg1NmU0NFhzS1JLRjdGYm5aV0FTOUM3REp4R3FyN0JnRTZrcmxzN3lERW1ld1puTzlJczhuaW9pMmVnaFhUNDA3djJ1RkdWSUU2elNqRlNiN2FJ0gGoAUFVX3lxTE9HYTk1b1BuNVFTT2tCYzNiM3dmSWhfUmxwbTEtaWJOSDZpbXZIalBMdDBYQnJWSEhOME8tZWpHaGpyS2lfbEszQmNhY05Uc1lGeG81RkRtWm5rWmJNZ1NfNFVsUWFUR1phWFotMUp1STZrU1RMZ1ppVGR2OHZjb01VMHo4NmxZcEx6OFllTUhrek1wRUJEWWwwTkpOaWdnaUJoTGU4QTFsdQ?oc=5"
+        },
+        {
+          "title": "Russia could attack EU countries before Trump's presidency ends — US intelligence warned of the threat",
+          "source": "Українські Національні Новини (УНН)",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXlJZ2tpUnJQdjUzY3FhMEJkY3VLRkMxaDRGUk9iVHhUYXNXeTVHMnc0bjctVnZBUmYxNTJGR0l0VjNMUVlhYnJlem5nSlZUX2Rsbnp6RnAzcnZ0c0w4TWVhTDRnWFo2T0MzZjZWTGhtVFNzaktFR3VnVDdNSE1vNHdBTUpqVHJxNEV0ekdNVFllbnhZdGVadDNrRVVlc3JaUnFCNzVrcUpJUFlySlRZQW9OWGthNnNu0gG3AUFVX3lxTE5mNFF6b25LRVJiWElscFVmRDFKT29qdmlQTUJJWU1XWVViMTZxN3RPMGJraGV2d01xcGt5NDRnZG5hOUZfblVYb25zMDYwZ1lSNTJFUkt6N3dHd0NqWU51SXB3ZnNHeU5mX3NEcXlzUHV6QlRGRnJSNkYtRjIxTUhqQzBYUUdmVjJ0NkJiMks4MUFiOHFDM2dUeUg5VzVRZHh0eC1CR3dIT3BIUkFlMGY2UGwweGRHbw?oc=5"
+        }
+      ],
+      "news_query": "US strike countries",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "US strikes in 2026 are confirmed in at least Venezuela, Iran, Iraq, Somalia and Ecuador. Syria, Yemen and Nigeria are plausible, and a few others are possible, so the total probably lands around 7 to 10. I read this as asking for exactly 9 countries, which is one of several roughly equally likely counts."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:35Z",
+        "crowd": 0.067,
+        "best_bid": 0.058,
+        "best_ask": 0.076,
+        "volume": 133036,
+        "liquidity": 40015,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "4096507",
+      "event_id": "951053",
+      "event_title": "Will Russia enter Oleksiievo-Druzhkivka again by...?",
+      "option": "December 31",
+      "question": "Will Russia enter Oleksiievo-Druzhkivka by December 31?",
+      "rules": "This market will resolve to “Yes” if, according to the ISW map, Russia captures any territory of Oleksiievo-Druzhkivka, Donetsk Oblast, (48.578748° N, 37.616899° E) between market creation and the specified date, 11:59 PM ET.\n\nTerritory will be considered captured if any part of the specified territory is shaded under a below specified layer on the ISW map (https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375) by the resolution date. Otherwise, the market will resolve to “No”.\n\nThe boundaries of the municipality are those shown under the “Ukrainian Settlements” layer on the ISW map.\n\nFor any change on the ISW map to qualify for this market’s resolution, the relevant shading must persist through the next full ISW daily update cycle. If ISW skips a day, shading must persist until the next finalized ISW update is published, regardless of the date.\n\nAny continuous shading under the following layers will qualify:\n- Assessed Russian Infiltration Areas\n- Assessed Russian-Controlled Terrain\n- Assessed Russian Advances\n\nShading under the following layers will not qualify:\n- Claimed Russian Territory\n\nOnce a qualifying condition is met, any subsequent loss of control will not be considered towards the resolution of this market.\n\nIf Russia comes into control of the specified territory as a result of a negotiated settlement, this will qualify for a 'Yes' resolution, regardless of whether it is shaded under a qualifying layer on the ISW map. However, an announcement of a negotiated settlement that gives Russia de jure control will not qualify. Actual control must be established.\n\nThe primary resolution source for this market will be the ISW Ukraine map. If the ISW map is rendered unavailable, information from DeepStateMap (https://deepstatemap.live/) may be used. If information from both the ISW and DeepStateMap are rendered permanently unavailable, a consensus of credible reporting may be used.\n\nNote: Any temporary glitches or errors in the map will not be considered.",
+      "topic": "Politics",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/will-russia-enter-oleksiievo-druzhkivka-again-byptptpt",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.09,
+        "best_bid": 0.08,
+        "best_ask": 0.1,
+        "volume": 29129,
+        "liquidity": 2893,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Russian Offensive Campaign Assessment, December 13, 2026",
+          "source": "Institute for the Study of War",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5"
+        }
+      ],
+      "news_query": "Russia enter Oleksiievo-Druzhkivka | Russia enter Oleksiievo-Druzhkivka again",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "ISW reports Russian forces are making very limited gains around Kostiantynivka and Druzhkivka, and it disputes Gerasimov's claim of fighting in southwestern Druzhkivka. Ukraine has even advanced locally. With only 9 days left, ISW shading part of Oleksiievo-Druzhkivka is unlikely, though infiltration areas near Kindrativka add some risk."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:35Z",
+        "crowd": 0.09,
+        "best_bid": 0.08,
+        "best_ask": 0.1,
+        "volume": 29129,
+        "liquidity": 2893,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6424756",
+      "event_id": "872935",
+      "event_title": "Will Iran target Saudi Arabia by...?",
+      "option": "December 31",
+      "question": "Will Iran target Saudi Arabia by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Iran targets Saudi Arabia  through a qualifying military action between market creation and the listed date, Arabia Standard Time (AST). Otherwise, this market will resolve to “No.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Iran, directed at Saudi Arabia. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nMilitary action that consists primarily or exclusively of munitions that are intercepted before impact will still qualify if they constitute a qualifying military action during the specified timeframe; whether the munitions were intercepted, where the munitions landed, and whether damage resulted will not be considered.\n\nA military action will be considered directed at Saudi Arabia if it is directed at the terrestrial territory of Saudi Arabia, including any internal waters.\n\nOnly military actions by Iranian forces explicitly claimed by the Islamic Republic of Iran, or confirmed to have originated from Iranian territory will count toward the resolution of this market. Attacks by proxy forces (i.e. Hezbollah, Houthis, etc.) will not count toward the resolution of this market.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant military action, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the action based on a consensus of information available from the resolution sources or ii) 3 full calendar days (AST) from the date of the first credibly reported evidence of the action. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. At the end of the third calendar day, if conflicting reports remain, the incident will be adjudicated based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nThe resolution sources for this market will be official information from the governments and militaries of Iran and Saudi Arabia and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-iran-target-saudi-arabia-byptptpt",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.0565,
+        "best_bid": 0.042,
+        "best_ask": 0.071,
+        "volume": 12813,
+        "liquidity": 3652,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says",
+          "source": "France 24",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmMxLTAxelB1Z3M3UjFrV0E0aXNpemZoU0lDZlNYWW1DWk96bW5GbkNpenR0OG1PTEktbFlaVXRrV0d6MllnaDVWakFZaFpLU1JaTXZocUFCcC1ORl9oSVVtMExzT3FzQnVUdjhxYkRsbHNzc3ZLZlVXRm54clA3OWM4U0x4QUZaSktQNS15b1dHQy0xYnF6QnJnNkRhRmVlaVFVRlMzaGxnMEphY284SEV2TmZoM21hc1V4cmZlVQ?oc=5"
+        },
+        {
+          "title": "Saudi Arabia’s Iran War Crisis Is Now a Royal Test for MBS",
+          "source": "Newsweek",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODN6SFYwVzdabDc4MlVpYnNic1BoeVBRaHYwZjI3TkIzTHdUUF9CWFBVOVQyNmlWbWRid0cyM1RBUzRLVXhkQXltUW81cEZZM1N2cVhnU29Uc1h6dkNvbG0wTUpBRnh1MW00VGxwbnBCdWdJMGVraFhjcnBfS2VscHpIWHhNVTh2X2xPMkRMRGNQel91Smc?oc=5"
+        },
+        {
+          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+          "source": "CNBC",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
+        },
+        {
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – December 16, 2026",
+          "source": "U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5"
+        },
+        {
+          "title": "Iran, Houthis issue fresh attack threats in Hormuz and Saudi Arabia",
+          "source": "Riviera Maritime Media",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5"
+        },
+        {
+          "title": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
+          "source": "Time Magazine",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hhOVVoOGVSUzFtVnhFSkdsZV9kV1oydXo3ZjE1Y0VWdDljN0czTDJ2Q1RWdVNTa3IwdUp6RDZnUC1pLVdIZzNRZS1vNl90ZXVSVU1tb3lZNVJUZ1RvUlhpVkxna1V1SW5DcXpBRTNidHVxYjJ2OGpaTkNCX05vYUh6OHhpR3c2a1VYX280VDNickpwZ2pmUlFwdFBUQmVHOHRBblgwX1gyY0c0bm9ycWlCQQ?oc=5"
+        }
+      ],
+      "news_query": "Iran target Saudi Arabia",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "Recent missile and drone attacks on Saudi Arabia have almost all been attributed to the Houthis, which does not count under the rules. Iran's own fire has focused on shipping in the Gulf. The war remains hot, with US strikes on Iranians and warnings of an elevated risk of attack, but an attack on Saudi soil that Iran claims or that is confirmed to come from Iran within 9 days is not the base case."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:35Z",
+        "crowd": 0.0565,
+        "best_bid": 0.042,
+        "best_ask": 0.071,
+        "volume": 12813,
+        "liquidity": 3967,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1087074",
+      "event_id": "138745",
+      "event_title": "Will any AI model reach ___ Overall Arena Score by December 31?",
+      "option": "↑ 1550",
+      "question": "Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?",
+      "rules": "This market will resolve to \"Yes\" if any model on the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) reaches at least the specified Arena Score by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nResults from the 'Score' section on the 'Text Arena' Leaderboard tab (https://lmarena.ai/leaderboard/text), with the style control unchecked, will be used to resolve this market.\n\nThe resolution source is the Chatbot Arena LLM Leaderboard (https://lmarena.ai/). If this source is temporarily unavailable, the market remains open until it is accessible again; if permanently unavailable, this market will resolve to \"No\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/chatbot-arena-how-high-will-ai-score-by-december-31",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.365,
+        "best_bid": 0.34,
+        "best_ask": 0.39,
+        "volume": 58921,
+        "liquidity": 3053,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Arena finds models rank up to 39 places apart on chat and agent tasks",
+          "source": "RuntimeWire",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckRIQldySnYxcVF5bGlIaFR2NHBEbkVQNFk3d2Z1VXo0QzBMeGVRR0pUYlRFUGJESHFwQVo1UThqSktiNThoQ2tMWWRGUFZzZ092eGpSLVBNdGlqOW95ZTNRUGM4eU5HNTBXMVdwaFBSQTF1Q21oaG1pcU1wY1EyckVBOUpUSXgzX2d5dWpJNGdNYlhPaThfaGtYQU9lbEVVdHZhMTlR?oc=5"
+        },
+        {
+          "title": "Next GPT Sol Model (6.3+): Text Arena Debut?",
+          "source": "Decrypt",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTTNmRnE2elQ3Wlo0VE5BOVFGREVYRGFVY0RMOVhIbU1XLWdfN1Y5RENHaC1pVTdSM3haUlFrVnJKZmxlQ1FMbHFTOG5nazN6UGYwVWhyMHhqb01HRW9qZzFPSXpHSFRGd1ZTdUxUY0NfNE1RbHZJajY2Z2ZlUQ?oc=5"
+        },
+        {
+          "title": "GPT-Live-1.2 Tops τ-Voice 2.0 at 89.1%, Fifth Overall",
+          "source": "OrcaRouter",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTMkx6TFE1NDhHZ2tVZWJyT2ZacG5oeTVHX3Z6RWU4QzlvTmREMUgxQU9CdnFFRmRsNmlscE5jSkRwamxRMEJxWHYyNUNSWWdSZW9hSThZNTR5bkVXcS1HUmlUdmJFWHE3Rk1JdkdlRQ?oc=5"
+        },
+        {
+          "title": "Arena Safety Analysis Favors Closed Models",
+          "source": "remio",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ETERHYXl0X0hvYkUyNnhTUnFKem9nOEJNSHl4V2dkTEFKZ2t5Tm14a3NGUEc3STRxSzVVeHI3c2F1R3J4VHlUS0RzaTlyU0RUQnRuZTFTcEVtNVNSS3NxOUZqcjJaYy0wai05R09TektMNTBwWWdvTnRaLWU?oc=5"
+        },
+        {
+          "title": "Meta Launches Muse Video 2 & Muse Image 2: Unexpected Arena Video Leaderboard Top Spot",
+          "source": "36Kr",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QVUptejE0ZUhjU1h2N0otYlVwVDJyU2gwRUM4bm0zdnAyWHJFV2w5NnZqZFpwc3RWbkNDeUNRU0JTOWFqWV9pZDFxYTJuODBXd3N3?oc=5"
+        },
+        {
+          "title": "Arena’s expanded Tool Use Index ranks Anthropic’s Claude models highest",
+          "source": "Crypto Briefing",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WUlJZOW1YTlpxTXVGUEtqQjF5eFVwcXdXV0dLcjdjZEJURmVZV0lOLU5aaHM2Wm5zU3hvMnlhcE14bUJXTGE0YlZGYnJad3pqNV85cEY4NnlXSUNtWjRzMklzaXdXN3oyenU0bUNOMA?oc=5"
+        }
+      ],
+      "news_query": "AI model Chatbot Arena score | AI model Overall Arena Score",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "As of December 15, GPT-6.3 Astra leads the Arena Text board at 1549, one point short of the threshold. Scores drift, and a new GPT model may debut before year-end. It is unclear whether the 'style control unchecked' view still exists and whether it would show a higher or lower number, so this is close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:35Z",
+        "crowd": 0.365,
+        "best_bid": 0.34,
+        "best_ask": 0.39,
+        "volume": 58921,
+        "liquidity": 3394,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "3358961",
+      "event_id": "800876",
+      "event_title": "Amazon’s Market Cap end of 2026?",
+      "option": "$3.00-$3.50T",
+      "question": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?",
+      "rules": "This market will resolve according to Amazon's public market capitalization at the close of regular trading on the final trading day of 2026.\n\nIf the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nPublic market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for the last trading day of 2026, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company’s total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.\n\nIf the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, the public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.\n\nThe resolution source for this market is official exchange trading data and publicly reported share counts.",
+      "topic": "Tech",
+      "end_date": "2026-12-31T23:59:00Z",
+      "url": "https://polymarket.com/event/amazons-market-cap-end-of-2026",
+      "snapshot": {
+        "time": "2026-12-22T02:03:28Z",
+        "crowd": 0.258,
+        "best_bid": 0.248,
+        "best_ask": 0.268,
+        "volume": 25472,
+        "liquidity": 3325,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Amazon Stock In 2027: Can AWS Outrun Rising AI CapEx?",
+          "source": "Trefis",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGR0eVhiMVU3aUtkWVZNQ1lPTE1LOGxzYlM5dmtldU5DMXctNVdBNkdtel9PU2JoTnMxcjlUYnplWTdlRUVQTGJvWW1ETEJ0WllzQ1JnRmk5dGF6bi1mbkR1SE5GQnJpSVdRajNLakxGZnV3ZEdjbUIzNmtDaW95VXpCd1FPNVpveUdCRTRZclZqVWRvSl9XRTZRZzdscWItWkVLekVad2E2ZjZ0NDdBRlh3?oc=5"
+        },
+        {
+          "title": "Here is Why TD Cowen Raised Amazon Stock Price Target for 12 Months",
+          "source": "TradingView",
+          "published": "2026-12-08",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3o3TlJObG5hcmYxLTlZa0hhcm8tSDNIQzlBeEoxNi1RU1V3bkwyQU0xUGpMZUJpd0FiY2dhTnFIMElmczgyV0xTTzItNzBJMWNYUXoyeC13b0dpdGc5Q1R3R1IyWnV6NkNwSENKZHZZNU9OZWhydTJzNlFQZldnUXNMUHVsRjJ6dWw0U3RHX0xXeUp1ckNpRFdabzNQd3BmU0hZeF84TkdWcDlNamNrbks2WVo5QWQ0WnB5cExmQ0l2TXEwb0E?oc=5"
+        },
+        {
+          "title": "Amazon Statistics (2027)",
+          "source": "Business of Apps",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YVDFwR0ZpSUhrOUR3SUo1VllPNEFWbjBrSHEyVjMzcC05YjZBR1RXXzNyNjlpOG1HanhpTWtnOHp1X3NwTjNTaU9EdGF4Zlg1NzNQN01RRjhiX2R0MDA5YzVRODE?oc=5"
+        },
+        {
+          "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0RrUWsybGpiYzFyLTcyUXdBX1NBVG9iR0g1RkNHYkpYZmpfOEFGMy14UDZ6YlFiQTlLRWJBQWJKeTZjaU9CR1Yzenc2S0I3NmxDU19tNVdydXR4c2xtMzdwSmJ5am5RMTRuN1lKZDFQMnpaNjgtakJUY216UWRQQ3BQcU5MNGpXSjZURVloU1pSR2VOaEtINWdTRW9EUXl4Wm1jTWtnNDdVZw?oc=5"
+        },
+        {
+          "title": "Amazon: Mamdani's New York Could Set A Costly Precedent (Rating Downgrade) (NASDAQ:AMZN)",
+          "source": "Seeking Alpha",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGF5RjU3bm0zNUs0M01HMFgwRVBhUWZzdkg2QkxUTExaM01MSF9vbWRaNGVRVGhIakFIek5uaHQ5RGVPV2RaenZHRzFESTlEVTZVckstcDdkYUhQb0taTWVxSDVId1llbGVzRGJIRFJFcDkzRGVTMmpjaUZrZkVIeWFXMDYyOGw2R2hVcVFBMlBSREpwTFdTOGQyOWMyeUZmdWdfc2NGcWlZUUlj?oc=5"
+        },
+        {
+          "title": "AWS and Advertising Expansion Drive Amazon’s (AMZN) Long-Term Growth Thesis",
+          "source": "Yahoo Finance",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDFuVXV0OVpuN0h6c2x2LVcxQVNCN3V3N01hUGdWaHhnWmVaRFlhd19ZQkNTdjBaaHNyS19JRzJ4Mm9OWXZpczZabnBtMzlKa3hXa1dzRTB6VWVnWjV4WUJSYWZMRkE3LWlkNVE4Nk1WVmNNY3Vub1ZwZll6SWRWYkFJcklFd2VGampOSFcxZ0hXQVp5TGhZT3ludDQzYVAxODJqTWVn?oc=5"
+        }
+      ],
+      "news_query": "Amazon market capitalization",
+      "forecast": {
+        "probability": 0.1,
+        "reasoning": "Amazon's market cap was about $2.86 trillion on December 18, around $266 a share. Reaching $3.00 trillion needs about a 5% gain in roughly seven trading days, a bit over one standard deviation of normal price swings over that period. A rise above $3.5 trillion is essentially impossible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-22T02:06:35Z",
+        "crowd": 0.258,
+        "best_bid": 0.248,
+        "best_ask": 0.268,
+        "volume": 25472,
+        "liquidity": 3454,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_015BZa5kXBnQ1JDJgYaMjH5u",
+  "forecast_at": "2026-12-22T02:06:34Z",
+  "usage": {
+    "input_tokens": 14,
+    "output_tokens": 7102,
+    "web_searches": 9,
+    "cache_write_tokens": 30318,
+    "cache_read_tokens": 101383
+  },
+  "cost_usd": 0.247,
+  "research": {
+    "searches": [
+      "Iran missile attack Saudi Arabia December 2026",
+      "LMArena text leaderboard top score December 2026",
+      "Oleksiievo-Druzhkivka",
+      "US strikes countries 2026 list airstrikes",
+      "oil prices December 2026 gasoline",
+      "Amazon stock market cap December 2026",
+      "US airstrike new country December 2026",
+      "ISW Druzhkivka Russian forces advance December 2026",
+      "Iran strikes Saudi Arabia Iranian missiles drones Saudi territory December"
+    ],
+    "sources": [
+      {
+        "url": "https://www.usnews.com/news/world/articles/2026-12-16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news",
+        "title": "Saudi Arabia Intercepts Cruise Missile Fired by Houthis, and Other Mideast News",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.usnews.com/news/world/articles/2026-12-15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news",
+        "title": "Saudi Arabia Intercepts Houthi Missile and Drones Headed for Riyadh, and Other Mideast News",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.ksat.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/",
+        "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf",
+        "title": "Iran War Update 9.25.26",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+        "title": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.news4jax.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+        "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+        "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.ms.now/news/saudi-arabia-intercepts-houthi-missile-headed-for-riyadh",
+        "title": "Saudi Arabia intercepts Houthi missile headed for Riyadh",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.benchleader.com/benchmarks/lmarena_text",
+        "title": "December 2026 LMArena: GPT-6.3 Astra leads at 1549",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.swfte.com/lmarena",
+        "title": "LMArena Leaderboard December 2026",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://noometry.com/benchmarks/arena-text",
+        "title": "LMArena Text Leaderboard (December 2026): Scores by Model",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://trendarium.com/lmarena/",
+        "title": "LMArena leaderboard: top AI models and how to read it",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://www.benchleader.com/benchmarks/lmarena_text_expert",
+        "title": "LMArena Expert leaderboard (Dec 2026): Gemini 4 Carbon leads",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://llm-stats.com/benchmarks/lmarena-text",
+        "title": "LMArena Text Leaderboard Leaderboard",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.wikiprompt.org/blog/llm-benchmark-snapshot-2026-12-15",
+        "title": "LLM Benchmark Snapshot, December 15 2026: GPT-6.3 Astra Takes the Top",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.aiformortals.co/blog/llm-leaderboard",
+        "title": "LLM Leaderboard: Who's #1 on LMArena, Scale and More",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.benchleader.com/benchmarks/lmarena_text_multiturn",
+        "title": "LMArena Multi-turn leaderboard (Dec 2026): GPT-6.3 Astra #1",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.benchleader.com/benchmarks/lmarena_text_hard",
+        "title": "LMArena Hard Prompts leaderboard (December 2026)",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oleksiievo-Druzhkivka",
+        "title": "Oleksiievo-Druzhkivka",
+        "age": "62 days ago"
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/Oleksiievo-Druzhkivka",
+        "title": "Oleksiievo-Druzhkivka - Wiktionary, the free dictionary",
+        "age": null
+      },
+      {
+        "url": "https://mapcarta.com/13772766",
+        "title": "Oleksiievo-Druzhkivka Map - Town - Druzhkivska Terytorialna Hromada, Donetsk Oblast, Ukraine",
+        "age": null
+      },
+      {
+        "url": "https://maps.app.goo.gl/kofhdSt3mJv5Ehzd9",
+        "title": "Oleksijevo-Druzhkivka - Google Maps",
+        "age": null
+      },
+      {
+        "url": "https://travels.in.ua/en-US/locality/17861/oleksiievo-druzhkivka-urban-village",
+        "title": "Oleksiievo-Druzhkivka: travel guide to Oleksiievo-Druzhkivka",
+        "age": null
+      },
+      {
+        "url": "https://etymologyexplorer.com/word/English/Oleksiievo-Druzhkivka",
+        "title": "Oleksiievo-Druzhkivka — Etymology, Origin & Word History",
+        "age": null
+      },
+      {
+        "url": "https://maps.visicom.ua/c/37.6165,48.57638,11/f/STL1NMCKG",
+        "title": "Oleksiievo-Druzhkivka — Visicom maps",
+        "age": null
+      },
+      {
+        "url": "http://wikimapia.org/4128326/Oleksiievo-Druzhkivka",
+        "title": "Oleksiievo-Druzhkivka - Wikimapia",
+        "age": null
+      },
+      {
+        "url": "https://maps.visicom.ua/i/ADR3JSDCUU4M1T9206",
+        "title": "Oleksiievo-Druzhkivka, str. Shvarova, 64 — Visicom maps",
+        "age": null
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D1%94%D0%B2%D0%BE-%D0%94%D1%80%D1%83%D0%B6%D0%BA%D1%96%D0%B2%D0%BA%D0%B0",
+        "title": "Олексієво-Дружківка - Wiktionary, the free dictionary",
+        "age": null
+      },
+      {
+        "url": "https://worldpopulationreview.com/country-rankings/countries-the-us-has-bombed",
+        "title": "Countries the United States Has Bombed 2026",
+        "age": "1141 days ago"
+      },
+      {
+        "url": "https://time.com/7382074/countries-trump-has-ordered-strikes-on-second-term/",
+        "title": "Countries Trump Has Ordered Strikes On in His Second Term",
+        "age": "63 days ago"
+      },
+      {
+        "url": "https://grokipedia.com/page/List_of_countries_bombed_by_the_United_States_since_1945",
+        "title": "List of countries bombed by the United States since 1945 — Grokipedia",
+        "age": "268 days ago"
+      },
+      {
+        "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
+        "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
+        "age": "293 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+        "title": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "title": "War and political upheaval: Defining geopolitical moments of 2026",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://culturacolectiva.com/en/history/trump-no-new-wars-promise-iran-conflict-2026-military-operations/",
+        "title": "Trump's 'No New Wars' Promise vs. Every US Military Conflict in 2026",
+        "age": "194 days ago"
+      },
+      {
+        "url": "https://dailycaller.com/2026/12/21/us-forces-strike-iraq-donald-trump-centcom-iran-war",
+        "title": "REPORT: US Forces Carry Out Strike In Iraq",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Airstrikes_conducted_by_the_United_States",
+        "title": "Category:Airstrikes conducted by the United States",
+        "age": null
+      },
+      {
+        "url": "https://globaloilshock.com/en/data/oil-prices-weekly-close/",
+        "title": "Weekly oil spot closes (EIA): Brent $96.89, WTI $85.15 in the week to 4 Dec 2026; Brent 32.7% below its 2008 record and +35.9% since before the war (own calculation)",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://usgasgauge.com/gas-price-forecast",
+        "title": "Gas Price Forecast 2026: Will Gas Prices Go Down?",
+        "age": null
+      },
+      {
+        "url": "https://tradingeconomics.com/commodity/gasoline",
+        "title": "Gasoline - Price - Chart - Historical Data - News",
+        "age": "867 days ago"
+      },
+      {
+        "url": "https://globaloilshock.com/en/data/gas-prices-2026/",
+        "title": "Gas prices in 2026: $2.80 in January, peak $4.50, diesel record $6.53 (EIA, own calculation)",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://wisevoter.com/world/us/2026/12/13/crude-oil-falls-26-percent-gasoline-drops",
+        "title": "Oil Prices Fall 26% From October High, Gasoline Down 18%",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.oaoa.com/local-news/daily-oil-price-december-21-2026/",
+        "title": "DAILY OIL PRICE: December 21, 2026 - Odessa American",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.viewstorys.com/2026/12/gas-prices-december-2026-average-falls.html",
+        "title": "Gas Prices December 2026: Average Falls to $3.36 a Gallon, Lowest Since March Before Christmas",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://fortune.com/article/price-of-oil-12-21-2026/",
+        "title": "Current price of oil as of Dec. 21, 2026",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://globaloilshock.com/en/countries/united-states/will-oil-prices-go-down/",
+        "title": "Will oil prices go down? The EIA expects Brent at $85.00 in 2027 (−11.9%) and $75.00 by December 2027",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.eia.gov/todayinenergy/prices.php",
+        "title": "Today in Energy Daily Prices - U.S. Energy Information Administration (EIA)",
+        "age": "5069 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/amazon/marketcap/",
+        "title": "Amazon (AMZN) - Market capitalization",
+        "age": "3271 days ago"
+      },
+      {
+        "url": "https://stockanalysis.com/stocks/amzn/market-cap/",
+        "title": "Amazon.com (AMZN) Market Cap & Net Worth",
+        "age": "159 days ago"
+      },
+      {
+        "url": "https://www.macrotrends.net/stocks/charts/AMZN/amazon/market-cap",
+        "title": "Amazon Market Cap 2017-2026",
+        "age": "3088 days ago"
+      },
+      {
+        "url": "https://public.com/stocks/amzn/market-cap",
+        "title": "Amazon (AMZN) Market Cap Today: Live Data & Historical Trends",
+        "age": "158 days ago"
+      },
+      {
+        "url": "https://companiesmarketcap.com/inr/amazon/marketcap/",
+        "title": "Amazon (AMZN) - Market capitalization",
+        "age": null
+      },
+      {
+        "url": "https://companiesmarketcap.com/cad/amazon/marketcap/",
+        "title": "Amazon (AMZN) - Market capitalization",
+        "age": null
+      },
+      {
+        "url": "https://www.finhacker.cz/en/stocks/amazon-market-cap/",
+        "title": "Amazon (AMZN) Market Cap 1997-2026",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://stockanalysis.com/quote/tsx/AMZN/market-cap/",
+        "title": "Amazon.com (TSX:AMZN) Market Cap & Net Worth",
+        "age": null
+      },
+      {
+        "url": "https://companiesmarketcap.com/gbp/amazon/marketcap/",
+        "title": "Amazon (AMZN) - Market capitalization",
+        "age": null
+      },
+      {
+        "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-2-2026/",
+        "title": "Amazon Stock (AMZN) Rises 1.4% for 3rd Straight Session (Dec 1)",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://news.antiwar.com/2026/12/13/us-launches-another-airstrike-in-somalia-as-record-breaking-bombing-campaign-continues/",
+        "title": "US Launches Another Airstrike in Somalia as Record-Breaking Bombing Campaign Continues - News From Antiwar.com",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.newsbeep.com/855795/",
+        "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says - News Beep",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://wisevoter.com/world/2026/12/03/us-airstrike-al-shabaab-ceel-bashir-somalia",
+        "title": "US Strikes Al-Shabaab Near Ceel Bashir",
+        "age": "18 days ago"
+      },
+      {
+        "url": "https://www.africom.mil/pressrelease/37210/us-forces-conduct-strikes-targeting-al-shabaab",
+        "title": "U.S. Forces Conduct Strikes Targeting al-Shabaab",
+        "age": null
+      },
+      {
+        "url": "https://www.nbcnews.com/nightly-news/video/u-s-airstrike-kills-iranians-275686981632",
+        "title": "U.S. airstrike kills Iranians",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://wisevoter.com/world/2026/12/12/us-airstrike-al-shabaab-node-somalia",
+        "title": "U.S. Airstrike Targets al-Shabaab Node in Somalia",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.middleeasteye.net/opinion/us-air-strikes-venezuela-trump-peace-means-war-2026",
+        "title": "US attack on Venezuela: Trump's 'peace' means war in 2026",
+        "age": "350 days ago"
+      },
+      {
+        "url": "https://www.africom.mil/pressrelease/36158/us-africa-command-conducts-strike-against-isis-in-nigeria",
+        "title": "U.S. Africa Command Conducts Strike against ISIS in Nigeria",
+        "age": "362 days ago"
+      },
+      {
+        "url": "https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/",
+        "title": "US Has Launched at Least 104 Airstrikes in Somalia This Year - News From Antiwar.com",
+        "age": null
+      },
+      {
+        "url": "https://newstodaynet.com/2026/12/21/us-military-strike-in-caribbean-kills-four/",
+        "title": "US military strike in  Caribbean kills four - News Today",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026",
+        "title": "Russian Offensive Campaign Assessment, December 3, 2026",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+        "title": "Russian Offensive Campaign Assessment, December 18, 2026",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "title": "Russian Offensive Campaign Assessment, December 1, 2026",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026",
+        "title": "Russian Offensive Campaign Assessment, December 13, 2026",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.9.26.pdf",
+        "title": "JINSA",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://houseofsaud.com/saudi-iran-direct-attack-attribution/",
+        "title": "MBS Promised Iran Safety, Then Iran Fired On Riyadh",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+        "title": "Iran Update: December 12, 2026",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://gbunn.substack.com/p/two-exits-under-fire-uas-and-projectile",
+        "title": "Two Exits Under Fire: UAS and Projectile Attacks Reach Across The Gulf",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+        "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://houseofsaud.com/eastern-province-drones-dec1/",
+        "title": "Saudis Down 11 Eastern Province Drones, Silent On Aramco",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+        "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+        "age": "5 days ago"
+      }
+    ],
+    "flagged": []
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
