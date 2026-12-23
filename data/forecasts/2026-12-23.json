@@ -1,0 +1,628 @@
+{
+  "run_id": "2026-12-23",
+  "date": "2026-12-23",
+  "created_at": "2026-12-23T00:20:39Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 8,
+      "Politics": 2,
+      "Science": 1,
+      "Tech": 18
+    },
+    "picked": 4
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (414 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 38.\n    10-30%: it happened 49 times out of 141.\n    30-70%: it happened 82 times out of 171.\n    70-90%: it happened 38 times out of 60.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "1132823",
+      "event_id": "150199",
+      "event_title": "Argentina Annual Inflation 2026",
+      "option": "30.0-34.9%",
+      "question": "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?",
+      "rules": "This is a market about Argentinian inflation over the 12-month period ending December 2026, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI / IPC) over the 12-month period ending in December 2026 (Variación % interanual Total nacional) according to the monthly INDEC report.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026 (https://www.indec.gob.ar/), expected to be released in January 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find this report by clicking on the “Precios al consumidor” option on the home page of https://www.indec.gob.ar/, and searching the pdf for the figure under “Variación % interanual Total nacional”.\n\nNote: the resolution source for this market will be the official monthly INDEC CPI (IPC) news release which reports inflation over 12 month periods to only one decimal point (e.g. 33.6%). Thus, this is the level of precision that will be used when resolving the market.",
+      "topic": "Economy",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/argentina-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-23T00:20:36Z",
+        "crowd": 0.833,
+        "best_bid": 0.826,
+        "best_ask": 0.84,
+        "volume": 65170,
+        "liquidity": 16218,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Argentina monthly inflation slows to 1.5% in November",
+          "source": "Yahoo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnN4Z1h0N2tnRU5IMFpWWTN3ZkZsem44emNDUS1RUFQtNXZjckpCeTI0VWxtUjFaUVVSNVlkV1VNY0ZuSV9Dc1Jtc2hOcUVrNWpPWE1FLXFBd1JkNE8xeElBUTNvdjY2Wk5Tdm1wR0hDcmNSbkctR1g1LXRKR3c2aWVieEJtd3pvQU4tQWZTbzNwamF0dEM4Nw?oc=5"
+        },
+        {
+          "title": "Argentina's inflation forecast to have moderated in November: Reuters poll",
+          "source": "Charlotte Observer",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmJiRmJrd0s5dWJIRXR5dFAtZjZzNHpiX0lmSXEwT3hHSUwyVGpCa1JkNFhFa0ktSDBCT0tLWHU0MXc2TW9Ka3BrdmsxZmg3Q0lLS2pBWEZENms1RWhEZnJTYmlDNHMzTGVSQXozZk9pVUpHbnpQM1psRW1ybUVTU0ZxdWlNWEJ5ZFE?oc=5"
+        },
+        {
+          "title": "Argentina’s President Milei Should Dollarize to Secure and Deepen His Legacy",
+          "source": "Cato Institute",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2xWb0xyQlBkeC05MWNmMGNDa1B3dDZLOTctMy0yOXR6MlhRbUJxNnlkbDdWd3pWc2RvenhSN21BRmFRU0lIbG9aS1VxbjRjbGR1eDJOR05ZaXQ0bUUzYUdGY2xHeUhiTG04SEVvOGh2bGlHNE9BVUJrQmVRVnNMZ0N5bEs2c0U?oc=5"
+        },
+        {
+          "title": "December 2026 Inflation Argentina - Annual",
+          "source": "Decrypt",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNi1ndTRQblZtSjZDMFlPMXRqQ25CVHU3c2M2ZDBFc1NSZHE2VzY0T2RrZ1p6Y080YW4zSURqaDFGakMwRnVTaXRSSnhoUjBJR3EycXFkOENRV2F0Um9SdmFuMi1ES1E1RUJlT2dkaXRHMld4UlpyM3VuZEFDd0U?oc=5"
+        },
+        {
+          "title": "Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
+          "source": "Bloomberg.com",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXpsY3N2bExnUm02N2EtenRGMnpPb1g5SFdHV3Y5Qm1DRUJ4UEJBNmlxanZoM09fcG44aThCdU5sMUNPYXBobG1yZWFJaG1Vc2JsNW0yR0RpUjRIdUJCemRiWDdpUXY3Z2RYSnBDM1dueW04bGhwNFNaVnowemdMQllOQW1UdVh1djE2YnpYVmc2T1hvVnNHeTZEU2pOWGNDYWV0RHg1akVMWFdPVy1J?oc=5"
+        },
+        {
+          "title": "South Africa's inflation quickens; economists divided on rate outlook",
+          "source": "Reuters",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak9sLTAtV0NaR29XUHhWc2pSZnN5RVMtYmE2RkpYQWxhamNzZElta0RJQ2xXaEJYNG82UG5ZM25ZWm5CbnExUExEblRIWlI3cG03SWQ4YTZKSnJHWExJVWhPZ2p1bVptZENIMExUdVFwaTVKMXY2WENMOGgtM0xKaW92RVotLWRGRXNUbjZPYzVuZnBXRHM0ZldSRmg5STV1Zjc5WF96cWs?oc=5"
+        }
+      ],
+      "news_query": "Argentina annual inflation | Argentina annual inflation economists forecast",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "November annual inflation was 31.9%, and December 2025's high 2.8% monthly reading drops out. By my calculation, December 2026 monthly inflation would need to be below about 1.3% for the year to finish under 30%. Consultants expect about 1.6-1.9% for December and see the year ending near 30-31%, so the 30-34.9% range is likely. The main risk is a surprisingly low December print."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-23T00:23:11Z",
+        "crowd": 0.833,
+        "best_bid": 0.826,
+        "best_ask": 0.84,
+        "volume": 65170,
+        "liquidity": 16218,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7835209",
+      "event_id": "1565978",
+      "event_title": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+      "option": "35-40%",
+      "question": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
+      "rules": "The first round of the presidential election is scheduled to take place in Serbia on December 27, 2026.\n\nThis market will resolve according to the official voter turnout rate in the first round of the specified election, defined as the total number of votes cast divided by the total number of eligible voters (see 2022 example: https://publikacije.stat.gov.rs/G2022/Pdf/G20226009.pdf).\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher bracket.\n\nIf the results of this election are not known by March 31, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nThe resolution source for this market will be official information published by the Serbian government, specifically the Republic Electoral Commission (Republička izborna komisija, RIK) (e.g., https://www.rik.parlament.gov.rs/).",
+      "topic": "Politics",
+      "end_date": "2026-12-28T04:59:00Z",
+      "url": "https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes",
+      "snapshot": {
+        "time": "2026-12-23T00:20:36Z",
+        "crowd": 0.23,
+        "best_bid": 0.21,
+        "best_ask": 0.25,
+        "volume": 10346,
+        "liquidity": 27192,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "All you need to know about Serbia’s (almost decided) presidential election",
+          "source": "The New Union Post",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDR4VGl1SzhWUmszU0NLREItNnpoUjI5WGxNclJIaGN2eWZWSVJRRTJibjN5aUZZQ1JLZ2RyX1dIczloMElPVi1DWDVjeFkxN2ZvZmYzYzlBejZFQUVFdnBqbmwxanNSVzVpdjAySzdKaTc1b0JvR0RpOFFreFJwNA?oc=5"
+        },
+        {
+          "title": "Serbia’s presidential election: a paradox of democratisation",
+          "source": "European Consortium for Political Research (ECPR)",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFKOU52VFRWWm1FTS1TZVlwWGVVOWZJSm9QNGkyWEJGLWxzMnpkUjdkRldVaWptMENvNFNyMXpoa0luTWlMOG5DUWtzVlpKNWZWbmZIbW8xaUxfNDRPVXhoMVc1enh4Q1h1YWhtQThKRUZFMEdTeEdQVTRyTmFnUERaOUZzRk9rY09N?oc=5"
+        },
+        {
+          "title": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+          "source": "Decrypt",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcklHd2tOWjRobm1TQzJBRWE0Nlpid3dfQzVWUHVPMllSQ18zN3RHZmgxaGg5ckRlR2RSdUhlSWRCNnJ5b2ZETWVCb3VrUVgwNEZLdVZZY2RGYlo3aVQwRnl2cXlvdjRmeWdVNHlaTURVN3BzdHZMZ3BEang3cHJBdmxuLUNnanM1WjNvOEdYWEg5ZTI2TF9YMWxJazY?oc=5"
+        },
+        {
+          "title": "Digital resistance alone can’t swing voting – lessons from Serbia and Brazil",
+          "source": "The Conversation",
+          "published": "2026-12-09",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3dXbnpxQ3VXOEZ1eTRIeWlSZ3huRG5GWlJwdUd4UjY5YThNTjIzR3Z1RXd4SkMzZXBKckNobTJyQ2ItaWVqc1YwVXJXYzdjbnlpTWJ3cy1CNG5OYlg2aDhHTmY5a3poNWNjTWxjQ0lnSGtHczBrLTNXc3NGeWFlSUFCM18wTnVCWENnVFcwQjlqTUw1OS1IODRZem4tVmYxVzJqcG83bFY1WVpq?oc=5"
+        },
+        {
+          "title": "Serbia's Early Presidential Elections A Test Of Student List, Institutional Balance And Political Future - Analysis",
+          "source": "Eurasia Review",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUtwMFlWZXVlR2h1LWJyT3RNbzdKV2FQVFJLUnRjMTBpaVI5STNtc3habnYydDFJN09JMC14X0kxR1Y0S1V6Y0RNTlFXYnVJZVhHdDhuM3JzQXh2WUw3NklqMy1TcW9jczVlOUJfNC1CeGpzMWZiUGhBYnVnRGNwWk5vSlRQaGgyMTFRd0o5MGlLTUw3ZUswYVpUTXJvbUdaa2dMT0h5ZU5QMnNveTltUUR5R3hwU21WaXJEX1FzNHpBSTVZRE8wd3dBbFViQ25seG1aTmlmejVMSWZTcW1IeGRRd0VwUQ?oc=5"
+        }
+      ],
+      "news_query": "voter turnout first round Serbia presidential election",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "The Latenta poll projects turnout of 40.1% (plus or minus 2.8 points), right on the upper edge of this bracket, and an exact 40.0% would count in the higher bracket. The SNS boycott and a foregone result point to low turnout, while student-movement mobilization and an earlier 55% NSPM estimate point higher. Spreading the uncertainty around roughly 40-41% gives about a one-in-three chance of 35-40%."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-23T00:23:12Z",
+        "crowd": 0.23,
+        "best_bid": 0.21,
+        "best_ask": 0.25,
+        "volume": 10346,
+        "liquidity": 27308,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1250464",
+      "event_id": "183657",
+      "event_title": "South Africa Annual Inflation 2026",
+      "option": "4.7-5.0%",
+      "question": "Will South African inflation be between 4.7% and 5.0% in 2026?",
+      "rules": "This is a market about the variation of consumer prices in South Africa over the 12-month period ending December 2026 (Y/Y, % change), as reported by Statistics South Africa.\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) during the 12-month period ending December 2026 according to the monthly Statistics South Africa report.\n\nThe resolution source for this market will be the Statistics South Africa Consumer Price Index monthly report released for December 2026, currently scheduled to be released on January 20, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Publications page (https://www.statssa.gov.za/?page_id=1859), selecting the report, and selecting “Key Findings (Summary)\". The relevant figure will be the figure for annual consumer price inflation (Y/Y, %) in the relevant month. Changes in Statistics South Africa’s reporting format will not disqualify a published relevant figure from counting.\n\nNote: the resolution source for this market will be the official monthly Statistics South Africa Consumer Price Index report which reports inflation during 12-month periods to one decimal point (e.g. 3.6%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.statssa.gov.za/?page_id=1874",
+      "topic": "Economy",
+      "end_date": "2027-01-21T04:59:00Z",
+      "url": "https://polymarket.com/event/south-africa-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-23T00:20:36Z",
+        "crowd": 0.6575,
+        "best_bid": 0.643,
+        "best_ask": 0.672,
+        "volume": 39138,
+        "liquidity": 6453,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "South African rand flat as focus shifts to domestic inflation readings next week",
+          "source": "Reuters",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVJoRG1JNkQyRkx1VTdJcU9XSG1fTzg3bWQ3b01yNXhkQnZGS0h0b1VCcG5YYUNfcVJPbTRkSlRxWlJsQTc2dXpsdTBWTzU1SWNkcHVpVFktZmp2YXhVRFhqTHQzSDkwdk5lenpwdE5OMzdHT2VBUXktSXVhUHI3bEVNWXNPWWs5Q3J2X2g5c01HZWR5MmZ0SjM2Rk5WUlRjMWRlZXVTT1ZqTXB0WndrNHNFY0YyTWc5OV9HeDFIako?oc=5"
+        },
+        {
+          "title": "South Africa's inflation nears three-year high",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmVyWk9lQmhtWm5OY25VNFpkanFDZEJqU3dwb09NTTNsMURneG10bHpjdFdlMlliUkFSN0F5d3FWazNKU2Z6TDRFb1dkeml1WW0yeDlfaVZ0S1FXR1ZnSDFSeHdIYzlsOWUxRi1LNVZQZUhSM25ON2ItQUxfVFdTV0szLTluTHJESHAwQm5qSlFqVDd3M0ZFYkc1a3g2bUVDY3c?oc=5"
+        },
+        {
+          "title": "South Africa's inflation quickens; economists divided on rate outlook",
+          "source": "Reuters",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak9sLTAtV0NaR29XUHhWc2pSZnN5RVMtYmE2RkpYQWxhamNzZElta0RJQ2xXaEJYNG82UG5ZM25ZWm5CbnExUExEblRIWlI3cG03SWQ4YTZKSnJHWExJVWhPZ2p1bVptZENIMExUdVFwaTVKMXY2WENMOGgtM0xKaW92RVotLWRGRXNUbjZPYzVuZnBXRHM0ZldSRmg5STV1Zjc5WF96cWs?oc=5"
+        },
+        {
+          "title": "South African rand weakens ahead of US inflation data",
+          "source": "marketscreener.com",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMldLUnVWSEdzM1lpOFdqTHhuUHF0NUpDMWtjcUxzc3kxNUxGcl9aUjgtRXhqTDB3UnR1MW9PUnpRektlMEpqc0ZEZXlsSzBveW8taG1EemJFMXRuZ0ZVaUtiWGdicDFZZHdENWZISnhyMkdyd1kyRFQ2RnJ4S1VDb1BqdDhkMi0tNy0yMTVLSU03VUpaLUxKdTM3T1JWYWlEd0NNckp0U0w3UQ?oc=5"
+        },
+        {
+          "title": "US PCE nowcast – Broad inflation pressures strengthen case for January rate hike",
+          "source": "Oxford Economics",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmx3LVdhZjJOX3laaW1DeHhxdDZjWWRkN2VFM2xtOENfd01YU2RmV2VaNzJWQndjbVNKdzIweG9CeGthLXpSLWZkYWdvbGRKUHdVdFNqeFZELTkzcmFYcGdRM0ozWXB1TzVFTVoyYU44Y0VwRUlmUk5JOXFKdE5rNGxGTkU2RndlMTVhMmpqY1JlNktKb0xEbFlaaElGY2c3WnIwSjVLUG9xR2lPX0RUcnY4WHpINFladzN2QQ?oc=5"
+        },
+        {
+          "title": "South African rand steady as inflation clouds rate outlook",
+          "source": "CNBC Africa",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWZVOTVGeGgxY2g4OU03MHdZRElGTUJMZzhxdnFiMDQtSXAzM29HQmhQM0FfcUd3RlF3YVZfVlhsbFhaN01ONFdpU3l3bkI2V2JwRmUxWUNOWUpXTGY2d250Y3VyeHNFemFvRkpiYnhvZmNDR3Y0OWVfUmlfel9oOXlVT0lKVWxkS1RxSzFkUWkwRDhk?oc=5"
+        }
+      ],
+      "news_query": "South African inflation | South African inflation economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "November inflation was 5.4%. Petrol prices fell about 11.6% (R3.52 a litre) in December, which by my estimate takes roughly 0.4-0.5 points off December's monthly change. Against normal December seasonal increases, the annual rate likely lands around 5.0-5.1%, right on the edge of the 4.7-5.0% range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-23T00:23:12Z",
+        "crowd": 0.6575,
+        "best_bid": 0.643,
+        "best_ask": 0.672,
+        "volume": 39138,
+        "liquidity": 6542,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7881091",
+      "event_id": "1577266",
+      "event_title": "Argentina Monthly Inflation - December",
+      "option": "1.4 to 1.6%",
+      "question": "Will Argentina's monthly inflation in December 2026 be between 1.4% and 1.6%?",
+      "rules": "This is a market about the monthly variation of consumer prices in Argentina, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the monthly percentage change in Argentina's Consumer Price Index (CPI / IPC) in December 2026 (Variación % mensual Total nacional), according to the monthly INDEC Consumer Price Index report for the specified month.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026, currently scheduled to be released on January 14, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31. The relevant figure is the one listed in the report under \"Variación % mensual Total nacional\".\n\nNote: This market's resolution source reports the monthly percentage change in the Argentine Consumer Price Index to one decimal point (e.g. 1.9%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://www.indec.gob.ar/indec/web/Calendario-Fecha-0",
+      "topic": "Economy",
+      "end_date": "2027-01-14T19:00:00Z",
+      "url": "https://polymarket.com/event/argentina-monthly-inflation-december",
+      "snapshot": {
+        "time": "2026-12-23T00:20:36Z",
+        "crowd": 0.42,
+        "best_bid": 0.41,
+        "best_ask": 0.43,
+        "volume": 10180,
+        "liquidity": 3635,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Argentina monthly inflation slows to 1.5% in November",
+          "source": "Yahoo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnN4Z1h0N2tnRU5IMFpWWTN3ZkZsem44emNDUS1RUFQtNXZjckpCeTI0VWxtUjFaUVVSNVlkV1VNY0ZuSV9Dc1Jtc2hOcUVrNWpPWE1FLXFBd1JkNE8xeElBUTNvdjY2Wk5Tdm1wR0hDcmNSbkctR1g1LXRKR3c2aWVieEJtd3pvQU4tQWZTbzNwamF0dEM4Nw?oc=5"
+        },
+        {
+          "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+          "source": "Bloomberg.com",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczFIX1NvN0Q0eWNveXltbFVRenpVTnhqTjhNcUQ4OEh0OHhGX3NxaklQYkUyaWZ0bzB2VmRXajNsX0tpaDRuWm96cXZ2MUN3ak1pR0xxMmF4NDZVbEYwR2VoYzItbzY4bHktczBKZTJrQVlhWTVlMHJDc2xrWW1mWno4azBiOUdZMUR4aVhOYnI5UGE0dkNxVlRlajgwRGFzWjRVSmJmVjA4ZVIxdVE?oc=5"
+        },
+        {
+          "title": "Argentina's inflation forecast to have moderated in November: Reuters poll",
+          "source": "Charlotte Observer",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmJiRmJrd0s5dWJIRXR5dFAtZjZzNHpiX0lmSXEwT3hHSUwyVGpCa1JkNFhFa0ktSDBCT0tLWHU0MXc2TW9Ka3BrdmsxZmg3Q0lLS2pBWEZENms1RWhEZnJTYmlDNHMzTGVSQXozZk9pVUpHbnpQM1psRW1ybUVTU0ZxdWlNWEJ5ZFE?oc=5"
+        },
+        {
+          "title": "Argentina’s President Milei Should Dollarize to Secure and Deepen His Legacy",
+          "source": "Cato Institute",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2xWb0xyQlBkeC05MWNmMGNDa1B3dDZLOTctMy0yOXR6MlhRbUJxNnlkbDdWd3pWc2RvenhSN21BRmFRU0lIbG9aS1VxbjRjbGR1eDJOR05ZaXQ0bUUzYUdGY2xHeUhiTG04SEVvOGh2bGlHNE9BVUJrQmVRVnNMZ0N5bEs2c0U?oc=5"
+        },
+        {
+          "title": "South Africa's inflation quickens; economists divided on rate outlook",
+          "source": "Reuters",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak9sLTAtV0NaR29XUHhWc2pSZnN5RVMtYmE2RkpYQWxhamNzZElta0RJQ2xXaEJYNG82UG5ZM25ZWm5CbnExUExEblRIWlI3cG03SWQ4YTZKSnJHWExJVWhPZ2p1bVptZENIMExUdVFwaTVKMXY2WENMOGgtM0xKaW92RVotLWRGRXNUbjZPYzVuZnBXRHM0ZldSRmg5STV1Zjc5WF96cWs?oc=5"
+        },
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg.com",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5"
+        }
+      ],
+      "news_query": "Argentina monthly inflation | Argentina monthly inflation December economists forecast",
+      "forecast": {
+        "probability": 0.37,
+        "reasoning": "November came in at 1.5%, below forecasts. Early December food price surveys were mild and one consultancy forecasts 1.6%, but the central bank's analyst survey says 1.9% and Equilibra expects between 1.5% and 2%. December usually runs higher because of holidays, so the most likely result is around 1.6-1.8%, partly overlapping this narrow range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-23T00:23:12Z",
+        "crowd": 0.42,
+        "best_bid": 0.41,
+        "best_ask": 0.43,
+        "volume": 10180,
+        "liquidity": 3646,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01ETnzuPwpeErJ696dHDqrbL",
+  "forecast_at": "2026-12-23T00:23:11Z",
+  "usage": {
+    "input_tokens": 10,
+    "output_tokens": 6077,
+    "web_searches": 6,
+    "cache_write_tokens": 27661,
+    "cache_read_tokens": 36611
+  },
+  "cost_usd": 0.1936,
+  "research": {
+    "searches": [
+      "Argentina inflation November 2026 INDEC interanual",
+      "South Africa CPI November 2026 inflation",
+      "Serbia presidential election December 27 turnout",
+      "South Africa petrol price December 2026",
+      "inflación diciembre 2026 consultoras proyección",
+      "Srbija predsednički izbori izlaznost anketa Saičić"
+    ],
+    "sources": [
+      {
+        "url": "https://tradingeconomics.com/argentina/inflation-rate-mom",
+        "title": "Argentina Inflation Rate MoM",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://marketintellabs.com/research/argentina-inflation-rate-november-2026-explained",
+        "title": "Argentina Inflation Rate Explained: November CPI",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://particle.news/story/argentina-wholesale-inflation-pauses-at-0-in-november",
+        "title": "Particle: Argentina Wholesale Inflation Pauses at 0% in November",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://world-today-journal.com/argentina-official-november-inflation-1-5-analysts-say-new-method-would-raise-it/",
+        "title": "Argentina Official November Inflation 1.5%, Analysts Say New Method Would Raise It - World Today Journal",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.riotimesonline.com/argentina-inflation-november-dollar-rent-travel-2026",
+        "title": "Argentina Inflation Slows to 1.5%",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.riotimesonline.com/argentina-november-2026-inflation-slows-to-1-5",
+        "title": "Argentina November Inflation Slows to 1.5%",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://particle.news/story/argentina-wholesale-inflation-flat-in-november",
+        "title": "Particle: Argentina Wholesale Inflation Flat in November",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/argentinas-consumer-prices-rose-15-in-november-2026/",
+        "title": "Argentina Inflation: Consumer Prices Rise 1.5% in November 2026 - News and Statistics - IndexBox",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://kelo.com/2026/12/15/argentina-monthly-inflation-slows-to-1-5-in-november/",
+        "title": "Argentina monthly inflation slows to 1.5% in November",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.riotimesonline.com/argentina-inflation-november-milei-wall-street-banks",
+        "title": "Argentina Inflation Hits Year-Low of 1.5%",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.statssa.gov.za/?cat=33",
+        "title": "Inflation",
+        "age": "90 days ago"
+      },
+      {
+        "url": "https://www.statssa.gov.za/?p=20213",
+        "title": "Consumer inflation rises to 5,4%",
+        "age": null
+      },
+      {
+        "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/",
+        "title": "Fuel costs drive inflation to 5.4% in November",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.africaninsider.com/business/south-africa-inflation-hits-highest-level-in-nearly-three-years/",
+        "title": "South Africa inflation hits highest level in nearly three years",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.bona.co.za/mzansi-matters/south-africa-inflation-hits-highest-level-since-february-2024/",
+        "title": "South Africa inflation hits highest level since February 2024",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://inflationcalc.co.za/data",
+        "title": "Inflation Calculator (Historical Inflation Data) - South Africa",
+        "age": null
+      },
+      {
+        "url": "https://www.okaynews.com/south-africa-inflation-november-2026-transport-costs/",
+        "title": "South Africa’s Inflation Rises to 5.4% in November as Transport Costs Climb",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://zaim.com/za/finance-news/south-africa-inflation-rate-rises-to-5-4-in-november-2026/",
+        "title": "SA inflation rate rises to 5.4% in November 2026",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://www.riotimesonline.com/south-africa-inflation-rate-november-2026/",
+        "title": "South Africa November Inflation Hits 5.4%",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+        "title": "2026 Serbian presidential election",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.serbianmonitor.com/en/the-biggest-unknown-of-the-presidential-election-turnout-as-a-test-of-enthusiasm/",
+        "title": "The biggest unknown of the presidential election: Turnout as a test of enthusiasm",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/",
+        "title": "Serbia's 2026 presidential election: All you need to know",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://decrypt.co/predict/serbia-presidential-election-first-round-turnout--px90j",
+        "title": "Serbia Presidential Election First Round: Turnout - Decrypt",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/events/ee6e5c03-87db-4345-b7f2-7b424305af82/html",
+        "title": "Serbia Schedules Snap Presidential Vote for December 27",
+        "age": "25 days ago"
+      },
+      {
+        "url": "https://tafs.uz/en/2026/12/08/serbia-prepares-for-the-27-december-presidential-election-a-campaign-without-suspense-and-without-the-sns",
+        "title": "Serbia prepares for the December 27 presidential election: a campaign without the SNS and without intrigue — tafs uz",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.azernews.az/region/268181.html",
+        "title": "Serbia to hold presidential election on December 27",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://www.electionguide.org/countries/id/242/",
+        "title": "IFES Election Guide",
+        "age": "58 days ago"
+      },
+      {
+        "url": "https://jen.jiji.com/partners/kazinform/20261127KAZ-a58ff1e6-9875-4932-b/",
+        "title": "Serbia calls presidential election for December 27",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://www.cars.co.za/motoring-news/fuel-price-in-december-2026-massive-relief-for-sa-motorists-despite-tax-hike/366774/",
+        "title": "Fuel price adjustments in December 2026",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://mzansidata.co.za/tools/fuel-prices",
+        "title": "Petrol price history: every month since 2010",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://moneytoday.co.za/guides/fuel-price-south-africa",
+        "title": "Petrol and Diesel Price Today: South Africa Fuel Prices",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://petrolprice.co.za/fuel-price-updates-2026/",
+        "title": "Fuel Price Updates 2026",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://zaim.com/za/finance-news/petrol-price-drops-by-r3-52-per-litre-for-december-2026/",
+        "title": "Petrol and diesel price changes for December 2026",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://petrolprice.co.za/previous-petrol-price-south-africa/",
+        "title": "Previous Petrol Price South Africa",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://allcalculators.co.za/petrol-price/",
+        "title": "Petrol Price South Africa December 2026: R26.72 Inland, R25.85 Coast",
+        "age": null
+      },
+      {
+        "url": "https://satrucker.co.za/fuel-and-diesel-prices-south-africa/",
+        "title": "Fuel And Diesel Prices In South Africa (December 2026)",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://safuelprices.co.za/",
+        "title": "December 2026 Fuel Prices South Africa",
+        "age": null
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano/",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año - Infobae",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/21/a-cuanto-llegara-la-inflacion-de-diciembre-y-como-impactara-el-0-de-los-precios-mayoristas-de-noviembre/",
+        "title": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre - Infobae",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.rionegro.com.ar/economia/tras-el-15-que-espera-el-mercado-para-la-inflacion-de-diciembre-2026-el-rol-clave-de-los-servicios-4843396/",
+        "title": "Tras el 1,5%, qué espera el mercado para la inflación de diciembre 2026: el rol clave de los servicios - Diario Río Negro",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/",
+        "title": "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor registro para ese mes en una década - Infobae",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.analisisdigital.com.ar/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.elcomercial.com.ar/59194-la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://diarioneuquino.com.ar/la-inflacion-de-diciembre-podria-ser-la-mas-baja-en-una-decada-y-el-2026-cerraria-con-una-suba-cercana-al-31/",
+        "title": "La inflación de diciembre podría ser la más baja en una década y el 2026 cerraría con una suba cercana al 31% - Diario Neuquino - Responsabilidad profesional y compromiso con la realidad",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.noticiasdebariloche.com.ar/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano/",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.beloud.com/news/153434302",
+        "title": "Tras el 1,5%, qué espera el mercado para la inflación de diciembre 2026: el rol clave de los servicios Beloud",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.lv12.com.ar/inflacion/segun-consultoras-la-inflacion-se-mantiene-baja-diciembre-n208273",
+        "title": "Según consultoras, la inflación se mantiene baja en diciembre",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://n1info.rs/vesti/istrazivanje-saicicu-76-odsto-glasova-na-predsednickim-izborima-ali-znatan-pad-izlaznosti",
+        "title": "Istraživanje: Saičiću 76 odsto glasova na predsedničkim izborima, ali znatan pad izlaznosti - Vesti iz Srbije, regiona i sveta - N1 info",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://naslovi.net/2026-12-21/mondo/vukadinovic-prognozira-rezultat-saicica-na-izborima-sve-ispod-ove-izlaznosti-je-poen-za-sns/42769771",
+        "title": "Vukadinović prognozira rezultat Saičića na izborima: \"Sve ispod ove izlaznosti je poen za SNS\" - Naslovi.net",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://192.rs/vesti/politika/31449/latenta-saicicu-ubedljivo-najvise-glasova-na-predsednickim-izborima/vest",
+        "title": "Latenta: Saičiću ubedljivo najviše glasova na predsedničkim izborima - 192",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://rt.rs/srbija-i-balkan/208805-izbori-predsednik-sns",
+        "title": "Процене пред изборе за председника: Колика се излазност очекује — RT Balkan",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://naslovi.net/2026-12-22/snm/latenta-saicicu-76-7-odsto-glasova-prema-projekciji-izbora/42774142",
+        "title": "Latenta: Saičiću 76,7 odsto glasova prema projekciji izbora - Naslovi.net",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://naslovi.net/2026-12-22/danas/istrazivacka-kuca-latenta-objavila-prognozu-izlaznosti-za-predsednicke-izbore/42773902",
+        "title": "Istraživačka kuća Latenta objavila prognozu izlaznosti za predsedničke izbore - Naslovi.net",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.krstarica.com/vesti/izlaznost-na-izborima-27-decembra-rekord",
+        "title": "Građani pokazali veliko interesovanje za izbore: Hoće li 27. decembra biti oboren rekord izlaznosti?",
+        "age": "19 days ago"
+      }
+    ],
+    "flagged": []
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
