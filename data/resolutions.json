@@ -2203,5 +2203,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-23T02:00:27Z",
     "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?"
+  },
+  "7359595": {
+    "outcome": 1,
+    "resolved_at": "2026-12-23T15:31:49Z",
+    "question": "Will Core PCE MoM be 0.2% in November?"
+  },
+  "7511044": {
+    "outcome": 0,
+    "resolved_at": "2026-12-23T19:13:47Z",
+    "question": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?"
   }
 }
