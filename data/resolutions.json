@@ -2213,5 +2213,10 @@
     "outcome": 0,
     "resolved_at": "2026-12-23T19:13:47Z",
     "question": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?"
+  },
+  "2839991": {
+    "outcome": 1,
+    "resolved_at": "2026-12-24T07:16:11Z",
+    "question": "Will any state enact a data center moratorium by December 31?"
   }
 }
