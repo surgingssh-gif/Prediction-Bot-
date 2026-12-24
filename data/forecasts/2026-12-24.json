@@ -1,0 +1,1253 @@
+{
+  "run_id": "2026-12-24",
+  "date": "2026-12-24",
+  "created_at": "2026-12-24T00:09:45Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 10,
+      "Entertainment": 3,
+      "Politics": 3,
+      "Science": 2,
+      "Tech": 14
+    },
+    "picked": 10
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (419 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 39.\n    10-30%: it happened 49 times out of 141.\n    30-70%: it happened 84 times out of 175.\n    70-90%: it happened 38 times out of 60.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7967464",
+      "event_id": "1597945",
+      "event_title": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+      "option": "$130M+",
+      "question": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+      "rules": "This market will resolve to \"Yes\" if it contains the domestic gross of \"Avengers: Doomsday\" for its 3-day second weekend (December 25 - 27). Otherwise, this market will resolve to \"No\".\n\nThis market will resolve as soon as a final (i.e., not studio estimates) second weekend figure is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the second weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's second weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 27, 2027, 11:59 PM ET, the figure will be treated as $0.\n\nA figure exactly equal to a market's lower bound is contained in that market.\n\nThis market will resolve according to the figure for the 3-day weekend, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-27T12:00:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.82,
+        "best_bid": 0.81,
+        "best_ask": 0.83,
+        "volume": 39272,
+        "liquidity": 5414,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
+          "source": "Entertainment Weekly",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
+          "source": "Variety",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMwWHVQZEtKeV9NRWtuZmlmYzR3Mg?oc=5"
+        },
+        {
+          "title": "Weekend Box Office: AVENGERS: DOOMSDAY and DUNE: PART THREE Combine to Drive Best Domestic Weekend Ever",
+          "source": "Boxoffice Pro",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVhlYVZBcmRVSFNkWUt0N2lhUnBraC1kaU00MlptRmF2U3kwTE03Mm54Vk5udURNdXpTS0FqQk5qcmtta2ZjZVI2SWwyUk5GYUEzMGFDNmVFcXVxTldHTHh0SUdXcXBfTnY5dDVpOGN6YVdQNVE2dHlOVVhZVGhsOW5wYWtCTXlUcDhnNHN0NEpfWHBzSHhmeFhHU3dkMU1wOVlLUDNWckxKeldmM2xKZDBQMkZRM2FuRVBmdEpnSXJOa1lNYmN6QWZR?oc=5"
+        },
+        {
+          "title": "Box Office: 'Doomsday' Looking at $365M All-Time Opening Record",
+          "source": "Deadline",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday officially has the highest-grossing domestic box office opening weekend of all time",
+          "source": "Polygon.com",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fZjhHTWZlT0szaE9GT3I1RzBIWGNHanlFZGRlbmx1UDI1ZU5SV2ZuWkJBTkxqc3FKaGF1TVI2dGE4Wk5uZGMwUkE1Sk1PdXdBQnN5UWxEVDJsU2dibUM2bnVKcmxQMnJRQ0Z5TF9xTk81QnZsSHE1NA?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FVeDVqdzNEU20ydmx4bEM0blZDcDA3SnBXVXNZYVpjUWJtcFJvcTQxOWdMQ3l2QlRyekZwa0FzZndDUEM3OWljc1E0X181VWhaeExoMnMwZXQ0N0hrcW1la2ROQXZqYWRVNWEyYVB3emxkMW9ocURNazFoMjhuMm9EQl9PM19oci1CVG5LN003dV9VU2s5OFRXaDNBMlk2eERWQURFdjZoM2c2bWpFSkpLcFM1eWcwZFhhWmhR?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday gross nd weekend",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "Doomsday has had record weekdays ($47.2M Monday, $43.5M Tuesday), and Christmas Day falls on the Friday of its second weekend. The Force Awakens in 2015 had the same calendar and made $149M on its second weekend from smaller weekdays. Tracking ranges from $110M to $150M, so $130M looks likely but not certain given weak reviews and a B CinemaScore."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.82,
+        "best_bid": 0.81,
+        "best_ask": 0.83,
+        "volume": 39272,
+        "liquidity": 5414,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7397287",
+      "event_id": "1237225",
+      "event_title": "NATO downs another Russian drone by...?",
+      "option": "December 31",
+      "question": "NATO downs another Russian drone by December 31?",
+      "rules": "This market will resolve to \"Yes\" if a NATO military downs another Russian drone by any means (kinetic, jammer, etc.) between market creation and the specified date 11:59 PM Kyiv Time.\n\nA “Russian drone” refers to any drone that, based on a consensus of credible reporting, was launched from territory under Russia’s de facto control or was operated or directed by Russian forces. Where attribution remains ambiguous, the drone’s model and characteristics will be considered supporting evidence.\n\nThe resolution source for this market will be a consensus of credible reporting.\n\nThe occurrence, attribution, and timing of a qualifying incident will be primarily determined based on a consensus of information available from the resolution sources. Where multiple sources conflict regarding the occurrence, attribution, or timing of a relevant incident, this market will remain open until the earlier of: i) the confirmation of the occurrence, attribution, and timing of the incident based on a consensus of information available from the resolution sources or ii) 3 full calendar days (CEST) from the date of the first credibly reported evidence of the incident. If this period would extend past the end date, this market will remain open to allow for 3 full calendar days to pass. If, at the end of the third calendar day, conflicting reports remain as to the occurrence, attribution, or timing of the incident, this market will resolve based on the totality of information available from the resolution sources at that time. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/nato-downs-another-russian-drone-byptptpt-20261022",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.44,
+        "best_bid": 0.42,
+        "best_ask": 0.46,
+        "volume": 26678,
+        "liquidity": 3434,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+          "source": "CBS News",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5"
+        },
+        {
+          "title": "Stop Putin’s games: Shoot down Russian aircraft before they enter NATO airspace",
+          "source": "The Hill",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2hXQXBJSzZ2MXA0TFItOTlxc1lqbERsbjVxM09LaFdxRlc0ZWZWZ0lKRVQ4aWxGdVBBaEU1ZHpXaWN4WGlETG1sdHY3MlNISFR5TFFCVHJWcXFmeUVrNEoxUnI2T2ZzODI2YWJkbGxBT3RtbFVTQVNvUTVOTmF1OFZlNEluQdIBiwFBVV95cUxQRVJTMUQxNlZPVXFXUS1nWFFrUmR2bFk2dVIwaXctYWV3cHpSMm82dFNVcFA1UlM1ZVZyX2ZMWFduYzhFOFhrS2g0T1dHWmxqRE80cmZtN1g0c21zTnZjV1FZZWMwLWpFT19WSl8xUFNyTWVPTDltYVE1ZEU3eWduSU9URjNKRXNhdjln?oc=5"
+        },
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "source": "BBC",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5"
+        },
+        {
+          "title": "Romanian F-16s Shoot Down Drone Over Black Sea After NATO Airspace Violation",
+          "source": "UNITED24 Media",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzBsSmRrcVhRaEZhbk9KbkRweTFOQ2lQOVdxZ01SQnJlZDJzU0F0bHBGdjRURUNPWHRhSlVPdkc2bFJHUlJ6bzUyeWgzcmZmWFQ5OEtHVHk2aU5CUndoZVVPRUdaVmN6R1hRSmRCbW9iZTJZemhPVDRHcWVna0FPWHE5VDlRaFJYbzNNbF82Ynh2REhBcE5IM25hbHpEekwxcnV2a0V1ZDVWSFpqTEFQdUlzS2w?oc=5"
+        },
+        {
+          "title": "Finnish Fighter Jets Shoot Down Suspected Drone In NATO Airspace",
+          "source": "Newsweek",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGdzbE1PdUFCaTdPSTFJZ3pFdGhTZG9xT2NUdS1qMmRGZU8wTE9pSmwzS0xMSE1jV2ZEeURxVk1jRzVLcHBkUHozTlhudVVId2R5cnpMcHQ2RHNWckFvVjhOazNvbVZFTEhENXNlWDl5aWFNMTFsaXl1MDBLN2kyZ096LTZETGdRb2hiSDdqSngxcHB0MUJ2YXE5TGdwc18yRWc?oc=5"
+        },
+        {
+          "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
+          "source": "CNN",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz?oc=5"
+        }
+      ],
+      "news_query": "NATO downs another Russian drone",
+      "forecast": {
+        "probability": 0.3,
+        "reasoning": "Romania shot down a drone on December 20, and Finland shot down an object coming from Russia on December 23. But officials haven't said whether Finland's object was Russian, Ukrainian, a drone or a missile, and it may have come before this market opened. The window is short and includes Christmas and New Year ceasefires. Still, drone incidents on NATO's eastern edge have been increasing."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.45,
+        "best_bid": 0.43,
+        "best_ask": 0.47,
+        "volume": 26678,
+        "liquidity": 3739,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7967472",
+      "event_id": "1597945",
+      "event_title": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+      "option": "$150M+",
+      "question": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?",
+      "rules": "This market will resolve to \"Yes\" if it contains the domestic gross of \"Avengers: Doomsday\" for its 3-day second weekend (December 25 - 27). Otherwise, this market will resolve to \"No\".\n\nThis market will resolve as soon as a final (i.e., not studio estimates) second weekend figure is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the second weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's second weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 27, 2027, 11:59 PM ET, the figure will be treated as $0.\n\nA figure exactly equal to a market's lower bound is contained in that market.\n\nThis market will resolve according to the figure for the 3-day weekend, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-27T12:00:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.2,
+        "best_bid": 0.19,
+        "best_ask": 0.21,
+        "volume": 15335,
+        "liquidity": 4640,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
+          "source": "Entertainment Weekly",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
+          "source": "Variety",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMwWHVQZEtKeV9NRWtuZmlmYzR3Mg?oc=5"
+        },
+        {
+          "title": "Weekend Box Office: AVENGERS: DOOMSDAY and DUNE: PART THREE Combine to Drive Best Domestic Weekend Ever",
+          "source": "Boxoffice Pro",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVhlYVZBcmRVSFNkWUt0N2lhUnBraC1kaU00MlptRmF2U3kwTE03Mm54Vk5udURNdXpTS0FqQk5qcmtta2ZjZVI2SWwyUk5GYUEzMGFDNmVFcXVxTldHTHh0SUdXcXBfTnY5dDVpOGN6YVdQNVE2dHlOVVhZVGhsOW5wYWtCTXlUcDhnNHN0NEpfWHBzSHhmeFhHU3dkMU1wOVlLUDNWckxKeldmM2xKZDBQMkZRM2FuRVBmdEpnSXJOa1lNYmN6QWZR?oc=5"
+        },
+        {
+          "title": "Box Office: 'Doomsday' Looking at $365M All-Time Opening Record",
+          "source": "Deadline",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday officially has the highest-grossing domestic box office opening weekend of all time",
+          "source": "Polygon.com",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fZjhHTWZlT0szaE9GT3I1RzBIWGNHanlFZGRlbmx1UDI1ZU5SV2ZuWkJBTkxqc3FKaGF1TVI2dGE4Wk5uZGMwUkE1Sk1PdXdBQnN5UWxEVDJsU2dibUM2bnVKcmxQMnJRQ0Z5TF9xTk81QnZsSHE1NA?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FVeDVqdzNEU20ydmx4bEM0blZDcDA3SnBXVXNZYVpjUWJtcFJvcTQxOWdMQ3l2QlRyekZwa0FzZndDUEM3OWljc1E0X181VWhaeExoMnMwZXQ0N0hrcW1la2ROQXZqYWRVNWEyYVB3emxkMW9ocURNazFoMjhuMm9EQl9PM19oci1CVG5LN003dV9VU2s5OFRXaDNBMlk2eERWQURFdjZoM2c2bWpFSkpLcFM1eWcwZFhhWmhR?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday gross nd weekend",
+      "forecast": {
+        "probability": 0.43,
+        "reasoning": "Boxoffice Pro forecasts $140M–$150M, Deadline $110M–$140M+ and Variety $116M–$127M. Comparing with The Force Awakens' Christmas weekend points to about $150M–$170M. Weak reviews and audience scores make it about a coin flip whether it beats the all-time second-weekend record of about $149M."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.2,
+        "best_bid": 0.19,
+        "best_ask": 0.21,
+        "volume": 15335,
+        "liquidity": 4641,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7687825",
+      "event_id": "1529882",
+      "event_title": "Next GPT Sol (6.3+) released on...?",
+      "option": "No release by December 31",
+      "question": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
+      "rules": "This market will resolve according to the calendar date (ET) on which OpenAI's next GPT Sol model (6.3+) is made available to the general public.\n\nA qualifying model must have a name or model identifier that includes \"GPT\" and \"Sol\" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol, while models whose name does not include \"Sol\" or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.\n\nA qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.\n\nThe primary resolution source for this market will be official information from OpenAI, with additional verification from a consensus of credible reporting.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-gpt-sol-6pt3-released-on-20261208",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.735,
+        "best_bid": 0.72,
+        "best_ask": 0.75,
+        "volume": 15155,
+        "liquidity": 5607,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source": "OpenAI",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5"
+        },
+        {
+          "title": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7",
+          "source": "Fello AI",
+          "published": "2026-12-12",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GanMyREtHb3BBR0JCTU5qamxrcGZjS1BvZEE4RU1VWVlMYnJ6eGZnNHNRNFV2VXpUaE9ZWVVkNA?oc=5"
+        },
+        {
+          "title": "GPT-5 Model Family: Features, Benchmarks & Pricing",
+          "source": "AIMultiple",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB3NUxieHUzZ1VkVGVXUXFMTVBtdlZfbFZENmZyWWRPSmtJRVo3aUdxNmwxTmFjM3dobkotWlMyY1BGZw?oc=5"
+        },
+        {
+          "title": "ChatGPT retires GPT-5.6 Sol today: What to save before it goes",
+          "source": "Notebookcheck",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFmakk1ZkNzd3oydkI3NWpYNWZWbDhhbW8wdFB6TUtaY1VPRFItRFNaX1BuN1dVRVZxQ3Q2Q2dRZkZWWDU3Z0hJY05adVFZNWxBNV9SVV81czB5S1N4RVhQX1pRT245bS03YXEwVWYzQl9lUEN2UWE4X1VUTkhKaU5FWmVFMWlEVHFJdTRLRzByX3pEZTl3Z1NfNFhlaW04Mnh0djV2TE9hZw?oc=5"
+        },
+        {
+          "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
+          "source": "The GitHub Blog",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2xaQnBNWGJxNFpUZkdsX1MwZmVib0dUWEMtY1N1VUhHUVRPWWwzMFZzTXFOdGZmMHp2NHZYcVc3TjYxX1o3R003bHkxZGRja0F1Y3FZMXFtMUhJMFl2a3NiZ3BCYXBrRkJHWHRtOVlQZE00RlpGMWdkSWszazhfSDhBYw?oc=5"
+        },
+        {
+          "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+          "source": "VentureBeat",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5"
+        }
+      ],
+      "news_query": "GPT Sol model release",
+      "forecast": {
+        "probability": 0.86,
+        "reasoning": "As of mid-to-late December, OpenAI had not announced GPT-6.3 Sol and no API ID for it existed. The only 6.3 model shipped so far is Astra (December 11), and GPT-6.2 Sol came out just over a month ago, on November 17. Rumors of a release before Christmas haven't come true, and a launch in holiday week is unlikely but possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.735,
+        "best_bid": 0.72,
+        "best_ask": 0.75,
+        "volume": 15155,
+        "liquidity": 5330,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7726288",
+      "event_id": "1540103",
+      "event_title": "December Inflation US - Annual",
+      "option": "3.5%",
+      "question": "Will December 2026 CPI YoY be 3.5%?",
+      "rules": "This is a market about inflation over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the percentage change in the Consumer Price Index (CPI) over the 12-month period ending in December 2026 according to the monthly Bureau of Labor Statistics (BLS) report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports inflation over 12-month periods to only one decimal point (e.g., 2.9%). Thus, this is the level of precision that will be used when resolving the market.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/december-inflation-us-annual-20270113",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.055,
+        "best_bid": 0.05,
+        "best_ask": 0.06,
+        "volume": 10818,
+        "liquidity": 5020,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Infographic: U.S. Inflation Remains Far From Fed's 2-Percent Target",
+          "source": "Statista",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRTX0lsYnZVRVF2NDZ4OHhWSmhHcUpxU3B1bV9jSGJEWW04T0RFZlp0M2RQb00xSTY1YUNWbzc3U3pxUGNvZlk3U1djOTBMcUlpaHJNZGFPc0NOclJJQkQ2S3R5ZmdDWDVfUDFJd2hLbmJTcWhIWG9xN1V6ek5qclo5WmM2QUc1Q29JWGNjdFI0OGN4UmZYamxucWx5TTdaY2RHMHFvYnJWSG5kNVhFdA?oc=5"
+        },
+        {
+          "title": "Inflation Eases Slightly",
+          "source": "The New York Times",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5"
+        },
+        {
+          "title": "November CPI: Overall Inflation Outpaces All Bev-Alc Metrics Year-Over-Year",
+          "source": "Brewbound",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW1zenA1SkYwa0dJMHoxZW8xd1VGYXNISk1idDZLbmZGX3JvR01USU1acS1IYTJBZnBTLWZQNm9nRDZNV2gzTVNGY1otSjJkeHc1NmhwNlpfMWpYczVwbUtTaEc2T2Q4eWswUjRRVnF4Q1JpZkZJZzZhalJJZWx1Q1lUYlMwcllaOGNkVEtvUUppY0dBYlZsZ1pCUWh3cXV4dUtwN0RnZS1HZw?oc=5"
+        },
+        {
+          "title": "Inflation in the euro area",
+          "source": "ec.europa.eu",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZ4YnBQSE85eXotRjZFUTJJS3IwcGduU190Vlc0bGR5Q0xwYmkzU25mQlNuRHB6NnZPMlNIX3dvQmhTWndRLXpIZ1JNZ0RYOUpUcXlia0pSekxNbVdaZk9nTnc0NVZBQzVUa3kxY0NDbzYtaFJKZURZVWF0aTFRSkVMc3haVl92bUU3cU84ZENBdzY3STl4OA?oc=5"
+        },
+        {
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "source": "CNBC",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92THdnQWZqbTVEUE9wVl9nUXJZLVpiNXZ5dnJMenhySjZRYmxnQ0JBRm0yREpLYXlBcWJablU5MmR6dmZ0RFRKU1R0VlZhd2dNWXBQVmRMMm9GVHlhMEx2dWNuMkJTX1J4LXJqckM2TGRkRnFYODZuTENOONIBgAFBVV95cUxPeUxHM1AyWUh0NGFWSlNPYjhjOF91cnM5andNM1l1SnRYWDJ3dy1QVzVncFFtT3ktVDdxXy1FcmpYQ3dERjNjLUJKRDFaeUJac09Eb1FsdXhkMHlDTWljZ2dCMllKcmw3RFhQZlhjcWNmbXRGbEE3Q3R1YXBPbkRKRQ?oc=5"
+        },
+        {
+          "title": "November CPI Shows Inflation Remains Elevated",
+          "source": "Kiplinger",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk1UeTBpaVMwd1NMR1lFQWQtTXhwVUVQWjgtNnk3eTRfbkF0RmpueWdKRGFrdzV1M3lJZ0E2TnVJTF9rQXR6bVRpQWVVVlZ0UkhQZVBnYzJ5RXdKQWNacDdqeFlPMk82dU9ZX3M2WFJYVFBxUkhUZF80OTdBY2ZSUmI1cmhQUFZGSkJQQllMYk5tRDAxdnh0cjNQbWk4RUNTVmVrd1h1d0owWE0?oc=5"
+        }
+      ],
+      "news_query": "CPI YoY | December CPI YoY economists forecast",
+      "forecast": {
+        "probability": 0.36,
+        "reasoning": "The Cleveland Fed nowcast puts December's yearly CPI at 3.44%, right on the line between rounding to 3.4% and 3.5%. Falling gasoline prices and a strong December 2025 base month push the rate down from November's 3.7%. 3.5% is one of the two most likely outcomes."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.055,
+        "best_bid": 0.05,
+        "best_ask": 0.06,
+        "volume": 10818,
+        "liquidity": 5020,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7835497",
+      "event_id": "1566032",
+      "event_title": "\"Avengers: Doomsday\" total domestic gross by December 31?",
+      "option": "800-850M",
+      "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $800M and $850M by December 31?",
+      "rules": "This market will resolve according to how much \"Avengers: Doomsday\" box office will gross domestically from its opening through December 31, 2026.\n\nThis market will resolve as soon as a final (i.e., not studio estimates) cumulative figure through December 31, 2026 is available, and no later than January 30, 2027, 11:59 PM ET. The primary resolution source is the \"Total Gross\" figure for December 31, 2026 in the \"Daily Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the \"To Date\" figure for December 31, 2026 on the \"Domestic Daily\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page. If a source lists no figure for December 31, 2026, its figure for the most recent listed date before December 31, 2026 will be used.\n\nIf neither source has a final figure by January 30, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 30, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the cumulative domestic gross until and including December 31, 2026, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-total-domestic-gross-by-december-31",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.088,
+        "best_bid": 0.079,
+        "best_ask": 0.097,
+        "volume": 12239,
+        "liquidity": 3078,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Surpasses $1 Billion at the Global Box Office in Just Six Days",
+          "source": "The Walt Disney Company",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDZGQnJjRGdfTWhqWkpucExGcURlVWh3QlpYTG5jTjRXVWFNbmduZ195SDVpR3VmQWk2TFRuRW4tZC05QjkzX0FlNEF5WnplZ194bVYwNjJwYmRkRDl4SEQ3aDFCNFVrSTFfRFpoY2dEcWYyVVhGQUtIc0NmYmRuNUNqdFM3YkdmWkJ6VjRiQQ?oc=5"
+        },
+        {
+          "title": "Box Office: 'Doomsday' Looking at $365M All-Time Opening Record",
+          "source": "Deadline",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest Movie to Hit the Milestone",
+          "source": "Variety",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5"
+        },
+        {
+          "title": "Weekend Box Office: AVENGERS: DOOMSDAY and DUNE: PART THREE Combine to Drive Best Domestic Weekend Ever",
+          "source": "Boxoffice Pro",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVhlYVZBcmRVSFNkWUt0N2lhUnBraC1kaU00MlptRmF2U3kwTE03Mm54Vk5udURNdXpTS0FqQk5qcmtta2ZjZVI2SWwyUk5GYUEzMGFDNmVFcXVxTldHTHh0SUdXcXBfTnY5dDVpOGN6YVdQNVE2dHlOVVhZVGhsOW5wYWtCTXlUcDhnNHN0NEpfWHBzSHhmeFhHU3dkMU1wOVlLUDNWckxKeldmM2xKZDBQMkZRM2FuRVBmdEpnSXJOa1lNYmN6QWZR?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ combine for biggest domestic weekend ever",
+          "source": "Los Angeles Times",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1BnMi1HYzJuRU9fVjlNZkFzSnItSEhxbUZBd1RjYWIwLV9pOXM0WmZkalhnVTVjZWtEVzZveXV1Q3NvMVpZUGZHUloySUxub1pITkFCNjNOdTVtanM4NWViZWFfVzdQQnJZdjZtdjZoOEI3Z3Bra0ZBLXZtbzBTU051NTMyRlB0eDJIUmg5R0JpZU5ra2RXQy1wRG8wY1NSdXBhWXdsN0ZaNzlQSHVRVGhvZVR2ajh4eWJNNzBn?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5"
+        }
+      ],
+      "news_query": "total domestic gross Avengers Doomsday",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "The total was $456M through Tuesday, which should reach about $530M by Christmas Eve. Applying The Force Awakens' holiday pattern, the film reaches $800M by December 31 only if the second weekend is about $156M or more. That is above most tracking, so 800–850 is possible but less likely than below 800."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.088,
+        "best_bid": 0.079,
+        "best_ask": 0.097,
+        "volume": 12239,
+        "liquidity": 3078,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7403864",
+      "event_id": "1470092",
+      "event_title": "Russian missile or drone impact in an EU country by...?",
+      "option": "December 31, 2026",
+      "question": "Russian missile or drone impact in an EU country by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if a qualifying Russian munition impacts the territory of an EU member state between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying munition is a missile (including cruise, ballistic, and air-to-surface missiles) or an uncrewed aerial vehicle launched by the armed forces of Russia, including attack, decoy, and reconnaissance drones (e.g., Shahed/Geran, Gerbera, Orlan), regardless of its size, range, or whether it carries a warhead or explosive payload. Munitions launched by private military contractors, mercenaries, proxy forces, or the armed forces of any other state, including Belarus, will not qualify.\n\nA qualifying munition impacts an EU member state if it crashes, strikes the ground, or detonates on or over the territory of that state without having been intercepted. The intended target is irrelevant: a munition that enters an EU member state in the course of a Russian attack on Ukraine or any other country, including due to malfunction or navigational error, will qualify.\n\nA munition brought down by air defenses or electronic warfare of any party, including jamming or spoofing, or that crashes after being hit by air defenses, will be considered intercepted. This includes a munition diverted off course by jamming or spoofing that later crashes or detonates on the territory of an EU member state. A navigational error caused by electronic warfare does not qualify as navigational error under this market.\n\nThe following will not qualify: munitions intercepted or destroyed by air defenses before impact, and any debris, fragments, or wreckage from intercepted munitions, regardless of any damage incurred; airspace violations by munitions that leave the territory without impacting it; surface-to-air missiles; artillery, rocket artillery, and mortars; and ATGMs.\n\nAn \"EU member state\" refers to any of the 27 member states of the European Union as of market creation: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, and Sweden.\n\nThe territory of an EU member state refers to its terrestrial territory, including its internal waters. Maritime territory and airspace are not encompassed. Territories of member states to which the EU treaties do not apply, including Greenland, the Faroe Islands, and the overseas countries and territories associated with the EU, will not qualify. Where territorial borders are disputed, all territory claimed by and under the de facto control of the EU member state as of market creation will qualify.\n\nThe occurrence, attribution, and timing of a qualifying impact will be primarily determined based on a consensus of information available from the resolution sources. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nUnless a qualifying impact has already been established by a consensus of information available from the resolution sources, this market will remain open until 11:59 PM ET on the third calendar date following the specified date. If multiple sources conflict regarding the occurrence, attribution, or timing of a potentially-qualifying incident at 11:59 PM ET on the third calendar date following the specified date, the incident will be adjudicated based on the totality of information available from the resolution sources at that time.\n\nThe resolution sources for this market will be official information from the governments and militaries of Russia and the relevant EU member state, official information from NATO and the European Union, and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/russian-missile-or-drone-impact-in-an-eu-country-byptptpt",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 18707,
+        "liquidity": 3173,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "source": "The New York Times",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5"
+        },
+        {
+          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+          "source": "Reuters",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        },
+        {
+          "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "source": "France 24",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVlnX3pTMTBINTgwRW9rTUNxakdwU2Jib1M0ZHVfQmFYck94TzFjYTltOU9CNnQ4NWtVbTJSRmhUcF9jdm1EdkJjWmlVVHg2VVdrS3JvdzI4Nlk5ZFhGZWJ2SjM3YkN6N1ZrU3RKdm9mSGxNTFBTT0RiUjZYX191SE9FUE5Sdi0wRDJLWEZUWWd6bG1FT2tOX3VxQWVsMzZTRHM1QXZmN1lhY01qLXljM20wVTU?oc=5"
+        },
+        {
+          "title": "First of Ukraine Christmas ceasefires goes into effect shortly after Russian barrage",
+          "source": "DW.com",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOE5FdTU1Y09nb1NyZV9ITFlad1E4NmRTNDM0cG5FLXFJUUNKMHF5RlV2cW4wZzlPZUdRODdxOElHMXJCQUtRdV82bFpXRS1yeHVhQ0lOT3FpQkVZeGFIbmRCajdOMGNGRmYyd2JHcEFvS2NxZVNPQ243aHRYWC1yOWhfTkUzZkhpQ2kzWHBIWnFwZw?oc=5"
+        },
+        {
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "source": "The Guardian",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2tyNXl0bEMyTkJoSWRRRHRoeTlDSzNfRmw3bV9NT2dyR0VkU3V3d2dZdVM0QVRPdmlLMElZWkQwa0tvZnF6dEhBVDROWXFBYzR6MTlnTHp6VjNQOUJCWEJxTmUzRmxuMlhPUFlpNk85aURzQmxfTmZPZ0N4NDhjRkdDN0M4UWp1VWljanZ0UHpIdFViUTV5RFN5SlhyeFd2SnExbDNTaThkVVRLMlBUaFI5aXJieWY4?oc=5"
+        },
+        {
+          "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+          "source": "The Kyiv Independent",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5"
+        }
+      ],
+      "news_query": "Russian missile drone impact EU country",
+      "forecast": {
+        "probability": 0.17,
+        "reasoning": "The market needs a Russian drone or missile to hit EU land without being intercepted. Intercepted ones, like Romania's on December 20 and Finland's on December 23, don't count. Christmas and New Year ceasefires leave only a few days of attacks in the window. Uninterrupted crashes in Romania happen now and then, but not every week."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:48Z",
+        "crowd": 0.115,
+        "best_bid": 0.11,
+        "best_ask": 0.12,
+        "volume": 18707,
+        "liquidity": 3199,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7564058",
+      "event_id": "1496124",
+      "event_title": "Serbia Presidential Election First Round: 2nd Place",
+      "option": "Bogoljub Karić",
+      "question": "Will Bogoljub Karić win the second-most votes in the first round of the 2026 Serbian presidential election?",
+      "rules": "A presidential election is scheduled to take place in Serbia on December 27, 2026.\n\nThis market will resolve according to the listed candidate who receives the second-most valid votes in the first round of this election.\n\nCandidates will be primarily ranked by order of valid votes won. If two or more candidates are tied for any position, ties will be broken by alphabetical order of the candidates’ listed full names as they appear in this market. This market will resolve to the candidate that occupies the second-highest finishing position after applying this ranking.\n\nIf the result of this election isn't known definitively by March 31, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Serbian government, specifically the Republic Electoral Commission (https://www.rik.parlament.gov.rs/).",
+      "topic": "Politics",
+      "end_date": "2026-12-27T23:59:00Z",
+      "url": "https://polymarket.com/event/serbia-presidential-election-first-round-2nd-place",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.107,
+        "best_bid": 0.102,
+        "best_ask": 0.112,
+        "volume": 10878,
+        "liquidity": 26057,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "All you need to know about Serbia’s (almost decided) presidential election",
+          "source": "The New Union Post",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDR4VGl1SzhWUmszU0NLREItNnpoUjI5WGxNclJIaGN2eWZWSVJRRTJibjN5aUZZQ1JLZ2RyX1dIczloMElPVi1DWDVjeFkxN2ZvZmYzYzlBejZFQUVFdnBqbmwxanNSVzVpdjAySzdKaTc1b0JvR0RpOFFreFJwNA?oc=5"
+        },
+        {
+          "title": "FACTBOX - Who are the four candidates in Serbia's Dec. 27 presidential election?",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjhLZm80ZVZocm5BSkNOM0dSd1NreWRlZjV4RlhJR1NKZmpGbThRUzFtcUxuaWEtN2F2ajlrQThZXzNjOGp2SkhNeDBpa0Zzd2czb29Lb053MGVIWG9xQXdIM1RHV2piN1BTVmNrOGNraXRwLXlUSUU2MnVyRWxneDBqWXFybnJncVZOdnhremlPTDhoMjN2YVFSekdBQmRac3BLSkxoRTBXMTVzVVJxNGY3SE1tUQ?oc=5"
+        },
+        {
+          "title": "Back to the polls on Sunday: Serbia elects a president",
+          "source": "NIN.rs",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGF0LUZ4TEVQNDNGYlI5dXZMLW9UQkN3NFB0Tk10aW94d1R0Sk52NlVxWFRPSHdSQXlUT0pZRS1ISGdEMEZsNHgyYXVudUlTR2lsaXlMc0NTaTRHMlBuZlZESkdFWXVUcEFhZUtSOGlzYmdfSVlQVE1VUjlTQ29yakZvdmxVcHpCS0hRWTZaSDRfeWJQSVFYSVVsZw?oc=5"
+        },
+        {
+          "title": "Serbia's Early Presidential Elections A Test Of Student List, Institutional Balance And Political Future - Analysis",
+          "source": "Eurasia Review",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUtwMFlWZXVlR2h1LWJyT3RNbzdKV2FQVFJLUnRjMTBpaVI5STNtc3habnYydDFJN09JMC14X0kxR1Y0S1V6Y0RNTlFXYnVJZVhHdDhuM3JzQXh2WUw3NklqMy1TcW9jczVlOUJfNC1CeGpzMWZiUGhBYnVnRGNwWk5vSlRQaGgyMTFRd0o5MGlLTUw3ZUswYVpUTXJvbUdaa2dMT0h5ZU5QMnNveTltUUR5R3hwU21WaXJEX1FzNHpBSTVZRE8wd3dBbFViQ25seG1aTmlmejVMSWZTcW1IeGRRd0VwUQ?oc=5"
+        },
+        {
+          "title": "Serbia to elect new president on December 27: three candidates in race",
+          "source": "Слободен печат",
+          "published": "2026-12-11",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGNPZFZmcHVTNV9LZFhaZWRmQk5LMUktbnpmNWdHeF85bERMTXdCeEdkTEVRV0lkNU1Pa1FWMi03U0VROUFnUzM2RXNkWUR4Wk9rU3pNenQ3eXFmeXZQMWVDZ3lpR2xzZ2pxQ2N1UWt4RldZWlVVOG11b0w4OExFbVZ4V0tZUEhTcTJDY20xVjd3NldQWG9FYTZkRmhmZVdTTU5uQl9ndS05c0Q3QmF5WC1n?oc=5"
+        }
+      ],
+      "news_query": "Bogoljub Karić win second-most votes first round",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "The only serious poll, from Latenta, has Saičić far ahead with 76.7%, Dačić at 11.9% and Karić third at 7.6%. Dačić also has the Socialist Party organization behind him and picks up more of the ruling party's voters. Karić finishing second would need a polling miss."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:49Z",
+        "crowd": 0.107,
+        "best_bid": 0.102,
+        "best_ask": 0.112,
+        "volume": 10878,
+        "liquidity": 26057,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7729379",
+      "event_id": "1540480",
+      "event_title": "December Inflation US - Monthly",
+      "option": "0.1%",
+      "question": "Will December 2026 CPI MoM be 0.1%?",
+      "rules": "This is a market about the one-month percent change in the seasonally adjusted Consumer Price Index for All Urban Consumers (CPI-U) published by the Bureau of Labor Statistics (BLS).\n\nThis market will resolve to the one-month percent change in the seasonally adjusted Consumer Price Index for All Urban Consumers (CPI-U) in December 2026 according to the monthly BLS report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly Consumer Price Index for All Urban Consumers (CPI-U) which BLS reports to one decimal point (e.g. 0.4%). Thus, this is the level of precision that will be used when resolving the market.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/december-inflation-us-monthly-20270113",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.066,
+        "best_bid": 0.057,
+        "best_ask": 0.075,
+        "volume": 10806,
+        "liquidity": 5101,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Energy price plunge offsets sticky core US inflation",
+          "source": "ING THINK Economic and financial analysis | ING THINK",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjBtN2V3emtQWTlDcC05NFVTV0VBZXVRdzd2MVdiUzc2VEx6SWtPVWNRZ1ZlTnNKR0dLMFlFM2RjNWFwMHp6SkRtN0NoV1hab3JzM0RFbHRHWXlpWDZZOHhaV2FUb1U5RWpkcFQ4REdTWmVoQmY4bkVDY0IwcFRQYmV4ZUFpLUsyMTBXbQ?oc=5"
+        },
+        {
+          "title": "US Nov CPI YoY +3.7% Vs +3.7% Forecast;",
+          "source": "Moomoo",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjJweW1yMmJ0blFsY0szMVcxTm44Z3lyV0tERnB1bjBFS20yY254V2VmczJJZHlpXzBJbUdKdWlVR0hGamdsRlVVcHJMcGRYOWtOcDFQTjNqRE9CYWNMX3oyNUxpaU9jWEE4eHZaUFRsamdtQldDWENsaklZM2JFV2IxNkFyUQ?oc=5"
+        },
+        {
+          "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes",
+          "source": "BeInCrypto",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcTd0SXhPRjVvX1VlN016WWFZeDFZanJzTlhHcXpmNU4wV1RrYzBUa0ZkNHJ2d1hnWWkzT01FNk1laW8zVzlLd0pHWl9ob1FJY25nYjI2cmx1elVjcXpMUnMzLUNJTVJo?oc=5"
+        },
+        {
+          "title": "November 2026 CPI: Inflation is Hot, Housing Market is Not",
+          "source": "Realtor.com",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aT3pXSGRqX0NYSHV5MTlYbFNCRjFLbkExZGJIR1NEUmNZZk9LWmRXRUY2Y2hobkxadnBTbTBUOV9Pb0h0Q2FldVBUYkRFaE80UjJMNXh1dnNTLXhFM2lJN2drbVQ0OUV0dk9hWF9B?oc=5"
+        },
+        {
+          "title": "US inflation remains high, but lower gasoline prices offer some relief",
+          "source": "Reuters",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
+        },
+        {
+          "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows",
+          "source": "CBS News",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhZEx0VE9UQ2hSckhWZkFUR3FzUHJGYVFnaXQ2a3RPUURwRjJrWC1MekZieWxTQWkyVUxnV0ZtdVFPQ1NwOFdEUDFQQmppZ2MxM0dtaW5QNjhhNlJkVFlXSTRDSmlZMzZxY0U2TlFXa2lGdw?oc=5"
+        }
+      ],
+      "news_query": "CPI MoM | December CPI MoM economists forecast",
+      "forecast": {
+        "probability": 0.33,
+        "reasoning": "The Cleveland Fed nowcast for December's monthly CPI is +0.05%, exactly between rounding to 0.0% and 0.1%. Gasoline prices are still falling while core inflation stays sticky, so 0.0%, 0.1% and small negative readings are all plausible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:49Z",
+        "crowd": 0.066,
+        "best_bid": 0.057,
+        "best_ask": 0.075,
+        "volume": 10806,
+        "liquidity": 5102,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7881092",
+      "event_id": "1577266",
+      "event_title": "Argentina Monthly Inflation - December",
+      "option": "1.7 to 1.9%",
+      "question": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
+      "rules": "This is a market about the monthly variation of consumer prices in Argentina, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the monthly percentage change in Argentina's Consumer Price Index (CPI / IPC) in December 2026 (Variación % mensual Total nacional), according to the monthly INDEC Consumer Price Index report for the specified month.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026, currently scheduled to be released on January 14, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31. The relevant figure is the one listed in the report under \"Variación % mensual Total nacional\".\n\nNote: This market's resolution source reports the monthly percentage change in the Argentine Consumer Price Index to one decimal point (e.g. 1.9%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://www.indec.gob.ar/indec/web/Calendario-Fecha-0",
+      "topic": "Economy",
+      "end_date": "2027-01-14T19:00:00Z",
+      "url": "https://polymarket.com/event/argentina-monthly-inflation-december",
+      "snapshot": {
+        "time": "2026-12-24T00:09:40Z",
+        "crowd": 0.395,
+        "best_bid": 0.38,
+        "best_ask": 0.41,
+        "volume": 11364,
+        "liquidity": 3640,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Argentina monthly inflation slows to 1.5% in November",
+          "source": "Yahoo Finance",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnN4Z1h0N2tnRU5IMFpWWTN3ZkZsem44emNDUS1RUFQtNXZjckpCeTI0VWxtUjFaUVVSNVlkV1VNY0ZuSV9Dc1Jtc2hOcUVrNWpPWE1FLXFBd1JkNE8xeElBUTNvdjY2Wk5Tdm1wR0hDcmNSbkctR1g1LXRKR3c2aWVieEJtd3pvQU4tQWZTbzNwamF0dEM4Nw?oc=5"
+        },
+        {
+          "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+          "source": "Bloomberg.com",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczFIX1NvN0Q0eWNveXltbFVRenpVTnhqTjhNcUQ4OEh0OHhGX3NxaklQYkUyaWZ0bzB2VmRXajNsX0tpaDRuWm96cXZ2MUN3ak1pR0xxMmF4NDZVbEYwR2VoYzItbzY4bHktczBKZTJrQVlhWTVlMHJDc2xrWW1mWno4azBiOUdZMUR4aVhOYnI5UGE0dkNxVlRlajgwRGFzWjRVSmJmVjA4ZVIxdVE?oc=5"
+        },
+        {
+          "title": "Argentina's inflation forecast to have moderated in November: Reuters poll",
+          "source": "Charlotte Observer",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmJiRmJrd0s5dWJIRXR5dFAtZjZzNHpiX0lmSXEwT3hHSUwyVGpCa1JkNFhFa0ktSDBCT0tLWHU0MXc2TW9Ka3BrdmsxZmg3Q0lLS2pBWEZENms1RWhEZnJTYmlDNHMzTGVSQXozZk9pVUpHbnpQM1psRW1ybUVTU0ZxdWlNWEJ5ZFE?oc=5"
+        },
+        {
+          "title": "Argentina’s President Milei Should Dollarize to Secure and Deepen His Legacy",
+          "source": "Cato Institute",
+          "published": "2026-12-10",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2xWb0xyQlBkeC05MWNmMGNDa1B3dDZLOTctMy0yOXR6MlhRbUJxNnlkbDdWd3pWc2RvenhSN21BRmFRU0lIbG9aS1VxbjRjbGR1eDJOR05ZaXQ0bUUzYUdGY2xHeUhiTG04SEVvOGh2bGlHNE9BVUJrQmVRVnNMZ0N5bEs2c0U?oc=5"
+        },
+        {
+          "title": "Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
+          "source": "Bloomberg.com",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXpsY3N2bExnUm02N2EtenRGMnpPb1g5SFdHV3Y5Qm1DRUJ4UEJBNmlxanZoM09fcG44aThCdU5sMUNPYXBobG1yZWFJaG1Vc2JsNW0yR0RpUjRIdUJCemRiWDdpUXY3Z2RYSnBDM1dueW04bGhwNFNaVnowemdMQllOQW1UdVh1djE2YnpYVmc2T1hvVnNHeTZEU2pOWGNDYWV0RHg1akVMWFdPVy1J?oc=5"
+        },
+        {
+          "title": "Argentina's shifting economic structure: the challenges for 2027",
+          "source": "BNamericas",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGFEYjhIalQ2cm1rWEVMTkJrWFdmVzE2QVhFY19nT2J6S1dDODZ4djNlWHU2UWcxazJORkYtQTVxR2p1YlFoTFpWQUpibEUwdnVPNUdJWjhZc25RV2RndEtEcTJINFE2OVZ1anNuZDhTejhWclAzTkZHNFh0SVJkam85UU5EVE9BN09Kdzc0YmdXQ1BDTERNb0lEUHRtSjd3UFkw?oc=5"
+        }
+      ],
+      "news_query": "Argentina monthly inflation | Argentina monthly inflation December economists forecast",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "November came in at 1.5%, below every private estimate. For December, private firms expect between 1.6% (one firm) and 1.8% (Econviews), and the central bank's survey of forecasters says 1.9%. December prices usually rise faster around the holidays, but the official index has recently come in below private estimates, so a 1.5–1.6% result competes with the 1.7–1.9% range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-24T00:13:49Z",
+        "crowd": 0.395,
+        "best_bid": 0.38,
+        "best_ask": 0.41,
+        "volume": 11364,
+        "liquidity": 3640,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01Pus3MCDCQFkd6UkWVAojj3",
+  "forecast_at": "2026-12-24T00:13:48Z",
+  "usage": {
+    "input_tokens": 18,
+    "output_tokens": 12222,
+    "web_searches": 15,
+    "cache_write_tokens": 58266,
+    "cache_read_tokens": 226859
+  },
+  "cost_usd": 0.4406,
+  "research": {
+    "searches": [
+      "Finland shoots down drone Russia December 23",
+      "Argentina inflación diciembre 2026 consultoras",
+      "Avengers Doomsday box office Monday Tuesday",
+      "GPT-6.3 Sol OpenAI",
+      "December CPI forecast 2026 economists",
+      "Serbia presidential election poll Karić",
+      "Christmas ceasefire Ukraine Russia drones Romania Poland December 24",
+      "inflación diciembre proyección consultoras 1,5% noviembre",
+      "Doomsday Wednesday box office Christmas weekend projection",
+      "Karić Dačić anketa predsednički izbori procenat",
+      "Cleveland Fed nowcast December CPI gasoline prices December 2026",
+      "Finland shot down object Pihtipudas Russian drone identified",
+      "Finland downed object Ukrainian drone OR Russian drone identified December 24",
+      "December 2026 CPI preview economists expect headline",
+      "Avengers Doomsday Wednesday box office $"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188",
+        "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
+        "title": "Finland's military says the object it shot down over central region came from Russia",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/23/finland-drone-shot-down/9251798044196",
+        "title": "Finland shoots down drone in its airspace - UPI.com",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.france24.com/en/live-news/20261223-finland-s-air-force-says-it-shot-down-suspected-drone",
+        "title": "Finland's air force says it shot down unmanned object that crossed from Russia",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.ksat.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/",
+        "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/",
+        "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/news/world/articles/finlands-air-force-says-shot-134347039.html",
+        "title": "Finland's air force says it shot down unmanned object that crossed from Russia",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/news/world/articles/finland-shoots-down-unidentified-aerial-204848867.html",
+        "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://whnt.com/news/international/ap-international/ap-finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+        "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.analisisdigital.com.ar/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano/",
+        "title": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año - Infobae",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.lv12.com.ar/inflacion/segun-consultoras-la-inflacion-se-mantiene-baja-diciembre-n208273",
+        "title": "Según consultoras, la inflación se mantiene baja en diciembre",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://cholilaonline.ar/2026/12/inflacion-diciembre-alimentos-preven-19-mensual-311-anual.html",
+        "title": "Inflación diciembre 2026: qué esperan las consultoras y el REM",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://diarioneuquino.com.ar/la-inflacion-de-diciembre-podria-ser-la-mas-baja-en-una-decada-y-el-2026-cerraria-con-una-suba-cercana-al-31/",
+        "title": "La inflación de diciembre podría ser la más baja en una década y el 2026 cerraría con una suba cercana al 31% - Diario Neuquino - Responsabilidad profesional y compromiso con la realidad",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.sitioandino.com.ar/economia/inflacion-diciembre-las-consultoras-privadas-proyectan-una-suba-inferior-al-2-n5735177",
+        "title": "Inflación de diciembre: las consultoras privadas proyectan una suba inferior al 2%",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.examedia.com.ar/portada/post/88385956",
+        "title": "Inflación de diciembre: consultoras privadas advierten una desaceleración en los alimentos · Examedia",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.examedia.com.ar/portada/post/88465768",
+        "title": "Tras el 1,5%, qué espera el mercado para la inflación de diciembre 2026: el rol clave de los servicios · Examedia",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.examedia.com.ar/portada/post/88382827",
+        "title": "Inflación: las consultoras anticipan cuánto podrían aumentar los precios en diciembre · Examedia",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.sur24.com.ar/noticias/las-consultoras-preven-el-impacto-de-la-inflacion-para-fin-de-ano",
+        "title": "Las consultoras prevén el impacto de la inflación para fin de año",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/",
+        "title": "Box Office: 'Avengers: Doomsday' Crosses $1B After Record U.S. $47M Monday",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
+        "title": "Box Office: 'Doomsday' Has Record $43M+ Tuesday; 'Dune 3' Nears $100M",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://thedisneyscoop.com/avengers-doomsday-all-time-tuesday-record-43-5-million",
+        "title": "Avengers: Doomsday Sets The All-Time Tuesday Record With $43.5 Million",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1bn-at-global-box-office-in-six-days/5223644.article",
+        "title": "‘Avengers: Doomsday’ hits $1bn at global box office in six days",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.comicbasics.com/avengers-doomsday-shrugs-off-the-bad-buzz-with-a-tuesday-for-the-record-books/",
+        "title": "'Avengers: Doomsday' Shrugs Off The Bad Buzz With A Tuesday For The Record Books",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.comingsoon.net/movies/news/2251428-avengers-doomsday-manages-break-another-box-office-record-bad-reviews",
+        "title": "Avengers: Doomsday Manages to Break Another Big Box Office Record Despite Bad Reviews",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-biggest-monday-box-office/",
+        "title": "Doctor Doom Proves It's Easy Being Green as \"Avengers: Doomsday\" Shatters Another Box Office Record",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-scores-biggest-tuesday-ever-as-mcu-movie-continues-breaking-box-office-records-a231668",
+        "title": "Avengers: Doomsday Scores Biggest Tuesday Ever As MCU Movie Continues Breaking Box Office Records",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.comicbasics.com/avengers-doomsday-just-turned-an-ordinary-tuesday-into-a-box-office-event/",
+        "title": "'Avengers: Doomsday' Just Turned An Ordinary Tuesday Into A Box Office Event",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://fictionhorizon.com/avengers-doomsday-is-smashing-box-office-records-and-not-even-marvels-worst-reviews-can-stop-it/",
+        "title": "‘Avengers: Doomsday’ Is Smashing Box Office Records, and Not Even Marvel’s Worst Reviews Can Stop It",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://prediction.com/news/will-openai-release-gpt-6-3-sol-before-dec-31-dec-18-2026",
+        "title": "Will OpenAI release GPT-6.3 Sol before Dec 31? No API ID or date yet",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://emergent.sh/news/gpt-6-3-sol-rumors-cheaper-openai-model",
+        "title": "GPT-6.3 Sol Rumors: Cheaper OpenAI Model Before Christmas",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://astraupdates.com/gpt-6-3-sol",
+        "title": "Is There a GPT-6.3 Sol? No — What Sol Actually Is",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://aiprimetech.io/blog/gpt-6-3-sol-release-date-benchmarks-pricing/",
+        "title": "What to Expect From GPT-6.3 Sol on Release, Benchmarks and Pricing",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://evolink.ai/gpt-6-3-sol",
+        "title": "GPT-6.3 Sol API",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.lines.com/prediction-markets/tech/ai/next-gpt-sol-6pt3-released-on-20261208",
+        "title": "Will OpenAI Ship GPT Sol 6.3 in December 2026? Odds",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://llmlearner.com/models/gpt-6-3-sol",
+        "title": "GPT-6.3 Sol: Rumors and Release Status",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://ai3dhot.com/en/story/a0c38b47-799f-44ab-be72-ce04ca67e558",
+        "title": "OpenAI Prepares GPT-6.3 Series Featuring Astra and Sol · AI3DHOT",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://finance.biggo.com/news/65e9bc35-e8cf-49eb-b510-d8da5f3349db",
+        "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 — BigGo Finance",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.lines.com/prediction-markets/tech/ai/next-gpt-sol-model-6pt3-text-arena-rank-debut-20261208",
+        "title": "Will GPT-6.3 Sol Debut in Top 20? Prediction Market Odds",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.morningstar.com/economy/december-cpi-report-expected-show-inflation-elevated-doubts-remain-about-data",
+        "title": "December CPI Report Expected to Show Inflation Elevated, but Doubts Remain About Data",
+        "age": "348 days ago"
+      },
+      {
+        "url": "https://continuumeconomics.com/a/40bb9224/preview-due-january-13-us-december-cpi-core-rate-may-provide-some-relief",
+        "title": "Preview: Due January 13 - U.S. December CPI - Core rate may",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026",
+        "title": "US CPI 10 December 2026: November Inflation Data Preview",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://daytradingtoolkit.com/market-insights/cpi-report-december-2026",
+        "title": "CPI Report December 2026: Time, Forecast and What to Watch",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.kappasignal.com/2026/12/real-time-neural-networks-project.html",
+        "title": "US Inflation Outlook for December 2026: Why Core Prices Are Proving Harder to Tame Than Headline Numbers",
+        "age": null
+      },
+      {
+        "url": "https://wisevoter.com/world/us/2026/12/10/cpi-report-december-10-inflation-forecast",
+        "title": "December 10 CPI Report: Inflation Forecast Holds at 3.7%",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://www.weex.com/learn/articles/cpi-report-december-10-release-time-forecast-and-what-to-watch-after-the-fed-wtikokhrr3s094zr2s416ulf",
+        "title": "CPI Report December 10: Release Time, Forecast and What to Watch After the Fed",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://media.marketnews.com/USCPI_Prev_Jan20261_93e1324d4f.pdf",
+        "title": "1 U.S. CPI Preview: Jan 2026 MNI View: Payback",
+        "age": "346 days ago"
+      },
+      {
+        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+        "title": "Inflation Nowcasting",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.cp24.com/news/money/2026/01/13/us-consumer-prices-increase-as-expected-in-december/",
+        "title": "U.S. consumer prices increase as expected in December",
+        "age": "344 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+        "title": "2026 Serbian presidential election",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://sondagio.com/en/serbia-presidential-election-2026/",
+        "title": "Serbia presidential election 2026: candidates and polls",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://prediction.com/news/kari-s-odds-of-finishing-second-in-serbia-slip-dec-17-2026",
+        "title": "Karić's Chances of Finishing Second in Serbia Fall to 10%",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://izbori26.rs/predsednicki/en/",
+        "title": "Serbia presidential election 27 Dec 2026: candidates",
+        "age": null
+      },
+      {
+        "url": "https://votendi.com/serbia-presidential-election-2026-five-candidates/",
+        "title": "Serbia’s 2026 presidential election: five nominations filed",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://b92.net/english/politics/295848/latenta-saicic-wins-election-in-the-first-round/vest",
+        "title": "Poll: Radomir Saičić wins presidential election in the first round",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.newsminimalist.com/articles/serbia-approves-three-presidential-candidates-for-december-vote-81852fb8",
+        "title": "Serbia approves three presidential candidates for December vote",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://crta.plus/elections-voting-integrity/elections-2026/presidential-elections/",
+        "title": "Presidential elections 2026 - crta.plus",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://iwpr.net/global-voices/parade-eccentrics-raises-smiles-serbian-poll",
+        "title": "Parade of Eccentrics Raises Smiles in Serbian Poll",
+        "age": null
+      },
+      {
+        "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+        "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj",
+        "title": "Ukraine-Russia war latest: Christmas ceasefire begins after ‘six waves of Russian missile attacks’ - Newswav",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://ph.headtopics.com/news/russian-strikes-kill-at-least-20-in-ukraine-hours-before-91000595",
+        "title": "Russian Strikes Kill at Least 20 in Ukraine Hours Before Christmas Ceasefire Begins",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+        "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire - ABC News",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.rionegro.com.ar/economia/tras-el-15-que-espera-el-mercado-para-la-inflacion-de-diciembre-2026-el-rol-clave-de-los-servicios-4843396/",
+        "title": "Tras el 1,5%, qué espera el mercado para la inflación de diciembre 2026: el rol clave de los servicios - Diario Río Negro",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/21/a-cuanto-llegara-la-inflacion-de-diciembre-y-como-impactara-el-0-de-los-precios-mayoristas-de-noviembre/",
+        "title": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre - Infobae",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/",
+        "title": "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor registro para ese mes en una década - Infobae",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.lagaceta.com.ar/nota/1165933/economia/inflacion-noviembre-2026-cuanto-aumentaron-precios-segun-consultoras.html",
+        "title": "Inflación de noviembre 2026: cuánto aumentaron los precios, según las consultoras",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.diariopopular.com.ar/inflacion-la-baja-noviembre-sigue-la-desaceleracion-diciembre-n934799",
+        "title": "Inflación: tras la baja en noviembre, sigue la desaceleración en diciembre",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://diarioelobservador.com.ar/inflacion-de-noviembre-expectativas-de-las-consultoras-marcan-un-descenso-significativo/",
+        "title": "Inflación de noviembre: Expectativas de las consultoras marcan un descenso significativo - Diario El Observador",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://diarioneuquino.com.ar/a-cuanto-llegara-la-inflacion-de-diciembre-y-como-impactara-el-0-de-los-precios-mayoristas-de-noviembre/",
+        "title": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre - Diario Neuquino - Responsabilidad profesional y compromiso con la realidad",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/",
+        "title": "Inflación de noviembre: las consultoras recortaron sus proyecciones y ahora apuntan al 1,8 por ciento - Infobae",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://www.infozona.com.ar/hasta-donde-puede-bajar-la-inflacion-en-2027-las-senales-de-alerta-que-encienden-las-consultoras/",
+        "title": "¿Hasta dónde puede bajar la inflación en 2027? Las señales de alerta que encienden las consultoras",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.the-numbers.com/news/261980830-Weekend-projections-Avengers-Doomsday-set-for-a-record-365-million-Dune-set-for-78-million",
+        "title": "Weekend projections: Avengers: Doomsday set for a record $365 million, Dune set for $78 million - The Numbers",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://thedisneyscoop.com/avengers-doomsday-tracking-127-million-second-weekend",
+        "title": "Avengers: Doomsday Is Tracking For Up To $127 Million In Its Second Weekend",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://thelivingdraft.com/entertainment/avengers-doomsday-breaks-tuesday-record-43-5m",
+        "title": "Avengers: Doomsday Breaks All-Time US Tuesday Record With $43.5M Haul, Hits $456.1M Domestic and $1.09B Worldwide",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/",
+        "title": "Weekend Preview: DOOMSDAY to Rule Christmas as JUMANJI: OPEN WORLD Rises - Boxoffice Pro",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://kiosknews.app/article/6307d043d9993185",
+        "title": "‘Doomsday’, ‘Dune 3’ & ‘Jumanji: Open World’ Could Propel Christmas To Historic $297M+ Weekend",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://khanlist.com/story/doomsday-dune-3-and-jumanji-open-world-could-propel-e7167bf2",
+        "title": "‘Doomsday’, ‘Dune 3’ & ‘Jumanji: Open World’ Could Propel Christmas To Historic $297M+ Weekend",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://toddmthatcher.com/2026/12/22/december-25-27-box-office-predictions/",
+        "title": "December 25-27 Box Office Predictions",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-rule-xmas-box-office-180000538.html",
+        "title": "‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.the-numbers.com/news/261960830-Weekend-predictions-Avengers-Doomsday-heading-for-the-biggest-opening-of-all-time-Dune-is-no-slouch-either",
+        "title": "Weekend predictions: Avengers: Doomsday heading for the biggest opening of all time, Dune is no slouch either - The Numbers",
+        "age": "6 days ago"
+      }
+    ],
+    "flagged": [
+      "Will OpenAI Ship GPT Sol 6.3 in December 2026? Odds",
+      "Will GPT-6.3 Sol Debut in Top 20? Prediction Market Odds",
+      "Karić's Chances of Finishing Second in Serbia Fall to 10%",
+      "Fed rate odds for the December 2026 meeting, CPI forecast for November 2026, unemployment and recession probability · GOV.HOUSE"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
