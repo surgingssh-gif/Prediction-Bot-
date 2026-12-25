@@ -2223,5 +2223,10 @@
     "outcome": 1,
     "resolved_at": "2026-12-25T12:20:41Z",
     "question": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?"
+  },
+  "7657955": {
+    "outcome": 0,
+    "resolved_at": "2026-12-25T22:41:41Z",
+    "question": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?"
   }
 }
