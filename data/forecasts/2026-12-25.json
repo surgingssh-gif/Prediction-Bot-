@@ -1,0 +1,794 @@
+{
+  "run_id": "2026-12-25",
+  "date": "2026-12-25",
+  "created_at": "2026-12-25T00:02:31Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 2,
+      "Entertainment": 2,
+      "Politics": 3,
+      "Science": 1,
+      "Tech": 11
+    },
+    "picked": 6
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (419 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 39.\n    10-30%: it happened 49 times out of 141.\n    30-70%: it happened 84 times out of 175.\n    70-90%: it happened 38 times out of 60.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7729385",
+      "event_id": "1540481",
+      "event_title": "Core CPI MoM - December 2026",
+      "option": "0.3%",
+      "question": "Will December 2026 Core CPI MoM be 0.3%?",
+      "rules": "This is a market about the one-month percent change in the Consumer Price Index for All Urban Consumers excluding food and energy in December 2026 as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the one-month percentage change in the Consumer Price Index for All Urban Consumers excluding food and energy (Core CPI-U) in December 2026 according to the monthly Bureau of Labor Statistics (BLS) report (seasonally adjusted change from the preceding month).\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports core inflation (all items less food and energy) over 1-month periods to only one decimal point (e.g., 0.3%). Thus, this is the level of precision that will be used when resolving the market. For the avoidance of doubt, this market resolves on the core CPI figure — the all items index excluding food and energy — not the headline all items CPI figure.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/core-cpi-mom-december-2026",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.225,
+        "best_bid": 0.22,
+        "best_ask": 0.23,
+        "volume": 11362,
+        "liquidity": 3940,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "USD Jumps to 21-Month Highs After CPI",
+          "source": "www.stonex.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzBpV0tic3FnOWtZb3g5cktDTW13VEJQNjJvY2tJdkVWM1JDcTlfMW9kdjAzb1RkWl9nZnZPSDZwdUo1NnJoYUpUVjdYaE1QcUFoRHlHRzJkQnhPdUNYeFdMSFpMOTNtOUQwS1NBTnQ2MlhKOXJWWjRCaFFSSGNCNUd0RGRTamhFZFdwMFZn?oc=5"
+        },
+        {
+          "title": "U.S. PPI Falls, But Sticky Core Will Do Little To Placate The Hawks (DIA)",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHhPVFdSNXNmaVNxRUJoTS0yYkE4QjEtX24yMG5mTmloQlhfb2hXVVZzQkFVNjVMVE5BcWVXMTBMYzRXbzdOX1JURmZTVmNRTFZiZVRHV0cwTjdKS201YUZNOXlzZ1IwRHN2R3pEVF9CM0VVSmZDX1djUnV6ZjlEdWg4U1BydUVlM0RVN0h3eGlkZnlxcjQ5RnJxZWlFdl95LTM2QmlGY0phLXlyejRSNUJsNm1Da2xCalBLcjI2RQ?oc=5"
+        },
+        {
+          "title": "Nasdaq 100 forecast: What does today’s CPI mean for US stocks?",
+          "source": "FOREX.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSndCNUlaQTJfTlJYYVRSOXg1UWM4OEtldmZaSmFJcVR6NXpCWE5DaFoweGxwOTBXbnNxUVI5RDZYNmFmUFFFUDFTb2NMSmNRS21ENmw4QnU1VWNpVndtV2lIQlp0eU5QUzJ5TnUtcXpSWXhkcWZDOUlFOFVwRlptTEQ5VWNSaVhkalZvTVNJV1VQRFlzNkZTQ0o5N0VkVm9hc1RFQ0tBVHdILWs?oc=5"
+        },
+        {
+          "title": "China CPI up",
+          "source": "FOREX.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtbE9RRmExdGNFVzA1cHBnYWo5aVBhMi1nU01uUGlDa3JmbFBtUlJ1dWpkM0U0SVpjckV4dThHWVZEclh2Nkh3a0RMakdsdkZDc2Foak90SWZ1cWZGc1VHZVNXZXNqaklDck1F?oc=5"
+        },
+        {
+          "title": "US PPI falls, but sticky core will do little to placate the hawks",
+          "source": "ING THINK Economic and financial analysis | ING THINK",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5"
+        },
+        {
+          "title": "US PCE Inflation 23 December 2026: Core Surprises at 3.4%, Highest Since 2023",
+          "source": "Admirals",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0owV25SYnhJWWM0TEgzblp1Q055VElhRi1OZXFHYUdnOG8zSzNqaHZHSjhvSjJCZ2NraFdEVXZQdjhfLWhZaUI4QXJxclg5RGJ5b3EyRXhVN0lDYXZCN1NIUDFGWmdQZnBiSnFlQ290OWFPVTV6eXZQeFhnOG5fU0EwbERUR2RJUFhXb1pCZGU?oc=5"
+        }
+      ],
+      "news_query": "Core CPI MoM | December Core CPI MoM economists forecast",
+      "forecast": {
+        "probability": 0.4,
+        "reasoning": "The Cleveland Fed's model put December core CPI at 0.24% month-on-month on Dec 23, which rounds to 0.2%, so 0.3% needs a slightly hotter actual reading. November was 0.2% after three straight 0.3% prints, so 0.3% remains quite plausible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.225,
+        "best_bid": 0.22,
+        "best_ask": 0.23,
+        "volume": 11362,
+        "liquidity": 3744,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7881679",
+      "event_id": "1577566",
+      "event_title": "Will China delay rare earth export controls by January 10?",
+      "option": "",
+      "question": "Will China delay rare earth export controls by January 10?",
+      "rules": "On October 9, 2025, China's Ministry of Commerce (MOFCOM) announced a package of export controls on rare earths and related technologies (MOFCOM Announcements No. 55, 56, 57, 58, 61 and 62 of 2025). China later suspended these controls, and the suspension is currently set to expire on January 10, 2027.\n\nThis market will resolve to \"Yes\" if, between market creation and January 10, 2027, 11:59 PM ET, MOFCOM officially extends the suspension of, or otherwise revokes or postpones, the export controls announced under MOFCOM Announcements No. 55, 56, 57, 58, 61 and 62. Otherwise, this market will resolve to \"No\".\n\nOnly a formal numbered announcement or notice of such an extension, revocation, or postponement, issued by MOFCOM, whether alone or in conjunction with another Chinese government authority, will qualify. Remarks at press conferences or other statements by officials will not qualify.\n\nMOFCOM must extend the suspension of, or otherwise revoke or postpone, all the referenced export controls for a “Yes” resolution.\n\nThe repeal and concurrent replacement or consolidation of the referenced export controls with new export controls covering the same items and measures, taking effect on or before January 10, 2027, will not be considered a revocation or postponement.\n\nAn extension or postponement of any duration will qualify.\n\nThe primary resolution source for this market will be official information from the government of China, including MOFCOM.",
+      "topic": "Politics",
+      "end_date": "2027-01-11T04:59:00Z",
+      "url": "https://polymarket.com/event/will-china-delay-rare-earth-export-controls-by-january-10",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.815,
+        "best_bid": 0.8,
+        "best_ask": 0.83,
+        "volume": 12817,
+        "liquidity": 13541,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "source": "Mining.com",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0Jmc1JhNkV5d282STJtc1loSHlnNXg4U3NmOVpzaG1HWlIzR1pPSU5TWnRXTk5tZE81MW9SWFpFSUQyOTcxOGFYT3ZJTWFfNV8xOV9raEw1ZFN6ZEZzUDN5VnFHWFJDZUJsZGxlOWZqeE10cE5MQkU3V3BiLTVPalFMNGVBVTBoYXBEdFYtOGE0emhBLTRPZURZOUVoWHlwY2lwSkV6dHp6WFJ5dUlEcGRRbW4?oc=5"
+        },
+        {
+          "title": "China rare-earth access improves, licensing still a bottleneck: US firms",
+          "source": "Nikkei Asia",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2ROUElDWkRRRlBicTZzdzd2N1h5ZjE0bkEtS3VCd00xTF9GR3AzZUhTY0NkN0dBZjZYblZzT0lLUDNxazRSRGpZUkNnZUFZei1rTlhXMWdVbDN4UjQxdWMxMG5EMVhYbDAzcllWcGozSE5UamVWVWF1UFR5dG1FSXlqMWJTbVdOWVlBUWQ5SE4wTWFCNUFSREVjbHdob0VGZlQ1OWc4YjViTFFnWHpVVWZlSTR5ODBkNnczWVFyekQ?oc=5"
+        },
+        {
+          "title": "US-China trade truce extension dispels fears of rare earth ban",
+          "source": "Asia Times",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWlkQzNZMGRVOURaVHlmbGhOYkVPd0xBcjZpV1hpQmdYZW82dWFjMVZqTGVMbGZPdEN2QnZDVmR2TklpZDNzc01EcF9XeTVKd3V6cWg1ZVFkRE1sa1hVQXBBLXRydWxLcF8zNk5MM0RONFBsVF9yQWNscUMtSUV6U1k1LW96Si1VUjZzbzBnbmZyV0lsa2JzdA?oc=5"
+        },
+        {
+          "title": "Trump in Chip Fight: 331-0 Bill, China Rare-Earth Threat",
+          "source": "shattered.io",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN3E4cFhoZ19rLTRQNjhRa0hiYWRZVlBZRUV3V1RBbmdTVzNCeWlfVTJ2cW0tdEFkbmFVSEpxR3NEbU8wd3FQdXNTcENVRVJKV1RQNWJoWmY1TUpRVnhMdVhKeGcwSXJBdUtKYkdjcG9LdFZXNFJzcjgxbmtCQzFFRWQyZmFFNWRqMEs2amc3T04?oc=5"
+        },
+        {
+          "title": "US, China agree to extend trade truce for six months despite chip tensions",
+          "source": "Reuters",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5"
+        },
+        {
+          "title": "U.S. and China Extend Trade Truce to July 10 Next Year",
+          "source": "조선일보",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXFHcTgwVXJUUU1qeEYyRGJXQVJidXdJNzR2OWlUb3haa3h1dDVCdVFTLVZsOGtTWmR5M1hrN3dldlZyVXlIWkNMbUk5LWM1ZTVaLUNxMkdfd0Y4LWlOd09BQWR2UWRoU2NmTTBZeDkxb2VNUlF4NU5mV0xpa0UwTnBPVms?oc=5"
+        }
+      ],
+      "news_query": "China delay rare earth export controls",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "The US and China agreed on Dec 23 to extend their trade truce six months to July 10, 2027. Last time China's commerce ministry issued a numbered announcement extending the suspension the day before it expired. The main risks are talk of broader curbs over the US chip bill and the possibility of a replacement rather than a pure extension."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.815,
+        "best_bid": 0.8,
+        "best_ask": 0.83,
+        "volume": 12817,
+        "liquidity": 13541,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7663634",
+      "event_id": "1524615",
+      "event_title": "Miyazaki Gubernatorial Election Winner",
+      "option": "Hideo Higashikokubaru",
+      "question": "Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?",
+      "rules": "The next Miyazaki gubernatorial election is scheduled to be held on December 27, 2026, to elect the Governor of Miyazaki Prefecture, Japan (宮崎県知事).\n\nThis market will resolve according to the candidate who becomes the next Governor of Miyazaki Prefecture as a result of this election.\n\nTemporary, interim, or placeholder governors will not be considered.\n\nIf the result of this election isn't known by June 30, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nIf no candidate reaches the legally required number of votes to win the election, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as declared by the Miyazaki Prefectural Election Administration Commission.",
+      "topic": "Politics",
+      "end_date": "2026-12-28T04:59:00Z",
+      "url": "https://polymarket.com/event/miyazaki-gubernatorial-election-winner-2026",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.9,
+        "best_bid": 0.89,
+        "best_ask": 0.91,
+        "volume": 10357,
+        "liquidity": 22062,
+        "fee_rate": 0.01
+      },
+      "news": [],
+      "news_query": "Hideo Higashikokubaru win Miyazaki gubernatorial election | Miyazaki Gubernatorial Election Winner Hideo Higashikokubaru",
+      "forecast": {
+        "probability": 0.74,
+        "reasoning": "Three separate surveys from Dec 19-20 (Kyodo, UMK, MRT) all had Higashikokubaru slightly ahead of incumbent Kono, after earlier surveys showed a dead heat. About 10% of voters were undecided and Kono has broad party backing, so an upset is possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.9,
+        "best_bid": 0.89,
+        "best_ask": 0.91,
+        "volume": 10357,
+        "liquidity": 22013,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7726287",
+      "event_id": "1540103",
+      "event_title": "December Inflation US - Annual",
+      "option": "3.4%",
+      "question": "Will December 2026 CPI YoY be 3.4%?",
+      "rules": "This is a market about inflation over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the percentage change in the Consumer Price Index (CPI) over the 12-month period ending in December 2026 according to the monthly Bureau of Labor Statistics (BLS) report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports inflation over 12-month periods to only one decimal point (e.g., 2.9%). Thus, this is the level of precision that will be used when resolving the market.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/december-inflation-us-annual-20270113",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.315,
+        "best_bid": 0.31,
+        "best_ask": 0.32,
+        "volume": 11234,
+        "liquidity": 18442,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Inflation Eases Slightly",
+          "source": "The New York Times",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5"
+        },
+        {
+          "title": "Japan's core consumer inflation jumps in November",
+          "source": "Reuters",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5"
+        },
+        {
+          "title": "Inflation cools in November, testing case for more rate hikes",
+          "source": "mpamag.com",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2drU2w4WkpyTnhmcUVJVlVETU9SX0I4dXBrOXFBSEtSV1NBVVVud0JheTFONzk0ZTlJZUdtNVRPdEdCc2hXTXlpSzdWNEFPaGdZNDFGcFFfY2dFWHp3bm5fbHRQenhOZUxMek55OVRLV1I2RV9YemlJZ0RSWlg3U3ZDeXZCMHd3dXoyUGxuM2l0Nl90TzBjcndMQ0d5ZHkwMVdKU3lhNTEzU21mUkVTTkJmQlRueV9IQWQ5S01Yd0NJMlZpblE?oc=5"
+        },
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg.com",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5"
+        },
+        {
+          "title": "Canadian inflation eased in November",
+          "source": "RBC",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczUwYm00QXBUaGlSVks4b3FhU2RsMl84eV94c2VVdnZTX3FjS0ZZQjB4dEw0TXhFYTRicEVpS1BCYkpERDRTUkowQWRkRzdXSTNNb3pfeUllWTQtWTNTMGV0ZHhvQ0ZNNTloT1VqVWxOUzlZampWMkY2OTRhSEpZeExEY2NYU1F5U0JJVDhNN2czdFBwR1RjRDhqU3g4MEhkdlBV?oc=5"
+        },
+        {
+          "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
+          "source": "CBC",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
+        }
+      ],
+      "news_query": "CPI YoY | December CPI YoY economists forecast",
+      "forecast": {
+        "probability": 0.42,
+        "reasoning": "November CPI was 3.7% year-on-year, and the Cleveland Fed model put December at 3.40% on Dec 23, helped by falling gasoline prices. That is the middle of the 3.4% band, but typical model errors of about 0.1 point leave 3.3% or 3.5% quite possible."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.315,
+        "best_bid": 0.31,
+        "best_ask": 0.32,
+        "volume": 11234,
+        "liquidity": 18245,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7663633",
+      "event_id": "1524615",
+      "event_title": "Miyazaki Gubernatorial Election Winner",
+      "option": "Shunji Kono",
+      "question": "Will Shunji Kono win the 2026 Miyazaki gubernatorial election?",
+      "rules": "The next Miyazaki gubernatorial election is scheduled to be held on December 27, 2026, to elect the Governor of Miyazaki Prefecture, Japan (宮崎県知事).\n\nThis market will resolve according to the candidate who becomes the next Governor of Miyazaki Prefecture as a result of this election.\n\nTemporary, interim, or placeholder governors will not be considered.\n\nIf the result of this election isn't known by June 30, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nIf no candidate reaches the legally required number of votes to win the election, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as declared by the Miyazaki Prefectural Election Administration Commission.",
+      "topic": "Politics",
+      "end_date": "2026-12-28T04:59:00Z",
+      "url": "https://polymarket.com/event/miyazaki-gubernatorial-election-winner-2026",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 10117,
+        "liquidity": 29731,
+        "fee_rate": 0.01
+      },
+      "news": [],
+      "news_query": "Shunji Kono win Miyazaki gubernatorial election | Miyazaki Gubernatorial Election Winner Shunji Kono",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "This is the other side of Q3: incumbent Kono trailed Higashikokubaru slightly in all three late surveys. He still has a real chance thanks to strong backing from parties and organisations and some undecided voters."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 10117,
+        "liquidity": 29747,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2870604",
+      "event_id": "688063",
+      "event_title": "GPU rental prices (H200) end of 2026?",
+      "option": "$5.50-$6.00",
+      "question": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn H200 Index price for December 31, 2026. \n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornnai.com (ornnai.com), specifically, the H200 Index chart data available at https://dashboard.ornnai.com. The specified finalized daily value shown on the chart will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-h200-end-of-2026-20260709164949059",
+      "snapshot": {
+        "time": "2026-12-25T00:02:28Z",
+        "crowd": 0.1305,
+        "best_bid": 0.13,
+        "best_ask": 0.131,
+        "volume": 17429,
+        "liquidity": 7240,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Re",
+          "source": "Benzinga",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5"
+        },
+        {
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+          "source": "Tom's Hardware",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5"
+        },
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Returns in 24 Months",
+          "source": "TradingView",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWG9UVHJFY0hXaG5qcXhFckVkUHNjZ2NFOU9LZERtdEVyQk42VXVwVmdWUE04SUhBN3AtaVJfTjI5MFFNLW5TOGk3VWlka1Jycnpud3dhci0xMTlUTnA5QUlKSzVCc1AxSjNrbW1pbnpaa0Q4ZXFuYXRMR1dFdS1SSnJ5SGFVVlpDdDRWZHBHLThGTzdxMDZNZ0dWWEtaSnFPOFd2MGI3Si03MS11bExhZWJlY3I2WlZlbWRlRVNHQjhEcXJBdWwxdzFyZXc2SVc2QXgwdUxiczhPbGI1RjlDMnlaNWpTSkhXUThOS1VHZXRHbmxTTW1FT1pqRlhUUUcxWVFZVkZ6N3hsX0oz?oc=5"
+        },
+        {
+          "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
+          "source": "Livemint",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFWQ0JqY3lFNFdXa05TMmF6cUlrZFJoUzB1UDBoekxMaldVWWx2UGV2U1Ryb1pmMzVsMFZfcVg2N3kxd1B5YmVzRkZGM1JnNTNXZVN5Y2JUNm0xa2RaenhsNUpHakFWbFhQOUJ5bk9GdkQ5bi0tNkYyTmpZTG5HcW1BQXNSTlpkY2gxaTJyX2xTRUc1RE90NWd3N0wtaE0tV2tycVNUQ05KM2hEaHBDQU5uN2dhSmtvcGxvRjFMX1NJSzZHV3FfdWFaLWxFN3FuTURPbzJuWHhzc21UWERYazZqdlozUUowZlMxZnJjVk10U1HSAfgBQVVfeXFMTlZ1OGlDYW9aeXRQS2xJRG5CcG8wOWJFbmg3YkotTGQ1STMwdUdyZXVjd0xTUF9PMW9qNU4ySnozQWp0TW1OMlF2YjZ6RkZEeWd3V1MwU1F5TXlMN3NLRXZ1aW10ZXUxN2tndExFeC0yRzVPb2oyc1pxQU82TGlRektFMThzT0M3anZSX2VTazgxVHIxSVktdWdpUkExaHUyZ3NkX2VPaVYwY21oRnFRTDhJdFFDcDRjQ3cyZjBnQW0xdkduREhscUZ3QjRtc2lNMGZoWmVLMmFtcV85cGhOZWNCc2xoYWV4aDhiVUpmRTVWelgwNkRka3M?oc=5"
+        },
+        {
+          "title": "CoreWeave: Rising GPU Rental Rates Outweigh The Debt Overhang",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWpZb1FNajJNZHdHRzFRS0pmSUljZmR2LTdYODZEMGtuQzlySGdvMllkWW1INVZGQXhiVFNIbHFMb1EzT3lnUDNYa254bFdkZF9BNERtaWw4bGh5ZmdHVG1Oc28yNGNJQldjREdHUEE5aEMwVUI3OGx6eVR2RDZ1UDRidHVzaHBTM0MwTlpKSjZ3NklTTVQyNXh5SkJxZGpILUtj?oc=5"
+        },
+        {
+          "title": "[News] NVIDIA Jensen Huang Sees Huge Recurring Revenue Potential in GPU Rentals, but Utilization Risks Remain",
+          "source": "TrendForce",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRU90SmlvLU11MTd6SEZGTVp3R0xOUHl2ZHdiZlRsWXFMbmsxaVhPcGVMXzF1UTRrcTJCRmtxYnFWOWphYVhPVTlMLWNvTTBhOWtrRUk4R05nalFZMnFGNlBMbDExV0kyVWZJWTZuSHBzTFlGdlBRdHNDQThCUk9QTTJjVWJGTFZYR2NkekgxX2JSYkFZdDNXNml5b3ZWQXVXaERWdW5BaWlER0NPdWxYcW5JeUtKZ2pwX0dGa0V0dWFwdV9rdUxla0xMdUg4TEFrcmdCLVlodm1QTm96am5OdWRYdVJRZw?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.06,
+        "reasoning": "The Ornn H200 index was $4.63 on Dec 21, its lowest point in the past month and down about 23% over that month, with GPU rental prices falling generally. Ending the year between $5.50 and $6.00 would need a 19-30% rebound in about ten days."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-25T00:04:33Z",
+        "crowd": 0.1305,
+        "best_bid": 0.13,
+        "best_ask": 0.131,
+        "volume": 17429,
+        "liquidity": 5338,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01TsrZHGvJzxieS1UQiCm278",
+  "forecast_at": "2026-12-25T00:04:33Z",
+  "usage": {
+    "input_tokens": 12,
+    "output_tokens": 5033,
+    "web_searches": 9,
+    "cache_write_tokens": 36692,
+    "cache_read_tokens": 83350
+  },
+  "cost_usd": 0.2404,
+  "research": {
+    "searches": [
+      "MOFCOM rare earth export control suspension extended 2027",
+      "Ornn H200 index price December",
+      "December CPI forecast 2026 core nowcast",
+      "November 2026 CPI core month over month year over year BLS",
+      "宮崎県知事選 2026 東国原 河野",
+      "MOFCOM announcement suspension rare earth July 10 2027",
+      "Cleveland Fed nowcast December 2026 CPI core month-over-month",
+      "宮崎県知事選 情勢 東国原 河野 接戦",
+      "H200 price per GPU-hour December 24 2026"
+    ],
+    "sources": [
+      {
+        "url": "https://carraglobe.com/china-rare-earth-export-controls-2026/",
+        "title": "China Rare Earth Export Controls 2026: 0.1% Rule Paused to 10 January - Carra Globe",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://news.google.com/read/CBMijwFBVV95cUxPYzRkQjZiWlJVV3lBM0NNN1NHMDc4TXpYbzB1WDVFSHc3LUpBdzAySVZkS0I4SEpSRUQ4UGU0Z29CR0UwZjNlZE1PMVVhNFhMR2hBRC05MzkzN0dOSkJMaHFMRU5LbnlnY3QtU1c0cENfMFU1NWd1a19hSzRFbEFyc1pKTEo5MU12V0lKZmxuOA?hl=en-US&gl=US&ceid=US%3Aen",
+        "title": "China Rare Earth Export Pause Extended to 2027 — CASRAI",
+        "age": "33 days ago"
+      },
+      {
+        "url": "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027",
+        "title": "China Extends Suspension of Expanded Rare Earth and Processing Technology Export Controls to 2027",
+        "age": "33 days ago"
+      },
+      {
+        "url": "https://hechuanjie.com/chinas-rare-earth-controls-after-november-27/",
+        "title": "China's Rare Earth Controls After November 27: What Exporters Need to Know Now - Hechuanjie",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://strategicrawmaterial.com/blog/export-controls",
+        "title": "China's rare earth export controls: status by element",
+        "age": "32 days ago"
+      },
+      {
+        "url": "https://www.mainrichinternational.com/resources/articles/trump-xi-summit-september-2026-rare-earth-magnet-export-controls",
+        "title": "Trump-Xi Summit, 24 September 2026: What It Means for Rare Earth Magnet Supply",
+        "age": "75 days ago"
+      },
+      {
+        "url": "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027",
+        "title": "China extends rare earth and battery export control pause to 2027",
+        "age": "45 days ago"
+      },
+      {
+        "url": "https://monoscope-media.com/en/china-rare-earth-export-control-pause-2027/",
+        "title": "China Extends Rare Earth Export Control Pause to Jan. 2027",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://apaengineering.com/compliance-news/china-rare-earth-export-control-pause-to-10-jan-2027",
+        "title": "China Rare Earth Export Control Pause to 2027",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.ifstransit.com/en/blog/controles-terres-rares-chine",
+        "title": "Rare earths: China extends the suspension of its export controls to January 2027",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/h200",
+        "title": "H200 Price: $4.63/hr (Dec 21, 2026)",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.eroteme.ai/predictions/tech/h200-average-rental-price-december-2026",
+        "title": "H200 Average Rental Price December 2026 prediction",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$17K+bet+against+H200+average+rental+price+in+December+2026+going+above+$6.00",
+        "title": "A trader just placed a $17K bet against H200 average rental price in December 2026 going above $6.00",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.lines.com/prediction-markets/business/gpu-rental-prices-h200-end-of-december-2026",
+        "title": "Will H200 GPU Rental Prices Reach $6.50 in December 2026? Odds",
+        "age": "48 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$16K+bet+against+H200+average+rental+price+in+January+2027+above+$6.50",
+        "title": "A trader just placed a $16K bet against H200 average rental price in January 2027 above $6.50",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/compare/h200-vs-b300",
+        "title": "H200 vs B300 Price: $5.81 vs $10.56/hr (Dec 7, 2026)",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.beri.net/article/gpu-rental-prices-december-2026-ornn-b200-h100-down-12-percent-silicon-data-list-prices-up-neocloud-reservation-repricing-checklist",
+        "title": "Ornn B200 Trades Fall 12.2% While List Prices Rise",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "title": "GPU Cloud Price Comparison 2026: H100, H200, B200 & A100",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$17K+bet+against+H200+average+rental+price+in+March+2027+above+$6.00",
+        "title": "A trader just placed a $17K bet against H200 average rental price in March 2027 above $6.00",
+        "age": "19 days ago"
+      },
+      {
+        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+        "title": "Inflation Nowcasting",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html",
+        "title": "Fed decision and CPI: key economic events for the week of Dec 8–11, 2026",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "title": "Thursday's CPI Report Is Expected to Show Yearly Core Inflation at 2.9%, Lifted by Last Year's Low Base",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.fool.com/investing/2026/12/10/federal-reserve-initial-december-inflation-forecast-arrived-subtle-silver-lining-for-wall-street/",
+        "title": "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.nasdaq.com/articles/feds-latest-december-inflation-update-double-edged-sword-stock-market",
+        "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://media.marketnews.com/USCPI_Prev_Jan20261_93e1324d4f.pdf",
+        "title": "1 U.S. CPI Preview: Jan 2026 MNI View: Payback",
+        "age": "347 days ago"
+      },
+      {
+        "url": "https://investinglive.com/central-banks/two-tokyo-cpi-numbers-to-watch-on-christmas-day-and-why-the-smaller-one-matters-more",
+        "title": "Two Tokyo CPI numbers to watch on Christmas Day, and why the smaller one matters more",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due",
+        "title": "Japan is open on 25 December 2026, Tokyo CPI data is due",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://fxnx.com/en/analysis/us-cpi",
+        "title": "US CPI today: latest prints, next release date and markets it moves",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://bifu.co/news/detail/december-tokyo-cpi-core-at-3-2-expected-but-ex-energy-gauge-may-be-more-telling",
+        "title": "December Tokyo CPI: core at 3.2% expected, but ex-energy gauge may be more telling",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/cpi.htm",
+        "title": "Consumer Price Index News Release - 2026 M11 Results",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://dca-calculator.com/en/guides/us-cpi-november-2026-results",
+        "title": "US CPI November 2026 Results: Headline Drops -0.1% MoM on Gasoline Plunge, Core Holds 2.9% YoY",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/10/cpi-consumer-price-index-inflation-november-2026",
+        "title": "Consumer Price Index: Inflation at 3.7% in November - dshort - Advisor Perspectives",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://tradingeconomics.com/united-states/core-inflation-rate",
+        "title": "United States Core Inflation Rate",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://arpadatrading.com/en/blog/macro/november-cpi-the-december-10-data/",
+        "title": "US November CPI: 3.7% headline and core up to 2.9%",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://en.coinotag.com/us-cpi-november-2026-falls-0-1-first-drop-since-june",
+        "title": "US November CPI Falls 0.1%, Core Holds at 2.9% - COINOTAG",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/economy/articles/november-cpi-inflation-sticks-3-164318033.html",
+        "title": "November CPI: Inflation Sticks at 3.7% as the Fed’s Interest Rate Battle Gets Tougher",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate",
+        "title": "November CPI Report Shows Inflation at a 3.7% Annual Rate",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.marketinsightshub.com/macroeconomic-indicators/inflation",
+        "title": "U.S. inflation indicators",
+        "age": null
+      },
+      {
+        "url": "https://ceoeconomy.com/article/us-cpi-2026-11",
+        "title": "Consumer price index falls 0.1% in November as annual rate holds at 3.7%",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.umk.co.jp/news/?date=20261221&id=35851",
+        "title": "県知事選情勢調査 東国原候補一歩リード 河野候補追う 右松候補広がらず｜ニュース｜UMKテレビ宮崎",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%9F%A5%E4%BA%8B%E9%81%B8%E6%8C%99",
+        "title": "2026年宮崎県知事選挙",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://news.yahoo.co.jp/articles/a579be78bc1c4e986f2b3af491b36d138d97156d",
+        "title": "東国原氏、一歩リード 宮崎県知事選情勢（共同通信） - Yahoo!ニュース",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.inatei.com/entry/miyazaki-governor-election-2026-candidates",
+        "title": "宮崎県知事選2026の候補者は？東国原・河野・右松の3氏と争点まとめ - 本家いなてい",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.pillsburylaw.com/a/web/oTMwFMStqGaqYLVRdkHW3g/china-suspends-export-controls.pdf",
+        "title": "Summary Table 1",
+        "age": "412 days ago"
+      },
+      {
+        "url": "https://chinacountermeasures.com/issues/rare-earth-export-controls/",
+        "title": "China Countermeasures — Export controls on five further rare-earth elements",
+        "age": null
+      },
+      {
+        "url": "https://www.materialsdispatch.com/en/blog/china-0-1-percent-rare-earth-rule-mofcom-2026",
+        "title": "China’s 0.1% Rare Earth Rule Paused to Jan 10, 2027",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.principalthesis.tech/intelligence/chinas-rare-earth-export-controls/",
+        "title": "Commencement, Not Return: China's Rare-earth Export Controls - Principal Thesis Research Group",
+        "age": "78 days ago"
+      },
+      {
+        "url": "https://www.clarkhill.com/news-events/news/china-hits-pause-on-rare-earth-export-controls-and-what-it-means-for-supply-chains/",
+        "title": "China Hits “Pause” on Rare-Earth Export Controls and What it Means for Supply Chains",
+        "age": "396 days ago"
+      },
+      {
+        "url": "https://www.europesays.com/3391204/",
+        "title": "China Rare Earth Export Pause Extended to 2027 — CASRAI - EUROPE SAYS",
+        "age": "33 days ago"
+      },
+      {
+        "url": "https://en.macromicro.me/collections/5/us-price-relative/27686/us-cleveland-inflation-pce",
+        "title": "US - Cleveland Fed Inflation Nowcast: PCE",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.bydfi.com/market-intelligence/article/us-november-2026-cpi-preview-inflation-forecast-fed-rate-expectations-1-2332",
+        "title": "U.S. CPI Preview: November Inflation and Core CPI Estimates",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.fool.com/investing/2026/12/17/the-fed-latest-december-inflation-update-is-a-double-edged-sword-for-the-stock-market/",
+        "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://gov.house/forecast/expectations/",
+        "title": "Fed rate odds for the December 2026 meeting, CPI forecast for November 2026, unemployment and recession probability · GOV.HOUSE",
+        "age": null
+      },
+      {
+        "url": "https://economyfacts.us/releases/cpi/2026-11",
+        "title": "November 2026 CPI Report: Inflation at 3.7%",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/",
+        "title": "Weekly Market Brief, Dec 18, 2026",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://news.yahoo.co.jp/articles/80f14e7b0c5fdc079238987e6f0fcc07f69b0f94",
+        "title": "宮崎県知事選 中盤情勢 元職・東国原氏ややリード 現職・河野氏激しく追う 有権者97％\"関心ある\"（MRT宮崎放送） - Yahoo!ニュース",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.kochinews.co.jp/article/detail/1077746",
+        "title": "東国原氏、一歩リード 宮崎県知事選情勢",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.umk.co.jp/news/?date=20261214&id=35756",
+        "title": "宮崎県知事選挙の序盤情勢調査 河野俊嗣氏と東国原英夫氏が激しく競る｜ニュース｜UMKテレビ宮崎",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://news.yahoo.co.jp/articles/af8568ca06cb588b2e472ff728c9410864462d01",
+        "title": "東国原氏ややリード 河野氏激しく追う 宮崎県知事選挙 中盤情勢（MRT宮崎放送） - Yahoo!ニュース",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://getdeploying.com/gpus/nvidia-h200",
+        "title": "Nvidia H200 Rental Prices: Compare 63 Providers",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://flopper.io/pricing/nvidia-h200",
+        "title": "NVIDIA H200 pricing: rent by the hour, by the month, or buy",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://gpus.io/en/gpus/h200",
+        "title": "NVIDIA H200 GPU Price Comparison (2026) - Find Cheapest cloud GPU prices",
+        "age": null
+      },
+      {
+        "url": "https://enzu.com/nvidia-h200.php",
+        "title": "NVIDIA H200 Price (2026): GPU & Server Cost, Own vs Rent",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+        "title": "GPU Price Index December 2026: H100, H200, B200, and B300 Rates",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://fastgpu.co/gpus/h200",
+        "title": "NVIDIA H200 rental price per hour: every cloud, live",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.mercatus-ai.com/blog/h200-server-price",
+        "title": "NVIDIA H200 Server Price 2026: $370K for an 8-GPU System",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.orcarouter.ai/blog/h200-pricing",
+        "title": "H200 141GB Pricing: $4.56/hr Against a $5.29 Median",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.economize.cloud/resources/gpu/pricing/",
+        "title": "Cloud GPU Pricing 2026: Compare Hourly Rates by Provider",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://flopper.io/pricing/nvidia-h200-nvl-141gb",
+        "title": "NVIDIA H200 NVL Price: $3.61 to $4.31/hr, 3 Providers (Dec 2026)",
+        "age": null
+      }
+    ],
+    "flagged": [
+      "A trader just placed a $17K bet against H200 average rental price in December 2026 going above $6.00",
+      "Will H200 GPU Rental Prices Reach $6.50 in December 2026? Odds",
+      "A trader just placed a $16K bet against H200 average rental price in January 2027 above $6.50",
+      "A trader just placed a $17K bet against H200 average rental price in March 2027 above $6.00",
+      "Fed rate odds for the December 2026 meeting, CPI forecast for November 2026, unemployment and recession probability · GOV.HOUSE"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
