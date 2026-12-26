@@ -1,0 +1,1173 @@
+{
+  "run_id": "2026-12-26",
+  "date": "2026-12-26",
+  "created_at": "2026-12-26T02:54:44Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 8,
+      "Entertainment": 3,
+      "Politics": 2,
+      "Science": 1,
+      "Tech": 14
+    },
+    "picked": 9
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (419 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.243 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 39.\n    10-30%: it happened 49 times out of 141.\n    30-70%: it happened 84 times out of 175.\n    70-90%: it happened 38 times out of 60.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7835208",
+      "event_id": "1565978",
+      "event_title": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+      "option": "30-35%",
+      "question": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
+      "rules": "The first round of the presidential election is scheduled to take place in Serbia on December 27, 2026.\n\nThis market will resolve according to the official voter turnout rate in the first round of the specified election, defined as the total number of votes cast divided by the total number of eligible voters (see 2022 example: https://publikacije.stat.gov.rs/G2022/Pdf/G20226009.pdf).\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher bracket.\n\nIf the results of this election are not known by March 31, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nThe resolution source for this market will be official information published by the Serbian government, specifically the Republic Electoral Commission (Republička izborna komisija, RIK) (e.g., https://www.rik.parlament.gov.rs/).",
+      "topic": "Politics",
+      "end_date": "2026-12-28T04:59:00Z",
+      "url": "https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.1775,
+        "best_bid": 0.154,
+        "best_ask": 0.201,
+        "volume": 25878,
+        "liquidity": 10205,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "All you need to know about Serbia’s (almost decided) presidential election",
+          "source": "The New Union Post",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDR4VGl1SzhWUmszU0NLREItNnpoUjI5WGxNclJIaGN2eWZWSVJRRTJibjN5aUZZQ1JLZ2RyX1dIczloMElPVi1DWDVjeFkxN2ZvZmYzYzlBejZFQUVFdnBqbmwxanNSVzVpdjAySzdKaTc1b0JvR0RpOFFreFJwNA?oc=5"
+        },
+        {
+          "title": "EXPLAINER - From street protests to presidential race: What’s at stake in Serbia’s election?",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWNwbGs4S3hnNkhzbm1sMkgxU1pMd0VwTXFabnJsOVdKN2xwdUkwelZoODVhYXhiU1lEUlI3S3Z2bVh3cXQwSFdReENiSTYzN2VJQ1FGa1Zac2VPMzZKOGk2R2tNMWp4Zy14TVY4eGg1QXVIZmx6bU1PR0VRUFpPT3NfTWc0SS1SZnlEaDlXOVhzdW85YVg4dmRUelJNNDNJZ1pLYzJBY3VPOXc3QTJWbUZiWTlILXVkN2Q5ZWFQYXM4aUNQcVJ3?oc=5"
+        },
+        {
+          "title": "Serbia’s presidential election: a paradox of democratisation",
+          "source": "European Consortium for Political Research",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFKOU52VFRWWm1FTS1TZVlwWGVVOWZJSm9QNGkyWEJGLWxzMnpkUjdkRldVaWptMENvNFNyMXpoa0luTWlMOG5DUWtzVlpKNWZWbmZIbW8xaUxfNDRPVXhoMVc1enh4Q1h1YWhtQThKRUZFMEdTeEdQVTRyTmFnUERaOUZzRk9rY09N?oc=5"
+        },
+        {
+          "title": "Serbia’s presidential vote this weekend overshadowed by explosives factory blasts",
+          "source": "WANE 15",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNjRwZlhha1Zob0J0V2VLQ3RQRGloRjR3aUw1MFhRaGxYSzlYS1JsenRZWklXYlNIdzVDRGxYSk12V3BzSkNYS3J3ZGlRWUJXUFcxdnBwSjNZd1l0UkhMTHBSY2phZTdORkJjWEhnVFplaUhlRzhkRmZaSzNhdDZmekxVRUJKWmRTRHlmUG9pRFlhRUJTN0puTFJBckRkWWpKMmdIU09YcWl1ckxWRGdFaDM3RC16LXJfUmhncXFBQllxV3NJVG1melpXcnFIZ3lCNTJzZmxIRnViQdIB3wFBVV95cUxNeGNjUGJBWXpyc09qOGwwTmkxR01DQk1yNDUxcFhreThIUVJ2REpRbXRweGlwMG1jZjdsZTVYdkVnTkVyNUtNbHVnMy1zbkQ2RnZiOFZjZVRUdjl2REZCNGt4dGJ2OEhDX3JxYVN1VGhsZHJULWJKeEpiQUt3dGtSWTJOUzFTcGpCYXFvUXNpMld0ajNjZ0V4aFAwN0FOLVRHSlE5MllTdzl1cEhqUk1JdklBZXc5al8zbEFFdnBGTjNSLU0yN3ZxT0xHSDZtSnB5dzJmZjd1S2tMcW5yb240?oc=5"
+        },
+        {
+          "title": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
+          "source": "The Killeen Daily Herald",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc2hCckIzZ2dWaW1ubzBvZ1o1YnZUeFRZb1VEYzFDTnh1SGpYSHJjcWt3M2U5My1zcjEzN0RUaW5TSjltZ1U3ZWI0VzQ5UnVjX3pmWFpGdmEyYWRmZDNSOHNyTjA3V1FXUThNdnJOM3F5MFNZUGE0NkpDT04yeDdCeHBIWHMwM1RCN040Rl9UQXFOSXJ3akh6RnZLSG5UdXBCV0I5TmJ3YnMzaVRvTVVlY2gtanlsWGFDUDhCaHZSd09LQm8zTUNXT0RzS0hfdWRDTXBxaFVOWGtoajFfRXk0VkJXNjFlMzRZLU1PbllLZDdYdkU?oc=5"
+        },
+        {
+          "title": "Serbians forced to wait hours to vote at NYC consulate as Balkan nation holds election",
+          "source": "Gothamist",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnJ2RlpZUVRvZ08wOE9JNFo3OXRtbTA3d3A5eXJ6dV9udDNneGprTW9wT21uLWNuQlA3TU1ZTlp6aWpDLTdET1lrZ1cwNjhaTm5wWjRYRG5idV9RVFctZkd4LWZYRDdjLVN5LTZJb0lhc1RxUEhSWEt3QzBKNXpRb0hCVnoxdXg2UDd2SVUybF9Ya3BXVzVfSlVDN1VxeVJrUUpWT0R1cVMyMkpOdGFLQ0lHWQ?oc=5"
+        }
+      ],
+      "news_query": "voter turnout first round Serbia presidential election",
+      "forecast": {
+        "probability": 0.24,
+        "reasoning": "A turnout poll puts the likely figure around 40% (37-43% range), far below October's 68.9%. A one-sided race, the holiday-season date and the factory blasts could push turnout below polled levels, but 30-35% is still under the poll's whole range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:48Z",
+        "crowd": 0.1795,
+        "best_bid": 0.161,
+        "best_ask": 0.198,
+        "volume": 25878,
+        "liquidity": 12307,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "676992",
+      "event_id": "79103",
+      "event_title": "Which artists will release a new song in 2026?",
+      "option": "Frank Ocean",
+      "question": "Will Frank Ocean release a new song in 2026?",
+      "rules": "This market will resolve to “Yes” if the listed artist officially releases a new song between January 1 and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to “No”.\n\nOfficially released means that a newly released song or single is officially available for download or streaming (not including live performances, recordings of live performances, or leaks) by the resolution date.\n\nLive versions, re-releases, deluxe editions, or similar non-original or altered versions of previously released songs will not count. Songs where the listed artist appears only as a secondary or featured performer, rather than the primary artist, will also not count. \n\nIf a song is released jointly by multiple artists credited equally as primary artists, it will count for all of them. In case of ambiguity, this market will resolve based on the credits of the below-listed resolution sources (e.g., the song ‘girl, get up.’ counts as a new release for SZA as she is, equally to Doechii, labeled “Main Artist” in the Spotify credits to the song, regardless of feature indication in the title).\n\nFor listed groups of artists, tracks released by individual members, sub-units, or under any designation other than the listed group name will not count toward resolution.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-02T07:59:00Z",
+      "url": "https://polymarket.com/event/which-artists-will-release-a-new-song-in-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.11,
+        "best_bid": 0.1,
+        "best_ask": 0.12,
+        "volume": 26181,
+        "liquidity": 2826,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Is Frank Ocean Dropping a New Album on Christmas Day? Here’s What We Know",
+          "source": "VICE",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0dFa1Z4emtJcmhmZ09hYjRQdXR5clNnOTRTRXB0a1h1M1p2UU5FSjEtcThLV2JNWnhRWml4cnlXVEdhaXlZcThtYkFRWTRqRkM2RmFxd2t5eVc3YmEyT0NrMUhScC1WRHJfVG5QbVFMYW1EQkYxTWRfLTBwRExCZ1ZsT2ZjUE9UNmRodlFya2V4d2tuVVp2SUVieWhLZ1NLdGg3eExOcw?oc=5"
+        },
+        {
+          "title": "Why hasn't Frank Ocean released an album in 10 years? What he has said, and what keeps the rumors going",
+          "source": "Nacionale",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXJBVFNSaDZMOGwyYUhkNWpuQVo3bGJNc084OG4tVUotUzFqcnlpTnJsZng0TW52QUFnMUNqcVN5bjBDaVZXRVRiQUZWUEdLSUNkYTdCZEhQdi13d2VlM1BERWdESDhiSmlnYmJWVktYRkpvakc1R0ptTmRialZiaURpWlJiZDJjcFBfWGhkYUVQeXkyaDFGbFBwVTk?oc=5"
+        },
+        {
+          "title": "Frank Ocean Fuels Christmas Release Rumors With 'Remember Me' Post",
+          "source": "Yahoo",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2EweDdPN0wwYmhBMjQxVy10LU8xMlMyTnpOa0VQb29YS3J1RWpDQlY3bmt0UTFMdmttVVJLOUs0V3l3N0JHdExmX0p6QksteEt3dHpYYzYzcllTR3lSelU2NkpDM3lxQVRvdkd1d2RDYXYwYjJkVjQ5ZndIRTZHeUJYSVZVUWpXdUZ4QnltTTRvSUt6N21KNHpwU2ZoT0RmY010cDFDY09UcTEzUXBwbzZ3?oc=5"
+        },
+        {
+          "title": "Is Frank Ocean about to drop an album and film on Christmas Day?",
+          "source": "Nialler9",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVBXMGZtbGVxdUk5dEk1N3ExU0VZZWQ1LUlySFZocWktZm1xOVVyckJOWUNEVGVtb2RwOVplZEo4Z3hGRFREVEp6Z0h3WjZvM1J3Z3pPZDVwVzR5a0FaRGIyTWJQS2tGV0w4bXc5VGpPcHBPRTdsc1hhVkpQZ3UyZWlhS3JrUHRrbWZUbkln?oc=5"
+        },
+        {
+          "title": "Did Frank Ocean Just Tease His Comeback With Two Words?",
+          "source": "The Early Registration",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmxpdFhPMTJsLVlMeXZQUEN0U0tyYWFKQVJyMVhSaHp2S2VCYURiMzlTYUhLOHBRaDNxbWw2aVJNZGRWQWlNTndKZWZhY1ZOVjJHV3U5dEladVNHbUw4R3lUaVRuY0NqeGg0VjFlb0s4NmhtWHYybnZ0TFg0RWhuQktQTzRMRGQ4aThQM0ZQak9KcEZQT0IzMGtZRHNpcWN5?oc=5"
+        },
+        {
+          "title": "Frank Ocean’s Christmas Day Movie Rumor Gets Shut Down",
+          "source": "V 101.9 Charlotte",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlJIM2w4OFg3cm5UWnVBbEZZc3FnQVFDRkt4Yi1EQUF5UlNIY2c0dUJCNDdIbUo3dm1LaHVMTWhVaGtlbXQ4QUJ0UUhxak45a3pSYjFtQXcyQ2Y2M2tiWmNYdmd1Yk53VFpaNXpnaFJuQWFkdC11WVdRV2VkZUg2ckZwSDRjeFVOd3RR?oc=5"
+        }
+      ],
+      "news_query": "Frank Ocean release song",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "The Christmas release rumours rested on an Instagram post and an unverified X claim. As of Christmas morning no album or film had appeared or been announced, and the A24 listing was another film. Only days remain, and he hasn't released an album in about a decade."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:48Z",
+        "crowd": 0.11,
+        "best_bid": 0.1,
+        "best_ask": 0.12,
+        "volume": 26181,
+        "liquidity": 3317,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7987148",
+      "event_id": "1602850",
+      "event_title": "When will Trump sign the chip export bill?",
+      "option": "Not signed by January 8",
+      "question": "Will Trump not sign the chip export bill by January 8?",
+      "rules": "This market will resolve according to the date (ET) on which Donald Trump signs the Export Controls Modernization Act of 2026 (S. 6088) into law. The bill passed the Senate on December 20, 2026 and the House on December 21, 2026.\n\nIf Trump has not signed S. 6088 into law by January 8, 2027, 11:59 PM ET, this market will resolve to \"Not signed by January 8\". This includes if the bill becomes law without his signature, is vetoed, is pocket vetoed, or is still awaiting action.\n\nOnly Trump's signature on S. 6088 will count. Announcements that he intends to sign it, a public ceremony held on a later date than the signature, and the signing of any other bill will not count.\n\nThe date of the signature governs, not the date it is announced. If the White House has announced a signature but its date is unclear or disputed, the date of approval shown on Congress.gov will be used, and this market may remain open until January 22, 2027, 11:59 PM ET for that date to be published. A signature that has not been publicly confirmed by January 22, 2027, 11:59 PM ET will not count.\n\nThe primary resolution source for this market will be official information from the US federal government, including Congress.gov (https://www.congress.gov/bill/119th-congress/senate-bill/6088) and the White House; however, a consensus of credible reporting may also be used.",
+      "topic": "Tech",
+      "end_date": "2027-01-09T04:59:00Z",
+      "url": "https://polymarket.com/event/when-will-trump-sign-the-chip-export-bill",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 20391,
+        "liquidity": 10515,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "source": "NBC News",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+        },
+        {
+          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+          "source": "WSJ",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
+        },
+        {
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "source": "CNBC",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5"
+        },
+        {
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "source": "PBS",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5"
+        },
+        {
+          "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+          "source": "The Hill",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMk5SUzNyd25YaXZNLXVEX2tUZFcwR3ZwZUxOSnRJTXJXbkpVS0FFeHpjVHV5ZGg1bXhMV21SdllJUVMyR0FISVRhd0ZVN1MwZV9EOWs2SGh4TTJ0WHlMYTNsT2hueU02c3NtdGp0WjF0SkY2U01JUEhnZ21WM1NWWXo1SE90eU8zVkFWbGhUSmF0VGxoMkRrcm81Wk9pUdIBowFBVV95cUxOR0s5NkpCWWFkb1hDUFM1dHVHdWpaLWlUN1FrakZCVjNydm9CQjU3OWliaFNHU0wxRTY5NmprM2xRLXdwTmxNQVBJNm1uaHozSFhlVU9lSEpHbEhPNTh4U2NvRnZJTVNWSlpxd3ZEUktEZVJiTXNqbnNJWU9uX2t2dE1iYkJ4Y01ySnVydE9uQ2hhaUYwYlE3ZmxUczFuUzlnekRR?oc=5"
+        },
+        {
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "source": "Reuters",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+        }
+      ],
+      "news_query": "Trump sign chip export bill",
+      "forecast": {
+        "probability": 0.12,
+        "reasoning": "On Dec 24 Trump told NBC he will sign and won't veto. One report says the bill was presented Dec 21, putting the signing deadline around Jan 1. The remaining risks are a lapse into law without signature or end-of-Congress timing quirks."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:48Z",
+        "crowd": 0.1,
+        "best_bid": 0.09,
+        "best_ask": 0.11,
+        "volume": 20391,
+        "liquidity": 10515,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7344107",
+      "event_id": "1458405",
+      "event_title": "Number of North Korea Missile Tests in December 2026?",
+      "option": "4+",
+      "question": "Will there be 4 or more North Korea tests in December 2026?",
+      "rules": "This market will resolve to the number of calendar days on which North Korea (DPRK) conducts a missile launch during December 2026, Pyongyang Time.\n\nIf a single test event spans multiple calendar days, it will count only for the day on which it began.\n\nOnly test launches of ballistic missiles, cruise missiles, and anti-ship missiles will qualify.\n\nTest launches of other systems, including surface-to-air missiles (SAMs), multiple launch rocket systems (MLRS)/rocket artillery, torpedoes, or similar systems, will not qualify.\n\nResolution will be based on publicly available information from reliable sources such as official government statements, reports from international monitoring bodies like the United Nations, or reports from reputable international media.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.405,
+        "best_bid": 0.39,
+        "best_ask": 0.42,
+        "volume": 10621,
+        "liquidity": 19406,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+          "source": "Al Jazeera",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ0N3AtampMZV9UMzc1UTlJekZYX3o4ZWpmZ09qVVNZVEFvRDg2T3ZQQzFhWmpKaXhoVXZFUFlERV81VVk0WE1ITWRkQURKazJTSHMwT09mcExqQ2ZuZ0xxNHBTLXVvdjNKY2dYc1dfLWNYV2VDSThoQzNETUlqdkpEeWhobzZDVEY5Z3hXcl94aDFGLWhnTmMxQWozRFJpR0040gGoAUFVX3lxTE1GZHYxWG5oSEhXX1hncXNLMk5wZGdzUEY4bjNMQUZJYXFHOEF6aGlnclZwTGZraGtkbXgxU1NtVHZES19RZ013bjRUeURpOTgxdVZiU0djekkzeWo2S2N3RkY4aFN1c3BMQWdQV2ZRNVB6ajBFenFNWjBSQXM3bkZzR2tMMHZCcHRNeG81Qm9UUC1hRWNyM1ZON2RocUxVRkNVRm1PT004QQ?oc=5"
+        },
+        {
+          "title": "North Korean nuclear weapons program | History, Nuclear Tests, & Ballistic Missiles",
+          "source": "Britannica",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2TF9teV9TWXdIQ3UxYWxpZEx1S2RtWEtKSVdidmxyWW1CQ2lVYjF5UDVfZ1ZmMVdLWjlWZjlUVEtNTkVHc1RBd1pHUzFYSDVLN0NOSTlfeTFhUlR4aTFFVlNMZnlCSjZwOFUtbVdWYmNzakx3OFVKdQ?oc=5"
+        },
+        {
+          "title": "North Korea’s missile tests surged in 2026 as military buildup continues",
+          "source": "Stars and Stripes",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVndnNHl0Ui1RTGhuZ191eHBjV2EtelNYZnE2S1lmNHJZd216cGdnbUJKTmJQZ1NBMWZkdDJYdlE2SkVxWUxXOEtKMi10ZXBHMmRzRlpMYUE5cF9DYmo2R2hxbHczR0F1M3FxNkhfUlhSMVRlaWJzdV9zV1cxd0l2M1lfUzU2Q0JBbVRqWk1MZ05FMmR6VkhWaHkwSFBkQzhEWnk3SWpGd1MwbVg3aHBWNG1B?oc=5"
+        },
+        {
+          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+          "source": "NPR",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUndYQ1JtTFdTUGRWUTNjUE05SWhQYjdyQW9mT3R4RHJRZ3BMb3c2Z0ItM2FVRmkxTFdGUFhneGxScUNWS0hPZVBhVUNmZmJRamlrZFVfczh2RHdNaFcycEI5NG1wMlJhZy1vLU9RMXhUQkJSNFRmT3RCRHktN01jVE56ZDZ6cmZKV2xNTkZuWVNYQWczMG5aVXA5b25pek8waWI2WlhteEFvbGFQeXYzN0VkdnhvbjdXMnlRaA?oc=5"
+        },
+        {
+          "title": "North Korea’s Emerging Drone-Enabled Way of War",
+          "source": "War on the Rocks",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BYVYxMGZZbGxOUjNBUzN6QkY3VnZ4WXpJdzRPWjlDcVhSaGVVZGprdThGRVpxZVhIdUM5bmxhYlNaYmZBb0IzUjdwWm5QM2QxQ1o5TUFJUENfWWpIdXJ1WmpodTNoVjRlUFBRTmVQcHpma1k3S0Y2VG0ydEFHZw?oc=5"
+        },
+        {
+          "title": "North Korea resumes missile tests, days after leader Kim's visit to China",
+          "source": "New Castle News",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVEJ3REsxekV1U2FRUG5QX2drd2xJRmNIZTUzd0Njd0tjQkNkQXFmWVA5SUhobGc5WVBOZ2R5VGVyUHhEX1pBb3gxV3hzVWN4eEJwZWhmWFZYUTNFeERDRW55NW5keGpsTDVIb3NNV3Q2S25jdUE3WDlzdWNYRlRhakQ2VzN0Q2cxc3lCZ0hTUDhOdkFHNE15WGR6cVlZR2xXdnhxTjdBckI2bDBEbDZnTkVsRVJJclhWY05lVkdWLXotWDJaUkZJQ2NublJwYlBTY0FOZnk1OXpRSklpY2RkMklWMDFUdlVYVTBYbmJaTzE5eGd4U2pn?oc=5"
+        }
+      ],
+      "news_query": "North Korea tests",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "Ballistic launches are confirmed on Dec 9, Dec 10 and Dec 16. AP called the Dec 16 launch the third weapons test that week, implying more test days. With an active 2026 testing pace, a fourth qualifying day is likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:48Z",
+        "crowd": 0.405,
+        "best_bid": 0.4,
+        "best_ask": 0.41,
+        "volume": 10621,
+        "liquidity": 18134,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7726302",
+      "event_id": "1540104",
+      "event_title": "Core CPI YoY - December 2026",
+      "option": "2.9%",
+      "question": "Will December 2026 Core CPI YoY be 2.9%?",
+      "rules": "This is a market about core inflation (excluding food and energy) over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the percentage change in the Consumer Price Index for All Urban Consumers excluding food and energy (Core CPI-U) over the 12-month period ending in December 2026 according to the monthly Bureau of Labor Statistics (BLS) report.\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports core inflation (all items less food and energy) over 12-month periods to only one decimal point (e.g., 2.8%). Thus, this is the level of precision that will be used when resolving the market. For the avoidance of doubt, this market resolves on the core CPI figure — the all items index excluding food and energy — not the headline all items CPI figure.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/core-cpi-yoy-december-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.43,
+        "best_bid": 0.42,
+        "best_ask": 0.44,
+        "volume": 10439,
+        "liquidity": 7167,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Japan's core consumer inflation jumps in November",
+          "source": "Reuters",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5"
+        },
+        {
+          "title": "Japan's core consumer prices in November up 2.6 pct year on year",
+          "source": "Xinhua",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15MDRpX1pzWEp6NTZHMzVYc2dtMmNzamxONjdvQVJMU2duRW9kTE1WYnhsSVZHY2RoLUpIM0h3S1gzbWlkUjZRYTF3bEE1M0w1RFc4NkhQNlVpc0szZXJJdkZDbzR5bW5JV3Q0a1VnbkRseHcybU1YQjRPY0M?oc=5"
+        },
+        {
+          "title": "High Core Inflation Driven Solely By Energy And Tariffs",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUJwakRtNnNIMGxqZ21PQVZwdGFuVF9EVVdyemNfUUE5Y3Z6N3NlQW9MZGRKOFJ0YjBCZmd0VnFVbHN4aklXMGdXcTdkTUtDekVTRm43TjdobUZTVGNlbXNGWlIzX3NfeFZyelBmYnpVRXV0YUltX3dybk9UV2FLODBmMGpFMEpYRU9nNW5ZeUxJQW9nRC1v?oc=5"
+        },
+        {
+          "title": "Polish core inflation holds near 3% as energy shock fails to spread",
+          "source": "ING THINK Economic and financial analysis | ING THINK",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdW9UVVdXaHJVSTJKbElDLS1DNXdxaUx3cTIzcnh1NEhIdngxeGhPZVBzakVkR2d3WTg5azhwVjU2WXV3X3VPaDJmRXF5bjYxaURsRmV0azlYRllnRmtWeXZOSTFua1FZQ3Y4dTNJTjZaX21yNE9QUnFhX0RwN1c5aEFvN3VieUVEQjJqdzVYYlF5MjZfR0xLRjgtNA?oc=5"
+        },
+        {
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "source": "CNBC",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnVPTkZzWmdrenluR0I2WkpfUUFPczlUTmRET0FOTU1mVk1BLUpFQ1NaazJaZWJBeWF4Z1UwNExjUkNVMGZGYXQ3ZUZXTjQ0bnRsWWNxN0ZraHN6VHAyX1NaX19QcHQ5Y2hDTXVIZlVfU1pGcGM2ckZ0VERqd0F3bXdHQjhkWnF2U0tQZWktU3FKVGNjaGdtTzllOC1vUlJZbEdRX2pPczNVUURROVdlODluMnpEWHAtSnRNU2EyUVJTWFN4UVFwcVUxbEpzOTE1M3YtNy12TdIB3AFBVV95cUxOcWd6V1BDN3RWS21kMW9CNDN0ZHlaVkZaTC11MzBJMVU0YzhXZEpvUHRQVS1hZmZLbTdlOTJBeWhVS0pRN1FITTliODlLamIzaWRZM09jQnhwd3paWnIwcS1VZjVRNTBvUWp5LTBDTHFEUnk0TUQ0MzRuZGNVOEJYZ0VxalNUaFM0R0NMQ3BOSXgza2VOVUw3dkFWa0FoSzVGUkZqZ2lTZUsza04weXZiRlFVOEdoWTB2c1Bud2xiN3dxdmtSc0w1NXFnazNuYnNnUlQ4ZHlCcmV1QkRN?oc=5"
+        },
+        {
+          "title": "Nasdaq 100 forecast: What does today’s CPI mean for US stocks?",
+          "source": "Forex.com",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWVhc1BFcXVfeUFzX3VCTGhCX1JJOWQ0M2JhcVVwMElVMmkxOUVrSU5zM2g1QXpfLWNvRTF6MnBlQ2dEVEU4d25rMmZuMDQ0b3FSb3BrM3o3ZWd6a1lNbnpMN3JibXdScHZkc0JtUWNQeHNvU0lKVWhDdkRvZTBwVDZYUVdhYUJqQTBoT1BaNkU4cUw2aUlaSGprMmRXcFdfMW9nT0toYw?oc=5"
+        }
+      ],
+      "news_query": "Core CPI YoY | December Core CPI YoY economists forecast",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "November core CPI was 2.888% year on year. If December's monthly core rise is about 0.20-0.30% against roughly 0.24% a year earlier, the annual rate stays at 2.9%. That is the modal outcome, but 2.8% and 3.0% both have real chances."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:49Z",
+        "crowd": 0.425,
+        "best_bid": 0.42,
+        "best_ask": 0.43,
+        "volume": 10439,
+        "liquidity": 6190,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2870624",
+      "event_id": "688065",
+      "event_title": "GPU rental prices (B200) end of 2026?",
+      "option": "$7.00+",
+      "question": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn B200 Index price for December 31, 2026. \n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornnai.com (ornnai.com), specifically, the B200 Index chart data available at https://dashboard.ornnai.com. The specified finalized daily value shown on the chart will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-b200-end-of-2026-20260709165336437",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.9355,
+        "best_bid": 0.921,
+        "best_ask": 0.95,
+        "volume": 60211,
+        "liquidity": 10324,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "GPU rental prices (A100) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamNWSktONGVHSnROcEZPYXlKU2tPWEhqa25nb1RSbTltVEF4c2I0TFhtNUpFYkx2T21nQmJUUkFVYmpPQl9MZ1M3MW9yU2dfWG5SRThZVlJzOUFVczFVMEotQlVUR3ptUWI0NTRzb3Y1NWV4cGZWSnRBNEZ5ZEc3SXBWOA?oc=5"
+        },
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Re",
+          "source": "Benzinga",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5"
+        },
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Returns in 24 Months",
+          "source": "TradingView",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWG9UVHJFY0hXaG5qcXhFckVkUHNjZ2NFOU9LZERtdEVyQk42VXVwVmdWUE04SUhBN3AtaVJfTjI5MFFNLW5TOGk3VWlka1Jycnpud3dhci0xMTlUTnA5QUlKSzVCc1AxSjNrbW1pbnpaa0Q4ZXFuYXRMR1dFdS1SSnJ5SGFVVlpDdDRWZHBHLThGTzdxMDZNZ0dWWEtaSnFPOFd2MGI3Si03MS11bExhZWJlY3I2WlZlbWRlRVNHQjhEcXJBdWwxdzFyZXc2SVc2QXgwdUxiczhPbGI1RjlDMnlaNWpTSkhXUThOS1VHZXRHbmxTTW1FT1pqRlhUUUcxWVFZVkZ6N3hsX0oz?oc=5"
+        },
+        {
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+          "source": "Tom's Hardware",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5"
+        },
+        {
+          "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
+          "source": "Livemint",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFWQ0JqY3lFNFdXa05TMmF6cUlrZFJoUzB1UDBoekxMaldVWWx2UGV2U1Ryb1pmMzVsMFZfcVg2N3kxd1B5YmVzRkZGM1JnNTNXZVN5Y2JUNm0xa2RaenhsNUpHakFWbFhQOUJ5bk9GdkQ5bi0tNkYyTmpZTG5HcW1BQXNSTlpkY2gxaTJyX2xTRUc1RE90NWd3N0wtaE0tV2tycVNUQ05KM2hEaHBDQU5uN2dhSmtvcGxvRjFMX1NJSzZHV3FfdWFaLWxFN3FuTURPbzJuWHhzc21UWERYazZqdlozUUowZlMxZnJjVk10U1HSAfgBQVVfeXFMTlZ1OGlDYW9aeXRQS2xJRG5CcG8wOWJFbmg3YkotTGQ1STMwdUdyZXVjd0xTUF9PMW9qNU4ySnozQWp0TW1OMlF2YjZ6RkZEeWd3V1MwU1F5TXlMN3NLRXZ1aW10ZXUxN2tndExFeC0yRzVPb2oyc1pxQU82TGlRektFMThzT0M3anZSX2VTazgxVHIxSVktdWdpUkExaHUyZ3NkX2VPaVYwY21oRnFRTDhJdFFDcDRjQ3cyZjBnQW0xdkduREhscUZ3QjRtc2lNMGZoWmVLMmFtcV85cGhOZWNCc2xoYWV4aDhiVUpmRTVWelgwNkRka3M?oc=5"
+        },
+        {
+          "title": "CoreWeave: Rising GPU Rental Rates Outweigh The Debt Overhang",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWpZb1FNajJNZHdHRzFRS0pmSUljZmR2LTdYODZEMGtuQzlySGdvMllkWW1INVZGQXhiVFNIbHFMb1EzT3lnUDNYa254bFdkZF9BNERtaWw4bGh5ZmdHVG1Oc28yNGNJQldjREdHUEE5aEMwVUI3OGx6eVR2RDZ1UDRidHVzaHBTM0MwTlpKSjZ3NklTTVQyNXh5SkJxZGpILUtj?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.93,
+        "reasoning": "The B200 index settled at $7.81 on Dec 24, down only about 0.8% that week. It would need to drop more than 10% in a week to fall below $7.00."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:49Z",
+        "crowd": 0.941,
+        "best_bid": 0.921,
+        "best_ask": 0.961,
+        "volume": 60211,
+        "liquidity": 10029,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1250465",
+      "event_id": "183657",
+      "event_title": "South Africa Annual Inflation 2026",
+      "option": ">5.0%",
+      "question": "Will South African inflation be greater than 5.0% in 2026?",
+      "rules": "This is a market about the variation of consumer prices in South Africa over the 12-month period ending December 2026 (Y/Y, % change), as reported by Statistics South Africa.\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) during the 12-month period ending December 2026 according to the monthly Statistics South Africa report.\n\nThe resolution source for this market will be the Statistics South Africa Consumer Price Index monthly report released for December 2026, currently scheduled to be released on January 20, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Publications page (https://www.statssa.gov.za/?page_id=1859), selecting the report, and selecting “Key Findings (Summary)\". The relevant figure will be the figure for annual consumer price inflation (Y/Y, %) in the relevant month. Changes in Statistics South Africa’s reporting format will not disqualify a published relevant figure from counting.\n\nNote: the resolution source for this market will be the official monthly Statistics South Africa Consumer Price Index report which reports inflation during 12-month periods to one decimal point (e.g. 3.6%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.statssa.gov.za/?page_id=1874",
+      "topic": "Economy",
+      "end_date": "2027-01-21T04:59:00Z",
+      "url": "https://polymarket.com/event/south-africa-annual-inflation-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.119,
+        "best_bid": 0.106,
+        "best_ask": 0.132,
+        "volume": 66265,
+        "liquidity": 8641,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "South Africa's inflation nears three-year high",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmVyWk9lQmhtWm5OY25VNFpkanFDZEJqU3dwb09NTTNsMURneG10bHpjdFdlMlliUkFSN0F5d3FWazNKU2Z6TDRFb1dkeml1WW0yeDlfaVZ0S1FXR1ZnSDFSeHdIYzlsOWUxRi1LNVZQZUhSM25ON2ItQUxfVFdTV0szLTluTHJESHAwQm5qSlFqVDd3M0ZFYkc1a3g2bUVDY3c?oc=5"
+        },
+        {
+          "title": "South Africa - Apartheid, Democracy, Equality",
+          "source": "Britannica",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0Y1dYc3pPRURVODVJbTRoeWlyZ1dvMkV4eFRxX0NtUUM5WXV2eUF0TVNNR3RVTWNnNTJzNi1VQm9wYkZvQ2g4QUVmZ1UzUE9ObjB2clBKR3JFYUZ6UEl2dndJUWl1RF8xTXhaZy0xWTFYM2YtdE82d2dtd1Rsdw?oc=5"
+        },
+        {
+          "title": "Stears African Macroeconomic Outlook 2027",
+          "source": "Stears' data",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tN0g4VFdTa3VjOHRTaXYyR20zZkxWODhEc2N5d213cjlhOElCbElLSTdia0FKTy1WZHdzdS1rQnFFTFFTeWxkajZ0LWNfQkNZeWpSWUFKTk83Ti1YZmlaWUVJMVRCMHZMVWtuSW1tdWZEdkdHV0E?oc=5"
+        },
+        {
+          "title": "Get ready for AI-fueled inflation to make computers and electronics even more expensive in 2027",
+          "source": "Business Insider Africa",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXY2Q01vMGxFSFZoNlJwOUVKVk4wdFhvZlJfckdibWVPTmpOQlA5dzcwT01SVW5XbXZlU2ZnM0pYSHVVOVBGQXJfa3dBOXhMWjFwN180aFliV2syMDB6TEs4ZWRZQnJSWTV5a3FYazA2VDBJS0F0NzZFakxQV1BvSmZManRsVkF3TTJsUGVRX2llYWRqSTdUYmktVjVabHdtUDZnMU1DdnN4eG5MbDRhcHV1N0U1UEVsRXhJQ2tJZ2Zyclpkc0hN?oc=5"
+        },
+        {
+          "title": "South Africa's inflation quickens; economists divided on rate outlook",
+          "source": "Reuters",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak9sLTAtV0NaR29XUHhWc2pSZnN5RVMtYmE2RkpYQWxhamNzZElta0RJQ2xXaEJYNG82UG5ZM25ZWm5CbnExUExEblRIWlI3cG03SWQ4YTZKSnJHWExJVWhPZ2p1bVptZENIMExUdVFwaTVKMXY2WENMOGgtM0xKaW92RVotLWRGRXNUbjZPYzVuZnBXRHM0ZldSRmg5STV1Zjc5WF96cWs?oc=5"
+        },
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg.com",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5"
+        }
+      ],
+      "news_query": "South African inflation greater | South African inflation greater economists forecast",
+      "forecast": {
+        "probability": 0.38,
+        "reasoning": "November inflation was 5.4%, but December's 11.8% petrol cut should take about 0.4 points off the index. Economists' December forecasts range from about 4.7% (Investec) to 5.1% (PSG), so a print above 5.0% is somewhat less likely than not."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:49Z",
+        "crowd": 0.1195,
+        "best_bid": 0.107,
+        "best_ask": 0.132,
+        "volume": 66265,
+        "liquidity": 8794,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7729384",
+      "event_id": "1540481",
+      "event_title": "Core CPI MoM - December 2026",
+      "option": "0.2%",
+      "question": "Will December 2026 Core CPI MoM be 0.2%?",
+      "rules": "This is a market about the one-month percent change in the Consumer Price Index for All Urban Consumers excluding food and energy in December 2026 as reported by the Bureau of Labor Statistics.\n\nThis market will resolve to the one-month percentage change in the Consumer Price Index for All Urban Consumers excluding food and energy (Core CPI-U) in December 2026 according to the monthly Bureau of Labor Statistics (BLS) report (seasonally adjusted change from the preceding month).\n\nThe resolution source for this market will be the BLS Consumer Price Index report released for December 2026 (https://www.bls.gov/bls/news-release/cpi.htm), currently scheduled to be released on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: the resolution source for this market will be the official monthly BLS CPI news release, which reports core inflation (all items less food and energy) over 1-month periods to only one decimal point (e.g., 0.3%). Thus, this is the level of precision that will be used when resolving the market. For the avoidance of doubt, this market resolves on the core CPI figure — the all items index excluding food and energy — not the headline all items CPI figure.\n\nIf the BLS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.bls.gov/schedule). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/core-cpi-mom-december-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.44,
+        "best_bid": 0.43,
+        "best_ask": 0.45,
+        "volume": 10171,
+        "liquidity": 6356,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "US PPI falls, but sticky core will do little to placate the hawks",
+          "source": "ING THINK Economic and financial analysis | ING THINK",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5"
+        },
+        {
+          "title": "Nasdaq 100 forecast: What does today’s CPI mean for US stocks?",
+          "source": "FOREX.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSndCNUlaQTJfTlJYYVRSOXg1UWM4OEtldmZaSmFJcVR6NXpCWE5DaFoweGxwOTBXbnNxUVI5RDZYNmFmUFFFUDFTb2NMSmNRS21ENmw4QnU1VWNpVndtV2lIQlp0eU5QUzJ5TnUtcXpSWXhkcWZDOUlFOFVwRlptTEQ5VWNSaVhkalZvTVNJV1VQRFlzNkZTQ0o5N0VkVm9hc1RFQ0tBVHdILWs?oc=5"
+        },
+        {
+          "title": "China CPI up",
+          "source": "FOREX.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtbE9RRmExdGNFVzA1cHBnYWo5aVBhMi1nU01uUGlDa3JmbFBtUlJ1dWpkM0U0SVpjckV4dThHWVZEclh2Nkh3a0RMakdsdkZDc2Foak90SWZ1cWZGc1VHZVNXZXNqaklDck1F?oc=5"
+        },
+        {
+          "title": "US PCE Preview: Will 3.36% Core Force a Jan Fed Hike?",
+          "source": "MEXC",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sN2Z1ZXFUUjNVX0ZLaFRPbjJQOFJRNEdCVWE5bDh6ZHFvRUtWTjlwaG1FWGJqcXMwVkJ0WlBUeXBxa0FpZTAzT0NrcS05VzdNRjJ6NlJ1SzU0NUE4eFZvYkVzQkV5cDFqajktTzBxZkU?oc=5"
+        },
+        {
+          "title": "US PCE Inflation 23 December 2026: Core Surprises at 3.4%, Highest Since 2023",
+          "source": "Admirals",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0owV25SYnhJWWM0TEgzblp1Q055VElhRi1OZXFHYUdnOG8zSzNqaHZHSjhvSjJCZ2NraFdEVXZQdjhfLWhZaUI4QXJxclg5RGJ5b3EyRXhVN0lDYXZCN1NIUDFGWmdQZnBiSnFlQ290OWFPVTV6eXZQeFhnOG5fU0EwbERUR2RJUFhXb1pCZGU?oc=5"
+        }
+      ],
+      "news_query": "Core CPI MoM | December Core CPI MoM economists forecast",
+      "forecast": {
+        "probability": 0.42,
+        "reasoning": "November core rose 0.2%. Underlying inflation looks firm, with core PCE at 3.4% and the Fed raising rates, so 0.3% is about as likely as 0.2%, and 0.1% is possible but less likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:49Z",
+        "crowd": 0.44,
+        "best_bid": 0.43,
+        "best_ask": 0.45,
+        "volume": 10171,
+        "liquidity": 5982,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7344997",
+      "event_id": "1458467",
+      "event_title": "OpenRouter AI token usage Nov 30 to Dec 27, 2026?",
+      "option": "1075T+",
+      "question": "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?",
+      "rules": "This market will resolve according to the total number of tokens processed on OpenRouter for the four weeks of November 30 to December 27, 2026.\n\nThe total number of tokens is the sum of the weekly totals displayed in the Top Models chart on OpenRouter's AI Model Rankings page (https://openrouter.ai/rankings#top-models) for the weeks of November 30, December 7, December 14 and December 21, 2026. OpenRouter's weeks run from 12:00 AM UTC on Monday to 11:59 PM UTC on Sunday, and a week's figures continue to update until the following week's figures are first displayed.\n\nThis market will resolve according to the totals displayed for those four weeks once the figures for the week of December 28, 2026 are first displayed. If the figures for the week of December 28, 2026 have not been displayed by 11:59 PM ET on January 1, 2027, this market will resolve according to the totals displayed for those four weeks at that time.\n\nThis market will resolve based on the totals as displayed on the chart, including any rounding applied by OpenRouter. If the total falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is https://openrouter.ai/rankings.",
+      "topic": "Tech",
+      "end_date": "2026-12-28T04:59:00Z",
+      "url": "https://polymarket.com/event/openrouter-ai-token-usage-nov-30-to-dec-27-2026",
+      "snapshot": {
+        "time": "2026-12-26T02:54:40Z",
+        "crowd": 0.06,
+        "best_bid": 0.05,
+        "best_ask": 0.07,
+        "volume": 14330,
+        "liquidity": 2641,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Together AI Beats OpenRouter, Fireworks: $0.15/M [2026]",
+          "source": "shattered.io",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFIwYlRKejFwLTNzSUNENzdxakN4OWZSMkRXckdOWWktYUQ4NVZUbm1tMXlRVUZqX2Fvb25BQTlNNjJXeTk3cnNYeVlfUGNhanR5aUxjYVpmNE1BSV9JdWJFcEozNXZkR0NqUFotZDlPRFUwMWpCNVJPcDctQ05ScHhSTXNYaWo2MnBMZFMyZW95U3h1NU1j?oc=5"
+        },
+        {
+          "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+          "source": "The New Stack",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oYnFnLXpwczIxQVhFZ1BiekgxMU5JLTMwcndkeW9DVVh6Sm5kZEVpdXdvbEtqVTkzT1NTTEh3dFV1SXpPQ29SWkZTVTdSd20xaWxGak05cVA5NENxejNfYmh3?oc=5"
+        },
+        {
+          "title": "OpenRouter reports 25-fold jump in yearly token volume to 3.13 quadrillion",
+          "source": "Cryptonews.net",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xVjlkQ3M2blM4dmgwbFY2d2JjbXBCa25HZHU5MW9HTXJaczlMYWswOTZnX21VMnBPMDFKd0FTRjZPM1pfX0RsQW03VG1NVlczN1RNS1hicmVOelU?oc=5"
+        },
+        {
+          "title": "AI Agents Now Use 79% of OpenRouter’s Tokens. So Where Does That Leave Alphabet and Anthropic?",
+          "source": "TIKR.com",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGtrM0EwNmpEZG5iUVBXeEpqN0k1N1QzTERJd2U4b2lQTk5XcHdHMmcxQU95UnF1bmlzaW9wZ1lFN240UURhaVBmeEVFdGlja183ZGlwWDREV0doZ2NTdE55X293NmxhWjJrQnRlVG1XMy1WeUt4dHpQSFcxWWJJV3pwNGMyODRXWVFjR1ktSmRXSS1wZ2czZk41R1czQTFvTEFvR3BHR2tpdnJxSVkwSVFwejBWLS1ydHY5aFUtWGFJT0dMZm1aMQ?oc=5"
+        },
+        {
+          "title": "OpenRouter Supports AI Agents Buying Credits With Stablecoins",
+          "source": "TradingView",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYlAwaXV0VkZjQzdMMlAzZlBYUjh6ckdkWEVRNTFHTlJMXzBndDZqQUE5dE9CdXhCSlRfUVJCdFhmRGRwY0ZqM3F5UlhyODRraTlUN0wtWmJJem1EWXQ3YW9EVHhmSTVJVXQ3Vk5rQjZNdnlvbm5UelNscjFackFURkhsdjhfQ1NaRi1jenc5dThNX1ZLQUZ4YXRuTEdLYy14S1hJNFJfam5DTGtPaTZDdWtEOUdyNG1IM2NIdHRUVWFIdw?oc=5"
+        },
+        {
+          "title": "OpenRouter lets AI agents buy credits through the Machine Payments Protocol",
+          "source": "Crypto Briefing",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZWE9iLU9uQUw0R3lGUGNVMzBNQnFMMDNWQUpfOVlMZkVIVVJQSTVSSHNRSHhPV3piQXFybElqTG5ZdE1DR0piQ09sX0htLXRudWpsbG1OcUNHbk1HT0kzeVZwejdtbGpUQWdUbzA3ZG9Lb3kwOTFWY1o3SmFSRlU?oc=5"
+        }
+      ],
+      "news_query": "OpenRouter process tokens",
+      "forecast": {
+        "probability": 0.55,
+        "reasoning": "Reported totals were about 308T tokens for Dec 14-20 (up 23% from about 250T the week before), and the Nov 30 week was probably 240-255T. Reaching 1,075T needs roughly 270T or more in Christmas week, which is plausible as the new DeepSeek model ramps up, though the holiday could dampen usage."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-26T02:58:50Z",
+        "crowd": 0.06,
+        "best_bid": 0.05,
+        "best_ask": 0.07,
+        "volume": 14330,
+        "liquidity": 2799,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01CHAxk2YqonQ6zfPndfv9gk",
+  "forecast_at": "2026-12-26T02:58:48Z",
+  "usage": {
+    "input_tokens": 18,
+    "output_tokens": 12227,
+    "web_searches": 14,
+    "cache_write_tokens": 65096,
+    "cache_read_tokens": 209251
+  },
+  "cost_usd": 0.446,
+  "research": {
+    "searches": [
+      "Trump signs Export Controls Modernization Act",
+      "Serbia presidential election turnout",
+      "November 2026 CPI core inflation BLS",
+      "North Korea missile launch December 2026",
+      "Ornn B200 index price",
+      "Frank Ocean new song released Christmas",
+      "South Africa CPI November 2026 inflation",
+      "North Korea missile launch December 2026 cruise missile",
+      "Trump signed export controls bill S. 6088",
+      "OpenRouter weekly tokens December 2026 trillion",
+      "Frank Ocean album release December 25",
+      "Serbia presidential election December 27 turnout RIK",
+      "South Africa fuel price December 2026 petrol",
+      "South Africa inflation expected December ease petrol price cut economists forecast 2026"
+    ],
+    "sources": [
+      {
+        "url": "https://www.yahoo.com/news/politics/articles/trump-sign-chip-export-controls-182450242.html",
+        "title": "Trump to sign chip export controls bill despite China trade war warning",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://chipdispatch.com/articles/trump-commits-to-signing-chip-export-bill-that-congress-passed-unanimously",
+        "title": "Trump Signs Export Controls Modernization Act: Two-Tier Chip Export Rules — Chip Dispatch",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+        "title": "Trump Will Sign AI Chip Export Law as China Truce Extension Leaves Curbs Outside Deal",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://tldrdailynews.com/news/nation/politics/trump-to-sign-export-controls-modernization-act-despite-trade-war-fears-xmylhi5neu",
+        "title": "Trump to Sign Export Controls Modernization Act Despite Trade War Fears",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.archyde.com/trump-signs-export-controls-modernization-act-restrict-elite-china/",
+        "title": "Trump Signs Export Controls Modernization Act to Restrict Elite China Chips",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://casrai.org/news/trump-will-sign-export-controls-modernization-act-2026",
+        "title": "Trump to Sign AI Chip Export Controls Bill — CASRAI",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://rt-english.com/news/650591-china-warns-us-chip-chaos",
+        "title": "Beijing warns of global ‘chaos’ over Trump’s planned AI chip restrictions",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+        "title": "Trump Says He'll Sign Chip Export Bill. China Warns of 'Countermeasures'",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://ritzherald.com/trump-says-he-will-sign-bipartisan-bill-tightening-ai-chip-export-controls/",
+        "title": "Trump Says He Will Sign Bipartisan Bill Tightening AI Chip Export Controls",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+        "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings - ABC News",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.electionguide.org/countries/id/242/",
+        "title": "IFES Election Guide",
+        "age": "61 days ago"
+      },
+      {
+        "url": "https://www.serbianmonitor.com/en/the-biggest-unknown-of-the-presidential-election-turnout-as-a-test-of-enthusiasm/",
+        "title": "The biggest unknown of the presidential election: Turnout as a test of enthusiasm",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Serbian_general_election",
+        "title": "2022 Serbian general election",
+        "age": "51 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Elections_in_Serbia",
+        "title": "Elections in Serbia",
+        "age": "29 days ago"
+      },
+      {
+        "url": "https://www.idea.int/data-tools/data/country?country=198&database_theme=293",
+        "title": "Database result (country only)",
+        "age": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+        "title": "2026 Serbian presidential election",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/",
+        "title": "Serbia's 2026 presidential election: All you need to know",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2012_Serbian_presidential_election",
+        "title": "2012 Serbian presidential election",
+        "age": "264 days ago"
+      },
+      {
+        "url": "https://www.eurasiareview.com/25122026-serbia-ahead-of-2026-presidential-elections-is-democracy-eroding-analysis/",
+        "title": "Serbia Ahead Of 2026 Presidential Elections: Is Democracy Eroding? - Analysis - Eurasia Review",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.serbianmonitor.com/en/who-stands-to-lose-from-a-high-turnout-in-the-upcoming-elections/",
+        "title": "Who stands to lose from a high turnout in the upcoming elections?",
+        "age": "91 days ago"
+      },
+      {
+        "url": "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report",
+        "title": "CPI Report Shows Core Inflation Rose to 2.9% in November",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://crimsonumbrella.com/insights/core-inflation-november-2026",
+        "title": "Core CPI rose to 2.9% in November 2026: the base effect",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://financetrendwire.com/articles/november-2026-cpi-report-prices-down-0-1-percent-annual-3-7",
+        "title": "November 2026 CPI report: prices down 0.1%, annual 3.7%",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.usinflationcalculator.com/inflation/us-cpi-nov-2026-prices-fall-as-inflation-holds-at-3-7/100073434/",
+        "title": "US CPI Nov 2026: Prices Fall as Inflation Holds at 3.7%",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/10/cpi-consumer-price-index-inflation-november-2026",
+        "title": "Consumer Price Index: Inflation at 3.7% in November - dshort - Advisor Perspectives",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.supermoney.com/studies/inflation-study",
+        "title": "2026 Inflation Study: November CPI, Gas Relief and the Fed",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.cmelitegroup.com/knowledge-hub/cpi-report-release-time-schedule-latest-data-and-how-it-moves-markets/",
+        "title": "CPI Report: Release Time, 2027 Dates and Latest Inflation Data",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://fxnx.com/en/blog/us-inflation-print-times-tehran-2027-monthly-bls-clock-irst",
+        "title": "US CPI Times in Tehran 2027: All 12 BLS Dates",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://fattail.ai/november-cpi-2026/",
+        "title": "November CPI Results: Core +0.2%, in line with FactSet",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://dca-calculator.com/en/guides/us-cpi-november-2026-results",
+        "title": "US CPI November 2026 Results: Headline Drops -0.1% MoM on Gasoline Plunge, Core Holds 2.9% YoY",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea",
+        "title": "North Korea Again Launches Ballistic Missile Toward the Sea",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.nbcnews.com/world/north-korea/north-korea-fires-ballistic-missile-sea-third-weapons-test-week-rcna614885",
+        "title": "North Korea fires ballistic missile into sea in third weapons test this week",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.clickondetroit.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
+        "title": "North Korea fires ballistic missiles two days in a row",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.whio.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+        "title": "North Korean launches a ballistic missile toward the sea - WHIO TV 7 and WHIO Radio",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+        "title": "North Korea spends second day launching ballistic missiles",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.washingtonpost.com/world/2026/12/09/korea-south-north-launch-projectile/1bdf11b8-f3a4-11f1-86fa-1c77a3d526b5_story.html",
+        "title": "North Korea resumes missile tests, days after leader Kim's visit to China - The Washington Post",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
+        "title": "North Korea Fires Ballistic Missiles a Week After Kim’s China Trip",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/b200",
+        "title": "B200 Price: $7.84/hr (Dec 21, 2026)",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: H100, H200, B200 & A100 Rental Prices",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.beri.net/article/gpu-rental-prices-december-2026-ornn-b200-h100-down-12-percent-silicon-data-list-prices-up-neocloud-reservation-repricing-checklist",
+        "title": "Ornn B200 Trades Fall 12.2% While List Prices Rise",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "title": "GPU Cloud Price Comparison 2026: H100, H200, B200 & A100",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$16K+bet+on+the+average+Ornn+B200+rental+price+in+January+2027+being+above+$8.50",
+        "title": "A trader just placed a $16K bet on the average Ornn B200 rental price in January 2027 being above $8.50",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$11K+bet+against+the+average+Ornn+B200+rental+price+in+December+2026+being+above+$8.80",
+        "title": "A trader just placed a $11K bet against the average Ornn B200 rental price in December 2026 being above $8.80",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$19K+bet+against+B200+average+rental+price+in+December+2026+being+above+$9.20",
+        "title": "A trader just placed a $19K bet against B200 average rental price in December 2026 being above $9.20",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$11K+bet+on+the+average+Ornn+B200+rental+price+in+February+2027+being+above+$9.50",
+        "title": "A trader just placed a $11K bet on the average Ornn B200 rental price in February 2027 being above $9.50",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+$11K+bet+on+B200+rental+prices+topping+$9.50+in+January+2027",
+        "title": "A trader just placed a $11K bet on B200 rental prices topping $9.50 in January 2027",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://enzu.com/nvidia-b200.php",
+        "title": "NVIDIA B200 Price (2026): GPU, 8-GPU Server & DGX Cost",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/frank-ocean-fuels-christmas-release-012140790.html",
+        "title": "Frank Ocean Fuels Christmas Release Rumors With 'Remember Me' Post",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.nacionale.com/en/articles/is-frank-ocean-releasing-new-album-christmas-day-2026-rumors-remember-me",
+        "title": "Is Frank Ocean releasing a new album on Christmas? Nothing is confirmed, despite the rumors",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://neonmusic.co.uk/frank-ocean-new-album-christmas-rumours",
+        "title": "Frank Ocean New Album: What the Christmas Rumours Rest On",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.alldaymusic.club/stories/frank-ocean-christmas-rumour-what-is-confirmed",
+        "title": "Frank Ocean posted a rose bush and the internet booked a Christmas album. Here is what is actually known · ADMC",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.suaralandak.co.id/en/frank-ocean-christmas-album-film",
+        "title": "Frank Ocean Fuels Christmas Album and Film Release Speculation",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://el-balad.com/17079031",
+        "title": "Frank Ocean: Remember Me post fuels Christmas Day release rumors",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.nacionale.com/en/articles/why-hasnt-frank-ocean-released-album-since-blonde-10-years",
+        "title": "Why hasn't Frank Ocean released an album in 10 years? What he has said, and what keeps the rumors going",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://readdork.com/news/frank-ocean-posted-rose-bush-internet-decided",
+        "title": "Frank Ocean has posted a rose bush, and the internet has decided that means a Christmas Day album and film · Dork",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.itsbizkit.com/frank-ocean-posts-remember-me-as-christmas-album-rumors-grow/",
+        "title": "Frank Ocean Posts \"Remember Me\" As Christmas Album Rumors Grow",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://filmdaily.co/news/wait-is-frank-ocean-teasing-a-christmas-comeback/",
+        "title": "Wait, is Frank Ocean teasing a Christmas comeback?",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.statssa.gov.za/?p=20213",
+        "title": "Consumer inflation rises to 5,4%",
+        "age": null
+      },
+      {
+        "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/",
+        "title": "Fuel costs drive inflation to 5.4% in November",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.bona.co.za/mzansi-matters/south-africa-inflation-hits-highest-level-since-february-2024/",
+        "title": "South Africa inflation hits highest level since February 2024",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.africaninsider.com/business/south-africa-inflation-hits-highest-level-in-nearly-three-years/",
+        "title": "South Africa inflation hits highest level in nearly three years",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://mzansidata.co.za/posts/inflation-since-1922",
+        "title": "South Africa's inflation rate by year, 1922 to 2026",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.okaynews.com/south-africa-inflation-november-2026-transport-costs/",
+        "title": "South Africa’s Inflation Rises to 5.4% in November as Transport Costs Climb",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://zaim.com/za/finance-news/south-africa-inflation-rate-rises-to-5-4-in-november-2026/",
+        "title": "SA inflation rate rises to 5.4% in November 2026",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://inflationcalc.co.za/data",
+        "title": "Inflation Calculator (Historical Inflation Data) - South Africa",
+        "age": null
+      },
+      {
+        "url": "https://www.riotimesonline.com/south-africa-inflation-rate-november-2026/",
+        "title": "South Africa November Inflation Hits 5.4%",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.armscontrol.org/act/2026-12/news/north-korea-tests-cruise-missiles-cluster-munitions",
+        "title": "North Korea Tests Cruise Missiles with Cluster Munitions",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://www.wpxi.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+        "title": "North Korean launches a ballistic missile toward the sea - WPXI",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.actionnewsjax.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+        "title": "North Korean launches a ballistic missile toward the sea - Action News Jax",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.news4jax.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.clickorlando.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://asumetech.com/2026/12/26/trump-sign-ai-chip-export-bill-s-6088/",
+        "title": "Trump to Sign AI Chip Export Bill S. 6088: What Changes",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.counselhouse.org/news/congress-sends-trump-an-ai-chip-export-bill-with-diversion-safeguards-fines-up",
+        "title": "Congress Sends Trump an AI Chip Export Bill With Diversion Safeguards, Fines Up to $1.2 Million and a 10-Year Limitations Period",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://i10x.ai/news/us-ai-chip-export-bill-s6088-signature-penalties-timeline",
+        "title": "US AI Chip Export Bill S. 6088: 4x Penalties & Compliance Timeline",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
+        "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.vlsi.kr/en/trump-will-sign-chip-bill-s6088-7-facts-en/",
+        "title": "Trump Will Sign S.6088 Chip Bill, in 7 Facts",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://en.coinotag.com/trump-to-sign-semiconductor-export-bill-after-331-0-house-vote",
+        "title": "Semiconductor Export Bill: Trump to Sign After 331-0 Vote - COINOTAG",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://immigration-analytics.com/business-news/trump-to-sign-chip-export-controls-bill/",
+        "title": "Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty - Business News",
+        "age": "1 days ago"
+      }
+    ],
+    "flagged": [
+      "A trader just placed a $16K bet on the average Ornn B200 rental price in January 2027 being above $8.50",
+      "A trader just placed a $11K bet against the average Ornn B200 rental price in December 2026 being above $8.80",
+      "A trader just placed a $19K bet against B200 average rental price in December 2026 being above $9.20",
+      "A trader just placed a $11K bet on the average Ornn B200 rental price in February 2027 being above $9.50",
+      "A trader just placed a $11K bet on B200 rental prices topping $9.50 in January 2027"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
