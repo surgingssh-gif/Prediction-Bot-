@@ -1,0 +1,990 @@
+{
+  "run_id": "2026-12-27",
+  "date": "2026-12-27",
+  "created_at": "2026-12-27T02:27:44Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 6,
+      "Entertainment": 2,
+      "Politics": 2,
+      "Science": 1,
+      "Tech": 9
+    },
+    "picked": 7
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (421 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.245 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 39.\n    10-30%: it happened 50 times out of 142.\n    30-70%: it happened 84 times out of 175.\n    70-90%: it happened 38 times out of 61.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "7404277",
+      "event_id": "1470184",
+      "event_title": "Will Hezbollah target Israel by...?",
+      "option": "December 31",
+      "question": "Will Hezbollah target Israel by December 31, 2026?",
+      "rules": "This market will resolve to “Yes” if Hezbollah targets Israel through a qualifying military action between market creation and the listed date, Israel Time. Otherwise, this market will resolve to “No.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Hezbollah, directed at Israel. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones, surface-to-surface missiles such as cruise or ballistic missiles, and surface-to-surface rockets, including unguided rockets (e.g. Katyusha, Grad, Fajr, or Burkan rockets).\n\nThe following actions do not constitute a qualifying military action:\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, and mortars;\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nMilitary action that consists primarily or exclusively of munitions that are intercepted before impact will still qualify if they constitute a qualifying military action during the specified timeframe; whether the munitions were intercepted, where the munitions landed, and whether damage resulted will not be considered.\n\nA military action will be considered directed at Israel if it is directed at the terrestrial territory of Israel, including any internal waters. For the purposes of this market, the terrestrial territory of Israel refers to land internationally recognized as part of the State of Israel, as well as the Israeli-controlled Golan Heights and East Jerusalem, but excludes the West Bank and the Gaza Strip. Military actions directed at Israeli forces or positions outside this territory (e.g. in Lebanon or Syria) will not count.\n\nOnly military actions explicitly claimed by Hezbollah, or attributed to Hezbollah by a consensus of information available from the resolution sources, will count toward the resolution of this market. Attacks by other actors (e.g. Iran, the Houthis, Hamas, or other armed groups operating from Lebanon) will not count toward the resolution of this market.\n\nThe occurrence, attribution, and timing of a qualifying military action will be primarily determined based on a consensus of information available from the resolution sources. No single statement, denial, or presentation of evidence will govern where it is contradicted by the totality of information.\n\nUnless a qualifying military action has already been established by a consensus of information available from the resolution sources, this market will remain open until 11:59 PM Israel Time on the third calendar date following the specified date. If multiple sources conflict regarding the occurrence, attribution, or timing of a potentially-qualifying incident at 11:59 PM Israel Time on the third calendar date following the specified date, the incident will be adjudicated based on the totality of information available from the resolution sources at that time.\n\nThe resolution sources for this market will be official information from the governments and militaries of Israel and Lebanon, official statements from Hezbollah, and a consensus of credible reporting.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/will-hezbollah-target-israel-byptptpt-20261126",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.247,
+        "best_bid": 0.226,
+        "best_ask": 0.268,
+        "volume": 13391,
+        "liquidity": 15512,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+          "source": "PBS",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRklZQjVfY21wMXlrSzQzeWVSX3dHcFRLUXgzOFJHSmdtSndCbEpaNENhMGc0Z0htTHozUnltWGlOekZ2bG82SVlLb0d3Y0hCNVdEYTdTSlg3OXBaMXdabnNBcXZPUzhIeFZZeVZMZzUyVXlXYkFUVzktZmVWRjVvRzA4SW1SaklVckx1N01Ra1dyUEk2V2RkZFhBbWc5cXFlVlZVTnVtenBtckY4VWdONE1ib2d1THFaOTQyNEw1Q1BwTHBZTGVQdg?oc=5"
+        },
+        {
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+          "source": "CBS News",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0Zxd3RUbWpwMkxCNFBOYTdaZU5JcnZGTnlZa2hpR19jSjFYc1R4YWJQenExTDcwWjlyOTF4c0NOSnJyUW5yNElwZ3A0Z1dhSlBhcEF0bE1WU182S0lac0R5SEl4WGVfUHREX3Q3S0FLWlhYZHduYXR6X1pWSjhVUFlmcEtfQkttcGc?oc=5"
+        },
+        {
+          "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+          "source": "CNN",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
+        },
+        {
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "source": "The Guardian",
+          "published": "2026-12-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5"
+        },
+        {
+          "title": "DW News. . Despite an ongoing ceasefire, Israel has launched its closest strike to Lebanon’s capital in months. The Israeli military says it targeted Hezbollah chief of staff Bilal Abu Issa. The attack comes amid growing unrest in Lebanon as tensions between Hezbollah and the government escalate. #dwnews",
+          "source": "Facebook",
+          "published": "2026-12-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUEZyNktCSGVvTGxGcEYzLXhMQmpxQmdXUXFvNFFQRWc0M0pEQjNZZXBxZldkNTB1TkRRcmdod2lqdmNYQkhQRTFiY1ZxdkdwTDRQV1huTy1GeUxzVmIxT2wwTE5ickFjYWJtLTJJZUJxZkRDQXFkdGlPQTc3QmMxQVMyLTVRY3FVWVBqNTdodVBLZ21yNC1ZVGE0aVZxc01qVlZOWnpUNDV2clZZcl9OS1NXQURVOHJ6SFJUaHduRERGM1gxcjNzYjJ5cUVIZnEwTmpfR29yWWlLazJEUlU3Rw?oc=5"
+        },
+        {
+          "title": "IDF: Hezbollah military chief was target of Beirut-area strike, was likely killed",
+          "source": "The Times of Israel",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOWZoVlVpX1NITUlPTWxmZktvTnp5WkkyWGlZbnVyWFRuQ1BELVhINS1ZWDRUU1dlVGxzbjJNTlVTNGVYX3d4YnJWQUIzdTViR0tXS1NYYmUzZnhkdlM0TGE0cXdfNVNyRUFnek1BRHVUMXRsUTVrR3BtSjB3OU5pR3BpWnl5a0VRUlhURzhFaEJ1dWlNcXlVOFlidXJ1NWRrcl9KVXJUSWpOZDNlSVFMRTFuMEVkZVRIYUdKMzBocVJuLU5CbDJtSkl3?oc=5"
+        }
+      ],
+      "news_query": "Hezbollah target Israel",
+      "forecast": {
+        "probability": 0.15,
+        "reasoning": "Israel says it killed Hezbollah's chief of staff near Beirut, and Israel is on alert for retaliation. But Hezbollah doesn't appear to have fired on Israel since the June ceasefire, and it didn't hit back after earlier killings of its commanders. It is also busy with protests against the Lebanese government. With only about four days left, a qualifying rocket or drone strike is possible but unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.247,
+        "best_bid": 0.226,
+        "best_ask": 0.268,
+        "volume": 13391,
+        "liquidity": 15512,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7868099",
+      "event_id": "1572800",
+      "event_title": "#2 Spotify Artist in December?",
+      "option": "Ariana Grande",
+      "question": "Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month?",
+      "rules": "This market will resolve according to the listed artist with the second-greatest number of monthly listeners according to Spotify on December 31, 2026, 12:00 PM ET.\n\nThe monthly listener count is listed on each artist's public Spotify profile. Only primary artist profiles will qualify; features or collaborations under another artist profile will not count towards the featured artist's total.\n\nIn the event of an exact tie for the number of monthly listeners, this market will resolve in favor of the listed artist whose name comes first in alphabetical order.\n\nIf Spotify is down at the listed time on the listed date, this market will resolve based on the most recent available data.\n\nThe resolution source for this market will be Spotify.\n\nThis market and these products have not been endorsed by Spotify. Any references to Spotify, Spotify charts, streaming data, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Spotify and Polymarket. Spotify and related marks are the property of Spotify AB and its group companies.",
+      "topic": "Entertainment",
+      "end_date": "2026-12-31T17:00:00Z",
+      "url": "https://polymarket.com/event/2-spotify-artist-in-december-20261231",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.933,
+        "best_bid": 0.912,
+        "best_ask": 0.954,
+        "volume": 18506,
+        "liquidity": 4208,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "The 50 Most Popular Female Artists in 2027 (According to Spotify)",
+          "source": "The Metalverse",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVVZveTRlNHozZWxHV3h0Sml1Wm1wUGk2Ni1rRlRBX3J5ZG9ycVI3RVFHb3ByVllvalR6RWIwbmthMFpFTzFMeEQ3d3MwTVJzVnAtM0VEZFZVeHZsUkM1V0JLZks2ejRfcmc?oc=5"
+        },
+        {
+          "title": "Wizzard and Slade out, Ariana Grande in: How Spotify killed Britain’s Christmas hits",
+          "source": "The Telegraph",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTlRWZjVYSFN1NXdjRDBfM001QlBIbS1HRHRXVllveThmT296Wi1uT2EyYlBreHI2N21rdEZKNGRoOUwyWmRScGFkMkRXWTJQM2lQczBUc1Awb0R3TjdEZWJuS3NzMVkteWdYOTQzOFAyVWxxVVZ6VVhOeVhENk9aa2Q5b2w?oc=5"
+        },
+        {
+          "title": "The 25 Most Popular R&B Artists in 2027 (According to Spotify)",
+          "source": "The Metalverse",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHcTh6cUtkTnBRRnhMQjJqZktSRG54ZU5Tb3BfNTczWW5WZ3diU2lTZm80TllPcHpOT3Nja0taVWtzYXN0X0RCb1FkNnVIV1RlX2I2TFZxTWMzdTU2bk4xcjdCUm9yQQ?oc=5"
+        }
+      ],
+      "news_query": "Ariana Grande second-greatest number monthly Spotify listeners",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "On Dec 26 Bieber had 132.9M monthly listeners and Ariana Grande 130.1M, with Bruno Mars far behind at 122.4M. Her Christmas songs are closing the gap by about 1.4M a day. If that pace holds for two more days she becomes No. 1, which would make this resolve No, so it is close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.933,
+        "best_bid": 0.912,
+        "best_ask": 0.954,
+        "volume": 18506,
+        "liquidity": 4230,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6658645",
+      "event_id": "1310424",
+      "event_title": "GPU rental prices (RTX 6000) end of December 2026?",
+      "option": "$1.50-$1.75",
+      "question": "Will the Ornn RTX 6000 Index be between $1.50 and $1.75 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn RTX 6000 Index price for December 31, 2026.\n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically, the RTX PRO 6000 Price Index (OCPI-RTX6K) data available at https://data.ornn.com/markets/rtx-pro-6000. The specified finalized daily value shown will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-rtx-6000-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.455,
+        "best_bid": 0.43,
+        "best_ask": 0.48,
+        "volume": 13763,
+        "liquidity": 2878,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Re",
+          "source": "Benzinga",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5"
+        },
+        {
+          "title": "Platts Prices GPU Rental: 16 Daily Assessments",
+          "source": "shattered.io",
+          "published": "2026-12-13",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS21OZnFZdnA2RXpJTW5BUXhMdnVwbVU4anhUSFRUWUV2WEpqbEpySVM2TWxYMlRuQ08xVmtVQkhNUGVqcGh6N2dsWVBzOUdhMGRjdVI2VzN6enJYdWZrVklHZ0R5bXlRZVRzVUVEZlBpSzY5aEd2aG5VYnVrdS1pdENR?oc=5"
+        },
+        {
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+          "source": "Tom's Hardware",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5"
+        },
+        {
+          "title": "Hostinger now lets developers rent Nvidia GPUs by the hour",
+          "source": "TechRadar",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYU1qc1dQWjdzX0VxcXhpWUU1TnZmZVZNVXZQTks3Y1ptM1MyYjFNY2FMTGVJQVhXcnd2MHRxOF8xVWVGRTVWQzdITGFKd3BCaFhKNkdhamRIWmZYTDNWSGZnWFVXYlExV2tucHZ5dkdxM3hkdkxTUlRmZjRtVXdUWTE1Nk9BYW9YX2ZKNmthTmF4TWFLMEdldWxLcUJIWnN2cjFvUkVhMDM0UkhkWm1FX1RYRFY0dV8wdmw3VWtWbmVpYzVRbVZCX3dUZVNld3lYazVwVGV4akZ0UFVYNks5VHM4cF85MGo0VFFUV0NXZ1M1VHpLUHlHZDZQaTRWRUN5QkF0QTFxQ0R5ak9sU2Ywa2EzbUVCZm1vV3VR?oc=5"
+        },
+        {
+          "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
+          "source": "Livemint",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFWQ0JqY3lFNFdXa05TMmF6cUlrZFJoUzB1UDBoekxMaldVWWx2UGV2U1Ryb1pmMzVsMFZfcVg2N3kxd1B5YmVzRkZGM1JnNTNXZVN5Y2JUNm0xa2RaenhsNUpHakFWbFhQOUJ5bk9GdkQ5bi0tNkYyTmpZTG5HcW1BQXNSTlpkY2gxaTJyX2xTRUc1RE90NWd3N0wtaE0tV2tycVNUQ05KM2hEaHBDQU5uN2dhSmtvcGxvRjFMX1NJSzZHV3FfdWFaLWxFN3FuTURPbzJuWHhzc21UWERYazZqdlozUUowZlMxZnJjVk10U1HSAfgBQVVfeXFMTlZ1OGlDYW9aeXRQS2xJRG5CcG8wOWJFbmg3YkotTGQ1STMwdUdyZXVjd0xTUF9PMW9qNU4ySnozQWp0TW1OMlF2YjZ6RkZEeWd3V1MwU1F5TXlMN3NLRXZ1aW10ZXUxN2tndExFeC0yRzVPb2oyc1pxQU82TGlRektFMThzT0M3anZSX2VTazgxVHIxSVktdWdpUkExaHUyZ3NkX2VPaVYwY21oRnFRTDhJdFFDcDRjQ3cyZjBnQW0xdkduREhscUZ3QjRtc2lNMGZoWmVLMmFtcV85cGhOZWNCc2xoYWV4aDhiVUpmRTVWelgwNkRka3M?oc=5"
+        },
+        {
+          "title": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China",
+          "source": "TweakTown",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlJoNGtTemdfOXYwYXhCTHFwd0NURV9WMElpZVloZ3lqVWJSX3ZMSHZOUnh5SmRoa2hiWksyQk5sOExnNjd1NC1UTWlRVFlETnd6VW1VOERVd1BBRzlaenJDNERFU2t1SDFTVHNoVDZ0OGJBYVJiRjIxazc2M25WTFdEWk1oSHc3czhDT0dDNHNUelV4b1FTd28wSGVobGlVNWkwZjEySjN5WVBmNmtiN255VkMyS1F0d0JjMVZ6c3pUV3FxUU1OUmQ2aV9xNkQ1bHpteTFQbkxPblFwa0o1WENTazMwWmhYaTBZM0lIUzc2MkFQ?oc=5"
+        }
+      ],
+      "news_query": "Ornn RTX Index | GPU rental prices RTX",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "The index has moved between about $1.47 and $1.52 in late December: $1.51 on Dec 24 and $1.49 at the latest reading. The trend is slightly down, and rental prices for these chips are falling generally. Staying at or above $1.50 is roughly a coin flip, tilted slightly toward No."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.455,
+        "best_bid": 0.43,
+        "best_ask": 0.48,
+        "volume": 13763,
+        "liquidity": 2878,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7518574",
+      "event_id": "1492177",
+      "event_title": "Next Grok Model (4.8+) released on...?",
+      "option": "No release by December 31",
+      "question": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+      "rules": "This market will resolve according to the calendar date (ET) on which SpaceXAI's next Grok model (4.8+) is made available to the general public.\n\nA qualifying model must have a name or model identifier that includes \"Grok\" and be designated as version 4.8 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.8 or higher named in the same manner as Grok 4.5, Grok 4.6, or Grok 4.7 would qualify, including reasoning, Fast, Heavy, or similar variants carrying a 4.8 or higher designation and a new whole-number generation such as Grok 5, while models whose name does not include \"Grok\" or which retain a version designation below 4.8, such as Grok 4.7 (released September 21, 2026), including any rollout, promotion, or snapshot of it, will not qualify. Separately numbered product lines that do not carry the core Grok version designation, such as Grok Code Fast or Grok Imagine, will not qualify, and version numbers of the Grok app, website, or other products that do not correspond to a new underlying model will not qualify.\n\nA qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by SpaceXAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.\n\nThe primary resolution source for this market will be official information from SpaceXAI, with additional verification from a consensus of credible reporting.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.79,
+        "best_bid": 0.77,
+        "best_ask": 0.81,
+        "volume": 10409,
+        "liquidity": 7965,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Musk Teases 3T-Parameter Grok, Reports Split on Specs [2026]",
+          "source": "shattered.io",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KWXZDbnJnbzFQQkZOZnhrTHpUbGROal9UcFFzaUtRUXB4WnBQc19kdFVnWklxTzJ5RGpyZGY3cnJLQ0k0ZkFvVFA1czloRGM2Nl84SG9ka2Z6LV9zVGxQbGltU2x6U1I3aHpVOHNfMk1yWmxVb21HS2VB?oc=5"
+        },
+        {
+          "title": "Elon Musk Says Grok 4.7 Lands in 10 Days and Will Beat Every Model",
+          "source": "BeInCrypto",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YzJ0WUd6THBWcFFicnhOWnVkaU9IYjF6ZktOSm1sbm5Xb0p3Y0cwc0c5ekZHZjR6dnRyeGtGazQtbXVYTHZScDlOeTNqMnpmTmh2WGNKaGJsR2FGYS1jTm9n?oc=5"
+        },
+        {
+          "title": "Musk Says Grok 4.8 Is Coming This Week, but Claude Just Beat Grok 4.7 for Pennies on the Dollar",
+          "source": "Yahoo Finance",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnFFMngwck5EWnBPVlluVXl4RGNVSXY0eW1uVjFNaVpGa3Z1anhUc0NOU1lfd3NoVHVIS1BSaWhWQ1NabHpNSXA1LV9Yd0paRU1UaG9zV1liT25NUzJ2OXZDb1BoS0Ytdlo3V1RJNU5mVVRwYXlPN3VwSnV6Nm1vN1BnS1FDMkExQWc?oc=5"
+        },
+        {
+          "title": "Grok 4.8 Release Date: What to Expect From the Beta",
+          "source": "Tesla North",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdCUVZOemhCdF9KZlg3Tmo0cjZ2b0ZXU0tTeTJ1LTJGbm1pM2tpaHh4OFliM202ckhIRDdpY2lfSG8yZE1yZHlBeDNtN056ZnpXUlM0RmpWbFhKcjJpQklmSFN5LTNtS0ZzSm9KSm80UTczcmFGZjdldUFtUUUxcENjZlgxQlNU?oc=5"
+        },
+        {
+          "title": "Musk moves Grok's 1.8-trillion-parameter model forward, but beta access and Grok 4.9's future remain unclear",
+          "source": "Latin Times",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPcjZnR3NWMmMzN3hkUW5jN0hlTHVNU2tjdldLclBBeWltSmRKbUtFSTVub1d2UlVlbXFuRksySmpqNndpQkl0c0Q2TWItN25wVGpzQXJfX1BhN0daVklrTFZnclN3aGstVlhaNmdIam5PeVlOdGtCNUFwMA?oc=5"
+        },
+        {
+          "title": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model",
+          "source": "UkrMedia News",
+          "published": "2026-12-26",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdURmZldCeG5UN1NzazkyUS1NS21Ba0NqeEtlbDVmQnZQWk5fcUo3dWRhYWt1XzJuU1lmWUdsMnFidENqME1GSy1aNGthQWZneDNNMzI4SUV6S0dKZnU1cEdrMDhHNVJodEJ6b19FejFNZ1FKQi03SGJJVUZCQVNVblhjOA?oc=5"
+        }
+      ],
+      "news_query": "Grok model release",
+      "forecast": {
+        "probability": 0.65,
+        "reasoning": "Musk promised at least a Grok 4.8 beta 'shortly after Christmas' but gave no date. The beta has already slipped three times, and earlier tests were limited to select users, which wouldn't count as public. A public release by Dec 31 is quite possible, but Musk's record of missing deadlines makes no release more likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.795,
+        "best_bid": 0.78,
+        "best_ask": 0.81,
+        "volume": 10409,
+        "liquidity": 7476,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "5176873",
+      "event_id": "1113960",
+      "event_title": "Second-Best Chinese AI Company end of December?",
+      "option": "Alibaba",
+      "question": "Will Alibaba be the second-best Chinese AI company at the end of December 2026?",
+      "rules": "This market will resolve according to the second-highest ranked primarily Chinese company based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab filtered for \"Labs\" is checked on December 31, 2026, 12:00 PM ET.\n\nChinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.\n\nResults from the \"Lab Rank\" column under the \"Text Arena | Overall\" Leaderboard tab at https://arena.ai/leaderboard/text/overall-no-style-control?rankBy=labs with style control off (Adjustments: None) and filtered for \"Labs\" will be used to resolve this market.\n\nNote: Models marked “AutoEval” at the applicable check time will not be considered, regardless of whether they display a rank or score.\n\nQualifying Chinese AI companies will be ordered primarily by their Lab Rank at the market’s check time. If the results based on the lab ranking are ambiguous or unavailable, the relevant qualifying Chinese AI companies will be ordered according to their highest-ranking AI model in the leaderboard’s “Models” view. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie still remains, alphabetical order of AI company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Meituan” would be ranked ahead of “Xiaomi”). This market will resolve based on the company that occupies second place under this ranking.\n\nThe resolution source for this market is the arena.ai Text Arena (Overall). If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to \"Other\".",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/second-best-chinese-ai-company-end-of-december-2026",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.91,
+        "best_bid": 0.89,
+        "best_ask": 0.93,
+        "volume": 10440,
+        "liquidity": 2650,
+        "fee_rate": 0.05
+      },
+      "news": [
+        {
+          "title": "Alibaba: Increasing Uncertainty, But Still A 'Buy' (Rating Downgrade) (BABA)",
+          "source": "Seeking Alpha",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS16SmJGcy1HQW5WSDl1TmpndnE0U00zSVZYSHpoV1dYaUVOemQ0S0E5YlAxTnFSamE0UFJwN2NELXdHTXdoU1RpQmFaZVZWVFAxVUN1dlVaNXJfTVJBM2N3TGppa0FnSzJEVkd5eXVUaEswdms3ck9yeWt0X29maGNDUTNBSjdRMXhKTlhLT1Z2dmlNaVZneXZONWdKZHdrUWFIYnJrRQ?oc=5"
+        },
+        {
+          "title": "Top 4 Chinese stocks to watch in 2027: BYD, Alibaba, Nio, Lenovo Group",
+          "source": "Invezz",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd181QjZhWjlJQkM5NGR5b0JvNTZXZFJWV29VdEtlZXBtNjJpYWtSNVRONi1LdkNfOXhaZjJNQWVoTE91WXJ0N0hJSUo3dGtVamdsS0s5VnRtTHY0OVJRZVN0QVA1ZlhlUGM4NWVVSVZZTWVVNnFnRGx5UkU5UElVYzZKNDVhWWZZRVRnMjJ2aXcyd0tXOG1CdUt5V09uWHQ3cjVSZQ?oc=5"
+        },
+        {
+          "title": "ByteDance, Tencent, Alibaba among firms to purchase Intel’s Crescent Island chip amid growing Nvidia scrutiny: Report",
+          "source": "Livemint",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNT0VmSDNHWUE3cThMa0d0Mk5lVlJuQUZhX1RwUTlMbEhnQ2RndnBOaFVkcEFKQTNzU2VlZVkxNVNzM2FEc3R3dG1mR1QyVXJqbVBEdng4OWNrdmZuYVBMeHVhSkw3UjRzdnVJb2lHeTFyZnZVLVFBbFVWME0zY3Fub2tPZVVHeVczZk5DeW9ZNDJzMFd4TU5ha2dlcDBob0tXUzVTY0gyeUlJZ3ZtSTV2ZjVNMG5GMzdVdC1ma2I1Z2xBZFBsQ040NEpOc0FUa0RzMVE4MHlMZUdDbGc4ckZMNGNzNXNJQ05MMzZTbG0yU2VsWldxSHFMWGpzNTgzUEZxSkh1d9IBigJBVV95cUxQaGJ5V1gtZXVfaGFVOHdQOTBadmhja3g0U0Fzel90RVExV0ZsaEh2cVdIeVFyZXRuZ0duWmRRcF92UkZObGFVWUdBTkJwaVZxS1Y3T0E1aDZEby10TGpacFd5R2VCb3NJNWVCbGJVc0k5OHl1UkppVUJzS3QtTTlhc0k3MHFsTnZ0a2U0VVpNS0ktTFJMYkpfTERjYU1aUDZXX2ZwMWRnSXI5akJpcldKaU93VXdmQUdrb2FGS2VMa3FMQ2xaZGotbzRzdUljeGtUWFV0bFE0Vnk1cTRadE4xTksyaGZSRGtVeFZyQjN1NG9zY0tuMXBfX0RSNXRXc2NuR295ZkpseW9JUQ?oc=5"
+        },
+        {
+          "title": "After a brutal 2026, can Alibaba stock bounce back in 2027?",
+          "source": "Invezz",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1VuQjVmVTYxUDJhcmRIQl92Nk5NMmlLS0hPeF82OUQtU1VPNlhrelRTdW1jNXUyM09uX3VXNk9NQ3FYVWxqX2xVUjgtRDlsY1VVOFZGd0lsck12U3pFb1pVajU4a1dCLUQ5T0dENFQtQjNGY1FvNndfakRjSFJJUE9Tb0E5YnpLOFZKMklXVE5Dbk9oeXA2X3lFMUY?oc=5"
+        },
+        {
+          "title": "Apple's AI Officially Launches in China: What Exclusive Advantages Has Alibaba's Qwen Secured?",
+          "source": "eu.36kr.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYl9oOEViN0xQbWNHc3NKUFNEazVybFdFeThYcUNNQnNBOVJoU3JyQTA4TGxVeUQ4cXhyYzd0OUhpckNaM3JXTThXRno3Y2dYTl9v?oc=5"
+        },
+        {
+          "title": "Tencent, Alibaba, ByteDance Battle in China's AI Office Market as Subsidies Face Retention Test",
+          "source": "BigGo Finance",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1falVhdU8wekpyNFcwT3BlY1gzVXZPTTZWMGpGcWppN2FsejVmb0FFaFRCZlNiWVVTbW81RlRpMVJZTXJ6b20tZ3VBVW04MWwyUHZCWmJLRGk0VXZtTXVUSzJCYU9lQ0Y1Z196NXdJUHl6X0twQkE?oc=5"
+        }
+      ],
+      "news_query": "Alibaba second-best Chinese AI company",
+      "forecast": {
+        "probability": 0.5,
+        "reasoning": "Copies of the leaderboard show Moonshot's Kimi K3 as the top Chinese model, with Alibaba's Qwen3.8 Max just one point behind (1540 vs 1539). That puts Alibaba second for now. But the margin is tiny: Alibaba could move up to first, or another Chinese lab's new model could push it down, before Dec 31."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.915,
+        "best_bid": 0.9,
+        "best_ask": 0.93,
+        "volume": 10440,
+        "liquidity": 2828,
+        "fee_rate": 0.05
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1123359",
+      "event_id": "147587",
+      "event_title": "U.K. Annual Inflation 2026",
+      "option": "3.5–3.9%",
+      "question": "Will the UK’s 2026 inflation be between 3.5% and 3.9%?",
+      "rules": "This is a market about the variation of consumer prices in the U.K. over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Office for National Statistics (ONS).\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) over the 12-month period ending December 2026, according to the monthly ONS report.\n\nThe resolution source for this market will be the ONS Consumer Price Index monthly report released for December 2026 (https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/previousreleases), currently scheduled to be released on January 20, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find this report by choosing the report for the relevant month from the previous releases page for price indices on the ONS website (https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/previousreleases). The relevant figure can be found in the \"Consumer price inflation rates\" table under the column labeled \"CPI 12-month rate (%)\" for the relevant month.\n\nNote: the resolution source for this market will be the official monthly ONS CPI news release which reports inflation change over 12-month periods to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.ons.gov.uk/releasecalendar",
+      "topic": "Economy",
+      "end_date": "2027-01-21T04:59:00Z",
+      "url": "https://polymarket.com/event/uk-annual-inflation-in-2026",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.1895,
+        "best_bid": 0.172,
+        "best_ask": 0.207,
+        "volume": 98428,
+        "liquidity": 9209,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "source": "BBC",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5"
+        },
+        {
+          "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+          "source": "The Guardian",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRi1WbjBLbjRSUWxPeVNEOFlTenBTSXdjbDJXelduVDJQamVkWm1mU0xtaWd5QWJta3c1dEQ0OUJPVHJkc2kxYjZ6eGNXaXBwTkUxYkNYVGVBWG95OS0zZTRXV3NXaWk2a3lhS3hxMllXbWFOTXZMNWZ0dkcwX2VzbUVPbjRCVk54dzJiV1lVWWZnTmY3YklkU00zQm9ISFhWb2E1MnBLSmtPdXk3UUQ4?oc=5"
+        },
+        {
+          "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+          "source": "Reuters",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5"
+        },
+        {
+          "title": "UK Inflation Stands Still for the First Time in Six Months",
+          "source": "Bloomberg.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWg5VkZPSzNDX1VvM3k3TGEzWlp5bGxySG9GY1R3S1diSzRuLXU0YnRyWVV0M3dHSGVORHVDcFF6RW1mSElzOW5DejUtTWZNZzBpcldtOFN4bVlfZkZESzdrRGxZeElpdWUybXNERXROeFhRTjdpNXU3TUd1QVVLMWQ4LTRHOXFNTW1xaGtJbFRmYm1ibm5UTlZnQ0V1TE5aSkFPSTBEXzN1MjhKdFE?oc=5"
+        },
+        {
+          "title": "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes",
+          "source": "Morningstar",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURCR1FLQlg5RUJpbTVxSnVrZTlZTWVYaDRna042LUozSmFwdzBLeko4a3pRZm02Tl94cjRlUFZKME05NXQxV25oQ1F0a1d0R2VITDlQUTVuNVRYRy04dXk0V3hpcG9RYVhPQ2tza25DT1JwOF8zeTEydVFxUWE4bDdGQm12RVc5UDIzY0p1TE9XMnlMQ04xNU9KVmh5blY0QTdGNnR1alpjb0NteklYQ1VUUURHQjkwWmNF?oc=5"
+        },
+        {
+          "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
+          "source": "Bloomberg.com",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkp0M0lYdUY2OF9TNl9MMjY4dS1adjd2aW91STgtVUxDd3NfMWQ3SG1VUk9VWDMwZ2x3TXJ3ZTZZcURVU3pRaEZHT1FQZG5QRXhBOXNhMjFfMnNSWEVmeDJGTDdMSk5waGxfeXQtZnl4SlF0OGRnNXBPOHBjRzRROWhFSjM4LUozVXNPaktIVmdoemFQUFBWSHNOWm41TEZBN0RNaHBIN3NwUWdSTm0tMWpvT0ZhZw?oc=5"
+        }
+      ],
+      "news_query": "UK inflation | UK inflation economists forecast",
+      "forecast": {
+        "probability": 0.7,
+        "reasoning": "UK inflation was 3.6% in both October and November. Forecasters expect 3.6% on average for the last quarter, and the Bank of England sees around 3.75% early next year, so 3.5–3.9% is the most likely range. The main risk is that last December's big one-month jump pulls the annual rate down to 3.4% or lower."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.1895,
+        "best_bid": 0.172,
+        "best_ask": 0.207,
+        "volume": 98428,
+        "liquidity": 9209,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "1123358",
+      "event_id": "147587",
+      "event_title": "U.K. Annual Inflation 2026",
+      "option": "3.0–3.4%",
+      "question": "Will the UK’s 2026 inflation be between 3.0% and 3.4%?",
+      "rules": "This is a market about the variation of consumer prices in the U.K. over the 12-month period ending December 2026, before seasonal adjustment, as reported by the Office for National Statistics (ONS).\n\nThis market will resolve according to the percentage change in the Consumer Price Index (CPI) over the 12-month period ending December 2026, according to the monthly ONS report.\n\nThe resolution source for this market will be the ONS Consumer Price Index monthly report released for December 2026 (https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/previousreleases), currently scheduled to be released on January 20, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find this report by choosing the report for the relevant month from the previous releases page for price indices on the ONS website (https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/previousreleases). The relevant figure can be found in the \"Consumer price inflation rates\" table under the column labeled \"CPI 12-month rate (%)\" for the relevant month.\n\nNote: the resolution source for this market will be the official monthly ONS CPI news release which reports inflation change over 12-month periods to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.ons.gov.uk/releasecalendar",
+      "topic": "Economy",
+      "end_date": "2027-01-21T04:59:00Z",
+      "url": "https://polymarket.com/event/uk-annual-inflation-in-2026",
+      "snapshot": {
+        "time": "2026-12-27T02:27:41Z",
+        "crowd": 0.785,
+        "best_bid": 0.77,
+        "best_ask": 0.8,
+        "volume": 42275,
+        "liquidity": 11236,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "source": "BBC",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5"
+        },
+        {
+          "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+          "source": "The Guardian",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRi1WbjBLbjRSUWxPeVNEOFlTenBTSXdjbDJXelduVDJQamVkWm1mU0xtaWd5QWJta3c1dEQ0OUJPVHJkc2kxYjZ6eGNXaXBwTkUxYkNYVGVBWG95OS0zZTRXV3NXaWk2a3lhS3hxMllXbWFOTXZMNWZ0dkcwX2VzbUVPbjRCVk54dzJiV1lVWWZnTmY3YklkU00zQm9ISFhWb2E1MnBLSmtPdXk3UUQ4?oc=5"
+        },
+        {
+          "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+          "source": "Reuters",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5"
+        },
+        {
+          "title": "UK Inflation Stands Still for the First Time in Six Months",
+          "source": "Bloomberg.com",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWg5VkZPSzNDX1VvM3k3TGEzWlp5bGxySG9GY1R3S1diSzRuLXU0YnRyWVV0M3dHSGVORHVDcFF6RW1mSElzOW5DejUtTWZNZzBpcldtOFN4bVlfZkZESzdrRGxZeElpdWUybXNERXROeFhRTjdpNXU3TUd1QVVLMWQ4LTRHOXFNTW1xaGtJbFRmYm1ibm5UTlZnQ0V1TE5aSkFPSTBEXzN1MjhKdFE?oc=5"
+        },
+        {
+          "title": "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes",
+          "source": "Morningstar",
+          "published": "2026-12-17",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURCR1FLQlg5RUJpbTVxSnVrZTlZTWVYaDRna042LUozSmFwdzBLeko4a3pRZm02Tl94cjRlUFZKME05NXQxV25oQ1F0a1d0R2VITDlQUTVuNVRYRy04dXk0V3hpcG9RYVhPQ2tza25DT1JwOF8zeTEydVFxUWE4bDdGQm12RVc5UDIzY0p1TE9XMnlMQ04xNU9KVmh5blY0QTdGNnR1alpjb0NteklYQ1VUUURHQjkwWmNF?oc=5"
+        },
+        {
+          "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
+          "source": "Bloomberg.com",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkp0M0lYdUY2OF9TNl9MMjY4dS1adjd2aW91STgtVUxDd3NfMWQ3SG1VUk9VWDMwZ2x3TXJ3ZTZZcURVU3pRaEZHT1FQZG5QRXhBOXNhMjFfMnNSWEVmeDJGTDdMSk5waGxfeXQtZnl4SlF0OGRnNXBPOHBjRzRROWhFSjM4LUozVXNPaktIVmdoemFQUFBWSHNOWm41TEZBN0RNaHBIN3NwUWdSTm0tMWpvT0ZhZw?oc=5"
+        }
+      ],
+      "news_query": "UK inflation | UK inflation economists forecast",
+      "forecast": {
+        "probability": 0.25,
+        "reasoning": "A December figure of 3.0–3.4% would need a drop of at least 0.2 points from November's 3.6%. That could happen because last December had a big one-month jump from tobacco duty and Christmas travel, and fuel prices have been falling. Still, forecasts and the Bank of England's outlook point to inflation flat or slightly higher."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-27T02:30:47Z",
+        "crowd": 0.785,
+        "best_bid": 0.77,
+        "best_ask": 0.8,
+        "volume": 42275,
+        "liquidity": 11236,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_014jPHovhbRBmhsPZK6sUdKn",
+  "forecast_at": "2026-12-27T02:30:47Z",
+  "usage": {
+    "input_tokens": 12,
+    "output_tokens": 6694,
+    "web_searches": 11,
+    "cache_write_tokens": 34699,
+    "cache_read_tokens": 83501
+  },
+  "cost_usd": 0.2721,
+  "research": {
+    "searches": [
+      "LMArena text leaderboard Chinese model December 2026",
+      "Hezbollah response strike Abu Issa",
+      "Spotify monthly listeners most December 2026",
+      "Hezbollah rockets Israel December 2026",
+      "UK inflation December 2026 forecast Bank of England",
+      "Ornn RTX PRO 6000 index price",
+      "Grok 4.8 release",
+      "Grok 4.8 beta available",
+      "Hezbollah retaliation Israel Abu Issa killed",
+      "UK CPI December 2026 expected economists",
+      "Ariana Grande Justin Bieber monthly listeners Spotify number one"
+    ],
+    "sources": [
+      {
+        "url": "https://arena.ai/leaderboard/text/chinese",
+        "title": "LLM Leaderboard - Best Text & Chat AI Models Compared",
+        "age": null
+      },
+      {
+        "url": "https://naowi.com/en/markets/6aed48af08d39c74ea70afe5",
+        "title": "Will there be an AI model from a Chinese company in the top 10 of LMArena on December 31, 2026?",
+        "age": null
+      },
+      {
+        "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control",
+        "title": "lmarena-ai/leaderboard-dataset · Data Studio · Datasets at Hugging Face",
+        "age": null
+      },
+      {
+        "url": "https://www.swfte.com/lmarena",
+        "title": "LMArena Leaderboard December 2026",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://noometry.com/benchmarks/arena-text",
+        "title": "LMArena Text Leaderboard (December 2026): Scores by Model",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://arena.ai/leaderboard/chat/text/chinese",
+        "title": "Best LLM for Chinese (中文): Text Arena Rankings",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://benchlm.ai/llm-leaderboard-history",
+        "title": "LLM Arena Leaderboard & History 2023–2026 (December 2026)",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://wavespeed.ai/blog/posts/lm-arena-text-to-image-rankings-2026/",
+        "title": "LM Arena Text-to-Image Rankings 2026: Complete Analysis and Guide",
+        "age": "365 days ago"
+      },
+      {
+        "url": "https://ai.vi.ki/ai-leaderboards",
+        "title": "AI Leaderboard (Dec 2026): LMArena & Benchmark Rank - Vi.ki",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.benchleader.com/benchmarks/lmarena_text",
+        "title": "December 2026 LMArena: GPT-6.3 Astra leads at 1549",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+        "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut - CBS News",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed",
+        "title": "IDF: Hezbollah military chief was target of Beirut-area strike, was likely killed",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+        "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb - The Washington Post",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+        "title": "IDF strikes Hezbollah's latest military chief in Lebanon, believes he was likely killed",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://local12.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+        "title": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.ynetnews.com/article/sjgds5azql",
+        "title": "IDF targets Hezbollah chief of staff in rare strike near Beirut",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://spotifystats.com/top-artists",
+        "title": "Spotify Top 100 Artists by Monthly Listeners (December 25, 2026): Justin Bieber Is #1",
+        "age": "93 days ago"
+      },
+      {
+        "url": "https://chartmasters.org/most-monthly-listeners-on-spotify/",
+        "title": "Most Monthly Listeners on Spotify: Top 10,000 Artists (daily update)",
+        "age": "47 days ago"
+      },
+      {
+        "url": "https://rankings.watch/r/spotify-artists",
+        "title": "Most monthly listeners on Spotify — Rankings Watch",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://chartmasters.org/most-monthly-listeners-on-%20spotify/?hl=id-ID",
+        "title": "Most Monthly Listeners on Spotify: Top 10,000 Artists (daily update)",
+        "age": "47 days ago"
+      },
+      {
+        "url": "https://livecounts.nl/spotify-monthly-listeners/",
+        "title": "Spotify Monthly Listeners Ranking and Daily Tracker",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_most-streamed_artists_on_Spotify",
+        "title": "List of most-streamed artists on Spotify",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.artist.tools/features/monthly-listeners-tracker",
+        "title": "Spotify Monthly Listeners Tracker",
+        "age": null
+      },
+      {
+        "url": "https://www.artist.tools/post/who-is-the-spotify-artist-with-most-monthly-listeners",
+        "title": "Top Artists on Spotify: Who Has the Most Monthly Listeners?",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://musicpiechart.com/spotify-top-artists",
+        "title": "Most Streamed Artists on Spotify (December 2026)",
+        "age": null
+      },
+      {
+        "url": "https://spotify.checkleaked.cc/top-artists",
+        "title": "Top Artists by Spotify Monthly Listeners · CheckLeaked",
+        "age": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hezbollah%E2%80%93Israel_conflict_(2023%E2%80%93present)",
+        "title": "Hezbollah–Israel conflict (2023–present)",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Lebanon_war",
+        "title": "Timeline of the 2026 Lebanon war",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.washingtontimes.com/news/2026/dec/26/israel-says-targets-hezbollah-official-first-strike-near-lebanese/",
+        "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.wkbn.com/news/national-world/ap-israel-targets-hezbollah-military-official-the-first-strike-near-lebanese-capital-in-months/",
+        "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.cp24.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+        "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.local10.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+        "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.ksat.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+        "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://worldaffairsintelligence.com/bank-of-england-december-2026-rate-decision-preview/",
+        "title": "Bank of England 17 December: Hold or Hike at 4%?",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://moneyweek.com/economy/inflation/inflation-forecast-where-are-prices-heading-next",
+        "title": "UK inflation forecast: where are prices heading next?",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/february-2026",
+        "title": "Monetary Policy Report - February 2026",
+        "age": "325 days ago"
+      },
+      {
+        "url": "https://kenmacro.com/bank-of-england-interest-rates-december-2026-hold-gbp-usd/",
+        "title": "Bank of England Interest Rates December 2026: Held at 4%",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://finscans.com/news/2026/12/17/bank-of-england-holds-rate-at-4-as-inflation-peak-forecast",
+        "title": "Bank of England Holds Rate at 4% as Inflation Peak Forecast Drops to 4% — FinScans",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-report/2026/july/monetary-policy-report-july-2026.pdf",
+        "title": "Bank of England Monetary Policy Report Monetary Policy Committee July 2026",
+        "age": "151 days ago"
+      },
+      {
+        "url": "https://newzino.com/story/bank-of-england-rate-hike-2026",
+        "title": "Bank of England raises rates to 4% as energy prices push inflation up - Newzino",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://uk.finance.yahoo.com/news/uk-inflation-rises-december-bank-of-england-072336744.html",
+        "title": "UK inflation rises for first time in five months in December",
+        "age": "339 days ago"
+      },
+      {
+        "url": "https://invesloan.com/markets/stocks/uk-inflation-rises-to-three-4-in-december-boe-seen-holding-charges-invesloan-com/",
+        "title": "UK inflation rises to three.4% in December, BoE seen holding charges",
+        "age": "337 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: H100, H200, B200 & A100 Rental Prices",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/rtx-pro-6000",
+        "title": "RTX PRO 6000 Price: $1.57/hr (Nov 11, 2026)",
+        "age": "45 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "title": "GPU Cloud Price Comparison 2026: H100, H200, B200 & A100",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.kineticalpha.com/compute-markets/indices/ornn",
+        "title": "Ornn Compute Price Index (OCPI): methodology and chips",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/analytics",
+        "title": "AI Compute Market Data & Price Indices",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/compare/a100-sxm4-vs-rtx-pro-6000",
+        "title": "A100 SXM4 vs RTX PRO 6000 $0.85 vs $1.47/hr (Dec 19, 2026)",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://computetoday.news/prices/",
+        "title": "Sourced GPU prices · Compute Today",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/gb200",
+        "title": "GB200 Rental Price Index: Coming Soon to the OCPI",
+        "age": null
+      },
+      {
+        "url": "https://data.ornn.com/markets/gb300",
+        "title": "GB300 Rental Price Index: Coming Soon to the OCPI",
+        "age": null
+      },
+      {
+        "url": "https://06.ai/trackers/gpu-compute-price-index/",
+        "title": "GPU Compute Price Index · 06.ai",
+        "age": null
+      },
+      {
+        "url": "https://emergent.sh/news/grok-4-8-release-date",
+        "title": "Grok 4.8 Release Date: Latest News, Rumors, and What We Know So Far",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://aitoolsrecap.com/Blog/grok-4-8-release-date",
+        "title": "Grok 4.8 Release Date: Latest xAI News & Launch Status",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://penchan.co/en/ai/grok/grok-4-8/",
+        "title": "When Is Grok 4.8 Coming Out? Musk Says a Beta Soon After Christmas (2026)",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://grokmag.com/news/grok-4-8-next-week/",
+        "title": "Grok 4.8 Release Date: Musk Says Next Week, Grok 4.9 a Month Later",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://evolink.ai/blog/grok-4-8-release-date",
+        "title": "Grok 4.8 Release Date, 1.7T Update and Grok 4.9 Timeline",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/17/musk-grok-4-8-grok-4-9-release-timeline/",
+        "title": "Musk Says Grok 4.8 Is Due Next Week, With Grok 4.9 in January",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/",
+        "title": "Grok 4.8 teaser hints at December 9 release date",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://grokshelf.com/news/grok-4-8-grok-5-release-date",
+        "title": "Grok 4.8 and Grok 5 release dates: what Musk says",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://shattered.io/grok-4-8-next-week-grok-4-9-three-four-weeks-musk-dec-18/",
+        "title": "Grok 4.8 Release Next Week, Grok 4.9 in 3-4 Weeks",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://help.apiyi.com/en/grok-4-8-release-date-1-7t-en.html",
+        "title": "Grok 4.8 Scheduled for Next Week: 1.7T RL, the First Major Version After 4.7 - Apiyi.com Blog",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://emergent.sh/news/grok-4-8-release-timeline-musk",
+        "title": "Musk Says Grok 4.8 Ships Next Week, Grok 4.9 in January",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://apimaster.ai/blog/grok-4-8-api",
+        "title": "Grok 4.8 API: Beta Announcement, Access & Pricing Status",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://futuretweets.com/grok-4-8-beta-delay-1-8t-looped-model-2026/",
+        "title": "Grok 4.8 Beta Delayed: xAI Switches to 1.8T Model",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.gate.com/news/detail/grok-48-remains-in-beta-testing-as-of-december-3-2026-26053667",
+        "title": "Grok 4.8 Remains in Beta Testing as of December 3, 2026",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://fable-five.com/news/grok-4-8-1-8t-looped-model-beta-after-christmas.html",
+        "title": "Grok 4.8 Gets 1.8T Looped Model, Beta After Christmas",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.latintimes.com/elon-musk-grok-4-8-1-8-trillion-model-603465",
+        "title": "Musk moves Grok's 1.8-trillion-parameter model forward, but beta access and Grok 4.9's future remain unclear",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://aiprimetech.io/blog/grok-4-8-xai-models-explained/",
+        "title": "Grok 4.8 and Grok 4.7: What xAI Shipped and How They Rank",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://www.monoscoops.com/story/xai-grok-looped-model-beta-release-627013d2/",
+        "title": "Musk swaps Grok 4.8 to 1.8 trillion looped model, beta after Christmas - MonoScoops",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
+        "title": "Musk Revises Grok 4.8 Plans, Announces Beta Version",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+        "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/",
+        "title": "Israel Strikes Hezbollah Chief Near Beirut — Believed Killed",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.express-gazette.com/world/israel-says-it-struck-hezbollah-s-top-military-commander-south-of-beirut-329049",
+        "title": "Israel says it struck Hezbollah's top military commander south of Beirut - The Express Gazette",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hezbollah-chief-221825265.html",
+        "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.aninews.in/news/world/middle-east/israel-says-hezbollah-chief-of-staff-bilal-abu-issa-killed-in-airstrike-near-beirut20261227044730/",
+        "title": "Israel says Hezbollah Chief Of Staff Bilal Abu Issa killed in airstrike near Beirut",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://particle.news/story/israel-says-it-killed-hezbollah-chief-of-staff-and-hamas-commander-in-separate-strikes",
+        "title": "Particle: Israel Says It Killed Hezbollah Chief of Staff and Hamas Commander in Separate Strikes",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.gbnews.com/news/world/hezbollah-chief-bilal-abu-issa-killed-israel-defence-forces-boxing-day-strikes-beirut-middle-east",
+        "title": "Hezbollah chief Bilal Abu Issa KILLED by Israel after Boxing Day strikes on Lebanon as fears of civil war in Middle East grow",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.aol.com/articles/hezbollah-military-chief-assassinated-lebanon-233942000.html",
+        "title": "Hezbollah military chief assassinated in Lebanon, IDF claims - AOL",
+        "age": "0 days ago"
+      }
+    ],
+    "flagged": []
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
