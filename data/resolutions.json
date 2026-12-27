@@ -2233,5 +2233,15 @@
     "outcome": 1,
     "resolved_at": "2026-12-27T00:31:11Z",
     "question": "Will Tesla sell a Cybercab for 30k or less in 2026?"
+  },
+  "7663634": {
+    "outcome": 1,
+    "resolved_at": "2026-12-27T13:13:30Z",
+    "question": "Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?"
+  },
+  "7663633": {
+    "outcome": 0,
+    "resolved_at": "2026-12-27T13:13:30Z",
+    "question": "Will Shunji Kono win the 2026 Miyazaki gubernatorial election?"
   }
 }
