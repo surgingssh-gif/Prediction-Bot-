@@ -2243,5 +2243,40 @@
     "outcome": 0,
     "resolved_at": "2026-12-27T13:13:30Z",
     "question": "Will Shunji Kono win the 2026 Miyazaki gubernatorial election?"
+  },
+  "1107582": {
+    "outcome": 1,
+    "resolved_at": "2026-12-28T09:11:12Z",
+    "question": "US strike on Cuba by December 31?"
+  },
+  "1439093": {
+    "outcome": 1,
+    "resolved_at": "2026-12-28T09:22:32Z",
+    "question": "US x Cuba military clash in 2026?"
+  },
+  "678777": {
+    "outcome": 0,
+    "resolved_at": "2026-12-28T10:13:32Z",
+    "question": "Will the US strike 8 countries in 2026?"
+  },
+  "7538222": {
+    "outcome": 1,
+    "resolved_at": "2026-12-28T05:43:46Z",
+    "question": "Will Ivica Dačić win the second-most votes in the first round of the 2026 Serbian presidential election?"
+  },
+  "7330443": {
+    "outcome": 0,
+    "resolved_at": "2026-12-28T16:06:42Z",
+    "question": "Will the Fear & Greed Index be between 56 and 65 on December 24?"
+  },
+  "7564058": {
+    "outcome": 0,
+    "resolved_at": "2026-12-28T05:43:47Z",
+    "question": "Will Bogoljub Karić win the second-most votes in the first round of the 2026 Serbian presidential election?"
+  },
+  "7344997": {
+    "outcome": 0,
+    "resolved_at": "2026-12-28T05:08:11Z",
+    "question": "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?"
   }
 }
