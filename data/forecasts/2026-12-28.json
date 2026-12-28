@@ -1,0 +1,992 @@
+{
+  "run_id": "2026-12-28",
+  "date": "2026-12-28",
+  "created_at": "2026-12-28T02:46:37Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 6,
+      "Entertainment": 2,
+      "Politics": 1,
+      "Tech": 7,
+      "Weather": 1
+    },
+    "picked": 7
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (421 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 44% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.245 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 8 times out of 39.\n    10-30%: it happened 50 times out of 142.\n    30-70%: it happened 84 times out of 175.\n    70-90%: it happened 38 times out of 61.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will Xiaomi have the best Chinese AI model at the end of October 2026?\" You said 6%; it happened.",
+  "questions": [
+    {
+      "market_id": "8066256",
+      "event_id": "1624084",
+      "event_title": "Highest temperature in Munich on December 29?",
+      "option": "9°C",
+      "question": "Will the highest temperature in Munich be 9°C on December 29?",
+      "rules": "This market will resolve to the temperature range that contains the highest temperature reported at Munich Airport (EDDM) on 29 Dec '26.\n\nThe qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Munich Airport (EDDM) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal hour and one that carries no METAR or SPECI label.\n\nFor How to Read the METAR Report, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/market_products/Weather/How+to+Read+the+METAR+Report.pdf\n\nThe hourly temperature remark is the group beginning with the letter T followed by exactly eight digits. After the T, one digit for sign (0 positive, 1 negative) and three for tenths of a degree Celsius give the temperature; the following four are the dew point and are not used. T01390133 is 13.9°C; T10171022 is −1.7°C.\n\nIf a routine observation does not carry the hourly temperature remark, the temperature group in the body of that observation governs for that observation, in whole degrees Celsius as reported. It appears as temperature and dew point separated by a slash, with M marking a negative value: 18/12 is 18°C; M11/M17 is −11°C. An observation that reports no temperature in either place is disregarded.\n\nEach market in this event states its range in whole degrees Celsius. The qualifying value is rounded to the nearest whole degree, with a value ending in exactly half rounded up to the next higher whole degree, and that whole Celsius value determines which range contains it. For example, 13.9°C counts as 14°C; 17.4°C counts as 17°C; 16.5°C counts as 17°C; −1.7°C counts as −2°C; −8.5°C counts as −8°C.\n\nAn observation counts if its time stamp, converted to the station's local time (including any daylight-saving shift in effect), falls on the observation date.\n\nThis market will resolve at the issuance of the first METAR observation for the station on the day following the observation date or by 11:59 PM ET on the day following the observation date, whichever comes first. Resolution is determined from the observations the resolution source shows for the observation date.\n\nIn the event that the Aviation Weather Center has published no routine observation reporting a temperature for the observation date by 11:59 PM ET on the day following the observation date, the Weather Underground Daily Observations table will be used as the resolution source. In the event that neither source has published data sufficient to determine a temperature for the observation date by 11:59 PM ET on the day following the observation date, this market will resolve to the lowest bracket.\n\nThe report the resolution source shows for a given observation time is the one that counts, whether or not it is marked as a correction (COR). Changes to observations within this market's timeframe will be considered until the first datapoint for the following date has been published, after which any alterations will not be considered. Where the first routine observation for the following date is published before that deadline, resolution is determined from a read taken after it. Where it is not, resolution is determined from a read taken at that deadline.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be the routine observations for Munich Airport (EDDM) published here:\nhttps://aviationweather.gov/api/data/metar?ids=EDDM&format=raw&date=2026-12-30T02:00:00Z&hours=30",
+      "topic": "Weather",
+      "end_date": "2026-12-29T12:00:00Z",
+      "url": "https://polymarket.com/event/highest-temperature-in-munich-on-december-29-2026",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.59,
+        "best_bid": 0.57,
+        "best_ask": 0.61,
+        "volume": 11648,
+        "liquidity": 3894,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "FC Bayern Munich to use MAN Lion’s Coach E electric coach for selected journeys ahead of series production",
+          "source": "Sustainable Bus",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbV8xVkFtR0hMRVJpQTFVcTZ5WVd3bmpwdGU5TjRhOG9TNHVaXzdLcWFqUWhob3o2SFBDVjNnMDE1LTRRdnUtYzFrVTNpRkI2RlVIbTZCVGFpVVo2T1lMT0VVUFFlSVJwWjVtQWNUQ2xWdTloYWRkZ0pqZnluYUlkY2E2MS1LQTYyTlY5cWZQTm5XS29CUW9n?oc=5"
+        },
+        {
+          "title": "From Anne Geddes' 1990s Era to High-Fashion Maternity: How Munich's Photographer Michael Stief Reshaped an Industry",
+          "source": "EIN News",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUQ4YThkTEFkLWdURXdoeG8xdDZRNEtLSzFYWkNVVmtVNU4ta2UzSmJnN0x5TGhELUpNOFdnRE1xdjM3Y1VzTE5Kb1o5aHlaSXRuSHdRV3NNY29GQUs4WmlmVEJKVFl2aFhvRUNZczhpTDVWdzlldHN0Tl8ybk1OVkRhVjNvZVVpNExUNUVxc21QWDhTYXZXWm5OQy10cTJkVk1KeUwxcE9jdFVWUEtrMTBkWkhwWS1LdUZ2ZUwwM1VibTROSXJlaDIzUjNXRVB6TWxSNS15T2d5QkdCOGtNdm14aXh5NEhBRE80?oc=5"
+        },
+        {
+          "title": "Asal Maratha in Munich",
+          "source": "Mumbai Mirror",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QeFluZ3gtWkJnYjZCVGRRVURrNEtiWHZFYkROTll0UEEyT25Va1JTM0NuQlhFcm92eDVkN0RUaWFEZFgzaFZVZk1rdXo1bzZtLVR5RlZzQk1aNDl3V0lMUHdUSUtEblF2R2pOZnRhNmtmS1JXbXRLQml3?oc=5"
+        }
+      ],
+      "news_query": "highest temperature Munich",
+      "forecast": {
+        "probability": 0.17,
+        "reasoning": "Recent forecasts for Munich on Tuesday Dec 29 cluster around highs of 6–8°C (yr.no 8°, muenchen.de ~7°, others 6–8°). A reading that rounds to 9°C would need a warmer outcome than the forecasts show. It's possible with mild southwesterly air, but it's a minority outcome."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:40Z",
+        "crowd": 0.595,
+        "best_bid": 0.58,
+        "best_ask": 0.61,
+        "volume": 11648,
+        "liquidity": 3540,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7911547",
+      "event_id": "1584043",
+      "event_title": "December Inflation Canada - Annual",
+      "option": "≤2.2%",
+      "question": "Will Canada's annual inflation increase by ≤2.2% in December?",
+      "rules": "This is a market about the variation of consumer prices over the 12-month period ending December 2026 in Canada, before seasonal adjustment, as reported by Statistics Canada.\n\nThis market will resolve according to the 12-month (year-over-year) percentage change in the Consumer Price Index (CPI) for December 2026, not seasonally adjusted, as reported in the monthly Statistics Canada report. This is the headline figure Statistics Canada reports as the CPI change “year over year” (e.g., for November 2026, the CPI rose 2.4% year over year). Any seasonally adjusted figure will not be used.\n\nA reported change at or below the lowest bracket will resolve the lowest (“≤”) market, and a reported change at or above the highest bracket will resolve the highest (“≥”) market.\n\nThe resolution source for this market will be the Statistics Canada Consumer Price Index monthly report released for December 2026 (https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes), currently scheduled to be released on January 18, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThis figure is reported in the Statistics Canada CPI release for the relevant month, both in the release headline and in the release’s table of the not seasonally adjusted CPI (“All-items” row, 12-month % change).\n\nNote: the resolution source for this market will be the official monthly Statistics Canada CPI news release which reports inflation change over 12-month periods to only one decimal point (e.g. 3.1%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www150.statcan.gc.ca/n1/dai-quo/cal1-eng.htm?sk=3665",
+      "topic": "Economy",
+      "end_date": "2027-01-19T04:59:00Z",
+      "url": "https://polymarket.com/event/december-inflation-canada-annual-20270118",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.455,
+        "best_bid": 0.44,
+        "best_ask": 0.47,
+        "volume": 10521,
+        "liquidity": 3714,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Canada's annual inflation rate falls sharply to 2.4% in November",
+          "source": "Reuters",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanUxVm83LXFEWXd0QmFlTEVlXzVZMlhHMHpIMjIyRVFhdTFnWVIwdC1DajRXZk5VNkhhSldQb2lpS2k5Q0s2bmkzRkhzVkJoMlZHZXI0U2hlOV9teTlMYXU0UE9aTHhIX0tyMnNEU3l3V2FLQlBZWEF3QWV1Y2wwakVqZ3hPTXc5OEw1UTlOUVJrR2FFRGMxSS11eEUtOGNmOG4tc0lPcmMyQQ?oc=5"
+        },
+        {
+          "title": "Canada’s annual inflation rate cools more than expected to 2.4% as gas prices ease",
+          "source": "Yahoo Finance",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHd4dGhyVlU1bXFHN3ZDbGJoUjZTWGstSUxnQ3EwRDlKazA3R0o4MW9EeGtoX2FLVzc0WWNZWjFSeXZRM0ZPSW85bmllaWhRTlRlQVZHX2hxYndaTVRMWFRRdXowY0l4REFkeTVqQWI3SEN4TkxsU3l4UHBHQ19FZzBCb3prZnpibW5aTTZZLXZGRkpaS0sw?oc=5"
+        },
+        {
+          "title": "Inflation Rate Cools To 2.4% In November",
+          "source": "Forbes",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SeVRyQnhieU1fZDhaNmFBVFRWNUVFWFR1N2FjcjZSQ3dtOHVhMjE0Z01xTU9yTUhCZzBvRU5fTWxDa25Vd3dPRWpoTWZrb3VqZlVCd2JOTllkU0pkZVd2UzZaQlFvbi02?oc=5"
+        },
+        {
+          "title": "Canada’s inflation slows to 2.4% in November as gasoline prices tumble",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS09KajRYTnpSZFo2QVdLTnh6ZXpaZUxfZEVSMWk0NEhUWFQ2SDZRVDB2Z0NsMGdXQWJRUTRtZ2xaUmFwVDYyMFVJSFNZMWhrRTNpZ0JaUUExeE9hZjNuTEJFYTNTckpySkN5SEItSlJrRTFDVGZsc3Y2R096SFAxbGo4b0tQRTJodnpOQU5HQW52UGQ1bUVTY0VwaXNVMDlzT29XdEZpX0FWODNkaXc?oc=5"
+        },
+        {
+          "title": "Our economic outlook for Canada",
+          "source": "Vanguard Research",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3N1NFkwY05oRExtMkxMSkV5UTZuSkpWX2Q0YmhUQXEwSnVHTTNrMnluYUE2S2xBRmNJSzdMR1pVWlBRTURSYVlJLTZGeGx4c184dUM1Vk9Mbjdqa1lCLU16b3RiSU16V1gxUi1KZ2JBVDVWT1YxY0RadGxYZUdDb2hkYzlCQnFud0d4S0tB?oc=5"
+        },
+        {
+          "title": "Canada’s economy finds firmer footing at home in 2027",
+          "source": "usa.visa.com",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON21aLTJ5OEczRG9xRVlpMXNGVlhGSkJmbjNsSE1WbjF3Tkh1Tm43YXh4NE50NTlXLUZfdm1oN245N29RajBuV1BqVWZ5UEVWMWV1NlZTYkl2ZWE5dEp6enFUMlQ5RUJhOWpLSHZNcjZJNWpVWWNEQTdEU0FGUTM1Zk9IQ2owZDVCMVBMNElyX0MteEdaNmhkU2c3djBwSDV1dlBpdTZWSFRPNm8wZ0xwLUtUb01yZ0NZN3NsWjFkc2s0NXhXTjI3aQ?oc=5"
+        }
+      ],
+      "news_query": "Canada annual inflation increase | Canada annual inflation increase December economists forecast",
+      "forecast": {
+        "probability": 0.47,
+        "reasoning": "November came in at 2.4% after a 0.65% monthly drop, as gasoline fell. December 2025 had a −0.2% monthly change, so December 2026 needs roughly a −0.4% monthly change to get to 2.2%. At least one forecaster expects exactly 2.2%, driven by gasoline, and typical December monthly changes range from 0% to −0.6%. That makes this close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:40Z",
+        "crowd": 0.455,
+        "best_bid": 0.44,
+        "best_ask": 0.47,
+        "volume": 10521,
+        "liquidity": 3728,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "8013237",
+      "event_id": "1607936",
+      "event_title": "What will be the #2 global Netflix show this week? (December 29)",
+      "option": "Raising The Cannons: Season 1",
+      "question": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
+      "rules": "Netflix is expected to update its global Top 10 TV shows list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #2 global Netflix show. Shows will be primarily ranked by chart ranking. If two or more shows are tied on chart ranking, ties will be broken by alphabetical order of the shows' listed titles. This market will resolve to the show that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views globally, as reported by Netflix for TV shows (English only).\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-30T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-be-the-2-global-netflix-show-this-week-december-29",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.932,
+        "best_bid": 0.913,
+        "best_ask": 0.951,
+        "volume": 14945,
+        "liquidity": 3714,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Meet Nick Cannon’s Family and the Mothers of His Kids in Raising the Cannons",
+          "source": "Netflix",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFlxQUVDUGJwbGlGTFRkZ0V3dk5GVnhsdXk3aGV1aVVodmV4R3Z1YTFXZmNRQVA2V1pJV2VCdWwzV0ZycXlLeUFlZ2ZFSl9nTE9mTV90MlRUZWFLVmFxN1FYSVFMWmczVWNFZHdzbDZZQUt1cnBlUkVENDZqdGFPcWRoTFFCajFwQmc?oc=5"
+        },
+        {
+          "title": "Nick Cannon is anti-marriage after Mariah Carey, won't 'say no' to more kids",
+          "source": "USA Today",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWW8xanlYNENNM1cxR0Y0QlNBNWd1Nl9hSER1Z0RPdGdkb21uX2RwUXgyTjJSbmVzMGxRejFpeTJkN2dxWjZ2Y1ZyaGszbE96YS1wTGtVZUxxbkFQMDZNNHdySS0yZXFaQzZzYUIwZHlBWEFwQ18yUEU1SXRYYUhueVUwcDBvUjM1WDdCbE5XUWdMNTJTZ3BYS3NJdy1ENVhfdTVOWnUydWdkTVQxV0kzT2dSSS1FcURLMmw0V1VaVXNqUjIwalJNSExFWW1FMXpuLUVRRThNNngxaFBPWEE?oc=5"
+        },
+        {
+          "title": "Brand New Netflix Series, Called One of the Best Shows to Binge This Week, Becomes the No. 1 Show Two Days After Its Debut",
+          "source": "Men's Journal",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSGtFdmVjN25jM1VkQ2YxR3pFY1ZSSVdURHBJR0FDVURFWW05WnZueFF3VGpQVFZCTEZVTUR2ckw0OGxnRjIxSTkzLVpsakFaSk1rTlZQUkgxbmkwYTNnMXcxNnZ1djNKRHQ1c2VNdlptS21uUHBCaGpILXdpTVN1YUpqdjcxNWNPNy1OT1o4YlotdWZTVHpJbXZjanRjMzh3NjdrZ2FUM0ZPSnEta01tVlNYTTl3OVdGRVVhMDhCT05iQVg2Y2tGNURmd1JubTVCcjNDZTJtVDl1TU5RbWtNeVNNYUM1T1cwMUtfaXB6Nkt6bnc?oc=5"
+        },
+        {
+          "title": "7 Notable Revelations From Nick Cannon’s ‘Raising the Cannons’ Series",
+          "source": "Billboard",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWd6R1doWFZvWmphbmd6empSTXhvOU5xa2xOUWRUc3JZaEZ0aEpZR1ZGTkxGNEcwTTFmMTdmV21MT215cTF5MEtBTzUxa1RIdWRvTG9zbGhONVVXVXAxcGY5NE9BVE0yTzViazlLeDkybWpzR1VZTEdkanBxNm9VNDE2RzdjSDVi?oc=5"
+        },
+        {
+          "title": "Nick Cannon's 12 children, six mothers and one exhausting Netflix reality show",
+          "source": "Ynetnews",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1taHE3eUJ4SWhYcVVYMFFNVVhUZGRZdjQzaUVETlRVOGZ0eldxZTFCVE51OXRkeFVOcmpZQzRqYWlNb3Zhd3hLd2l1eUZSY0ZiRV9Vbm5QLUVxX01ZVWV5YmxOcw?oc=5"
+        },
+        {
+          "title": "5 Best Netflix Series To Binge-Watch This Week (Dec 21–25, 2026)",
+          "source": "ScreenRant",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjlyMDBHMzk5UXFyd3lLYzRJbThpZmxWeVRGRjN0dlljMUdRSHRQVm1XbVBJVUp6cFVMUXRlZnFrUndYb0laMlRySy1DZmlIMmhnTjMwR3pzTDVURVFoUXN5dkVxYm8zYUw3TmwwNmljcFYzdnZIUDQ2dEoydTM2VzN6NXNMcDJEcU93QQ?oc=5"
+        }
+      ],
+      "news_query": "Raising Cannons Season global Netflix show",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "On the global charts, Emily in Paris dominated after its Dec 24 release. The Murder of JonBenét Ramsey (12M views the prior week) ranked clearly #2 on worldwide daily charts, while Raising the Cannons was around #6. Raising the Cannons drew only 3.3M views in its first week and is mostly US-driven, so #2 globally is very unlikely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:41Z",
+        "crowd": 0.933,
+        "best_bid": 0.918,
+        "best_ask": 0.948,
+        "volume": 14945,
+        "liquidity": 3506,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7337255",
+      "event_id": "1456907",
+      "event_title": "US imposes new sanctions on China by...?",
+      "option": "December 31",
+      "question": "US imposes new sanctions on China by December 31, 2026?",
+      "rules": "This market will resolve to \"Yes\" if the United States officially imposes new sanctions of any form against China between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nSanctions are official government measures that restrict economic activity, financial transactions, trade, travel, or diplomatic engagement with China. Qualifying sanctions include comprehensive economic embargoes restricting most trade and financial transactions; sectoral sanctions targeting specific industries (e.g., energy, finance, defense, or technology); asset freezes and blocking of property owned by China or Chinese citizens; trade restrictions including export controls, import bans, or tariffs imposed explicitly as sanctions; financial sanctions including restrictions on banking relationships, access to financial systems, or international lending; travel bans and visa restrictions; and arms embargoes.\n\nSecondary sanctions against third-party countries or entities designated for dealings with China will qualify. The expansion in scope of previously existing sanctions against China will qualify; however, the renewal of existing sanctions without modification will not qualify.\n\nThe following will not qualify: the non-renewal or expiration of licenses or other sanction-exemptions; the designation of new specific entities to be sanctioned under an existing rule absent new sanctions; and enforcement settlements or civil penalties for past conduct.\n\nThe passage of an official act/executive order authorizing sanctions on China within this market's timeframe will qualify for a \"Yes\" resolution, regardless of when the sanctions come into effect.\n\nThe primary resolution source will be official information from the government of the United States, however a consensus of credible reporting may also be used.",
+      "topic": "Economy",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/us-imposes-new-sanctions-on-china-byptptpt-20261120",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.755,
+        "best_bid": 0.74,
+        "best_ask": 0.77,
+        "volume": 12503,
+        "liquidity": 2673,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "China warns the US over threats to Cuba. What can it do?",
+          "source": "Al Jazeera",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEM3bVpVUkNqOHM0anU1TGl5Vkw1QmxlVk90N21HS1BSQzRuMi1kTXduWjFHYmswQ1pYeFFWTW03VEgzS1d1S0RnVDNPd1dGcDR1UFVWcENObF9sQ2p2cGx0YTRoS2twaXdRRDVfMHNta25oajBseFloLUxJUHNaVEE1cWx0ZjhEM3ZoLXNlVHJJSVBNZ2pmVzlHWTLSAaIBQVVfeXFMTWJLRW01NmR4NnMtb1YyOElQbzhzOExFeC1pbkNsTUVOZmJkb1NwcDZYSVVHcnV3ZzZUWFRtOFliZmN3ZVA2TW0ydXRtRFpsMUlDSmlYbzNGSE1zVGl4T2ZjdHBVbXcwYzlHQm0xSlRTbTBDMHVFRUl3YmRKUy02dWVaRjFkbjVNNmRZT1NCVnFCbl9sdE1LOTE1dG5BT1VteDZB?oc=5"
+        },
+        {
+          "title": "US-China Relations in the Trump 2.0 Era: A Timeline",
+          "source": "China Briefing",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5"
+        },
+        {
+          "title": "China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions",
+          "source": "SiliconANGLE",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMG5PczdKa0RnekdkTG5rdHRRcGlnZmdLMEZ5cUw4bXppTkU3SWNUelllZm4tZlJQMm1lc0RkMHFQdTYzNDdkSDBBMjJIdXpVenJteXdMMFlQRndaT1FlUEZvX0h5SU4yZ3NKWXk0RTFNbDZxMGcxTS1tM1V1RS13RHE0N2EybFR6Y3AzbUNETzJaaXU1ZjE2TjJCUVRXazNsdUt2MnJZUjBZWC10ZExHbVdncEgzM3BKeDNjaEc5bGp2NTR1RzJRZ1JqNnRqWUtiR0xOdWNGWmhoZHRCYzZkNXk3RGljZw?oc=5"
+        },
+        {
+          "title": "US imposes sanctions on politicians and business leaders in the Caribbean and Central America over links to China",
+          "source": "Ink.com",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXFud0ZfQkZzczlubnJETHY5emNIM0E0MUUxaGRkZGdRZUpYRFNQS0hRV1poT1Q5NTUzaWdQSE43a3JiRVo1Zy1ZT2p0QTI2NEVIZWZUdXY5eXBwLUxRd1BkOFZSVHNwSjZ0dmd3WmZnTUJ6SFI2M0hUcVZPcU56dUxMQ0k2TzVWWWxvWEFheWFGcldGX1VmckRTcl9XWlJPNHAtMkxlQWhCMUcwbjZ4ekdGS0dJVmRHQWJ2UkxsdFJCQ1NTOWppUw?oc=5"
+        },
+        {
+          "title": "China’s New Approach to Economic Retaliation",
+          "source": "CSIS | Center for Strategic and International Studies",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHYzAzM05oY2hoZHl0UXRaVVFxbVlnUC0wMEw1YkMxQzZjV1FrbHZ4UVBFbW1ITVowdERlRno5c2pxdGFSOWR0NUJ5X0hMbmVaOXpJY1F0OFUwdXBBVWlpUDMtMkNsYkhNUWVITk1CWVpidW8ycXFpUFBB?oc=5"
+        },
+        {
+          "title": "China Slams US Export Control Bill as 'Illegal Sanctions,' Vows Firm Measures",
+          "source": "news.sbs.co.kr",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51RFhyaUEyLU1HUGV4SHA2R2ZHWGFGT3R3RF9lVllHSUhkbV9aQWIzV2RhZTdlV0lhc09qb2VrMUgyOEw1XzJuTlRZSE5WajNNUy1KMTNnemJZT0xMVEZIeC1VRWJlODRJY01Pa1Fn?oc=5"
+        }
+      ],
+      "news_query": "US imposes sanctions China | US imposes sanctions China December economists forecast",
+      "forecast": {
+        "probability": 0.8,
+        "reasoning": "The definition is broad: visa bans, export controls, secondary sanctions and new authorities all count, and the window runs from market creation, which was likely well before December. A Dec 22 headline reported new US sanctions on Caribbean and Central American figures over China links, and chip export-control legislation is advancing. Plain new designations under existing programs don't count, but some qualifying action during the period seems likely."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:41Z",
+        "crowd": 0.755,
+        "best_bid": 0.74,
+        "best_ask": 0.77,
+        "volume": 12503,
+        "liquidity": 2672,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "2870573",
+      "event_id": "688041",
+      "event_title": "GPU rental prices (H100) end of 2026?",
+      "option": "$3.00-$3.50",
+      "question": "Will the Ornn H100 Index be between $3.00 and $3.50 on December 31, 2026?",
+      "rules": "This market will resolve according to the finalized Ornn H100 Index price for December 31, 2026. \n\nIf the recorded data falls exactly between two brackets, this market will resolve to the higher bracket.\n\nThe resolution source for this market is Ornnai.com (ornnai.com), specifically, the H100 Index chart data available at https://dashboard.ornnai.com. The specified finalized daily value shown on the chart will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.\n\nResolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.",
+      "topic": "Tech",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/gpu-rental-prices-h100-end-of-2026-20260709164334623",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.106,
+        "best_bid": 0.083,
+        "best_ask": 0.129,
+        "volume": 29470,
+        "liquidity": 7345,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "GPU Rental Prices Falling? B300 \"-31%\" Claim Checked",
+          "source": "explainx.ai",
+          "published": "2026-12-27",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSnViUUMtV0hEaDRsR2ZOUzA5VlJfd3pSUmg2RmNUSDZSTkZHRG9UNTl3ZklINlk3T3NvSUh2bV9UM09Kcmt2WHF3Q3JaczJNbUdfVmZucHh0aGpGaTM5SWZoeS1rX2F5MzhOM0hxU3VXQU5qTXU4NjJWeG8ybEI1N1IxTUd6dm5GTlZXeTJBV3ZXa3FqVDVUV282bkNtVnFGemZXb2pvX25vWHh3YUlwQVdNa1g?oc=5"
+        },
+        {
+          "title": "GPU rental prices (A100) end of December 2026?",
+          "source": "Decrypt",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamNWSktONGVHSnROcEZPYXlKU2tPWEhqa25nb1RSbTltVEF4c2I0TFhtNUpFYkx2T21nQmJUUkFVYmpPQl9MZ1M3MW9yU2dfWG5SRThZVlJzOUFVczFVMEotQlVUR3ptUWI0NTRzb3Y1NWV4cGZWSnRBNEZ5ZEc3SXBWOA?oc=5"
+        },
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Re",
+          "source": "Benzinga",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5"
+        },
+        {
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+          "source": "Tom's Hardware",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5"
+        },
+        {
+          "title": "Nvidia Blackwell GPU Rental Prices Could Fall Another 48% Without Hurting Payback: Top Analyst Expects Returns in 24 Months",
+          "source": "TradingView",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWG9UVHJFY0hXaG5qcXhFckVkUHNjZ2NFOU9LZERtdEVyQk42VXVwVmdWUE04SUhBN3AtaVJfTjI5MFFNLW5TOGk3VWlka1Jycnpud3dhci0xMTlUTnA5QUlKSzVCc1AxSjNrbW1pbnpaa0Q4ZXFuYXRMR1dFdS1SSnJ5SGFVVlpDdDRWZHBHLThGTzdxMDZNZ0dWWEtaSnFPOFd2MGI3Si03MS11bExhZWJlY3I2WlZlbWRlRVNHQjhEcXJBdWwxdzFyZXc2SVc2QXgwdUxiczhPbGI1RjlDMnlaNWpTSkhXUThOS1VHZXRHbmxTTW1FT1pqRlhUUUcxWVFZVkZ6N3hsX0oz?oc=5"
+        },
+        {
+          "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
+          "source": "Livemint",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFWQ0JqY3lFNFdXa05TMmF6cUlrZFJoUzB1UDBoekxMaldVWWx2UGV2U1Ryb1pmMzVsMFZfcVg2N3kxd1B5YmVzRkZGM1JnNTNXZVN5Y2JUNm0xa2RaenhsNUpHakFWbFhQOUJ5bk9GdkQ5bi0tNkYyTmpZTG5HcW1BQXNSTlpkY2gxaTJyX2xTRUc1RE90NWd3N0wtaE0tV2tycVNUQ05KM2hEaHBDQU5uN2dhSmtvcGxvRjFMX1NJSzZHV3FfdWFaLWxFN3FuTURPbzJuWHhzc21UWERYazZqdlozUUowZlMxZnJjVk10U1HSAfgBQVVfeXFMTlZ1OGlDYW9aeXRQS2xJRG5CcG8wOWJFbmg3YkotTGQ1STMwdUdyZXVjd0xTUF9PMW9qNU4ySnozQWp0TW1OMlF2YjZ6RkZEeWd3V1MwU1F5TXlMN3NLRXZ1aW10ZXUxN2tndExFeC0yRzVPb2oyc1pxQU82TGlRektFMThzT0M3anZSX2VTazgxVHIxSVktdWdpUkExaHUyZ3NkX2VPaVYwY21oRnFRTDhJdFFDcDRjQ3cyZjBnQW0xdkduREhscUZ3QjRtc2lNMGZoWmVLMmFtcV85cGhOZWNCc2xoYWV4aDhiVUpmRTVWelgwNkRka3M?oc=5"
+        }
+      ],
+      "news_query": "Ornn Index | GPU rental prices",
+      "forecast": {
+        "probability": 0.03,
+        "reasoning": "Ornn's H100 index has been falling, from $3.13 on Nov 30 to about $2.52–$2.65 in late December ($2.65 on Dec 25). Reaching $3.00 by Dec 31 would need a jump of about 13% in under a week, against a clearly falling trend."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:41Z",
+        "crowd": 0.106,
+        "best_bid": 0.083,
+        "best_ask": 0.129,
+        "volume": 29470,
+        "liquidity": 7315,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7344106",
+      "event_id": "1458405",
+      "event_title": "Number of North Korea Missile Tests in December 2026?",
+      "option": "3",
+      "question": "Will there be exactly 3 North Korea tests in December 2026?",
+      "rules": "This market will resolve to the number of calendar days on which North Korea (DPRK) conducts a missile launch during December 2026, Pyongyang Time.\n\nIf a single test event spans multiple calendar days, it will count only for the day on which it began.\n\nOnly test launches of ballistic missiles, cruise missiles, and anti-ship missiles will qualify.\n\nTest launches of other systems, including surface-to-air missiles (SAMs), multiple launch rocket systems (MLRS)/rocket artillery, torpedoes, or similar systems, will not qualify.\n\nResolution will be based on publicly available information from reliable sources such as official government statements, reports from international monitoring bodies like the United Nations, or reports from reputable international media.",
+      "topic": "Politics",
+      "end_date": "2027-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-december-2026",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.71,
+        "best_bid": 0.7,
+        "best_ask": 0.72,
+        "volume": 12109,
+        "liquidity": 12094,
+        "fee_rate": 0.0
+      },
+      "news": [
+        {
+          "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+          "source": "Al Jazeera",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ0N3AtampMZV9UMzc1UTlJekZYX3o4ZWpmZ09qVVNZVEFvRDg2T3ZQQzFhWmpKaXhoVXZFUFlERV81VVk0WE1ITWRkQURKazJTSHMwT09mcExqQ2ZuZ0xxNHBTLXVvdjNKY2dYc1dfLWNYV2VDSThoQzNETUlqdkpEeWhobzZDVEY5Z3hXcl94aDFGLWhnTmMxQWozRFJpR0040gGoAUFVX3lxTE1GZHYxWG5oSEhXX1hncXNLMk5wZGdzUEY4bjNMQUZJYXFHOEF6aGlnclZwTGZraGtkbXgxU1NtVHZES19RZ013bjRUeURpOTgxdVZiU0djekkzeWo2S2N3RkY4aFN1c3BMQWdQV2ZRNVB6ajBFenFNWjBSQXM3bkZzR2tMMHZCcHRNeG81Qm9UUC1hRWNyM1ZON2RocUxVRkNVRm1PT004QQ?oc=5"
+        },
+        {
+          "title": "North Korea fires ballistic missile into sea in third weapons test this week",
+          "source": "NBC News",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDd5MjA1Wnh4WmJ3bTlKamd0QUo2UWNBTl9aWDd4UlFZUFA1ZV8wYVBuRDNCSkItTy1rRkZfajNzdHZnUjNGU3BhdVdjNTdhT2pwSVFZQVNZaEZzV3pPWFNjcTlSVlRVc3N4OGJ3dW43c3NZckNLVTJIejFicm1oT1FJTDlmSlVWUENxUV92djBvTWVxZGdZdm9PdXlhdmtJWGdJcXg1ZjhLd0cyam1QSXVhQWFaZDg?oc=5"
+        },
+        {
+          "title": "North Korean nuclear weapons program | History, Nuclear Tests, & Ballistic Missiles",
+          "source": "Britannica",
+          "published": "2026-12-15",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2TF9teV9TWXdIQ3UxYWxpZEx1S2RtWEtKSVdidmxyWW1CQ2lVYjF5UDVfZ1ZmMVdLWjlWZjlUVEtNTkVHc1RBd1pHUzFYSDVLN0NOSTlfeTFhUlR4aTFFVlNMZnlCSjZwOFUtbVdWYmNzakx3OFVKdQ?oc=5"
+        },
+        {
+          "title": "North Korea again launches ballistic missile toward the sea",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-16",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5"
+        },
+        {
+          "title": "North Korea to take 'decisive' steps toward bolstering its nuclear forces at upcoming meeting",
+          "source": "WDSU",
+          "published": "2026-12-14",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzRlRzZNaERTVWZya1lmR2ZBTGFycXVCXzJDUkRUeWpRVWFEazJfQVlaMGgzUTBoRVBoRlRkYnlTMU9tZVNCRlgtd0gtbVNFdzh1TUpOTUhkaUJfMWZTLXFIWHU4VHVPWUZ0M3N3S0x6N0hESnFVOFN1X2ZqcHJvdg?oc=5"
+        },
+        {
+          "title": "Hwasong-20: What to Know About North Korea’s Newest ICBM",
+          "source": "The Defense Post",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTC05WjR1a2pYLTJXenFxRXRrSTBONzNjRTNnejBVYmNjMzgtRE5jQWhIcVVZT19NazFDdmpVTlRWNVowbTR1cTFwUlhNcVNXQm5SeGJGWXo2ZVRya0lINlh2ZWM4NWZLdHhobw?oc=5"
+        }
+      ],
+      "news_query": "exactly North Korea tests",
+      "forecast": {
+        "probability": 0.45,
+        "reasoning": "I confirmed ballistic missile launches on Dec 9, Dec 10 and Dec 16, and reports called Dec 16 the third day of launches in about a week, which fits a count of exactly three. However, unreported qualifying tests around Dec 14–15, or a launch around the year-end party plenum, would push the count above three. My searches found nothing after Dec 16."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:41Z",
+        "crowd": 0.71,
+        "best_bid": 0.7,
+        "best_ask": 0.72,
+        "volume": 12109,
+        "liquidity": 12094,
+        "fee_rate": 0.0
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "8013254",
+      "event_id": "1607938",
+      "event_title": "What will be the #2 US Netflix show this week? (December 29)",
+      "option": "Emily in Paris: Season 6",
+      "question": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
+      "rules": "Netflix is expected to update its Top 10 TV shows list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #2 US Netflix show. Shows will be primarily ranked by chart ranking. If two or more shows are tied on chart ranking, ties will be broken by alphabetical order of the shows' listed titles. This market will resolve to the show that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views in the United States, as reported by Netflix for TV shows.\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+      "topic": "Entertainment",
+      "end_date": "2026-12-30T04:59:00Z",
+      "url": "https://polymarket.com/event/what-will-be-the-2-us-netflix-show-this-week-december-29",
+      "snapshot": {
+        "time": "2026-12-28T02:46:33Z",
+        "crowd": 0.95,
+        "best_bid": 0.938,
+        "best_ask": 0.962,
+        "volume": 10352,
+        "liquidity": 3098,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Emily in Paris Season 6: The Final Chapter Is Now Streaming",
+          "source": "Netflix",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjYxS3lPUS1LYjlWcS1tczdmOFhEOWlqSXBRVk84NzNGQ3NIdUhka2VfZlE4Vm1Iel9kQTd5Qk9BR0tZZE9BU0NsXzVXRF9jQmNCWlNBR2ZVX18yQlZha2RCYkF3MllpdlNfVTVRNENIU01Ob19DWVdOU0hOVWJpRi1SQWFwR1JwUm13eU5B?oc=5"
+        },
+        {
+          "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+          "source": "Variety",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnc1NEVQNWFoUHMtWTZDSzFheU5QRkxOajJtcmZKaW9aNmdkZms5RGRYWjBjWkZSa1VSYTBEUERGMzVXUHo2akkxTzh2TFpLTmFvRU5YazF5ZjZwVVpCT2RUdzFnWmVFalMxMjdlQzhlWGgwaThHdUE0STZzcTFyR2JHR0RXd0E2OWhKeV9QUkZOVU9GMnc?oc=5"
+        },
+        {
+          "title": "‘Emily in Paris’ Season 6 Episode Titles Tease an Adventure-Filled, 'Mamma Mia!' Inspired Final Season",
+          "source": "What's on Netflix",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzZlb21WR1QxLVYtQjZUWklDUHNsa20xWUh6M3BOaEVheHlzZGRmY1RVVTVEdWMzTmNTQVhJRHdKRElIYXRSMnJqR1NFN2Z3MHpzV2psU0ZrNjFMVUpQdkY5TTRnMUNITDVDZ3hyU3c1bGlXeFEwRTZja0FMQU1JSVd2WGNjRE56OVlKQWQ5cTdPa0YxWVJteFlaMHJaZFNtOTNWZl90YUhSZzZDNDVxUTkyTGNXU09NR3Z2OEs0OS1Dam1vWVVta2gyaklPb0pz?oc=5"
+        },
+        {
+          "title": "Every thought I had watching ‘Emily In Paris’ season six",
+          "source": "Girl Culture | Caroline Siede",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tTXlERWRvaWk1a1ZyeHRVTl9OZGZ3dnBNQ3BnQ091ZzJWTmZFdmpwTnlQRWg1RHoxekJLRW8tT01PS1B5bEI4RVR1Y2pXZ0g2VVdRN1g4Q2luWmlvdmhBZHVVOGRqYkhpT0F1YUxVaVhOMFpEQm4tbldMRlZ0Zw?oc=5"
+        },
+        {
+          "title": "If You Already Miss 'Emily in Paris,' Watch These Series Next for More Hijinks and Fashion Inspo",
+          "source": "Marie Claire",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DODJUS0VpTTlZY3dqcDU5WTZ4OGl2eEdLTGR0ZXZlMlRpUkhxQTFFb0RyeHRXSWZZSEtHN18wTk9aS1MxREpkTkUwN3RRRWwxaEVRXzA2dmU5UnFfRjc0Y3RvYWU3ZWFqdUJzd2w2anpEVmxHclQ3RjRuQQ?oc=5"
+        },
+        {
+          "title": "When does Emily in Paris season 6 come out on Netflix? (release time by time zone)",
+          "source": "Netflix Life",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMktfV0hYNGVJaGkzOWVZQWlFN1BncHpYSjFfSHBIZ0hia29BQld0VXc2RndTV3N5S0RhM1VsR0RGeUU5Y3pvS2U1b0ItT2E5NkQ3bFZ4TjBXbXBiN183Q3lnOGxDYUhXTlJvemRLdmtyclpJRjU4VXF1Y0d4RG5OVmVCMlZkaW5XUUNJbkJxMVNoQmhkQUQtM0tQMjFSOWR1Tmc?oc=5"
+        }
+      ],
+      "news_query": "Emily Paris Season US Netflix show",
+      "forecast": {
+        "probability": 0.35,
+        "reasoning": "Emily in Paris was the #1 US daily show on Dec 26–27 but only had four days (from Dec 24) in the Dec 21–27 week. Raising the Cannons and The Murder of JonBenét Ramsey had full weeks and were nearly tied in US daily-chart points (69 vs 66). Emily could finish #1 thanks to its strong debut days, or #2–3 because of the shorter window, so #2 is plausible but not the most likely outcome."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-28T02:49:41Z",
+        "crowd": 0.95,
+        "best_bid": 0.938,
+        "best_ask": 0.962,
+        "volume": 10352,
+        "liquidity": 2641,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01BGaD7XqWzweutuyAfWFE7e",
+  "forecast_at": "2026-12-28T02:49:40Z",
+  "usage": {
+    "input_tokens": 10,
+    "output_tokens": 9271,
+    "web_searches": 11,
+    "cache_write_tokens": 40267,
+    "cache_read_tokens": 52678
+  },
+  "cost_usd": 0.3087,
+  "research": {
+    "searches": [
+      "Canada December CPI forecast economists 2026",
+      "Munich weather forecast December 29",
+      "North Korea missile launch December 2026",
+      "Netflix top 10 Raising the Cannons Emily in Paris week",
+      "Ornn H100 index price",
+      "Wetter München Dienstag 29. Dezember Höchstwerte",
+      "Murder of JonBenét Ramsey Netflix million views week top 10",
+      "Canada CPI December 2026 preview gasoline base effect",
+      "US sanctions China Treasury December 2026",
+      "FlixPatrol Netflix top 10 United States TV shows December 27 2026",
+      "North Korea cruise missile launch late December 2026"
+    ],
+    "sources": [
+      {
+        "url": "https://global.morningstar.com/en-ca/economy/canadian-inflation-picks-up-december-making-2026-year-long-rate-hold-more-likely",
+        "title": "Canadian Inflation Picks Up in December, Making 2026 Year-Long Rate Hold More Likely",
+        "age": "237 days ago"
+      },
+      {
+        "url": "https://www.byteseu.com/2606386/",
+        "title": "Preview: Due January 18 - Canada December CPI - Bytes Europe",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/weekly-economic-watch.pdf",
+        "title": "Weekly Economic Watch - December 18, 2026",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://tiomarkets.com/article/canada-cpi-preview-november-2026",
+        "title": "Canada CPI Report Preview: Will Monthly CPI Dip 0.3%?",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://advisoranalyst.com/2026/11/15/low-conviction-high-stakes-rbc-economics-flags-the-pipeline-risk-in-canadas-final-pre-december-cpi.html/",
+        "title": "Low Conviction, High Stakes: RBC Economics Flags the Pipeline Risk in Canada’s Final Pre-December CPI",
+        "age": "43 days ago"
+      },
+      {
+        "url": "https://ca.finance.yahoo.com/news/inflation-in-canada-up-more-than-expected-in-december-but-core-measures-cool-160707447.html",
+        "title": "Inflation in Canada up more than expected in December, but core measures cool",
+        "age": "342 days ago"
+      },
+      {
+        "url": "https://www.investmentexecutive.com/news/research-and-markets/economists-expect-inflation-held-steady-in-december-despite-tax-holiday-disruption/",
+        "title": "Economists expect inflation held steady in December despite ‘tax holiday’ disruption - Investment Executive",
+        "age": "241 days ago"
+      },
+      {
+        "url": "https://www.lines.com/prediction-markets/economy/canada-annual-inflation-2026",
+        "title": "Canada Annual Inflation 2026: Will It Hit 3.5-3.9%?",
+        "age": "247 days ago"
+      },
+      {
+        "url": "https://kpmg.com/ca/en/insights/2026/11/kpmg-canada-fall-economic-outlook.html",
+        "title": "Fall 2026 economic outlook",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+        "title": "Economists expect Bank of Canada hold as inflation falls to 2.4%",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://world-weather.info/forecast/germany/munich/29-december/",
+        "title": "December 29 Weather in Munich: Detailed Weather Forecast for December 29 in Munich, Bavaria, Germany",
+        "age": null
+      },
+      {
+        "url": "https://www.timeanddate.com/weather/germany/munich/ext",
+        "title": "Munich, Bavaria, Germany 14 day weather forecast",
+        "age": "302 days ago"
+      },
+      {
+        "url": "https://temperatures.com/weather/munich/forecast",
+        "title": "Munich, Germany 14-Day Weather Forecast",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://www.yr.no/en/forecast/daily-table/2-2867714/Germany/Bavaria/Upper%20Bavaria/Munich",
+        "title": "Long term weather forecast for Munich",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.weathertab.com/en/c/12/federal-republic-of-germany/bavaria/munich/",
+        "title": "December 2026 Daily Weather Forecast for Munich, Bavaria",
+        "age": null
+      },
+      {
+        "url": "https://www.meteoprog.com/weather/Munich/month/december/",
+        "title": "December weather in Munich ≡ Weather forecast in Munich (Germany) in December 2026",
+        "age": null
+      },
+      {
+        "url": "https://worldweatherai.com/en/weather/germany/munich/monthly/december",
+        "title": "December weather in Munich, Germany, early and late December 2026",
+        "age": null
+      },
+      {
+        "url": "https://www.weather25.com/europe/germany/bavaria/munich?page=month&month=December",
+        "title": "Munich weather in December 2026",
+        "age": null
+      },
+      {
+        "url": "https://www.wunderground.com/forecast/de/munich",
+        "title": "Munich, DE 10-Day Weather Forecast",
+        "age": "515 days ago"
+      },
+      {
+        "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea",
+        "title": "North Korea Again Launches Ballistic Missile Toward the Sea",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.nbcnews.com/world/north-korea/north-korea-fires-ballistic-missile-sea-third-weapons-test-week-rcna614885",
+        "title": "North Korea fires ballistic missile into sea in third weapons test this week",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.clickondetroit.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
+        "title": "North Korea fires ballistic missiles two days in a row",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.whio.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+        "title": "North Korean launches a ballistic missile toward the sea - WHIO TV 7 and WHIO Radio",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.wsoctv.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+        "title": "North Korean launches a ballistic missile toward the sea - WSOC TV",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
+        "title": "North Korea Fires Ballistic Missiles a Week After Kim’s China Trip",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.news4jax.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.wric.com/news/u-s-world/ap-north-korea-again-launches-ballistic-missile-toward-the-sea/",
+        "title": "North Korea again launches ballistic missile toward the sea",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 26, 2026",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/top10/netflix/",
+        "title": "TOP 10 on Netflix in the World on December 27, 2026 • FlixPatrol",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.netflix.com/tudum/articles/top-10-december-14-2026",
+        "title": "Top 10 Movies and Shows on Netflix: Week of December 14, 2026 - Netflix Tudum",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://lookpredicts.com/netflix/title/lioness/",
+        "title": "Lioness · LookPredicts",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://movified.co/netflix-us-44-new-titles-cliff-booth/",
+        "title": "Netflix US Drops 44 New Titles; Cliff Booth Is the Big One",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/top10/streaming/canada/",
+        "title": "TOP 10 on Streaming in Canada on December 27, 2026 • FlixPatrol",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-18-2026",
+        "title": "What to Watch on Netflix: December 18, 2026",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/tv/articles/3-best-netflix-series-binge-210018007.html",
+        "title": "3 Best New Netflix Series To Binge-Watch This Weekend (December 25–27, 2026)",
+        "age": "2 days ago"
+      },
+      {
+        "url": "http://www.thefutoncritic.com/showatch/emily-in-paris/",
+        "title": "Shows A-Z - Emily in Paris on netflix",
+        "age": null
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/tv/articles/brand-netflix-series-called-one-053548660.html",
+        "title": "Brand New Netflix Series, Called One of the Best Shows to Binge This Week, Becomes the No. 1 Show Two Days After Its Debut",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets/h100-sxm",
+        "title": "H100 Price: $2.63/hr (Dec 20, 2026)",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/markets",
+        "title": "GPU Price Index: H100, H200, B200 & A100 Rental Prices",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://explainx.ai/blog/nvidia-gpu-rental-prices-fall-ornn-b300-31-percent-peak-claimed-vs-verified-december-2026",
+        "title": "GPU Rental Prices Falling? B300 \"-31%\" Claim Checked",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://data.ornn.com/preview",
+        "title": "H100 Price Index: Live GPU Prices (OCPI)",
+        "age": null
+      },
+      {
+        "url": "https://www.cenetcapital.com/blog/h100-price",
+        "title": "H100 Price: $24,400 to Own, $2.73 an Hour to Rent. Which Is Cheaper?",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://cryptorank.io/price/the-ornn-h-100-compute-derivatives",
+        "title": "The Ornn H100 Compute (Derivatives) Price",
+        "age": "216 days ago"
+      },
+      {
+        "url": "https://startpolymarket.com/guides/polymarket-compute-futures/",
+        "title": "Compute Futures: Trade GPU Rental Prices on Polymarket",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://gpusmith.com/articles/en/h100-rental-price-index-methodology-comparison",
+        "title": "H100 Rental Price Index Compared: Methodology Ledger",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.cloudzero.com/blog/h100-gpu-cost/",
+        "title": "Nvidia H100 price in 2026: buy, rent, and what Blackwell did to the market",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://cryptorank.io/price/the-ornn-h-100-compute-derivatives/analytics",
+        "title": "The Ornn H100 Compute (Derivatives) Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
+        "age": null
+      },
+      {
+        "url": "https://14-tage-wettervorhersage.de/wetter/muenchen/vorhersage/178086/",
+        "title": "Wetter München: 14 Tage",
+        "age": "139 days ago"
+      },
+      {
+        "url": "https://www.wetteronline.de/wetter/muenchen",
+        "title": "Wetter München - aktuelle Wettervorhersage von WetterOnline",
+        "age": "2198 days ago"
+      },
+      {
+        "url": "https://www.muenchen.de/freizeit/wetter-aktuell-muenchen",
+        "title": "Wetter München: 3-Tage-Vorhersage & aktuelle Aussichten - muenchen.de",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://oneweather.org/de/m%C3%BCnchen/30_tage/",
+        "title": "30 tage wetter München",
+        "age": null
+      },
+      {
+        "url": "https://www.fanbolt.com/194267/melissa-mccarthys-the-murder-of-jonbenet-ramsey-is-now-netflixs-most-watched-series/",
+        "title": "Melissa McCarthy's 'The Murder of JonBenét Ramsey' Is Now Netflix's Most-Watched Series - FanBolt",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://movieweb.com/the-murder-of-jonbenet-ramsey-netflix-streaming-december-2026/",
+        "title": "Netflix's New 6-Part Thriller Series Scores 100 Million Hours Viewed in Just Two Weeks",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/",
+        "title": "Netflix Top 10s: JonBenét Ramsey Hits No. 1, 'Give Me Some Sugah' Surprises, 'Unaccustomed Earth' Misses",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://particle.news/story/the-murder-of-jonbent-ramsey-tops-netflix-after-52-view-surge",
+        "title": "Particle: The Murder of JonBenét Ramsey Tops Netflix After 52% View Surge",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/news/5091130908802-melissa-mccarthy-s-the-murder-of-jonben-t-ramsey-is-now-netflix-s-most-watched-series",
+        "title": "Melissa McCarthy’s ‘The Murder of JonBenét Ramsey’ Is Now Netflix’s Most-Watched Series - NewsBreak",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.channelcanada.com/streaming-tv/netflix/netflix-top-10-week-of-december-14-the-murder-of-jonbenet-ramsey-rises-to-the-no-1-spot-in-this-weeks-top-10/",
+        "title": "Netflix Top 10: Week of December 14 - The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10 - Channel Canada",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://kantan.news/news/the-murder-of-jonbenet-ramsey-reaches-top-of-netflix-charts-with-52-increase-in-views",
+        "title": "The Murder of JonBenét Ramsey Reaches Top of Netflix Charts with 52% Increase in Views",
+        "age": "5 days ago"
+      },
+      {
+        "url": "http://www.thefutoncritic.com/ratings/2026/12/22/netflix-top-10-week-of-december-14-the-murder-of-jonbenet-ramsey-rises-to-the-no-1-spot-in-this-weeks-top-10-118120/20261222netflix01",
+        "title": "Ratings - Netflix Top 10: Week of December 14 - \"The Murder of JonBenet Ramsey\" Rises to the No. 1 Spot in This Week's Top 10",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://ppc.land/netflix-viewers-spent-66-6-million-hours-on-the-jonbenet-ramsey-case/",
+        "title": "Netflix viewers spent 66.6 million hours on the JonBenét Ramsey case",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://bestcanadianstocks.ca/news/bank-of-canada-december-2026-decision-preview/",
+        "title": "Bank of Canada December 9 Decision: Core Inflation at 1.8%",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-cpi-19-january-2026.html",
+        "title": "Canada: Uptick in December Inflation as Last Year’s GST/HST Holiday Pushed Up Food Price Growth - Desjardins",
+        "age": "342 days ago"
+      },
+      {
+        "url": "https://www.canadianmortgagetrends.com/2026/12/canadian-inflation-decelerates-to-2-4-as-gasoline-prices-fall/",
+        "title": "Canadian inflation decelerates to 2.4% as gasoline prices fall - CMT News",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://ca.finance.yahoo.com/news/canadas-inflation-rate-accelerates-2-140328329.html",
+        "title": "Canada's inflation rate accelerates to 2.4%",
+        "age": "342 days ago"
+      },
+      {
+        "url": "https://global1.news/chinas-expanding-counter-sanctions-regime-is-blunting-us-economic-power",
+        "title": "China’s Expanding Counter-Sanctions Regime Is Blunting US Ec - Global 1 News",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://www.archynewsy.com/china-warns-threats-cuba-sanctions-11-entities-five-individuals/",
+        "title": "China Warns US Over Threats to Cuba After US Sanctions 11 Entities and Five Individuals - Archynewsy",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://thecompanychronicle.com/story/us-china-business-advisory-six-state-council-decrees-asset-seizures-exit-bans-december-1-2026",
+        "title": "US warns American firms that doing business in China now risks asset seizures and exit bans",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://www.treasury.gov/ofac/downloads/sdnlist.pdf",
+        "title": "OFFICE OF FOREIGN ASSETS CONTROL Specially Designated Nationals and Blocked",
+        "age": "10 days ago"
+      },
+      {
+        "url": "https://casrai.org/news/us-state-department-dhs-ustr-china-business-advisory-export-controls-2026",
+        "title": "US China Business Advisory: Export Control Risks — CASRAI",
+        "age": "26 days ago"
+      },
+      {
+        "url": "https://www.washingtontimes.com/news/2026/oct/23/treasury-seeks-new-restrictions-us-security-linked-funding-china/",
+        "title": "Treasury seeks new restrictions on U.S. security-linked funding in China",
+        "age": "60 days ago"
+      },
+      {
+        "url": "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://home.treasury.gov/news/press-releases/sb0705",
+        "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
+        "title": "Sanctions Programs and Country Information",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/weekly-sanctions-update-december-14-2026.html",
+        "title": "Weekly Sanctions Update: December 14, 2026",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/top10/",
+        "title": "TOP 10 on Streaming in the World on December 27, 2026 • FlixPatrol",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/calendar/top/tv-shows/streaming/2026-12/",
+        "title": "Top TV Shows on Streaming in December, 2026 • FlixPatrol",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/top10/streaming/world/2026-12-26/",
+        "title": "TOP 10 on Streaming in the World on December 26, 2026 • FlixPatrol",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://flixpatrol.com/calendar/popular/titles/netflix/2026-12/",
+        "title": "Popular Titles on Netflix in December, 2026 • FlixPatrol",
+        "age": null
+      },
+      {
+        "url": "https://flixpatrol.com/calendar/popular/tv-shows/streaming/2026-12/",
+        "title": "Popular TV Shows on Streaming in December, 2026 • FlixPatrol",
+        "age": "350 days ago"
+      }
+    ],
+    "flagged": [
+      "Compute Futures: Trade GPU Rental Prices on Polymarket"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}
