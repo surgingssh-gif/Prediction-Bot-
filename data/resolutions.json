@@ -2288,5 +2288,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-29T00:14:47Z",
     "question": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?"
+  },
+  "8013237": {
+    "outcome": 1,
+    "resolved_at": "2026-12-29T22:01:06Z",
+    "question": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?"
+  },
+  "8013254": {
+    "outcome": 1,
+    "resolved_at": "2026-12-29T22:01:26Z",
+    "question": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?"
   }
 }
