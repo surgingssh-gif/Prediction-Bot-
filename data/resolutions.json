@@ -2278,5 +2278,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-28T05:08:11Z",
     "question": "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?"
+  },
+  "7967464": {
+    "outcome": 0,
+    "resolved_at": "2026-12-29T00:14:56Z",
+    "question": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?"
+  },
+  "7967472": {
+    "outcome": 0,
+    "resolved_at": "2026-12-29T00:14:47Z",
+    "question": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?"
   }
 }
