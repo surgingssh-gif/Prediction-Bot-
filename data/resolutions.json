@@ -2298,5 +2298,10 @@
     "outcome": 1,
     "resolved_at": "2026-12-29T22:01:26Z",
     "question": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?"
+  },
+  "8066256": {
+    "outcome": 0,
+    "resolved_at": "2026-12-29T23:44:48Z",
+    "question": "Will the highest temperature in Munich be 9°C on December 29?"
   }
 }
