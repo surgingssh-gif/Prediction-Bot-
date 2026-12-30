@@ -2303,5 +2303,20 @@
     "outcome": 0,
     "resolved_at": "2026-12-29T23:44:48Z",
     "question": "Will the highest temperature in Munich be 9°C on December 29?"
+  },
+  "7397287": {
+    "outcome": 1,
+    "resolved_at": "2026-12-30T17:01:40Z",
+    "question": "NATO downs another Russian drone by December 31?"
+  },
+  "8085555": {
+    "outcome": 0,
+    "resolved_at": "2026-12-30T15:26:51Z",
+    "question": "Will the highest temperature in Tokyo be 11°C on December 30?"
+  },
+  "8085575": {
+    "outcome": 0,
+    "resolved_at": "2026-12-30T16:26:41Z",
+    "question": "Will the highest temperature in Shanghai be 12°C on December 30?"
   }
 }
