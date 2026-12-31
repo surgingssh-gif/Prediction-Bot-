@@ -1,0 +1,232 @@
+{
+  "run_id": "2026-12-31",
+  "date": "2026-12-31",
+  "created_at": "2026-12-31T00:58:59Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 16,
+      "Entertainment": 1,
+      "Science": 1,
+      "Tech": 1
+    },
+    "picked": 4
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (434 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.245 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 9 times out of 41.\n    10-30%: it happened 50 times out of 146.\n    30-70%: it happened 85 times out of 179.\n    70-90%: it happened 40 times out of 64.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?\" You said 5%; it happened.",
+  "questions": [
+    {
+      "market_id": "8028124",
+      "event_id": "1613144",
+      "event_title": "ISM Services PMI - December 2026",
+      "option": "54.0–54.9",
+      "question": "Will ISM Services PMI be between 54.0 and 54.9 in December?",
+      "rules": "This is a market about the ISM Services Purchasing Managers' Index (PMI) for December 2026, as reported by the Institute for Supply Management (ISM). A reading above 50 indicates expansion in the services sector relative to the previous month; a reading below 50 indicates contraction.\n\nThis market will resolve to the bracket containing the ISM Services PMI for December 2026 according to the monthly ISM Services PMI Report On Business.\n\nThe resolution source for this market will be the ISM Services PMI Report On Business released for December 2026 (https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/), currently scheduled to be released on January 7, 2027, at 10:00 AM ET. Resolution of this market will take place upon release of the aforementioned data.\n\nNote: although ISM describes the PMI reading using the term \"percent\" in its official release (e.g., \"The Services PMI registered 53.6 percent\"), the PMI is a diffusion index, not a true percentage. For the purposes of this market, the PMI reading will be treated as a plain numerical value, consistent with how the index is universally quoted in financial markets.\n\nNote: The ISM Services PMI is reported to one decimal point. Thus, this is the level of precision that will be used when resolving this market.\n\nIf ISM does not release the relevant figures on the scheduled date, this market may remain open until the scheduled release time of the next ISM Services PMI report (https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.",
+      "topic": "Economy",
+      "end_date": "2027-01-07T15:00:00Z",
+      "url": "https://polymarket.com/event/ism-services-pmi-december-2026",
+      "snapshot": {
+        "time": "2026-12-31T00:58:57Z",
+        "crowd": 0.24,
+        "best_bid": 0.23,
+        "best_ask": 0.25,
+        "volume": 11000,
+        "liquidity": 4973,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "ISM Services PMI on 7 January 2027: Can the Nine-Month High of 55.8 Hold?",
+          "source": "Admirals",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0hBUXFmUENYYnBFTWc5Rld5cEQxd1RpWDV5SllqMHdFV0RSdXhaUTB3WnBXa0ktMXJkMHJ5RnJnUHNEVGFXV1pXRmdWLXJmN2NkcjNicGpuS2tRMjVyV2VxUVN6dUpVSHpMVENJWFlvaUF1ZXFpSV80WlRUbEt6a3hZYXk2TGVibmw0eThjOTFGSW8?oc=5"
+        }
+      ],
+      "news_query": "ISM Services PMI | ISM Services PMI December economists forecast"
+    },
+    {
+      "market_id": "8056086",
+      "event_id": "1621320",
+      "event_title": "How many 5.5 or above earthquakes worldwide December 28 - January 3?",
+      "option": "≤6",
+      "question": "Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?",
+      "rules": "This market will resolve according to the total number of earthquakes with a magnitude of 5.5 or higher that occur anywhere on Earth between December 28, 2026, 12:00 AM UTC and January 3, 2027, 11:59 PM UTC.\n\nThe resolution source for this market is the United States Geological Survey (USGS) Earthquake Hazards Program, with the minimum magnitude set to 5.5 and the date parameters set to the relevant dates for this market's timeframe (https://earthquake.usgs.gov/earthquakes/search/).\n\nIf an earthquake of substantial size has occurred within this market's timeframe but not yet appeared on the resolution source, this market may remain open until 48 hours after the market's closing time, or until the earthquake in question otherwise appears on the resolution source. If such an earthquake has not appeared on the resolution source by that time, another credible resolution source will be used.\n\nThis market may not resolve until the timeframe of this market has concluded. If a qualifying earthquake has been recorded on the final day, this market may remain open for 24 hours to allow for revisions to the recorded magnitude. After 24 hours, this market will resolve according to the latest provided data.\n\nIf no earthquake data for this market's timeframe has been published on the resolution source by 48 hours after the market's closing time, this market will resolve to the lowest bracket.",
+      "topic": "Science",
+      "end_date": "2027-01-03T23:59:00Z",
+      "url": "https://polymarket.com/event/how-many-5pt5-or-above-earthquakes-worldwide-december-28-january-3",
+      "snapshot": {
+        "time": "2026-12-31T00:58:57Z",
+        "crowd": 0.5,
+        "best_bid": 0.48,
+        "best_ask": 0.52,
+        "volume": 10350,
+        "liquidity": 2398,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Largest Earthquakes in History | Deaths, Destruction, & Aftermath",
+          "source": "Britannica",
+          "published": "2026-12-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82LUFhdDZRNkNEdDBqVnNjTDFjUlFXRXRwa1hxVzJLVFhlRWtST0tXTU45NURpVldOMUF0N04wdlpRWUlXelowMUpZdTRvajNnQmh6bFpva1N3bW9acy1SWHM4RDhLbko0a1JjRll1bG91SERBTGcxNWt5VHc5dw?oc=5"
+        },
+        {
+          "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
+          "source": "Audacy",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzNTNzJwRkNsbDZpeHB6cTl0UU1tSUJPZmtxUEhDakpERVVqX056a2QxMXpfOXJrYUxocGdfcUkwZy1GamJLNDJrZUJKeGtoOFMxNU8wbjJmbnVzQ0Z4YV9qLTFNb05QaVNqc1EzS21TZzc5R1d6VDB2cGVmbk1zM1ZJYi1uZE5kN1Rxc1RaVkpjQTBmeDFOZllfYzd0amZ6QVhSeVdtNHY?oc=5"
+        },
+        {
+          "title": "Ring of Fire Sees Consecutive Earthquakes Across Three Regions",
+          "source": "조선일보",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWENhekdST1pKOTFDajE3ZU9SYjVqU3pFa3lYdDVvaVdlaC1BeHhGMnhCeHBNZTAwYjd4MDRDVmlleW9pYkJVYUd2OGxDaDhuTEctYWExeERYMTFBZ2pWOExmTExEQlVwbWVEYjhRbUlPclMwdkg5T0d0OS1iTHYwRy1MZXY?oc=5"
+        },
+        {
+          "title": "Magnitude 6.0 earthquake strikes deep beneath the Argentine Andes",
+          "source": "AccuWeather",
+          "published": "2026-12-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZk1QR0xOd1dfQ3UyZjdqRWMwVTB3QW9nN0NzNlhJV1pCV2xwVVRGWW1JU0p3YjFGenFJMm1XNmRiYkUwRUw0M1RyU2pZUHZGOUR6dE5TZmsxV1FIc1ViM1NKcXlOdnZwZHZuUUdZZDBQN2FrVWtPb2FwYkRHUUFHVnJkM2g4U1J0emY0c0VsTzlBYy1VWXNRbTNFYm9paEV0YTNsRzJsMExicmFwUV83R2NqUlZNamIy?oc=5"
+        },
+        {
+          "title": "Earthquake Today: Magnitude 6.0 Quake Strikes Deep Beneath Northern Argentina, No Tsunami Flag",
+          "source": "Around Prague",
+          "published": "2026-12-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRE5ydGxKYW9wQVcwcl8xaTZYSEVpRG1XVmtCWlJHaHpNcTUxSmxoN0RCNmdNTktOZzYzdzVBQ0ItMUs4am9sRW1DUndGblRnTlUyODkzbXVZNmlnZXRlUWNRX0sxc0JPX2Yyc0VvbldUM3NROW1vSVlTcTRXZG11d01nNWZIaUNjMTNCM2tKbGJZREtGYVJkRWpaeWZvaElVVFNoTW5wYUFRVUk2dkg4bk0zdWIzU3Rn?oc=5"
+        },
+        {
+          "title": "Three earthquakes strike Southern California",
+          "source": "Jagonews24",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZG1ueDhONm5LOHhJT1QxTVNHaldxNlYwaUZ2Z0lKTXQyVERUWnFfdjY2ajdmSWR0WEFQOGNsMHFqS2otZlZxcnhFbEQ2dS05cXlVTmxvdi1iMXRwbGd3S1V5N1Q?oc=5"
+        }
+      ],
+      "news_query": "earthquakes magnitude worldwide"
+    },
+    {
+      "market_id": "6390705",
+      "event_id": "1278505",
+      "event_title": "US GDP growth in Q4 2026?",
+      "option": "<1.5%",
+      "question": "Will US GDP growth in Q4 2026 be less than 1.5%?",
+      "rules": "This market will resolve according to the seasonally adjusted and annualized GDP \"Advance Estimate\" release for Q4 of 2026, scheduled for January 28, 2027.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThe GDP release will be made available here: https://www.bea.gov/data/gdp/gross-domestic-product\n\nNote: data in the first available GDP report is labelled by the BEA as an \"Advance Estimate\". The data found in the advance estimate will be used to resolve this market. Data may be revised during the following quarter or as a part of the next estimate's publication, however any revisions to GDP report data made after the release of the advance estimate will not be considered for this market's resolution.\n\nIf the advance estimate is not released, this market will resolve based on the first officially published figure for real GDP for the specified quarter (e.g., the ‘second’ or ‘third’ estimate, etc.), as reported by the BEA. If no official estimate is released by the date the next quarter's advanced estimate is scheduled to be published, this market will resolve based on the most recent previous figure released by the BEA.",
+      "topic": "Economy",
+      "end_date": "2027-01-29T04:59:00Z",
+      "url": "https://polymarket.com/event/us-gdp-growth-in-q4-2026",
+      "snapshot": {
+        "time": "2026-12-31T00:58:57Z",
+        "crowd": 0.63,
+        "best_bid": 0.62,
+        "best_ask": 0.64,
+        "volume": 24819,
+        "liquidity": 14178,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "US third-quarter GDP growth unrevised at 4.3%",
+          "source": "Reuters",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5"
+        },
+        {
+          "title": "U.S. GDP Growth in Q3 Unrevised in Third Estimate",
+          "source": "Haver Analytics",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXdDODN2Wmo4QmpUY19URzB1dlBEZHJtQ0NFbTAxNU5NYkY2OTg4LUhPMGRuYjItVWRYcm9ZR3dxQ2hBZVJOTlNzNXk1Q2k5ZzZOY3gwWDBhVTZRRkRLRWFJVGtPNlYtaVI3a3o2WWpoRXZpNlhWYVJ1NmwtZzVlVmJOeEtvdw?oc=5"
+        },
+        {
+          "title": "US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down - Business News",
+          "source": "immigration-analytics.com",
+          "published": "2026-12-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw?oc=5"
+        },
+        {
+          "title": "GDP impact on restaurants | Research",
+          "source": "National Restaurant Association",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGxlQ2xKczQzSmJncVpvS2dLVlJwUEpSV0xWQXNNTHlMZ2JvUHc3VmFzMXJUZG0zblFFZ1l6T2ZXSFpqazh1VDBBNW5yV3VCd05KMFdZQXAwaEM3ZmYtR0x0SkgtZ0dWeHMyODZfR0ZJem85V3Z0a2dGM1RpZkNsbU50d1pJdU01cWl5OXB3VlM2dzVFak5RU0dWekhoRGRMVVNCSVZ6RQ?oc=5"
+        },
+        {
+          "title": "Q3 GDP Third Estimate: Real GDP At 4.3%",
+          "source": "Advisor Perspectives",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTNFaHlJWEVQNjRPTXFzVGhYQ2phcWtJN19fQl9KMWR3Tl9CQ0hLSTVOYUZ3VTRhXzVGaHNtT2JPMlVvVk43OFpTUjBYMVZQalk3akxTQk1SRnpXYjItZkZEQzlGUUxjNV9zWEZUempvNEduWG10aWlLd01xcEhndmY5TF9TVU9fcW01OEgxSlA5QjdHemJ1d2ZRWDRZQkdhendJTHo4cDJQdHRYeUZJMw?oc=5"
+        },
+        {
+          "title": "2027 economic forecast: GDP, interest rates and AI investment",
+          "source": "LP Gas Magazine",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pDeFU5US0yVlpqS2pTVVlTUmhLUV9kVHhrSVdPVzlnd2VOWjBob0RKZVFjX2NDUFZQWU5sUGJERWdKb1dsd1p4cnJzb2UzN1BxVDdVamlWQVBSVWNJVTZrX1lFa2QydFZWTFFWaWdRdlJGRWxzU0Z1cEY3czNrR1Rkd3J1UmxHMkU5NVg3Zlk5VlA1?oc=5"
+        }
+      ],
+      "news_query": "US GDP growth | US GDP growth economists forecast"
+    },
+    {
+      "market_id": "6404208",
+      "event_id": "1280517",
+      "event_title": "Bank of Canada Decision in January?",
+      "option": "No Change",
+      "question": "Will the Bank of Canada make no change to the target for the overnight rate at the January interest rate announcement?",
+      "rules": "This market will resolve according to the change in basis points in the target for the overnight rate resulting from the January 2027 interest rate announcement of the Bank of Canada, relative to the level it was prior to this announcement.\n\nThe resolution source will be official information from the Bank of Canada, including the statement or release from its January 2027 interest rate announcement, scheduled for January 27, 2027, as listed on the official Bank of Canada calendar (https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/#target-dates). This market may resolve as soon as the statement or release of the Bank of Canada resulting from its January 2027 interest rate decision with relevant data is issued. \n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound. \n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases of any size.\n\nIf the specified announcement is postponed to a date and time before the start of the next scheduled announcement, this market will resolve based on the outcome of that postponed announcement.  If the specified announcement is cancelled, or postponed such that no decision is announced by the start of the next scheduled announcement, this market will resolve to the “No Change” bracket. Emergency changes to the specified rate not resulting from the specified announcement will not be considered.",
+      "topic": "Economy",
+      "end_date": "2027-01-27T23:59:00Z",
+      "url": "https://polymarket.com/event/bank-of-canada-decision-in-january-2027",
+      "snapshot": {
+        "time": "2026-12-31T00:58:57Z",
+        "crowd": 0.925,
+        "best_bid": 0.92,
+        "best_ask": 0.93,
+        "volume": 33347,
+        "liquidity": 41953,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Prime Rate in Canada",
+          "source": "Ratehub.ca",
+          "published": "2026-12-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JNXJkWVJTZXk0b3ZRWlJOWTlRbXBvVHNwNVNyeHVmT1M0d1FyRVFGeXRCQXFvVHMxZ1ROZ0Z1SzFxTkZmVWJFWg?oc=5"
+        },
+        {
+          "title": "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?",
+          "source": "arabcanadanews.ca",
+          "published": "2026-12-24",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEFCMlViVkhFdmpCZjVoNFQ2SlFpdVRBWTY4TW53V2NfdjlfYm1BRTZTRDZuTndLVHBsbXRlV2ZNNFRHLTVmZm12UFU3Vm9INnJBbUFCSEREX09IUEtuU3RHaTRqVVIyb0VUb25HbnNmODRjaWpMUTZoS25xU1Q5Wi1hMjVQT2I4VHRpZ09zVjkwOE4wRG1oQWFUOXpWX1VMNHVhYnJWc2hfOTdPMVN2NDZpOHBUQ0h5elhOY09iMHpKekdw?oc=5"
+        },
+        {
+          "title": "Find the best 5-year fixed mortgage rates in Canada",
+          "source": "Ratehub.ca",
+          "published": "2026-12-28",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44NnlYR3NOVlVRTEVEb1pra0R2RWI2TWdQa3FjYVBtTTFjcnRNTExrZmNlbmxmMHZ0OVFKdThIRERUcnNCdWpxOGpJREdpUU5BY1FWbkJfamZqLUZmeWNsZzdFNWpXQQ?oc=5"
+        },
+        {
+          "title": "Canada Wholesale Sales Rose an Estimated 1.3% in November",
+          "source": "JournalArta",
+          "published": "2026-12-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmtPUF9KT09OOFFjdHV0Z2t4Um1CYWN5WTgzeDlEcHFqQXlQendhSXZkRHp3WUdrbGRWVVhSZDVYUDB1aEJ4TzRYRTNfNlFNaGw4NXBUakIzaWtyVlczYy0zTTJCVUpJLUVQMWY4NnBzQ3RuUzJldWdraVhhZ1hkMFBtWExsdDFtM2w5S3MtaUlza3h1Szd1akxVUQ?oc=5"
+        }
+      ],
+      "news_query": "Bank Canada change target overnight rate interest | Bank Canada change target overnight rate economists forecast"
+    }
+  ],
+  "batch_id": "msgbatch_01K8q4J4sVrho9DcJJMswh8w"
+}
