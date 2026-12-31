@@ -44,7 +44,22 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0hBUXFmUENYYnBFTWc5Rld5cEQxd1RpWDV5SllqMHdFV0RSdXhaUTB3WnBXa0ktMXJkMHJ5RnJnUHNEVGFXV1pXRmdWLXJmN2NkcjNicGpuS2tRMjVyV2VxUVN6dUpVSHpMVENJWFlvaUF1ZXFpSV80WlRUbEt6a3hZYXk2TGVibmw0eThjOTFGSW8?oc=5"
         }
       ],
-      "news_query": "ISM Services PMI | ISM Services PMI December economists forecast"
+      "news_query": "ISM Services PMI | ISM Services PMI December economists forecast",
+      "forecast": {
+        "probability": 0.23,
+        "reasoning": "November's ISM Services PMI was 55.8, a nine-month high, against a 12-month average of 54.5. The index typically moves 1.5-2 points a month and tends to drift back toward its average, so a December reading near 55 is the most likely outcome. A one-point-wide bracket like 54.0-54.9 catches only a minority of the likely range."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-31T03:38:05Z",
+        "crowd": 0.24,
+        "best_bid": 0.23,
+        "best_ask": 0.25,
+        "volume": 11000,
+        "liquidity": 6751,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
     },
     {
       "market_id": "8056086",
@@ -109,7 +124,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZG1ueDhONm5LOHhJT1QxTVNHaldxNlYwaUZ2Z0lKTXQyVERUWnFfdjY2ajdmSWR0WEFQOGNsMHFqS2otZlZxcnhFbEQ2dS05cXlVTmxvdi1iMXRwbGd3S1V5N1Q?oc=5"
         }
       ],
-      "news_query": "earthquakes magnitude worldwide"
+      "news_query": "earthquakes magnitude worldwide",
+      "forecast": {
+        "probability": 0.33,
+        "reasoning": "Worldwide there are normally about 8-9 earthquakes of magnitude 5.5 or above per week. A 5.5 near Tonga on Dec 29 and a 6.0 in Argentina on Dec 30 already count, and Dec 28 was busy with eight quakes of 5.0 or above. With four days left and about 4-5 more quakes expected, staying at six or fewer is possible but less likely than not."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-31T03:38:05Z",
+        "crowd": 0.37,
+        "best_bid": 0.35,
+        "best_ask": 0.39,
+        "volume": 12039,
+        "liquidity": 2023,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
     },
     {
       "market_id": "6390705",
@@ -174,7 +204,22 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pDeFU5US0yVlpqS2pTVVlTUmhLUV9kVHhrSVdPVzlnd2VOWjBob0RKZVFjX2NDUFZQWU5sUGJERWdKb1dsd1p4cnJzb2UzN1BxVDdVamlWQVBSVWNJVTZrX1lFa2QydFZWTFFWaWdRdlJGRWxzU0Z1cEY3czNrR1Rkd3J1UmxHMkU5NVg3Zlk5VlA1?oc=5"
         }
       ],
-      "news_query": "US GDP growth | US GDP growth economists forecast"
+      "news_query": "US GDP growth | US GDP growth economists forecast",
+      "forecast": {
+        "probability": 0.55,
+        "reasoning": "The Atlanta Fed's real-time GDP tracker fell to 0.8% on Dec 23 after weak November figures on consumer spending, housing and durable goods. But in each of the first three quarters of 2026 its final reading came in about 0.7-1.3 points below the actual figure, and more data arrives before the Jan 28 release. The odds of a reading below 1.5% are therefore only modestly above even."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-31T03:38:05Z",
+        "crowd": 0.625,
+        "best_bid": 0.62,
+        "best_ask": 0.63,
+        "volume": 24819,
+        "liquidity": 17416,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
     },
     {
       "market_id": "6404208",
@@ -225,8 +270,322 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmtPUF9KT09OOFFjdHV0Z2t4Um1CYWN5WTgzeDlEcHFqQXlQendhSXZkRHp3WUdrbGRWVVhSZDVYUDB1aEJ4TzRYRTNfNlFNaGw4NXBUakIzaWtyVlczYy0zTTJCVUpJLUVQMWY4NnBzQ3RuUzJldWdraVhhZ1hkMFBtWExsdDFtM2w5S3MtaUlza3h1Szd1akxVUQ?oc=5"
         }
       ],
-      "news_query": "Bank Canada change target overnight rate interest | Bank Canada change target overnight rate economists forecast"
+      "news_query": "Bank Canada change target overnight rate interest | Bank Canada change target overnight rate economists forecast",
+      "forecast": {
+        "probability": 0.94,
+        "reasoning": "The Bank of Canada raised rates to 2.75% in October and December, and most economists (CIBC, BMO, TD, RBC) expect a pause on Jan 27. Inflation fell to 2.4% in November from 3.1% in October. Swap market pricing on Dec 29 put the chance of another hike at only about 4%, and a cut looks very unlikely given the Bank's hawkish stance."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2026-12-31T03:38:05Z",
+        "crowd": 0.93,
+        "best_bid": 0.92,
+        "best_ask": 0.94,
+        "volume": 33347,
+        "liquidity": 24151,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
     }
   ],
-  "batch_id": "msgbatch_01K8q4J4sVrho9DcJJMswh8w"
+  "batch_id": "msgbatch_01K8q4J4sVrho9DcJJMswh8w",
+  "forecast_at": "2026-12-31T03:38:05Z",
+  "usage": {
+    "input_tokens": 14,
+    "output_tokens": 3872,
+    "web_searches": 6,
+    "cache_write_tokens": 34776,
+    "cache_read_tokens": 92335
+  },
+  "cost_usd": 0.1949,
+  "research": {
+    "searches": [
+      "magnitude 5.5 earthquake December 31 2026",
+      "GDPNow fourth quarter 2026 estimate",
+      "Bank of Canada January 2027 rate decision expectations",
+      "ISM services PMI November 2026 55.8",
+      "volcanodiscovery world earthquake report December 2026 magnitude 5.5",
+      "GDPNow Q4 2026 December 23"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_earthquakes_in_2026",
+        "title": "List of earthquakes in 2026",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes-volcanoes/news/462144/Volcano-earthquake-report-2026-12-31.html",
+        "title": "Volcano Earthquake Report for Thursday, 31 December 2026",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/460462/World-earthquake-report-for-29-Dec-2026.html",
+        "title": "World Earthquake Report for Tuesday, 29 December 2026",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://earthquake.phivolcs.dost.gov.ph/",
+        "title": "Seismological Observation and Earthquake Prediction Division",
+        "age": "118 days ago"
+      },
+      {
+        "url": "https://jen.jiji.com/partners/kazinform/20261231KAZ-3f6c0a3d-70c0-4f59-9",
+        "title": "2026 in disasters: The year's deadliest earthquakes, floods and accidents",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.firenzemeteo.it/en/earthquakes/database-emsc/world-earthquakes-year-2026.php",
+        "title": "World earthquakes archive for the year. 2026",
+        "age": "110 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/457541/World-earthquake-report-for-26-Dec-2026.html",
+        "title": "World Earthquake Report for Saturday, 26 December 2026",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23888687/mag5quake-Dec-26-2026-Indonesia-Banda-Sea.html",
+        "title": "Strong mag. 5.5 earthquake - Banda Sea, 155 km north of Pulau Adonara Island, East Nusa Tenggara, Indonesia, on Saturday, Dec 26, 2026, at 09:08 pm (GMT +0)",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23885767/mag5quake-Dec-25-2026-Indonesia-Celebes-Sea.html",
+        "title": "Strong mag. 5.5 earthquake - Makassar Strait, 53 km west of Pulau Simatang Island, Sulawesi Tengah, Indonesia, on Friday, Dec 25, 2026, at 09:52 pm (GMT +0)",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://geologyscience.com/geology-news/crete-kasos-earthquake-december-2026",
+        "title": "Crete Earthquake: Magnitude 5.3 Offshore Near Kasos, Greece",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.atlantafed.org/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries",
+        "title": "Current and Past GDPNow Commentaries - Federal Reserve Bank of Atlanta",
+        "age": "149 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/economic/01751610-c505-4154-84b6-544c3174ea23/html",
+        "title": "GDPNow Tracks Q4 Growth at 1.47% as Economic Momentum Fades Fast",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/economic/d726aa8d-22c0-4db2-ae98-9a3cb7fe98dc/html",
+        "title": "Atlanta Fed GDPNow Slashes Q4 Growth Estimate to 1.51 Percent",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/economic/2265fc42-5305-43a6-80af-539166280078/html",
+        "title": "GDPNow Tracks Solid 3.1% Growth as U.S. Economy Maintains Above-Trend Momentum",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://tradingeconomics.com/united-states/gdpnow",
+        "title": "United States Atlanta Fed GDPNow",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://stockanalysis.com/news/atlanta-fed-gdpnow-q4-december-23-2026/",
+        "title": "Atlanta Fed's GDPNow model estimate of fourth-quarter GDP growth falls from 1.5% to 0.8%",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/economic/a6daec6d-9921-4c6f-bff0-15bca8cf45de/html",
+        "title": "GDPNow Tracks 2.9% Growth as Q4 Economy Maintains Above-Trend Momentum",
+        "age": "30 days ago"
+      },
+      {
+        "url": "https://kalkine.com/news/economic-news/does-the-atlanta-feds-q4-gdp-tracker-falling-to-08-signal-trouble-for-the-spdr-sp-500-etf-nysearcaspy",
+        "title": "Does the Atlanta Fed's Q4 GDP Tracker Falling to 0.8% Signal Trouble for the SPDR S&P 500 ETF (NYSEARCA:SPY)?",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://cyprus-mail.com/2026/12/30/record-imports-drive-us-trade-gap-to-new-high-threatening-fourth-quarter-growth",
+        "title": "Record imports drive US trade gap to new high, threatening fourth quarter growth",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://econotimes.com/Atlanta-Fed-GDPNow-Slides-to-0-8-for-Q4-2026-U-S-Growth-1789418",
+        "title": "Atlanta Fed GDPNow Slides to 0.8% for Q4 2026 U.S. Growth",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://ca.finance.yahoo.com/news/bank-canada-set-final-interest-090007865.html",
+        "title": "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://www.archynewsy.com/bank-of-canada-rate-decision-january-27-2027-76-chance-of-pause-announcement-at-945-a-m-et/",
+        "title": "Bank of Canada Rate Decision January 27 2027: 76% Chance of Pause, Announcement at 9:45 a.m. ET - Archynewsy",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://admiralmarkets.com/analytics/traders-blog/bank-of-canada-decision-january-2027-preview",
+        "title": "Bank of Canada Decision 27 January 2027: Hike or Pause?",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://rateprobability.com/boc",
+        "title": "BoC Rate Odds: Meeting Probabilities (Overnight Rate Target)",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+        "title": "Economists expect Bank of Canada hold as inflation falls to 2.4%",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://immigrationnewscanada.ca/new-bank-of-canada-schedule-2027/",
+        "title": "Bank Of Canada Schedule 2027 And Interest Rate Expectations",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://kalkine.ca/news/financial/when-is-the-bank-of-canadas-next-rate-decision-and-will-it-pause-after-two-straight-hikes",
+        "title": "WHEN Is the Bank of Canada's Next Rate Decision, and Will It Pause After Two Straight Hikes?",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast",
+        "title": "Bank of Canada Interest Rate Forecast: Next Meeting Probabilities",
+        "age": "13 days ago"
+      },
+      {
+        "url": "https://bankofcanadaodds.com/",
+        "title": "Bank of Canada Rate Hike & Cut Odds",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://www.nesto.ca/mortgage-basics/mortgage-rates-forecast-canada/",
+        "title": "Mortgage Rates Forecast Canada 2027-2031 - nesto.ca",
+        "age": "14 days ago"
+      },
+      {
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "title": "November",
+        "age": null
+      },
+      {
+        "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi",
+        "title": "United States ISM Services PMI",
+        "age": "1064 days ago"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+        "title": "Services PMI® at 55.8%; November 2026 ISM® Services PMI® Report",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://economics.td.com/us-ism-non-manufacturing-index",
+        "title": "TD Economics - U.S. ISM Services Index (November 2026)",
+        "age": "87 days ago"
+      },
+      {
+        "url": "https://www.aol.com/articles/services-pmi-55-8-november-150000000.html",
+        "title": "Services PMI® at 55.8%; November 2026 ISM® Services PMI® Report - AOL",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi/news/606766",
+        "title": "US Services Growth Highest in 9 Months",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/ism-services-november-2026",
+        "title": "ISM Services PMI November 2026: Composite Hits 55.8, New Orders Surge",
+        "age": null
+      },
+      {
+        "url": "https://piedmontcrescentcapital.com/ism-services-pmi-november-2026/",
+        "title": "November ISM Services Report: Services Orders Surged, but Hiring Slipped Below 50 - Piedmont Crescent Capital",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://www.tmgm.com/en-in/analysis/market-news/article/us-ism-services-pmi-rose-to-558-in-november-202612031505",
+        "title": "November rise takes US ISM Services PMI to 55.8",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://www.tmgm.com/eng/analysis/market-news/article/us-ism-services-pmi-rose-to-558-in-november-202612031505",
+        "title": "55.8: US ISM Services PMI climbed in November",
+        "age": "27 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/450307/World-earthquake-report-for-18-Dec-2026.html",
+        "title": "World Earthquake Report for Friday, 18 December 2026",
+        "age": "12 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/440097/World-earthquake-report-for-7-Dec-2026.html",
+        "title": "World Earthquake Report for Monday, 7 December 2026",
+        "age": null
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/437302/World-earthquake-report-for-3-Dec-2026.html",
+        "title": "World Earthquake Report for Thursday, 3 December 2026",
+        "age": null
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquake-monitor.html",
+        "title": "Earthquake monitor: latest quakes worldwide or in your area, lists, stats, interactive maps, reports, news and other resources",
+        "age": "520 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/451931/World-earthquake-report-for-19-Dec-2026.html",
+        "title": "World Earthquake Report for Saturday, 19 December 2026",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/438707/World-earthquake-report-for-5-Dec-2026.html",
+        "title": "World Earthquake Report for Saturday, 5 December 2026",
+        "age": null
+      },
+      {
+        "url": "https://www.volcanodiscovery.com/earthquakes/news/455194/World-earthquake-report-for-23-Dec-2026.html",
+        "title": "World Earthquake Report for Wednesday, 23 December 2026",
+        "age": "8 days ago"
+      },
+      {
+        "url": "https://economy.com.pk/us-gdpnow-0-8-percent-q4-2026-domestic-demand-net-imports-2027-outlook/",
+        "title": "US GDPNow Falls to 0.8% as 2026 Ends: Why Domestic Demand and Net Imports Need Separate Scorecards in 2027",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.investing.com/economic-calendar/atlanta-fed-gdpnow-2260",
+        "title": "Federal Reserve Bank of Atlanta GDPNow",
+        "age": "150 days ago"
+      },
+      {
+        "url": "https://anchor-capital.com/a-sharp-q4-reality-check-gdpnow-drops-to-0-8/",
+        "title": "A Sharp Q4 Reality Check: GDPNow Drops to 0.8% - Anchor Capital Management Group, Inc.",
+        "age": "1 days ago"
+      },
+      {
+        "url": "https://www.atlantafed.org/en/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries",
+        "title": "Current and Past GDPNow Commentaries - Federal Reserve Bank of Atlanta",
+        "age": null
+      },
+      {
+        "url": "https://theintelligent.us/economy/2026/atlanta-fed-gdpnow-model-lowers-q4-2026-growth-estimate-08-percent",
+        "title": "Atlanta Fed GDPNow Model Lowers Q4 2026 Growth Estimate to 0.8 Percent",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://stocknow.ai/en/breaking-news/nfr4gz6fi88ry8x8t7uqdg5b/atlanta-fed-gdpnow-q4-2026-0-8-prev-1-7-on-dec-16th",
+        "title": "Atlanta Fed GDPNow (Q4 2026)…",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://businessupturn.com/usa/money/us-markets/us-q4-gdp-growth-expectations-fall-sharply-to-1-2",
+        "title": "US Q4 GDP growth expectations fall sharply to 1.2% · Business Upturn",
+        "age": "1 days ago"
+      }
+    ],
+    "flagged": [
+      "Bank of Canada Rate Decision January 27 2027: 76% Chance of Pause, Announcement at 9:45 a.m. ET - Archynewsy",
+      "BoC Rate Odds: Meeting Probabilities (Overnight Rate Target)",
+      "Bank of Canada Interest Rate Forecast: Next Meeting Probabilities",
+      "Bank of Canada Rate Hike & Cut Odds"
+    ]
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
 }

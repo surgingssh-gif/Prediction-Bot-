@@ -2318,5 +2318,15 @@
     "outcome": 0,
     "resolved_at": "2026-12-30T16:26:41Z",
     "question": "Will the highest temperature in Shanghai be 12°C on December 30?"
+  },
+  "1348500": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T02:18:12Z",
+    "question": "Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?"
+  },
+  "1348501": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T02:18:40Z",
+    "question": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?"
   }
 }
