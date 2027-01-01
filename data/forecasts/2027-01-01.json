@@ -1,0 +1,740 @@
+{
+  "run_id": "2027-01-01",
+  "date": "2027-01-01",
+  "created_at": "2027-01-01T01:20:22Z",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "phase": "2.0",
+  "pick_stats": {
+    "eligible": {
+      "Economy": 10,
+      "Entertainment": 2
+    },
+    "picked": 5
+  },
+  "track_record": "=== Your track record so far ===\nThese are your own earlier forecasts in this experiment that have settled (456 questions). They show only what you said and what happened (no market information).\n- On average you said 38%, and 43% of these events happened. So far you have been too low: events happened more often than you said.\n- Your average Brier score is 0.240 (0 is perfect; always saying 50% scores 0.250).\n- When you said...\n    under 10%: it happened 10 times out of 46.\n    10-30%: it happened 51 times out of 152.\n    30-70%: it happened 89 times out of 187.\n    70-90%: it happened 43 times out of 67.\n    over 90%: it happened 4 times out of 4.\n- Your biggest misses:\n    \"Will SpaceXAI officially rename itself to SpaceXSI by October 15?\" You said 3%; it happened.\n    \"Will the Tesla Roadster fly for 1s+?\" You said 4%; it happened.\n    \"Will the Ornn H200 Index be at least $6.50 on November 30, 2026?\" You said 4%; it happened.\n    \"Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?\" You said 5%; it happened.\n    \"Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?\" You said 5%; it happened.",
+  "questions": [
+    {
+      "market_id": "8092333",
+      "event_id": "1631627",
+      "event_title": "\"Avengers: Doomsday\" 3rd Weekend Box Office?",
+      "option": "$55M+",
+      "question": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
+      "rules": "This market will resolve to \"Yes\" if it contains the domestic gross of \"Avengers: Doomsday\" for its 3-day third weekend (January 1 - 3). Otherwise, this market will resolve to \"No\".\n\nThis market will resolve as soon as a final (i.e., not studio estimates) third weekend figure is available, and no later than February 3, 2027, 11:59 PM ET. The primary resolution source is the third weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by February 3, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's third weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by February 3, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by February 3, 2027, 11:59 PM ET, the figure will be treated as $0.\n\nA figure exactly equal to a market's lower bound is contained in that market.\n\nThis market will resolve according to the figure for the 3-day weekend, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-03T12:00:00Z",
+      "url": "https://polymarket.com/event/avengers-doomsday-3rd-weekend-box-office",
+      "snapshot": {
+        "time": "2027-01-01T01:20:19Z",
+        "crowd": 0.515,
+        "best_bid": 0.5,
+        "best_ask": 0.53,
+        "volume": 20429,
+        "liquidity": 4157,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
+          "source": "Entertainment Weekly",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5"
+        },
+        {
+          "title": "Box Office: 'Doomsday' Looking at $365M All-Time Opening Record",
+          "source": "Deadline",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+        },
+        {
+          "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+          "source": "ABC7 Los Angeles",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQUd4MnpjaUtMRFBTU2dDZElNY2Y4MFFOU2hBQ2g2M3prcDFCMHU3VXZGSVJ3TFdxQnJ1VEh2cU9sX2FKMVB6TVpPcmctN3VOaXYtREl2VUNtQTltT3RYVzBoOFNpcGl1YjFfSVpwWUxDMVdwdXgwSlMwVVRHczh3Y2pNaEdrOW5MNkRlU2UwQmdTZzhyZ0lRZnFkdnl3dFNDOTd5UEdEclAzajFi?oc=5"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "source": "Box Office Mojo",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WVU5rLVVrbzhoYzhWY2ZyOEJhOVl2MVZNdVM5aS1fdkhFSFlSaWdydFBhZmVpUmFfeFFleXp4UGx0TTRRQldBcUJ3azJCVlZ2aXdZdF9QN2NkcDRfUkdKd0llTFgtOVZtSUJF?oc=5"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-18",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FVeDVqdzNEU20ydmx4bEM0blZDcDA3SnBXVXNZYVpjUWJtcFJvcTQxOWdMQ3l2QlRyekZwa0FzZndDUEM3OWljc1E0X181VWhaeExoMnMwZXQ0N0hrcW1la2ROQXZqYWRVNWEyYVB3emxkMW9ocURNazFoMjhuMm9EQl9PM19oci1CVG5LN003dV9VU2s5OFRXaDNBMlk2eERWQURFdjZoM2c2bWpFSkpLcFM1eWcwZFhhWmhR?oc=5"
+        },
+        {
+          "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
+          "source": "Variety",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5"
+        }
+      ],
+      "news_query": "Avengers Doomsday gross rd weekend",
+      "forecast": {
+        "probability": 0.85,
+        "reasoning": "Doomsday made about $118M over Christmas weekend after a record $365M opening, and it was still earning around $22M a day in the holiday week. New Year's Day falls on Friday of the third weekend. The Force Awakens had the same calendar and fell only about 40% into New Year's weekend, so even a 50% drop would give roughly $59M. The bad reviews are the main risk."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2027-01-01T01:22:55Z",
+        "crowd": 0.515,
+        "best_bid": 0.5,
+        "best_ask": 0.53,
+        "volume": 20429,
+        "liquidity": 4277,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "8030092",
+      "event_id": "1614031",
+      "event_title": "December Inflation China - Monthly",
+      "option": "0.0%",
+      "question": "Will China's monthly inflation increase by 0.0% in December?",
+      "rules": "This is a market about the monthly variation of consumer prices in China as reported by the National Bureau of Statistics (NBS) of China.\n\nThis market will resolve according to the number the Consumer Price Index (CPI) increased by in December 2026 (% change from the previous month) according to the monthly NBS report.\n\nThe resolution source for this market will be the NBS Consumer Price Index monthly report released for December 2026 (https://www.stats.gov.cn/english/PressRelease/). It is expected around January 9, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find the relevant figure by locating the report for December 2026 on the Press Releases page (see: https://www.stats.gov.cn/english/PressRelease/), locating the table named \"Consumer Price Index in December 2026\", and finding the consumer price index figure in the column labeled \"Growth Rate M/M (%)\".\n\nNote: the resolution source for this market will be the official monthly NBS CPI news release which reports monthly inflation to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+      "topic": "Economy",
+      "end_date": "2027-01-08T01:30:00Z",
+      "url": "https://polymarket.com/event/december-inflation-china-monthly-2026",
+      "snapshot": {
+        "time": "2027-01-01T01:20:19Z",
+        "crowd": 0.3,
+        "best_bid": 0.28,
+        "best_ask": 0.32,
+        "volume": 11064,
+        "liquidity": 3033,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "China holds lending benchmarks in December for 19th successive month",
+          "source": "Reuters",
+          "published": "2026-12-20",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5"
+        },
+        {
+          "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+          "source": "Yahoo Finance",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW9GeDJBY2R5MXhDZjVrVS1vM2pYdTZaMFRoVkMwWjVwRTAtclRhenZpVmhBQm5KTWNwS1FnTUs2R24xLUdUQ0NseUJJNWhFWVNDWkU2QndIVEctbDNBcERBUWV1Q29WWlI2M3hndjBwYW1aVS1sTTkwQ21sSTV5LUtCRmMwaFZjUjZwVmJ5VE4tQjJMLU5Pc1YxYlJ1b0t1YW9hTTJCQjFBUQ?oc=5"
+        },
+        {
+          "title": "Minimum Wages in China: A Complete Guide",
+          "source": "China Briefing",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPaDVQb2NYUkFYeUZ1aUhCOEFtOG9YUVB3R1IwUFMySWEzenNXalhVOHVrbUpVN0JtVXZiQXpEMHhWVzV0VHVCRHFhUnRwWFkzY0ZXMU1fVkhTN3Btb0lubFZraDFJVGs?oc=5"
+        },
+        {
+          "title": "US inflation slows in November as energy costs fall, but core pressures persist",
+          "source": "China Labour Bulletin",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNck1zSFdWdzhpUEM1QVV2RE1uZzhVdkJoX0E3S2RkQXp3b2gyNk5lTWpEdVpoLTJhSncxUzhSdkxpc3h4RlN2MnBOQnhTTXhHb0ZzNkdQcG9KNVRsUUFmclFod1pTajg4Zkw1RnlIZ25nS1BoeW9oZWh3TU9zbHE0TDFMUmlDMW1xdk9McnNpakxmLXdDMmJXekxZS05tNUE?oc=5"
+        },
+        {
+          "title": "China's factory activity contracts for a third straight month",
+          "source": "CNBC",
+          "published": "2026-12-31",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRWaUgteUM5OEN5Nm9YUndXTXBCaG41TVROOXhBODlTMjZyc2p4bnZfeWs4eGRGLTFOamUzbVR3QklZWGJWeFAyTWVMMjJ2ZHl1aUVCWjRWakZjSkNwREZ0WkpRX0VBdGl6VlBmeWJFclF0MmYxMEJfNW5BTlFxNW5HZVRocFVoT2dYM0ZQaVl1b0Zud1NxWm9jcUY1Z9IBowFBVV95cUxQSzdxTG5hYUVha01BeFN5YWVVYlo3VHFHTXFFVTVDRDVQeE5QMnRjWEdYNVR5ei0yMWxNSkpMV3prZHBNTW5IeERWWVdaUEFlaDFrS2hEZ0l2MGI3UFVUVklqSUVQdmNvVnpSSlk1bks3VlVsVVRXWHVybEYtTmt0VEFsWlp1ZXFIVzJqTlUtS1lTUUNxa01VOXY3STlBYzFSRHE4?oc=5"
+        },
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg.com",
+          "published": "2026-12-19",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5"
+        }
+      ],
+      "news_query": "China monthly inflation increase | China monthly inflation increase December economists forecast",
+      "forecast": {
+        "probability": 0.27,
+        "reasoning": "November CPI fell 0.2% month on month, with weak core prices and factory activity still contracting. Food prices usually rise seasonally in December. From memory, past Decembers have often printed 0.0%, but a spread from -0.2% to +0.3% is plausible, so 0.0% is the most likely single value without being a majority outcome."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2027-01-01T01:22:55Z",
+        "crowd": 0.3,
+        "best_bid": 0.28,
+        "best_ask": 0.32,
+        "volume": 11064,
+        "liquidity": 3036,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7513150",
+      "event_id": "1491229",
+      "event_title": "\"Artificial\" Rotten Tomatoes Score?",
+      "option": "92+",
+      "question": "Will \"Artificial\" score at least 92 on the Rotten Tomatoes Tomatometer?",
+      "rules": "This market will resolve to \"Yes\" if the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Artificial is at least equal to the specified number at 10:00 AM ET on January 11, 2027. Otherwise, this market will resolve to \"No\".\n\nIf, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to \"No\" if no data is available by January 15, 2027, 11:59 PM ET.",
+      "topic": "Entertainment",
+      "end_date": "2027-01-11T15:00:00Z",
+      "url": "https://polymarket.com/event/artificial-rotten-tomatoes-score-20270111",
+      "snapshot": {
+        "time": "2027-01-01T01:20:19Z",
+        "crowd": 0.0605,
+        "best_bid": 0.056,
+        "best_ask": 0.065,
+        "volume": 13336,
+        "liquidity": 5178,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Dwayne Johnson Movies Ranked by Tomatometer",
+          "source": "Rotten Tomatoes",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVRHblVxeDRrUmRZZk1NZ05LOFJDTUpDclpkLTVUeVZ5ZlJoLWZLc1preUhrQVVubWxtQ0VMcVlvWS01bWNPWmp2cmJzd2VRZVpCV1lsMG0zY1VxSnFCeG9nNnhaOGR4VU9HbjA5RmNnbC1CVEZyRlN6N0RjRkhBcjd3d0NoNE5yTkhrd2VjdWdmY0l3WHc?oc=5"
+        },
+        {
+          "title": "Artificial Movie: Dec. 25 Release, Cast & Reviews",
+          "source": "theoptimist.news",
+          "published": "2026-12-25",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDhVRnFRYkFLQi03MGhwOS0wX3lVWjRHY0hUWk9kQmFKbUpNWXo0LUVuWlRxWTlLcW4xbGloYTJSb2h2OVduY0dlRFlrTFhMS085eWFaV2NYTkpTZERuakZZODd6bnVleUdNN19Nd2I5bTRWbVRDS3h4b2VwTHBRUGVZQnVnZw?oc=5"
+        },
+        {
+          "title": "Football Movies Ranked by Tomatometer",
+          "source": "Rotten Tomatoes",
+          "published": "2026-12-23",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUUZvUEtwcm1waXdta1pSbU1mQ1BWUFcwck9iXzRTdHRCZllGRnMxdDB4V0EzM2FXUXE0UmhZQUZtbGE4NFN5N01nYWVHRFFWRkRQVmdwa0lfYl83bFpqMGJsMFNoSllkejNCdGUxb04wZw?oc=5"
+        }
+      ],
+      "news_query": "Artificial score Rotten Tomatoes Tomatometer",
+      "forecast": {
+        "probability": 0.05,
+        "reasoning": "Rotten Tomatoes shows 90% from 103 reviews (per Wikipedia). Reaching 92% would need nearly every new review to be positive, and scores usually slip rather than rise when a wide release (Jan 8) brings in more critics."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2027-01-01T01:22:55Z",
+        "crowd": 0.06,
+        "best_bid": 0.056,
+        "best_ask": 0.064,
+        "volume": 13336,
+        "liquidity": 5466,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "7751826",
+      "event_id": "1546291",
+      "event_title": "Price of dozen eggs in December?",
+      "option": "$2.25-2.35",
+      "question": "Will egg prices be between $2.25 and $2.35 in December?",
+      "rules": "This market will resolve to the bracket within which the U.S. Bureau of Labor Statistics (BLS) average price for \"Eggs, grade A, large, per doz. in U.S. city average, average price, not seasonally adjusted\" (BLS series APU0000708111) lies for December 2026, as published in the BLS Consumer Price Index Average Price Data (https://data.bls.gov/timeseries/APU0000708111).\n\nThe December 2026 figure is presently scheduled to be released with the BLS Consumer Price Index report on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon that release.\n\nThe primary resolution source for this market is the BLS. If the BLS figure is not accessible, the St. Louis Fed's copy of the same series (https://fred.stlouisfed.org/series/APU0000708111) may be used as a secondary source.\n\nThis market will resolve according to the figure for December 2026 as first published by the BLS. Revisions to that figure published after its first publication will not be considered, except as described below for clearly erroneous figures.\n\nIf the BLS publishes a December 2026 figure that is clearly erroneous as the result of a technical or operational error, or of unauthorized interference with the BLS or its data, resolution will be postponed until a corrected figure is published or until 7 calendar days after the figure was first published, whichever comes first. If a corrected figure is published within that period, this market will resolve according to the corrected figure. If no corrected figure is published within that period, this market will resolve according to the figure as first published.\n\nThe resolution source for this market measures prices to the third decimal place. Thus, this is the level of precision that will be used when resolving the market.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nIf the BLS does not release the December 2026 figure on the scheduled date, this market will remain open until the figure is released or until March 31, 2027 (90 days after the end of December 2026), whichever comes first. If the December 2026 figure has not been released by March 31, 2027, this market will resolve according to the figure for the most recent month before December 2026 for which the BLS has published one. Figures for months after December 2026 will not be considered.",
+      "topic": "Economy",
+      "end_date": "2027-01-13T03:59:00Z",
+      "url": "https://polymarket.com/event/price-of-dozen-eggs-in-december-2026",
+      "snapshot": {
+        "time": "2027-01-01T01:20:19Z",
+        "crowd": 0.395,
+        "best_bid": 0.39,
+        "best_ask": 0.4,
+        "volume": 11980,
+        "liquidity": 15428,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
+          "source": "Seeking Alpha",
+          "published": "2026-12-31",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5"
+        },
+        {
+          "title": "Lower egg prices decrease poultry value",
+          "source": "RedHillsMSNews.com",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHIzbVR0M0NoVjAzVi03aVFWWl96VVVldS04RkhJZ2R0RHhoUHkxZWxnQ1BXTmFjZVNjOUVVNzV4T2Z6WlNOZVY0WldpU19mNW9NbV82NFpuSE1ENDRVWmlzSEI5clNnYXdwekFvOC1xcDZmLWkzSDdEQ3A3MzViYkZfV2g0a21lZjJTNg?oc=5"
+        },
+        {
+          "title": "Liquid Whole Egg Prices & Trade in Fiji — Market Overview 2026",
+          "source": "Tridge",
+          "published": "2026-12-22",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zSllRVlJFd29MazVZM1RRaWx4S09mRmt1UzJfTzRZNTY1TS1XRXkxLTk2eXUxeXZneXVONmtjSUliRktQc0hBSURIUXFjMkZXMW9OdmJ3LWxOcjF2dUFvcWdWRmNaT2V0a0E?oc=5"
+        },
+        {
+          "title": "USDA Shell Egg Prices: National and California Report for Dec. 31 - News and Statistics",
+          "source": "IndexBox",
+          "published": "2026-12-31",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kWnJ1OHVHQ29LcThkY2tGWElpSVpDZDFJUzdrUjZBclYxQTVDRGUtMG1PbmZ6VWczNmFWaTdSb3RHWThpN0o1b1F6aTl4RzFvdGkxR0hCNzBkWjl0ZUlzVm5LbTBvZERYQmdoLWFUTTZqSmxEU2diSA?oc=5"
+        },
+        {
+          "title": "Grocery Prices Could Rise Again in 2027, and Some Food Categories Face a Bigger Jump",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "2026-12-30",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZmVPZGxtNGVhOGJZc1RDTHFYTjYyV2phYlhJSExvLWc0ekNJYTBNaDhLU2lpN3pGNjN6SUVqWW5DSTJxaFN0alZqUng5eXdfekZ2aTVQWUVscDNhUEFZaURYYlprZmRMUmFaUm5iVTQyOUw5bEdnS0lkbUthdmE0WVpCUVdsR04tekl4TGVSU1VlTjZzT1F2bzM0ZFlQUGhnc2NCUDV6ZlpUTFkxNzVoZWRnbEZjcklsQ0Z3QnI2WHllTXkwcm83UmVraktWbHRwZW9tUGg4NkdYNVNxbDgwOW5B?oc=5"
+        },
+        {
+          "title": "Oil Prices Seen Easing in 2027 as Supply Set to Grow",
+          "source": "Newsmax",
+          "published": "2026-12-31",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSU1hUWMyWi1XdC1XV0NBZlZCbGJKeXdreGh1N1BaY2VhXzdoZlREUWVoa0ozcVU4aUNBTXJPN2dKQ0ExM0NTb2pFLTFHNE5RTGx0WjRaSlFiX0tqNDhZUW01X1ZRUVVvY1FEOXJKN2tPaFUyTGNCdmhZU3dtaXl4MXFiOGRkSHAya3VvNlNwSHJtRk5TYkE?oc=5"
+        }
+      ],
+      "news_query": "egg prices | egg prices December economists forecast",
+      "forecast": {
+        "probability": 0.48,
+        "reasoning": "The BLS retail egg price was $2.32 in October and $2.301 in November, so retail prices are sticky. Wholesale prices fell sharply in December, from about $1.27 to about $1.03 and then $0.86 a dozen in New York, which points to some retail decline. A drop of more than about 2% would put December below $2.25, so this is close to a coin flip."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2027-01-01T01:22:56Z",
+        "crowd": 0.395,
+        "best_bid": 0.39,
+        "best_ask": 0.4,
+        "volume": 11980,
+        "liquidity": 15812,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    },
+    {
+      "market_id": "6404213",
+      "event_id": "1280518",
+      "event_title": "Bank of Brazil Decision in January?",
+      "option": "No Change",
+      "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the January meeting?",
+      "rules": "This market will resolve according to the change in basis points in the target for the Selic rate resulting from the January 2027 meeting of the Bank of Brazil’s Monetary Policy Committee (COPOM), relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of Brazil, including the statement or release from its January 2027 Monetary Policy Committee meeting, scheduled for January 26 and January 27, 2027, as listed on the official Bank of Brazil calendar (https://www.bcb.gov.br/en/about/bcb-calendar?categoria=Monetary%20Policy%20Committee%20(Copom)). This market may resolve as soon as the statement or release of the Bank of Brazil's January 2027 Monetary Policy Committee meeting with relevant data is issued. \n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting.  If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, this market will resolve to the “No Change” bracket. Emergency changes to the specified rate not resulting from the specified meeting will not be considered.",
+      "topic": "Economy",
+      "end_date": "2027-01-27T23:59:00Z",
+      "url": "https://polymarket.com/event/bank-of-brazil-decision-in-january-2027",
+      "snapshot": {
+        "time": "2027-01-01T01:20:19Z",
+        "crowd": 0.916,
+        "best_bid": 0.906,
+        "best_ask": 0.926,
+        "volume": 41405,
+        "liquidity": 5598,
+        "fee_rate": 0.01
+      },
+      "news": [
+        {
+          "title": "Economists see Brazil missing 2027 primary surplus target",
+          "source": "Valor International",
+          "published": "2026-12-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1kwYnh2TkljZFJUbGwweHZIYWdaMWVZcFFLR3pwTEhiVkl0dUxQQ3Raa0FEb0VoaTIyQ2ZMM2J4enRkZjZRY21CTVhEVUpwS3d3OHpBb2dpTjFGVTl6Y01CVnp4X3lfMG1kX0k5T19vUFNXakFaQlFUNnVmS1FUaGNqZnplMDZwZngxMFlpWjRyX1JGSTc2QXJxWWNEMWlZLXVhVXd6MC11VWc3S3liNEZlWDktZlVOVWR6YXBUMlFMQdIB0AFBVV95cUxObmNfLVpYdWRKWnQxVlVNTENFXzBHZ0FjSGpSYU9iLXhDeXVYOHgzMTBOTHFJV3RRNkdmMGMxeVFpbmdsMk1TRXVVTVlfSnBkb2lhT25HQ3NXdEF2MTRCYXZSRV9MLUdtcDBrdGVRSjRWdDRHN01WN0VzQy1adGZLSjVoR2VEUGl3b3BNOXhySkRuenhKcjhiVTVjWHV3SWNMTXh3cVc5bzVRN04zS0hidUxXbWRCWGFtYUhTMXpxeHZWRzVRN3ZubzlOTGlYcnVC?oc=5"
+        },
+        {
+          "title": "How the Markets Won Brazil’s Third Round",
+          "source": "International Viewpoint",
+          "published": "2026-12-31",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHpVaDdKbjlkZmIwUUZTZTM1alpNOG9WRktXS2w4X1BHVlY5Uk5ZU09UdXFnUzQxNV92Q0czeXE0bjNCY3VoelJ5LUpOVEtSOWQzdlphd2RXeTlhdHNERXhGazZNSkNTQTZjYkFmSTZoWEdVNXRlYTN4VzI2d2JBdw?oc=5"
+        },
+        {
+          "title": "Brazil sets July deadline for clearer loan offers inside Pix payments",
+          "source": "www.razonysaber.com",
+          "published": "2026-12-29",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUZocWt3T0hpYUVPYW9udHQtekNSYnk0VUYzM2ZMOHVRMkJLdnhtZEJCYzg5TWQwMlpZNW0zZXE1RFpUeTJ4X0NsV1NlYmJ5ZFZVSklyMllZQTNOOTkzMUlNNGkwQmhTQ0pRRFRvSTRCcXB0cW5iQWZxNlJGQnhBdC1WT01kNzlmUVhzc2ZNY3U3MzFNTWhvR3NB?oc=5"
+        },
+        {
+          "title": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+          "source": "www.razonysaber.com",
+          "published": "2026-12-21",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzE1Zm9ES3k1TkhxM2QwUUdVREVUSHZSZWxWNmZ0ek9JY251d0NHVlZ0QUNjQkFfTDFOc3hLSmFHLWdpcG5welY0TWM5YTVwTVdJeEdKSU4xa1ZDYXJaU0dnWW9OMHJVb2tDcXY5dGdrZnFRcmdadGt2QW40WDdyajRKWC00dzVtcXc1T20za2szTHhVV2pKUjJvOGszR0UtMmRWcWZRNFdSZDA?oc=5"
+        }
+      ],
+      "news_query": "Bank Brazil change target Selic rate meeting | Bank Brazil change target Selic rate economists forecast | Bank Brazil Decision Change",
+      "forecast": {
+        "probability": 0.88,
+        "reasoning": "Brazil's central bank held the Selic at 13.75% unanimously in December, its second straight hold. Coverage said rate cuts looked off the table and the bank noted that demand-driven inflation persists. Economists expect cuts only later in 2027, and a January hike looks unlikely, so a hold is the strong default."
+      },
+      "bet": null,
+      "trade_snapshot": {
+        "time": "2027-01-01T01:22:56Z",
+        "crowd": 0.916,
+        "best_bid": 0.906,
+        "best_ask": 0.926,
+        "volume": 41405,
+        "liquidity": 5572,
+        "fee_rate": 0.01
+      },
+      "bet_note": "Paper betting is switched off (since Dec 16, 2026)."
+    }
+  ],
+  "batch_id": "msgbatch_01DxyU7kjZbwG5a4Fc26W4a4",
+  "forecast_at": "2027-01-01T01:22:55Z",
+  "usage": {
+    "input_tokens": 20,
+    "output_tokens": 6157,
+    "web_searches": 8,
+    "cache_write_tokens": 32525,
+    "cache_read_tokens": 176539
+  },
+  "cost_usd": 0.2406,
+  "research": {
+    "searches": [
+      "Copom December 2026 Selic decision",
+      "BLS average price eggs November 2026",
+      "Avengers Doomsday second weekend box office",
+      "Artificial Guadagnino Rotten Tomatoes score",
+      "China November CPI month-on-month 2026",
+      "Artificial Rotten Tomatoes score",
+      "egg prices wholesale December 2026",
+      "eggs dozen October 2026 BLS average price"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bcb.gov.br/en/monetarypolicy/copomstatements",
+        "title": "Copom Statements",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://www.trio.com.br/en/blog/selic-mantida-copom-dezembro-2026",
+        "title": "Selic held at 13.75%: what changes for companies",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://www.el-fondo.com/en/news/copom-holds-selic-rate-at-1375-as-inflation-outlook-rises",
+        "title": "Copom holds Selic rate at 13.75% as inflation outlook rises",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://www.el-fondo.com/en/news/copom-holds-brazils-selic-rate-at-1375-in-december",
+        "title": "Copom holds Brazil's Selic rate at 13.75% in December",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://tori.com.br/en/insights/fed-copom-decisions-december-us-raises-rates-brazil-holds-selic/",
+        "title": "Fed and Copom Decisions: U.S. Raises Rates, Brazil Holds Selic",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.pymenoticias.com/post/brasil-copom-mantiene-selic-diciembre-pymes",
+        "title": "Copom mantiene la Selic en 13,75 % en diciembre",
+        "age": "20 days ago"
+      },
+      {
+        "url": "https://surgiu.com.br/2026/12/10/copom-mantem-selic-1375-encerra-2026/",
+        "title": "Copom mantém Selic em 13,75% ao ano e encerra 2026 sem novo corte",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+        "title": "Copom mantém Selic em 13,75% e encerra 2026",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/the-tonic-edit-372056939/5069717200136-eggs-averaged-2-30-a-dozen-in-november-down-from-2-86-a-year-earlier-while-tomatoes-rose-to-2-53-a-pound-and-ground-chuck-to-6-73-bls-says",
+        "title": "Eggs Averaged $2.30 a Dozen in November, Down From $2.86 a Year Earlier, While Tomatoes Rose to $2.53 a Pound and Ground Chuck to $6.73, BLS Says - NewsBreak",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://easyeverydayrecipes.com/8-grocery-staples-and-how-much-their-prices-changed-in-a-year-according-to-bls/",
+        "title": "8 Grocery Staples And How Much Their Prices Changed In A Year, According To BLS",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://crumbcounts.com/prices/",
+        "title": "Grocery & Baking Ingredient Prices (November 2026, BLS)",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://thepriceofeggs.live/",
+        "title": "U.S. Egg Prices & Regional Trends",
+        "age": null
+      },
+      {
+        "url": "https://craftyourhappyplace.com/grocery-prices-eggs-beef-coffee-bls/",
+        "title": "Grocery Prices: Eggs, Ground Beef and Coffee, per BLS Data",
+        "age": "11 days ago"
+      },
+      {
+        "url": "https://easyeverydayrecipes.com/10-grocery-staples-still-priced-under-5-in-november-2026-according-to-bls-data/",
+        "title": "10 Grocery Staples Still Priced Under $5 In November 2026, According To BLS Data",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/food-plus-words-353245409/5085206573754-eggs-averaged-2-30-a-dozen-in-november-56-cents-cheaper-than-a-year-earlier-usda-reports",
+        "title": "Eggs Averaged $2.30 a Dozen in November, 56 Cents Cheaper Than a Year Earlier, USDA Reports - NewsBreak",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/craft-your-happy-place-374532994/5093571312454-eggs-fall-to-2-301-a-dozen-from-6-227-in-march-2025-bls-shows",
+        "title": "Eggs Fall to $2.301 a Dozen From $6.227 in March 2025, BLS Shows - NewsBreak",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5091147113157-10-grocery-staples-still-priced-under-5-in-november-2026-according-to-bls-data",
+        "title": "10 Grocery Staples Still Priced Under $5 in November 2026, According to BLS Data - NewsBreak",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://us.headtopics.com/news/u-s-grocery-prices-up-3-1-in-a-year-tomatoes-rose-24-and-90727741",
+        "title": "U.S. Grocery Prices Up 3.1% in a Year: Tomatoes Rose 24% and Eggs Fell 11.8% by November 2026",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/",
+        "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.msn.com/en-us/news/other/how-avengers-doomsday-held-up-at-box-office-in-its-second-weekend/ar-AA2kqCCO",
+        "title": "How 'Avengers: Doomsday' held up at box office in its second weekend",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.breitbart.com/entertainment/2026/12/28/avengers-doomsday-sees-68-percent-box-office-drop-in-second-weekend/",
+        "title": "'Avengers: Doomsday' Sees 68 Percent Box Office Drop in Second Weekend",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://boxofficewatch.com/movies/avengers-doomsday",
+        "title": "Avengers: Doomsday (2026) Box Office — Box Office Watch",
+        "age": "2 days ago"
+      },
+      {
+        "url": "https://www.nacionale.com/en/articles/avengers-doomsday-box-office-second-weekend-118-million-68-percent-drop-christmas",
+        "title": "Is Avengers: Doomsday's 68% box office drop bad? Its $118M Christmas weekend, in context",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://www.darkhorizons.com/doomsday-has-a-68-box-office-drop/",
+        "title": "\"Doomsday\" Has A 68% Box-Office Drop - Dark Horizons",
+        "age": "4 days ago"
+      },
+      {
+        "url": "https://abcnews.com/Entertainment/wireStory/avengers-doomsday-fights-off-newcomers-jumanji-werwulf-box-139197586",
+        "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office - ABC News",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.yardbarker.com/entertainment/articles/luca_guadagninos_artificial_is_winning_critics_over_with_over_90_rotten_tomatoes_score/s1_17785_44396063",
+        "title": "Luca Guadagnino’s ‘Artificial’ Is Winning Critics Over With Over 90% Rotten Tomatoes Score",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://www.comicbasics.com/luca-guadagninos-artificial-rotten-tomatoes-score-revealed-after-critics-call-it-the-real-sequel-to-the-social-network/",
+        "title": "Luca Guadagnino's 'Artificial' Rotten Tomatoes Score Revealed After Critics Call It the Real Sequel to 'The Social Network'",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://theoptimist.news/artificial-movie-sam-altman-release-date-cast-trailer/",
+        "title": "Artificial Movie: Dec. 25 Release, Cast & Reviews",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://flicksnpop.com/rotten-tomatoes-scores-artificial-social-reckoning-animals/",
+        "title": "Rotten Tomatoes Scores: Artificial vs Social Reckoning",
+        "age": "83 days ago"
+      },
+      {
+        "url": "https://www.forbes.com/sites/timlammers/2026/10/06/artificial-early-reviews-cheer-biopic-about-openai-ceo-sam-altman/",
+        "title": "‘Artificial’: Early Reviews Cheer Biopic About OpenAI CEO Sam Altman",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://www.martincid.com/movies/artificial-reviews-guadagnino-openai-film/",
+        "title": "Artificial reviews: most critics back Guadagnino’s OpenAI film, but its script divides them",
+        "age": "5 days ago"
+      },
+      {
+        "url": "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "title": "Luca Guadagnino’s ‘Artificial’ Lands a 91% Rotten Tomatoes Score After Its NYFF Debut",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://www.fxoxo.com/335832/",
+        "title": "Luca Guadagnino's 'Artificial' Review Thread - F*XOXO",
+        "age": "81 days ago"
+      },
+      {
+        "url": "https://www.aol.com/articles/critics-calling-movie-chatgpt-horror-000200000.html",
+        "title": "Critics Are Calling a Movie About ChatGPT the Horror Film of the Year - AOL",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261210_1966056.html",
+        "title": "Consumer Price Index in November 2026",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://cf40research.substack.com/p/implications-of-chinas-lower-inflation",
+        "title": "Implications of China’s Lower Inflation in November",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://longbridge.com/en/news/308140507",
+        "title": "China's November CPI Rose 0.6% Year-on-Year, Data Storage Devices Surged 40.3%, PPI Increased 5.3%",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
+        "title": "China's CPI up 0.6 pct in November-Xinhua",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html",
+        "title": "China's CPI up 0.6%, PPI up 5.3% in Nov - Chinadailyglobal.com",
+        "age": "22 days ago"
+      },
+      {
+        "url": "http://en.ce.cn/main/latest/202612/t20261209_3324856.shtml",
+        "title": "China's CPI up 0.6 pct in November--China Economic Net",
+        "age": null
+      },
+      {
+        "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+        "title": "National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November",
+        "age": "16 days ago"
+      },
+      {
+        "url": "https://admiralmarkets.com/analytics/traders-blog/china-inflation-december-2026-cpi-ppi-preview",
+        "title": "China Inflation December 2026: Is Deflation Coming Back?",
+        "age": "6 days ago"
+      },
+      {
+        "url": "https://www.fxbrokertrust.com/insights/china-november-cpi-eases-to-06-as-gold-jewellery-prices-fall",
+        "title": "China November CPI Eases to 0.6% as Gold Jewellery Prices Fall",
+        "age": "22 days ago"
+      },
+      {
+        "url": "https://screenrant.com/artificial-2026-rotten-tomatoes-score/",
+        "title": "Andrew Garfield’s New Movie Hits His Third-Best Rotten Tomatoes Score",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+        "title": "Artificial (2026 film)",
+        "age": "0 days ago"
+      },
+      {
+        "url": "https://www.aceshowbiz.com/news/view/00264236.html",
+        "title": "Artificial (2026) Earns Strong 93% Critics Score Ahead of Holiday Opening",
+        "age": "7 days ago"
+      },
+      {
+        "url": "https://us.headtopics.com/news/andrew-garfield-s-artificial-debuts-at-92-on-rotten-88526921",
+        "title": "Andrew Garfield's 'Artificial' Debuts at 92% on Rotten Tomatoes, Set for December Release",
+        "age": "86 days ago"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/wholesale-egg-prices-decline-as-trading-remains-slow/",
+        "title": "Wholesale Egg Prices Fall Across Markets",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/usda-ams-weekly-egg-market-data-softer-wholesale-shell-egg-prices-higher-inventories-and-lower-demand/",
+        "title": "USDA Egg Market Report December 14, 2026: Wholesale Prices Soften as Inventories Rise - News and Statistics - IndexBox",
+        "age": "17 days ago"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/usda-egg-markets-overview-mixed-wholesale-shell-egg-prices-for-week-ending-december-4-2026/",
+        "title": "USDA Egg Markets Overview: Mixed Shell Egg Prices, Inventory Rises - News and Statistics - IndexBox",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://www.kadoa.com/food-prices/commodity/eggs",
+        "title": "Egg Prices Today: $0.86/dozen Wholesale, $2.30 Stores (Nov)",
+        "age": "9 days ago"
+      },
+      {
+        "url": "https://www.foodworldnews.com/articles/82076/20261207/usda-wholesale-egg-prices-below-last-year.htm",
+        "title": "Wholesale egg prices are down sharply from last year, but holiday shoppers should not expect the savings to last",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://farmingaround.com/markets/egg-prices/",
+        "title": "Egg Prices Today: Wholesale Price per Dozen (USDA Daily)",
+        "age": "28 days ago"
+      },
+      {
+        "url": "https://coopeduplife.com/egg-prices/",
+        "title": "Egg Prices Today: Average Price Of Eggs Per Dozen + Chart (2026)",
+        "age": "15 days ago"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/usda-organic-poultry-egg-production-and-price-report/",
+        "title": "USDA Organic Poultry and Egg Prices: December 28, 2026 - News and Statistics - IndexBox",
+        "age": "3 days ago"
+      },
+      {
+        "url": "https://the-scramble.com/retail-egg-prices/us-average",
+        "title": "Egg prices today: US retail average per dozen",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://www.tridge.com/market-overview/eggs/US",
+        "title": "Eggs Price in United States 2026: Weekly Prices",
+        "age": "21 days ago"
+      },
+      {
+        "url": "https://businesstats.com/egg-prices-history/",
+        "title": "Egg Prices History Since 1980: From $0.88 to a $6.23 Peak",
+        "age": "25 days ago"
+      },
+      {
+        "url": "https://fedratecalc.com/egg-prices/",
+        "title": "Egg Prices: Average Price of a Dozen Eggs (Oct 2026)",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://crumbcounts.com/prices/eggs/",
+        "title": "How Much Does a Dozen Eggs Cost? $2.32 (Oct 2026)",
+        "age": "44 days ago"
+      },
+      {
+        "url": "https://fedratecalc.com/grocery-prices/",
+        "title": "Grocery Prices: BLS Average Prices for 18 Foods (Oct 2026)",
+        "age": "24 days ago"
+      },
+      {
+        "url": "https://eggcostcheck.com/guides/egg-prices-by-month-2025-2026/",
+        "title": "Egg Prices by Month, 2025 and 2026 (BLS Monthly Table)",
+        "age": "23 days ago"
+      },
+      {
+        "url": "https://advanton.com/grocery-prices/",
+        "title": "Grocery Prices Now: Eggs, Milk, Bread, Coffee and Beef (BLS Data)",
+        "age": "43 days ago"
+      },
+      {
+        "url": "https://the-scramble.com/egg-price-history/us",
+        "title": "Price of a dozen eggs by year, 1950-2026",
+        "age": "92 days ago"
+      },
+      {
+        "url": "https://eggpricestoday.com/eggs/",
+        "title": "Egg Prices 2026 — Retail, Wholesale, and by Region",
+        "age": null
+      },
+      {
+        "url": "https://the-scramble.com/",
+        "title": "Egg Prices: USDA Wholesale, Retail & Cage-Free",
+        "age": null
+      }
+    ],
+    "flagged": []
+  },
+  "budget": 34.74,
+  "account": "phase-1.2"
+}

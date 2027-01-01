@@ -2438,5 +2438,85 @@
     "outcome": 1,
     "resolved_at": "2026-12-31T21:44:04Z",
     "question": "Will the 30-year Treasury yield hit 5.50% before 2027?"
+  },
+  "3399468": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T22:38:56Z",
+    "question": "Israel x Iran ceasefire continues through December 31?"
+  },
+  "1125393": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:40:20Z",
+    "question": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?"
+  },
+  "3392722": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T23:04:26Z",
+    "question": "Will Alphabet be the second-largest company in the world by market cap on December 31?"
+  },
+  "3565801": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:40:20Z",
+    "question": "Will S&P 500 (SPX) hit $8,000 (HIGH) in December?"
+  },
+  "3358974": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T23:01:42Z",
+    "question": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?"
+  },
+  "6976743": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:01:42Z",
+    "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?"
+  },
+  "3358975": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:01:42Z",
+    "question": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?"
+  },
+  "1125397": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T00:36:25Z",
+    "question": "Will S&P 500 (SPX) close at <$6,000 in December?"
+  },
+  "6976744": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T23:01:42Z",
+    "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?"
+  },
+  "7134601": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:02:01Z",
+    "question": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?"
+  },
+  "3392758": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T23:04:26Z",
+    "question": "Will Microsoft be the third-largest company in the world by market cap on December 31?"
+  },
+  "3392719": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:01:49Z",
+    "question": "Will NVIDIA be the second-largest company in the world by market cap on December 31?"
+  },
+  "3392757": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:01:39Z",
+    "question": "Will NVIDIA be the third-largest company in the world by market cap on December 31?"
+  },
+  "3359139": {
+    "outcome": 1,
+    "resolved_at": "2026-12-31T23:02:04Z",
+    "question": "Will Apple’s market capitalization be between $4.50T and $5.00T at the end of 2026?"
+  },
+  "3359140": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:02:04Z",
+    "question": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?"
+  },
+  "3358961": {
+    "outcome": 0,
+    "resolved_at": "2026-12-31T23:01:45Z",
+    "question": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?"
   }
 }
