@@ -2518,5 +2518,75 @@
     "outcome": 0,
     "resolved_at": "2026-12-31T23:01:45Z",
     "question": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?"
+  },
+  "5194666": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T02:02:04Z",
+    "question": "Will the median home value in NYC be less than $445,000 on December 31?"
+  },
+  "5194660": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T02:02:07Z",
+    "question": "Will the median home value in the US be between $403,000 and $407,000 on December 31?"
+  },
+  "5194711": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:11Z",
+    "question": "Will the median home value in the Chicago Metro be between $313,000 and $318,000 on December 31?"
+  },
+  "5194680": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:07Z",
+    "question": "Will the median home value in Austin Metro be less than $397,000 on December 31?"
+  },
+  "5194643": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T02:02:15Z",
+    "question": "Will the median home value in Miami be at least $870,000 on December 31?"
+  },
+  "5194642": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:15Z",
+    "question": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?"
+  },
+  "5194644": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:15Z",
+    "question": "Will the median home value in Los Angeles Metro be less than $1,115,000 on December 31?"
+  },
+  "5194667": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:04Z",
+    "question": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?"
+  },
+  "5194659": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:02:04Z",
+    "question": "Will the median home value in the US be less than $403,000 on December 31?"
+  },
+  "5194712": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T02:02:11Z",
+    "question": "Will the median home value in the Chicago Metro be between $318,000 and $323,000 on December 31?"
+  },
+  "7344107": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T02:26:25Z",
+    "question": "Will there be 4 or more North Korea tests in December 2026?"
+  },
+  "7518574": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T03:16:40Z",
+    "question": "Will there be no next Grok model (4.8+) release by December 31, 2026?"
+  },
+  "7344106": {
+    "outcome": 1,
+    "resolved_at": "2027-01-01T02:26:25Z",
+    "question": "Will there be exactly 3 North Korea tests in December 2026?"
+  },
+  "7518571": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T03:16:41Z",
+    "question": "Will the next Grok model (4.8+) be released on December 29, 2026?"
   }
 }
