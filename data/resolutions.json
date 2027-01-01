@@ -2918,5 +2918,10 @@
     "outcome": 1,
     "resolved_at": "2027-01-01T07:06:58Z",
     "question": "Will Elon Musk’s net worth be between $900B and $1.00T on December 31, 2026?"
+  },
+  "4641070": {
+    "outcome": 0,
+    "resolved_at": "2027-01-01T21:57:11Z",
+    "question": "Will Donald Trump publicly insult Kevin Warsh by December 31, 2026?"
   }
 }
