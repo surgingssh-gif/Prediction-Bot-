@@ -2933,5 +2933,105 @@
     "outcome": 0,
     "resolved_at": "2027-01-02T02:24:27Z",
     "question": "Will USD be between 3.5M and 4.0M Iranian rials on December 31?"
+  },
+  "7276617": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?"
+  },
+  "7276615": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?"
+  },
+  "7277634": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:27Z",
+    "question": "Will the average Ornn B200 rental price in December 2026 be above $9.20?"
+  },
+  "7277464": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn B300 rental price in December 2026 be above $12.00?"
+  },
+  "7277635": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?"
+  },
+  "7362306": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:27Z",
+    "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?"
+  },
+  "7362307": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?"
+  },
+  "7277466": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:26Z",
+    "question": "Will the average Ornn B300 rental price in December 2026 be above $11.00?"
+  },
+  "6656724": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:35Z",
+    "question": "Will the Ornn H200 Index be at least $6.50 on December 31, 2026?"
+  },
+  "2870572": {
+    "outcome": 1,
+    "resolved_at": "2027-01-02T07:14:03Z",
+    "question": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?"
+  },
+  "6656702": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:38Z",
+    "question": "Will the Ornn A100 Index be between $1.00 and $1.25 on December 31, 2026?"
+  },
+  "6656701": {
+    "outcome": 1,
+    "resolved_at": "2027-01-02T07:14:38Z",
+    "question": "Will the Ornn A100 Index be between $0.75 and $1.00 on December 31, 2026?"
+  },
+  "7835496": {
+    "outcome": 1,
+    "resolved_at": "2027-01-02T06:09:49Z",
+    "question": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $800M by December 31?"
+  },
+  "6658644": {
+    "outcome": 1,
+    "resolved_at": "2027-01-02T07:14:38Z",
+    "question": "Will the Ornn RTX 6000 Index be between $1.25 and $1.50 on December 31, 2026?"
+  },
+  "7835497": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T06:09:48Z",
+    "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $800M and $850M by December 31?"
+  },
+  "2870604": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:03Z",
+    "question": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?"
+  },
+  "2870624": {
+    "outcome": 1,
+    "resolved_at": "2027-01-02T07:14:03Z",
+    "question": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?"
+  },
+  "6658645": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:38Z",
+    "question": "Will the Ornn RTX 6000 Index be between $1.50 and $1.75 on December 31, 2026?"
+  },
+  "2870573": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T07:14:03Z",
+    "question": "Will the Ornn H100 Index be between $3.00 and $3.50 on December 31, 2026?"
+  },
+  "2698455": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T11:38:55Z",
+    "question": "Will Waymo launch in Denver, CO by December 31 2026?"
   }
 }
