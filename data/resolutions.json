@@ -2923,5 +2923,15 @@
     "outcome": 0,
     "resolved_at": "2027-01-01T21:57:11Z",
     "question": "Will Donald Trump publicly insult Kevin Warsh by December 31, 2026?"
+  },
+  "4199439": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T02:24:26Z",
+    "question": "Will USD be between 3.0M and 3.5M Iranian rials on December 31?"
+  },
+  "4199440": {
+    "outcome": 0,
+    "resolved_at": "2027-01-02T02:24:27Z",
+    "question": "Will USD be between 3.5M and 4.0M Iranian rials on December 31?"
   }
 }
